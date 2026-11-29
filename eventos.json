@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-29T19:01:25.041877",
+  "actualizado": "2026-11-29T22:04:15.182030",
   "total": 330,
   "eventos": [
     {
@@ -37,9 +37,9 @@
       "fecha": "2026-11-29",
       "hora": "19:00",
       "sala": "La Lata de Bombillas",
-      "url": "https://www.aragonmusical.com/agenda/desinteresse/",
-      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/09/desinteresse.jpg",
-      "descripcion": "",
+      "url": "https://conciertos.club/zaragoza/conciertos/130406-desinteresse",
+      "imagen": "",
+      "descripcion": "Post-Punk",
       "visto": "2026-11-29"
     },
     {
@@ -69,7 +69,7 @@
       "sala": "Rock & Blues Café",
       "url": "https://conciertos.club/zaragoza/conciertos/130293-mingot-villar-4tet",
       "imagen": "https://doc.conciertos.club/doc/c/2026/mingotvillar_20261129.jpg",
-      "descripcion": "Jazz/Swing · Entrada libre",
+      "descripcion": "Jazz/Swing",
       "visto": "2026-11-29"
     },
     {
@@ -117,8 +117,8 @@
       "fecha": "2026-12-02",
       "hora": "21:00",
       "sala": "Sala Creedence",
-      "url": "https://www.aragonmusical.com/agenda/kosmetika/",
-      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2016/06/ticket-icon-30.png",
+      "url": "https://conciertos.club/zaragoza/conciertos/130343-kosmetika",
+      "imagen": "",
       "descripcion": "",
       "visto": "2026-11-29"
     },
@@ -147,9 +147,9 @@
       "fecha": "2026-12-03",
       "hora": "21:00",
       "sala": "La Lata de Bombillas",
-      "url": "https://www.aragonmusical.com/agenda/little-barrie/",
-      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/05/IMG_20260508_093137.jpg",
-      "descripcion": "",
+      "url": "https://conciertos.club/zaragoza/conciertos/123930-little-barrie",
+      "imagen": "",
+      "descripcion": "Rock/Rock Alternativo · Entradas desde 18 €",
       "visto": "2026-11-29"
     },
     {
@@ -433,46 +433,6 @@
       "visto": "2026-11-29"
     },
     {
-      "titulo": "Chocabeat",
-      "fecha": "2026-12-11",
-      "hora": "21:00",
-      "sala": "La Ley Seca",
-      "url": "https://www.aragonmusical.com/agenda/chocabeat/",
-      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2021/10/chocafoto2.jpg",
-      "descripcion": "",
-      "visto": "2026-11-29"
-    },
-    {
-      "titulo": "Daniel Higiénico",
-      "fecha": "2026-12-11",
-      "hora": "21:00",
-      "sala": "El Refugio del Crápula",
-      "url": "https://conciertos.club/zaragoza/conciertos/130528-daniel-higienico",
-      "imagen": "https://conciertos.club/doc/a/2018/a_danielhigienico.jpg",
-      "descripcion": "Cantautores",
-      "visto": "2026-11-29"
-    },
-    {
-      "titulo": "Fuet!",
-      "fecha": "2026-12-11",
-      "hora": "21:00",
-      "sala": "Roze",
-      "url": "https://conciertos.club/zaragoza/conciertos/130481-fuet",
-      "imagen": "https://doc.conciertos.club/doc/c/2026/fuet_20261211.jpg",
-      "descripcion": "Punk/Hardcore · Entradas desde 16,50 €",
-      "visto": "2026-11-29"
-    },
-    {
-      "titulo": "Mario Mas",
-      "fecha": "2026-12-11",
-      "hora": "21:00",
-      "sala": "El Corazón Verde",
-      "url": "https://www.aragonmusical.com/agenda/mario-mas-2/",
-      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/11/event_l_1000036460.jpg",
-      "descripcion": "",
-      "visto": "2026-11-29"
-    },
-    {
       "titulo": "Pedrá! Tributo a Extremoduro",
       "fecha": "2026-12-11",
       "hora": "21:00",
@@ -490,6 +450,46 @@
       "url": "https://conciertos.club/zaragoza/conciertos/130396-pensamiento-unico-las-tristes",
       "imagen": "https://doc.conciertos.club/doc/c/2026/pensamientou_20261211.jpg",
       "descripcion": "Post-Punk · Entradas desde 12 €",
+      "visto": "2026-11-29"
+    },
+    {
+      "titulo": "Fuet!",
+      "fecha": "2026-12-11",
+      "hora": "21:00",
+      "sala": "Roze",
+      "url": "https://conciertos.club/zaragoza/conciertos/130481-fuet",
+      "imagen": "https://doc.conciertos.club/doc/c/2026/fuet_20261211.jpg",
+      "descripcion": "Punk/Hardcore · Entradas desde 16,50 €",
+      "visto": "2026-11-29"
+    },
+    {
+      "titulo": "Daniel Higiénico",
+      "fecha": "2026-12-11",
+      "hora": "21:00",
+      "sala": "El Refugio del Crápula",
+      "url": "https://conciertos.club/zaragoza/conciertos/130528-daniel-higienico",
+      "imagen": "https://conciertos.club/doc/a/2018/a_danielhigienico.jpg",
+      "descripcion": "Cantautores",
+      "visto": "2026-11-29"
+    },
+    {
+      "titulo": "Chocabeat",
+      "fecha": "2026-12-11",
+      "hora": "21:00",
+      "sala": "La Ley Seca",
+      "url": "https://www.aragonmusical.com/agenda/chocabeat/",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2021/10/chocafoto2.jpg",
+      "descripcion": "",
+      "visto": "2026-11-29"
+    },
+    {
+      "titulo": "Mario Mas",
+      "fecha": "2026-12-11",
+      "hora": "21:00",
+      "sala": "El Corazón Verde",
+      "url": "https://www.aragonmusical.com/agenda/mario-mas-2/",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/11/event_l_1000036460.jpg",
+      "descripcion": "",
       "visto": "2026-11-29"
     },
     {
@@ -513,16 +513,6 @@
       "visto": "2026-11-29"
     },
     {
-      "titulo": "Ruido",
-      "fecha": "2026-12-12",
-      "hora": "20:00",
-      "sala": "El Refugio del Crápula",
-      "url": "https://www.aragonmusical.com/agenda/ruido/",
-      "imagen": "",
-      "descripcion": "",
-      "visto": "2026-11-29"
-    },
-    {
       "titulo": "Semohé",
       "fecha": "2026-12-12",
       "hora": "20:00",
@@ -530,6 +520,16 @@
       "url": "https://conciertos.club/zaragoza/conciertos/130467-semohe",
       "imagen": "https://doc.conciertos.club/doc/c/2026/elultimoping_20261212.jpg",
       "descripcion": "Mestizaje/Fusión · Entradas desde 10 €",
+      "visto": "2026-11-29"
+    },
+    {
+      "titulo": "Ruido",
+      "fecha": "2026-12-12",
+      "hora": "20:00",
+      "sala": "El Refugio del Crápula",
+      "url": "https://www.aragonmusical.com/agenda/ruido/",
+      "imagen": "",
+      "descripcion": "",
       "visto": "2026-11-29"
     },
     {
@@ -563,6 +563,16 @@
       "visto": "2026-11-29"
     },
     {
+      "titulo": "Lizzy and The Banshees. Tributo a Siouxsie & The Banshees",
+      "fecha": "2026-12-12",
+      "hora": "21:00",
+      "sala": "La Casa Del Loco",
+      "url": "https://conciertos.club/zaragoza/conciertos/115892-lizzy-and-the-banshees-tributo-a-siouxsie-the-banshees",
+      "imagen": "",
+      "descripcion": "Versiones/Tributos · Entradas desde 24,64 €",
+      "visto": "2026-11-29"
+    },
+    {
       "titulo": "Marcú + Direi",
       "fecha": "2026-12-12",
       "hora": "21:00",
@@ -580,16 +590,6 @@
       "url": "https://www.aragonmusical.com/agenda/surstromming-eli-lovis-dreem-ripper/",
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2023/12/Eli-Lovis-scaled.jpg",
       "descripcion": "",
-      "visto": "2026-11-29"
-    },
-    {
-      "titulo": "Lizzy and The Banshees. Tributo a Siouxsie & The Banshees",
-      "fecha": "2026-12-12",
-      "hora": "21:00",
-      "sala": "La Casa Del Loco",
-      "url": "https://conciertos.club/zaragoza/conciertos/115892-lizzy-and-the-banshees-tributo-a-siouxsie-the-banshees",
-      "imagen": "",
-      "descripcion": "Versiones/Tributos · Entradas desde 24,64 €",
       "visto": "2026-11-29"
     },
     {
@@ -693,16 +693,6 @@
       "visto": "2026-11-29"
     },
     {
-      "titulo": "Entreveradas",
-      "fecha": "2026-12-18",
-      "hora": "21:00",
-      "sala": "El Corazón Verde",
-      "url": "https://conciertos.club/zaragoza/conciertos/130413-entreveradas",
-      "imagen": "https://doc.conciertos.club/doc/c/2026/entreveradas_20261218.jpg",
-      "descripcion": "Folk · Entradas desde 12 €",
-      "visto": "2026-11-29"
-    },
-    {
       "titulo": "Fernandocosta",
       "fecha": "2026-12-18",
       "hora": "21:00",
@@ -710,16 +700,6 @@
       "url": "https://conciertos.club/zaragoza/conciertos/123992-fernandocosta",
       "imagen": "https://doc.conciertos.club/doc/c/2026/fernandoco_20261218.jpg",
       "descripcion": "Hip-Hop · Entradas desde 35 €",
-      "visto": "2026-11-29"
-    },
-    {
-      "titulo": "Sex Museum",
-      "fecha": "2026-12-18",
-      "hora": "21:00",
-      "sala": "Rock & Blues Café",
-      "url": "https://conciertos.club/zaragoza/conciertos/130308-sex-museum",
-      "imagen": "https://conciertos.club/doc/a/2026/a_sexmuseum40.jpg",
-      "descripcion": "Rock and roll/Garage · Entradas desde 25 €",
       "visto": "2026-11-29"
     },
     {
@@ -740,6 +720,26 @@
       "url": "https://conciertos.club/zaragoza/conciertos/130448-hija-de-la-luna-tributo-a-mecano",
       "imagen": "https://doc.conciertos.club/doc/c/2026/hijadelaluna_20261218.jpg",
       "descripcion": "Versiones/Tributos · Entradas desde 45 €",
+      "visto": "2026-11-29"
+    },
+    {
+      "titulo": "Sex Museum",
+      "fecha": "2026-12-18",
+      "hora": "21:00",
+      "sala": "Rock & Blues Café",
+      "url": "https://conciertos.club/zaragoza/conciertos/130308-sex-museum",
+      "imagen": "https://conciertos.club/doc/a/2026/a_sexmuseum40.jpg",
+      "descripcion": "Rock and roll/Garage · Entradas desde 25 €",
+      "visto": "2026-11-29"
+    },
+    {
+      "titulo": "Entreveradas",
+      "fecha": "2026-12-18",
+      "hora": "21:00",
+      "sala": "El Corazón Verde",
+      "url": "https://conciertos.club/zaragoza/conciertos/130413-entreveradas",
+      "imagen": "https://doc.conciertos.club/doc/c/2026/entreveradas_20261218.jpg",
+      "descripcion": "Folk · Entradas desde 12 €",
       "visto": "2026-11-29"
     },
     {
@@ -803,22 +803,22 @@
       "visto": "2026-11-29"
     },
     {
-      "titulo": "El Bis Y Los Preslis",
-      "fecha": "2026-12-19",
-      "hora": "21:00",
-      "sala": "Sala Creedence",
-      "url": "https://www.aragonmusical.com/agenda/el-bis-y-los-preslis/",
-      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2014/10/Elbis-y-los-Preslis.jpg",
-      "descripcion": "",
-      "visto": "2026-11-29"
-    },
-    {
       "titulo": "Blue Brothers Tribute Band",
       "fecha": "2026-12-19",
       "hora": "21:00",
       "sala": "Sala Z",
       "url": "https://conciertos.club/zaragoza/conciertos/125436-blue-brothers-tribute-band",
       "imagen": "https://doc.conciertos.club/doc/c/2026/poster-1785666329.jpg",
+      "descripcion": "",
+      "visto": "2026-11-29"
+    },
+    {
+      "titulo": "El BIS y los Preslis",
+      "fecha": "2026-12-19",
+      "hora": "21:00",
+      "sala": "Sala Creedence",
+      "url": "https://conciertos.club/zaragoza/conciertos/130341-el-bis-y-los-preslis-blue-christmas",
+      "imagen": "",
       "descripcion": "",
       "visto": "2026-11-29"
     },
@@ -967,8 +967,8 @@
       "fecha": "2026-12-26",
       "hora": "21:00",
       "sala": "La Ley Seca",
-      "url": "https://www.aragonmusical.com/agenda/la-septima-farola-7/",
-      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2023/05/WhatsApp-Image-2026-03-10-at-21.22.48.jpeg",
+      "url": "https://conciertos.club/zaragoza/conciertos/130534-la-septima-farola",
+      "imagen": "",
       "descripcion": "",
       "visto": "2026-11-29"
     },
@@ -1133,22 +1133,22 @@
       "visto": "2026-11-29"
     },
     {
+      "titulo": "Modelo",
+      "fecha": "2027-01-09",
+      "hora": "21:00",
+      "sala": "Auditorio de Zaragoza",
+      "url": "https://www.laganzua.net/conciertos/modelo-zaragoza-1016056",
+      "imagen": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/modelo-band-2026.jpg",
+      "descripcion": "",
+      "visto": "2026-11-29"
+    },
+    {
       "titulo": "Derivas",
       "fecha": "2027-01-09",
       "hora": "21:00",
       "sala": "Teatro de las Esquinas",
       "url": "https://www.aragonmusical.com/agenda/derivas-7/",
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/11/3789.png",
-      "descripcion": "",
-      "visto": "2026-11-29"
-    },
-    {
-      "titulo": "Modelo",
-      "fecha": "2027-01-09",
-      "hora": "21:00",
-      "sala": "Auditorio de Zaragoza",
-      "url": "https://www.aragonmusical.com/agenda/modelo-31/",
-      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2025/09/Vive-Latino-2025.-Recinto-Expo-de-Zaragoza-6925.-Por-Mariano-Val-para-Aragon-Musical-153.jpg",
       "descripcion": "",
       "visto": "2026-11-29"
     },
@@ -1233,16 +1233,6 @@
       "visto": "2026-11-29"
     },
     {
-      "titulo": "Miguel Costas",
-      "fecha": "2027-01-15",
-      "hora": "20:00",
-      "sala": "Sala López",
-      "url": "https://conciertos.club/zaragoza/conciertos/130474-miguel-costas",
-      "imagen": "https://doc.conciertos.club/doc/c/2027/miguelcostas_20270115.jpg",
-      "descripcion": "Pop-rock/Indie · Entradas desde 22,70 €",
-      "visto": "2026-11-29"
-    },
-    {
       "titulo": "Pancho Varona",
       "fecha": "2027-01-15",
       "hora": "20:00",
@@ -1250,6 +1240,16 @@
       "url": "https://conciertos.club/zaragoza/conciertos/130423-pancho-varona",
       "imagen": "https://doc.conciertos.club/doc/c/2027/panchovarona_20270115.jpg",
       "descripcion": "Cantautores",
+      "visto": "2026-11-29"
+    },
+    {
+      "titulo": "Miguel Costas",
+      "fecha": "2027-01-15",
+      "hora": "20:00",
+      "sala": "Sala López",
+      "url": "https://conciertos.club/zaragoza/conciertos/130474-miguel-costas",
+      "imagen": "https://doc.conciertos.club/doc/c/2027/miguelcostas_20270115.jpg",
+      "descripcion": "Pop-rock/Indie · Entradas desde 22,70 €",
       "visto": "2026-11-29"
     },
     {
@@ -1277,8 +1277,8 @@
       "fecha": "2027-01-15",
       "hora": "21:00",
       "sala": "Teatro de las Esquinas",
-      "url": "https://www.aragonmusical.com/agenda/violinisticas/",
-      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/11/violinisticas3.webp",
+      "url": "https://conciertos.club/zaragoza/conciertos/130616-violinisticas",
+      "imagen": "",
       "descripcion": "",
       "visto": "2026-11-29"
     },
@@ -1433,13 +1433,13 @@
       "visto": "2026-11-29"
     },
     {
-      "titulo": "MaiteQuiero",
+      "titulo": "Funambulista",
       "fecha": "2027-01-22",
       "hora": "21:00",
-      "sala": "La Lata de Bombillas",
-      "url": "https://conciertos.club/zaragoza/conciertos/130492-maitequiero",
-      "imagen": "",
-      "descripcion": "Entradas desde 16,50 €",
+      "sala": "Teatro de las Esquinas",
+      "url": "https://conciertos.club/zaragoza/conciertos/130493-funambulista",
+      "imagen": "https://conciertos.club/doc/a/2017/a_funambulista.jpg",
+      "descripcion": "Cantautores · Entradas desde 27,50 €",
       "visto": "2026-11-29"
     },
     {
@@ -1453,13 +1453,13 @@
       "visto": "2026-11-29"
     },
     {
-      "titulo": "Funambulista",
+      "titulo": "MaiteQuiero",
       "fecha": "2027-01-22",
       "hora": "21:00",
-      "sala": "Teatro de las Esquinas",
-      "url": "https://conciertos.club/zaragoza/conciertos/130493-funambulista",
-      "imagen": "https://conciertos.club/doc/a/2017/a_funambulista.jpg",
-      "descripcion": "Cantautores · Entradas desde 27,50 €",
+      "sala": "La Lata de Bombillas",
+      "url": "https://conciertos.club/zaragoza/conciertos/130492-maitequiero",
+      "imagen": "",
+      "descripcion": "Entradas desde 16,50 €",
       "visto": "2026-11-29"
     },
     {
@@ -1503,6 +1503,16 @@
       "visto": "2026-11-29"
     },
     {
+      "titulo": "Xoel López",
+      "fecha": "2027-01-23",
+      "hora": "21:00",
+      "sala": "Teatro de las Esquinas",
+      "url": "https://conciertos.club/zaragoza/conciertos/130494-xoel-lopez",
+      "imagen": "https://conciertos.club/doc/a/2026/a_xoellopez.jpg",
+      "descripcion": "Pop-rock/Indie · Entradas desde 38 €",
+      "visto": "2026-11-29"
+    },
+    {
       "titulo": "Band of Friends. Tributo a Rory Gallagher",
       "fecha": "2027-01-23",
       "hora": "21:00",
@@ -1520,16 +1530,6 @@
       "url": "https://conciertos.club/zaragoza/conciertos/130619-mandragora-negra-ethernal",
       "imagen": "",
       "descripcion": "Metal/Rock duro",
-      "visto": "2026-11-29"
-    },
-    {
-      "titulo": "Xoel López",
-      "fecha": "2027-01-23",
-      "hora": "21:00",
-      "sala": "Teatro de las Esquinas",
-      "url": "https://conciertos.club/zaragoza/conciertos/130494-xoel-lopez",
-      "imagen": "https://conciertos.club/doc/a/2026/a_xoellopez.jpg",
-      "descripcion": "Pop-rock/Indie · Entradas desde 38 €",
       "visto": "2026-11-29"
     },
     {
@@ -1627,8 +1627,8 @@
       "fecha": "2027-01-29",
       "hora": "22:00",
       "sala": "Sala Oasis",
-      "url": "https://www.aragonmusical.com/agenda/cupido-4/",
-      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2019/02/Cupido.jpg",
+      "url": "https://www.laganzua.net/conciertos/cupido-zaragoza-1016744",
+      "imagen": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/cupido-2027.jpg",
       "descripcion": "",
       "visto": "2026-11-29"
     },
@@ -1657,8 +1657,8 @@
       "fecha": "2027-01-30",
       "hora": "21:00",
       "sala": "La Lata de Bombillas",
-      "url": "https://www.aragonmusical.com/agenda/levitants-3/",
-      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2020/01/The-Levitants.jpg",
+      "url": "https://www.laganzua.net/conciertos/levitants-zaragoza-1016647",
+      "imagen": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/the-levitants-2026.jpg",
       "descripcion": "",
       "visto": "2026-11-29"
     },
@@ -1793,16 +1793,6 @@
       "visto": "2026-11-29"
     },
     {
-      "titulo": "Belqu Festival",
-      "fecha": "2027-02-06",
-      "hora": "20:00",
-      "sala": "Auditorio de Zaragoza",
-      "url": "https://www.aragonmusical.com/agenda/belqu-festival/",
-      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2025/11/Slappy.webp",
-      "descripcion": "",
-      "visto": "2026-11-29"
-    },
-    {
       "titulo": "Niños",
       "fecha": "2027-02-06",
       "hora": "21:00",
@@ -1839,6 +1829,16 @@
       "sala": "Sala Oasis",
       "url": "https://www.aragonmusical.com/agenda/la-cabra-mecanica/",
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/11/LA-CABRA-MECANICA-scaled-1.jpg",
+      "descripcion": "",
+      "visto": "2026-11-29"
+    },
+    {
+      "titulo": "BELQU Festival",
+      "fecha": "2027-02-06",
+      "hora": "",
+      "sala": "Auditorio de Zaragoza",
+      "url": "https://auditoriozaragoza.com/programacion/belqu-festival/",
+      "imagen": "https://auditoriozaragoza.com/wp-content/uploads/2026/09/Banner-Web-Multiusos-wpv_400x400_center_center.jpeg",
       "descripcion": "",
       "visto": "2026-11-29"
     },
@@ -1963,22 +1963,22 @@
       "visto": "2026-11-29"
     },
     {
-      "titulo": "El Último Vecino",
-      "fecha": "2027-02-13",
-      "hora": "20:00",
-      "sala": "La Lata de Bombillas",
-      "url": "https://www.aragonmusical.com/agenda/el-ultimo-vecino-2/",
-      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/09/1a101e32-2658-46bd-bb2b-6777d1e8dce7.jpg",
-      "descripcion": "",
-      "visto": "2026-11-29"
-    },
-    {
       "titulo": "ANTOÑITO MOLINA",
       "fecha": "2027-02-13",
       "hora": "20:00",
       "sala": "Auditorio de Zaragoza",
       "url": "https://auditoriozaragoza.com/programacion/antonito-molina/",
       "imagen": "https://auditoriozaragoza.com/wp-content/uploads/2026/11/ANTONITO-HORIZONTAL-MOZART-wpv_400x400_center_center.png",
+      "descripcion": "",
+      "visto": "2026-11-29"
+    },
+    {
+      "titulo": "El Último Vecino",
+      "fecha": "2027-02-13",
+      "hora": "20:00",
+      "sala": "La Lata de Bombillas",
+      "url": "https://www.aragonmusical.com/agenda/el-ultimo-vecino-2/",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/09/1a101e32-2658-46bd-bb2b-6777d1e8dce7.jpg",
       "descripcion": "",
       "visto": "2026-11-29"
     },
@@ -2250,7 +2250,7 @@
       "url": "https://www.laganzua.net/conciertos/gara-duran-zaragoza-1018139",
       "imagen": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/gara-duran-2026.jpg",
       "descripcion": "",
-      "visto": "2026-11-27"
+      "visto": "2026-11-29"
     },
     {
       "titulo": "D.VALENTINO",
@@ -2633,6 +2633,16 @@
       "visto": "2026-11-29"
     },
     {
+      "titulo": "Siempre Héroes",
+      "fecha": "2027-03-19",
+      "hora": "21:00",
+      "sala": "Auditorio de Zaragoza",
+      "url": "https://www.laganzua.net/conciertos/siempre-heroes-tributo-a-heroes-del-silencio-zaragoza-1017855",
+      "imagen": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/siempre-heroes-2027.jpg",
+      "descripcion": "",
+      "visto": "2026-11-29"
+    },
+    {
       "titulo": "Connie And The Rockets",
       "fecha": "2027-03-19",
       "hora": "21:00",
@@ -2649,16 +2659,6 @@
       "sala": "La Lata de Bombillas",
       "url": "https://www.aragonmusical.com/agenda/nadie-patin/",
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2016/06/ticket-icon-30.png",
-      "descripcion": "",
-      "visto": "2026-11-29"
-    },
-    {
-      "titulo": "Siempre Héroes",
-      "fecha": "2027-03-19",
-      "hora": "21:30",
-      "sala": "Auditorio de Zaragoza",
-      "url": "https://www.aragonmusical.com/agenda/siempre-heroes/",
-      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/10/Siempre-Heroes.jpg",
       "descripcion": "",
       "visto": "2026-11-29"
     },
