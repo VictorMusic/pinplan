@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-11-30T19:57:39.005871",
-  "total": 349,
+  "actualizado": "2026-11-30T23:56:24.600640",
+  "total": 351,
   "eventos": [
     {
       "titulo": "Pablo Sáinz Villegas",
@@ -1211,8 +1211,8 @@
       "fecha": "2026-12-30",
       "hora": "20:30",
       "sala": "Auditorio de Zaragoza",
-      "url": "https://auditoriozaragoza.com/programacion/clasica-inmersiva/",
-      "imagen": "https://auditoriozaragoza.com/wp-content/uploads/2026/11/utt_clasica_immersiva_zaragoza_30_12_1080x1350-e1795513256404-wpv_400x400_center_center.jpg",
+      "url": "https://www.aragonmusical.com/agenda/clasica-inmersiva/",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/11/utt_clasica_immersiva_zaragoza_30_12_1080x1350-e1795513256404.jpg",
       "descripcion": "",
       "visto": "2026-11-30"
     },
@@ -2207,6 +2207,16 @@
       "visto": "2026-11-30"
     },
     {
+      "titulo": "Sigilo",
+      "fecha": "2027-02-14",
+      "hora": "21:00",
+      "sala": "Sala Creedence",
+      "url": "https://www.aragonmusical.com/agenda/sigilo/",
+      "imagen": "",
+      "descripcion": "",
+      "visto": "2026-11-30"
+    },
+    {
       "titulo": "Cretino & The Cretiners",
       "fecha": "2027-02-18",
       "hora": "21:00",
@@ -3113,6 +3123,16 @@
       "sala": "Sala Creedence",
       "url": "https://www.aragonmusical.com/agenda/elephant-stone/",
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2016/06/ticket-icon-30.png",
+      "descripcion": "",
+      "visto": "2026-11-30"
+    },
+    {
+      "titulo": "Nuevos Vicios",
+      "fecha": "2027-04-16",
+      "hora": "21:00",
+      "sala": "La Lata de Bombillas",
+      "url": "https://www.aragonmusical.com/agenda/nuevos-vicios/",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/11/NUEVOS_VICIOS.jpg",
       "descripcion": "",
       "visto": "2026-11-30"
     },
