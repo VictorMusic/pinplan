@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-11-30T01:45:37.527161",
-  "total": 324,
+  "actualizado": "2026-11-30T19:57:39.005871",
+  "total": 349,
   "eventos": [
     {
       "titulo": "Pablo Sáinz Villegas",
@@ -63,6 +63,16 @@
       "visto": "2026-11-30"
     },
     {
+      "titulo": "Open Piano. Falla Imaginado.",
+      "fecha": "2026-12-03",
+      "hora": "19:00",
+      "sala": "Centro Cívico Universidad",
+      "url": "https://www.aragonmusical.com/agenda/open-piano-falla-imaginado/",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/11/event_l_Open_piano._Falla.jpg",
+      "descripcion": "",
+      "visto": "2026-11-30"
+    },
+    {
       "titulo": "Bombo y Platillo. Inés de Lis",
       "fecha": "2026-12-03",
       "hora": "19:30",
@@ -90,6 +100,16 @@
       "url": "https://conciertos.club/zaragoza/conciertos/130292-laranna",
       "imagen": "https://doc.conciertos.club/doc/c/2026/laranna_20261203.jpg",
       "descripcion": "Folk · Entrada libre",
+      "visto": "2026-11-30"
+    },
+    {
+      "titulo": "URBAN FEMME FEST",
+      "fecha": "2026-12-04",
+      "hora": "20:30",
+      "sala": "Sala López",
+      "url": "https://aragonenvivo.com/evento/urban-femme-fest/",
+      "imagen": "https://aragonenvivo.com/wp-content/uploads/urban-fem-fest-post.jpeg",
+      "descripcion": "",
       "visto": "2026-11-30"
     },
     {
@@ -137,9 +157,9 @@
       "fecha": "2026-12-04",
       "hora": "22:00",
       "sala": "Sala Oasis",
-      "url": "https://conciertos.club/zaragoza/conciertos/125229-cyril-kamer",
-      "imagen": "",
-      "descripcion": "Hip-Hop · Entradas desde 27,50 €",
+      "url": "https://www.aragonmusical.com/agenda/cyril-kamer/",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/06/Cyril-Kamer.avif",
+      "descripcion": "",
       "visto": "2026-11-30"
     },
     {
@@ -153,6 +173,17 @@
       "visto": "2026-11-30"
     },
     {
+      "titulo": "MOLISSESION EN ELÉCTRICO CON FRANKI",
+      "fecha": "2026-12-04",
+      "hora": "20:00",
+      "sala": "Moliner 7 Cafe&Copas",
+      "url": "https://aragonenvivo.com/evento/molissesion-en-electrico-con-franki-7/",
+      "imagen": "https://aragonenvivo.com/wp-content/uploads/moliner-7-LOGO-2.jpg",
+      "descripcion": "",
+      "recurrente": true,
+      "visto": "2026-11-30"
+    },
+    {
       "titulo": "Raúl Clyde",
       "fecha": "2026-12-05",
       "hora": "19:00",
@@ -160,6 +191,16 @@
       "url": "https://conciertos.club/zaragoza/conciertos/123942-raul-clyde",
       "imagen": "https://doc.conciertos.club/doc/c/2026/raulclyde_20261205.jpg",
       "descripcion": "Urbana/Reggaeton/Trap",
+      "visto": "2026-11-30"
+    },
+    {
+      "titulo": "SITO SEVILLA Y MARIO ALLUE – PODAST EL TONTO DE LA CLASE",
+      "fecha": "2026-12-05",
+      "hora": "19:00",
+      "sala": "Belushi",
+      "url": "https://aragonenvivo.com/evento/sito-sevilla-y-mario-allue-podast-el-tonto-de-la-clase/",
+      "imagen": "https://aragonenvivo.com/wp-content/uploads/20261205_sito-eltontodicbel.jpeg",
+      "descripcion": "",
       "visto": "2026-11-30"
     },
     {
@@ -180,6 +221,16 @@
       "url": "https://conciertos.club/zaragoza/conciertos/130385-zenith-tributo-a-ghost",
       "imagen": "https://doc.conciertos.club/doc/c/2026/zenithtribut_20261205.jpg",
       "descripcion": "Versiones/Tributos · Entradas desde 12,37 €",
+      "visto": "2026-11-30"
+    },
+    {
+      "titulo": "UN SORBITO DE CHAMPÁN",
+      "fecha": "2026-12-05",
+      "hora": "20:00",
+      "sala": "Teatro de las Esquinas",
+      "url": "https://aragonenvivo.com/evento/un-sorbito-de-champan/",
+      "imagen": "https://aragonenvivo.com/wp-content/uploads/storieslosbrincoszaragoza2026.webp",
+      "descripcion": "",
       "visto": "2026-11-30"
     },
     {
@@ -213,12 +264,12 @@
       "visto": "2026-11-30"
     },
     {
-      "titulo": "Aga",
+      "titulo": "AGA",
       "fecha": "2026-12-05",
       "hora": "22:00",
       "sala": "Sala Creedence",
-      "url": "https://www.aragonmusical.com/agenda/aga/",
-      "imagen": "",
+      "url": "https://aragonenvivo.com/evento/aga/",
+      "imagen": "https://aragonenvivo.com/wp-content/uploads/event_m_AGA_1080x1920.png",
       "descripcion": "",
       "visto": "2026-11-30"
     },
@@ -233,6 +284,16 @@
       "visto": "2026-11-30"
     },
     {
+      "titulo": "TE QUIERO, GOYA Dirigido por Pilar Almalé",
+      "fecha": "2026-12-06",
+      "hora": "19:00",
+      "sala": "Teatro de las Esquinas",
+      "url": "https://aragonenvivo.com/evento/te-quiero-goya-dirigido-por-pilar-almale/",
+      "imagen": "https://aragonenvivo.com/wp-content/uploads/queridogoyahome1_1.webp-3750x2400-1-scaled.webp",
+      "descripcion": "",
+      "visto": "2026-11-30"
+    },
+    {
       "titulo": "Billywood Crackers",
       "fecha": "2026-12-06",
       "hora": "20:00",
@@ -240,6 +301,16 @@
       "url": "https://conciertos.club/zaragoza/conciertos/130310-billywood-crackers",
       "imagen": "https://doc.conciertos.club/doc/c/2026/billywoodcra_20261206.jpg",
       "descripcion": "Americana/Folk Rock/Country · Entrada libre",
+      "visto": "2026-11-30"
+    },
+    {
+      "titulo": "LAMARA CRUZ",
+      "fecha": "2026-12-06",
+      "hora": "20:30",
+      "sala": "Sala López",
+      "url": "https://aragonenvivo.com/evento/lamara-cruz/",
+      "imagen": "https://aragonenvivo.com/wp-content/uploads/La-chismosa-post.jpg",
+      "descripcion": "",
       "visto": "2026-11-30"
     },
     {
@@ -283,12 +354,12 @@
       "visto": "2026-11-30"
     },
     {
-      "titulo": "Winston + Mario Bailón",
+      "titulo": "WINSTON + MARIO BAILÓN",
       "fecha": "2026-12-07",
       "hora": "21:00",
       "sala": "Sala Creedence",
-      "url": "https://www.aragonmusical.com/agenda/winston-mario-bailon/",
-      "imagen": "",
+      "url": "https://aragonenvivo.com/evento/winston-mario-bailon/",
+      "imagen": "https://aragonenvivo.com/wp-content/uploads/los-de-la-acera-mario-ok.jpeg",
       "descripcion": "",
       "visto": "2026-11-30"
     },
@@ -333,12 +404,22 @@
       "visto": "2026-11-30"
     },
     {
-      "titulo": "Eva Mcbel",
+      "titulo": "ALVARO BOCETA – DESPECHAO",
+      "fecha": "2026-12-11",
+      "hora": "19:30",
+      "sala": "Belushi",
+      "url": "https://aragonenvivo.com/evento/alvaro-boceta-despechao/",
+      "imagen": "https://aragonenvivo.com/wp-content/uploads/imgi_4_9_1_914406_1785249567329.jpg",
+      "descripcion": "",
+      "visto": "2026-11-30"
+    },
+    {
+      "titulo": "EVA McBEL",
       "fecha": "2026-12-11",
       "hora": "20:00",
       "sala": "Sala López",
-      "url": "https://www.aragonmusical.com/agenda/eva-mcbel-18/",
-      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/11/event_l_DSC_1753_VeraValentin.jpg",
+      "url": "https://aragonenvivo.com/evento/eva-mcbel-2/",
+      "imagen": "https://aragonenvivo.com/wp-content/uploads/EVA-McBEL-post-scaled-1.png",
       "descripcion": "",
       "visto": "2026-11-30"
     },
@@ -360,6 +441,26 @@
       "url": "https://conciertos.club/zaragoza/conciertos/123950-las-novias",
       "imagen": "https://doc.conciertos.club/doc/c/2026/lasnovias_20261211.jpg",
       "descripcion": "Rock/Rock Alternativo",
+      "visto": "2026-11-30"
+    },
+    {
+      "titulo": "Pedrá! Tributo a Extremoduro",
+      "fecha": "2026-12-11",
+      "hora": "21:00",
+      "sala": "La Casa Del Loco",
+      "url": "https://conciertos.club/zaragoza/conciertos/125917-pedra-tributo-a-extremoduro",
+      "imagen": "https://doc.conciertos.club/doc/c/2026/pedratribu_20261211.jpg",
+      "descripcion": "Versiones/Tributos · Entradas desde 18,55 €",
+      "visto": "2026-11-30"
+    },
+    {
+      "titulo": "Pensamiento Único + Las Tristes",
+      "fecha": "2026-12-11",
+      "hora": "21:00",
+      "sala": "La Lata de Bombillas",
+      "url": "https://conciertos.club/zaragoza/conciertos/130396-pensamiento-unico-las-tristes",
+      "imagen": "https://doc.conciertos.club/doc/c/2026/pensamientou_20261211.jpg",
+      "descripcion": "Post-Punk · Entradas desde 12 €",
       "visto": "2026-11-30"
     },
     {
@@ -403,32 +504,33 @@
       "visto": "2026-11-30"
     },
     {
-      "titulo": "Pedrá! Tributo a Extremoduro",
+      "titulo": "MOLISSESION EN ELÉCTRICO CON FRANKI",
       "fecha": "2026-12-11",
-      "hora": "21:00",
-      "sala": "La Casa Del Loco",
-      "url": "https://conciertos.club/zaragoza/conciertos/125917-pedra-tributo-a-extremoduro",
-      "imagen": "https://doc.conciertos.club/doc/c/2026/pedratribu_20261211.jpg",
-      "descripcion": "Versiones/Tributos · Entradas desde 18,55 €",
-      "visto": "2026-11-30"
-    },
-    {
-      "titulo": "Pensamiento Único + Las Tristes",
-      "fecha": "2026-12-11",
-      "hora": "21:00",
-      "sala": "La Lata de Bombillas",
-      "url": "https://conciertos.club/zaragoza/conciertos/130396-pensamiento-unico-las-tristes",
-      "imagen": "https://doc.conciertos.club/doc/c/2026/pensamientou_20261211.jpg",
-      "descripcion": "Post-Punk · Entradas desde 12 €",
+      "hora": "20:00",
+      "sala": "Moliner 7 Cafe&Copas",
+      "url": "https://aragonenvivo.com/evento/molissesion-en-electrico-con-franki-8/",
+      "imagen": "https://aragonenvivo.com/wp-content/uploads/moliner-7-LOGO-2.jpg",
+      "descripcion": "",
+      "recurrente": true,
       "visto": "2026-11-30"
     },
     {
       "titulo": "Reventador!",
       "fecha": "2026-12-12",
-      "hora": "13:00",
+      "hora": "12:30",
       "sala": "La Lata de Bombillas",
-      "url": "https://www.aragonmusical.com/agenda/reventador/",
-      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/11/reventador_88aa.jpg",
+      "url": "https://aragonenvivo.com/evento/reventador/",
+      "imagen": "https://aragonenvivo.com/wp-content/uploads/phpThumb_generated_thumbnail-21.jpg",
+      "descripcion": "",
+      "visto": "2026-11-30"
+    },
+    {
+      "titulo": "MARCOS MAS Y JUAKO MALAVIRGEN – NADIE LO HABÍA PEDIDO",
+      "fecha": "2026-12-12",
+      "hora": "18:00",
+      "sala": "Belushi",
+      "url": "https://aragonenvivo.com/evento/marcos-mas-y-juako-malavirgen-nadie-lo-habia-pedido/",
+      "imagen": "https://aragonenvivo.com/wp-content/uploads/imgi_9_event_gallery_N5.png",
       "descripcion": "",
       "visto": "2026-11-30"
     },
@@ -440,6 +542,16 @@
       "url": "https://conciertos.club/zaragoza/conciertos/119561-el-chojin",
       "imagen": "https://doc.conciertos.club/doc/c/2026/2026-9-25-concierto-de-el-chojin-en-bilbao-gira-balance-220261212.jpg",
       "descripcion": "Hip-Hop · Entradas desde 25,45 €",
+      "visto": "2026-11-30"
+    },
+    {
+      "titulo": "SEMOHÉ +BANDA",
+      "fecha": "2026-12-12",
+      "hora": "20:00",
+      "sala": "Moliner 7 Cafe&Copas",
+      "url": "https://aragonenvivo.com/evento/semohe-banda/",
+      "imagen": "https://aragonenvivo.com/wp-content/uploads/moliner-7-LOGO-2.jpg",
+      "descripcion": "",
       "visto": "2026-11-30"
     },
     {
@@ -473,6 +585,16 @@
       "visto": "2026-11-30"
     },
     {
+      "titulo": "Sr. Isasi + Cucumbers",
+      "fecha": "2026-12-12",
+      "hora": "20:30",
+      "sala": "La Casa del Loco",
+      "url": "https://www.aragonmusical.com/agenda/sr-isasi-cucumbers/",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/03/Los-Cucumbers.jpg",
+      "descripcion": "",
+      "visto": "2026-11-30"
+    },
+    {
       "titulo": "Los Boltancheros",
       "fecha": "2026-12-12",
       "hora": "20:30",
@@ -480,6 +602,26 @@
       "url": "https://www.aragonmusical.com/agenda/los-boltancheros-2/",
       "imagen": "",
       "descripcion": "",
+      "visto": "2026-11-30"
+    },
+    {
+      "titulo": "FELIPE MATEOS – PUES NO ESTOY TAN MAL",
+      "fecha": "2026-12-12",
+      "hora": "21:00",
+      "sala": "Belushi",
+      "url": "https://aragonenvivo.com/evento/felipe-mateos-pues-no-estoy-tan-mal-2/",
+      "imagen": "https://aragonenvivo.com/wp-content/uploads/imgi_9_event_gallery_pnetm_A4_compr.jpg",
+      "descripcion": "",
+      "visto": "2026-11-30"
+    },
+    {
+      "titulo": "Lizzy and The Banshees. Tributo a Siouxsie & The Banshees",
+      "fecha": "2026-12-12",
+      "hora": "21:00",
+      "sala": "La Casa Del Loco",
+      "url": "https://conciertos.club/zaragoza/conciertos/115892-lizzy-and-the-banshees-tributo-a-siouxsie-the-banshees",
+      "imagen": "",
+      "descripcion": "Versiones/Tributos · Entradas desde 24,64 €",
       "visto": "2026-11-30"
     },
     {
@@ -513,16 +655,6 @@
       "visto": "2026-11-30"
     },
     {
-      "titulo": "Lizzy and The Banshees. Tributo a Siouxsie & The Banshees",
-      "fecha": "2026-12-12",
-      "hora": "21:00",
-      "sala": "La Casa Del Loco",
-      "url": "https://conciertos.club/zaragoza/conciertos/115892-lizzy-and-the-banshees-tributo-a-siouxsie-the-banshees",
-      "imagen": "",
-      "descripcion": "Versiones/Tributos · Entradas desde 24,64 €",
-      "visto": "2026-11-30"
-    },
-    {
       "titulo": "Klack. Tributo a Motorhead",
       "fecha": "2026-12-12",
       "hora": "22:00",
@@ -533,12 +665,32 @@
       "visto": "2026-11-30"
     },
     {
+      "titulo": "AMOR ELÉCTRICO",
+      "fecha": "2026-12-13",
+      "hora": "12:30",
+      "sala": "Moliner 7 Cafe&Copas",
+      "url": "https://aragonenvivo.com/evento/amor-electrico-3/",
+      "imagen": "https://aragonenvivo.com/wp-content/uploads/moliner-7-LOGO-2.jpg",
+      "descripcion": "",
+      "visto": "2026-11-30"
+    },
+    {
       "titulo": "Ester Vallejo",
       "fecha": "2026-12-13",
       "hora": "18:00",
       "sala": "Sala López",
       "url": "https://www.aragonmusical.com/agenda/ester-vallejo-29/",
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/11/event_l_images-6.jpeg",
+      "descripcion": "",
+      "visto": "2026-11-30"
+    },
+    {
+      "titulo": "ARNAU GARCIA – HORA FINAL",
+      "fecha": "2026-12-13",
+      "hora": "19:00",
+      "sala": "Belushi",
+      "url": "https://aragonenvivo.com/evento/arnau-garcia-hora-final/",
+      "imagen": "https://aragonenvivo.com/wp-content/uploads/event_m_HF_ZARAGOZA.001.jpg",
       "descripcion": "",
       "visto": "2026-11-30"
     },
@@ -593,6 +745,16 @@
       "visto": "2026-11-30"
     },
     {
+      "titulo": "Open Piano. Trío Elián.",
+      "fecha": "2026-12-17",
+      "hora": "19:00",
+      "sala": "Centro Cívico Universidad",
+      "url": "https://www.aragonmusical.com/agenda/open-piano-trio-elian/",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/11/event_l_Open_piano._EliC3A1n.jpg",
+      "descripcion": "",
+      "visto": "2026-11-30"
+    },
+    {
       "titulo": "Jambass",
       "fecha": "2026-12-17",
       "hora": "21:00",
@@ -600,6 +762,16 @@
       "url": "https://conciertos.club/zaragoza/conciertos/130309-jambass",
       "imagen": "https://doc.conciertos.club/doc/c/2026/jambass_20261217.jpg",
       "descripcion": "Versiones/Tributos · Entrada libre",
+      "visto": "2026-11-30"
+    },
+    {
+      "titulo": "Gracias, Balsa",
+      "fecha": "2026-12-18",
+      "hora": "19:00",
+      "sala": "Sala López",
+      "url": "https://www.aragonmusical.com/agenda/gracias-balsa/",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/11/event_l_Eduardo_Balsa.jpg",
+      "descripcion": "",
       "visto": "2026-11-30"
     },
     {
@@ -683,12 +855,33 @@
       "visto": "2026-11-30"
     },
     {
+      "titulo": "MOLISSESION EN ELÉCTRICO CON FRANKI",
+      "fecha": "2026-12-18",
+      "hora": "20:00",
+      "sala": "Moliner 7 Cafe&Copas",
+      "url": "https://aragonenvivo.com/evento/molissesion-en-electrico-con-franki-9/",
+      "imagen": "https://aragonenvivo.com/wp-content/uploads/moliner-7-LOGO-2.jpg",
+      "descripcion": "",
+      "recurrente": true,
+      "visto": "2026-11-30"
+    },
+    {
       "titulo": "Doctor Bailongo Y Los Hipertensos, De Zri Kin Magis",
       "fecha": "2026-12-19",
       "hora": "19:00",
       "sala": "El Refugio del Crápula",
       "url": "https://www.aragonmusical.com/agenda/doctor-bailongo-y-los-hipertensos-de-zri-kin-magis/",
       "imagen": "",
+      "descripcion": "",
+      "visto": "2026-11-30"
+    },
+    {
+      "titulo": "Induma + direi",
+      "fecha": "2026-12-19",
+      "hora": "20:00",
+      "sala": "Sala Moliner 7",
+      "url": "https://www.aragonmusical.com/agenda/induma-direi-2/",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/06/e89031a6b830d59b1fe67fe04d77dabf9ca02251.jpg",
       "descripcion": "",
       "visto": "2026-11-30"
     },
@@ -763,6 +956,16 @@
       "visto": "2026-11-30"
     },
     {
+      "titulo": "Vermut Molinero",
+      "fecha": "2026-12-20",
+      "hora": "12:30",
+      "sala": "Moliner 7 Cafe&Copas",
+      "url": "https://aragonenvivo.com/evento/vermut-molinero/",
+      "imagen": "https://aragonenvivo.com/wp-content/uploads/moliner-7-LOGO-2.jpg",
+      "descripcion": "",
+      "visto": "2026-11-30"
+    },
+    {
       "titulo": "Cercegada",
       "fecha": "2026-12-20",
       "hora": "19:00",
@@ -813,6 +1016,16 @@
       "visto": "2026-11-30"
     },
     {
+      "titulo": "Florida & Hermosso",
+      "fecha": "2026-12-24",
+      "hora": "16:00",
+      "sala": "Rock & Blues Café",
+      "url": "https://www.aragonmusical.com/agenda/florida-hermosso-4/",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/11/foto-30.jpg",
+      "descripcion": "",
+      "visto": "2026-11-30"
+    },
+    {
       "titulo": "Giulietta Y Federico Canzione Italiane Per Tutti",
       "fecha": "2026-12-25",
       "hora": "19:00",
@@ -839,6 +1052,27 @@
       "sala": "Rock & Blues Café",
       "url": "https://www.aragonmusical.com/agenda/nelson-3/",
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/07/foto-22.jpg",
+      "descripcion": "",
+      "visto": "2026-11-30"
+    },
+    {
+      "titulo": "MOLISSESION EN ELÉCTRICO CON FRANKI",
+      "fecha": "2026-12-25",
+      "hora": "20:00",
+      "sala": "Moliner 7 Cafe&Copas",
+      "url": "https://aragonenvivo.com/evento/molissesion-en-electrico-con-franki-10/",
+      "imagen": "https://aragonenvivo.com/wp-content/uploads/moliner-7-LOGO-2.jpg",
+      "descripcion": "",
+      "recurrente": true,
+      "visto": "2026-11-30"
+    },
+    {
+      "titulo": "VERTICAL",
+      "fecha": "2026-12-26",
+      "hora": "12:30",
+      "sala": "Moliner 7 Cafe&Copas",
+      "url": "https://aragonenvivo.com/evento/vertical-2/",
+      "imagen": "https://aragonenvivo.com/wp-content/uploads/moliner-7-LOGO-2.jpg",
       "descripcion": "",
       "visto": "2026-11-30"
     },
@@ -899,6 +1133,16 @@
       "sala": "La Ley Seca",
       "url": "https://www.aragonmusical.com/agenda/la-septima-farola-7/",
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2023/05/WhatsApp-Image-2026-03-10-at-21.22.48.jpeg",
+      "descripcion": "",
+      "visto": "2026-11-30"
+    },
+    {
+      "titulo": "SONGS SHANE SANG",
+      "fecha": "2026-12-27",
+      "hora": "12:30",
+      "sala": "Moliner 7 Cafe&Copas",
+      "url": "https://aragonenvivo.com/evento/songs-shane-sang/",
+      "imagen": "https://aragonenvivo.com/wp-content/uploads/moliner-7-LOGO-2.jpg",
       "descripcion": "",
       "visto": "2026-11-30"
     },
@@ -1963,22 +2207,32 @@
       "visto": "2026-11-30"
     },
     {
-      "titulo": "Mujeres",
-      "fecha": "2027-02-18",
-      "hora": "20:00",
-      "sala": "Sala Oasis",
-      "url": "https://aragonenvivo.com/evento/mujeres/",
-      "imagen": "https://aragonenvivo.com/wp-content/uploads/mujeres-3.webp",
-      "descripcion": "",
-      "visto": "2026-11-30"
-    },
-    {
       "titulo": "Cretino & The Cretiners",
       "fecha": "2027-02-18",
       "hora": "21:00",
       "sala": "Rock & Blues Café",
       "url": "https://www.aragonmusical.com/agenda/cretino-the-cretiners-8/",
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/10/foto-13.jpg",
+      "descripcion": "",
+      "visto": "2026-11-30"
+    },
+    {
+      "titulo": "Paco Moreno",
+      "fecha": "2027-02-18",
+      "hora": "21:00",
+      "sala": "Sala Creedence",
+      "url": "https://www.aragonmusical.com/agenda/paco-moreno-3/",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/11/event_l_1.jpg",
+      "descripcion": "",
+      "visto": "2026-11-30"
+    },
+    {
+      "titulo": "Mujeres",
+      "fecha": "2027-02-18",
+      "hora": "22:00",
+      "sala": "Sala Oasis",
+      "url": "https://www.aragonmusical.com/agenda/mujeres-6/",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2017/12/Mujeres.jpg",
       "descripcion": "",
       "visto": "2026-11-30"
     },
@@ -2180,7 +2434,7 @@
       "url": "https://www.laganzua.net/conciertos/gara-duran-zaragoza-1018139",
       "imagen": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/gara-duran-2026.jpg",
       "descripcion": "",
-      "visto": "2026-11-29"
+      "visto": "2026-11-30"
     },
     {
       "titulo": "D.VALENTINO",
