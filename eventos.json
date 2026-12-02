@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-02T12:58:48.849834",
-  "total": 367,
+  "actualizado": "2026-12-02T15:53:30.272007",
+  "total": 368,
   "eventos": [
     {
       "titulo": "Kosmetika",
@@ -1024,6 +1024,16 @@
       "sala": "Auditorio de Zaragoza",
       "url": "https://auditoriozaragoza.com/programacion/orquesta-laudistica-harmonia-concierto-de-navidad/",
       "imagen": "https://auditoriozaragoza.com/wp-content/uploads/2026/11/CONCIERTO-NAVIDAD-HARMONIA-2026-wpv_400x400_center_center.jpeg",
+      "descripcion": "",
+      "visto": "2026-12-02"
+    },
+    {
+      "titulo": "CARMINA BURANA Amici Musicae",
+      "fecha": "2026-12-21",
+      "hora": "20:00",
+      "sala": "Auditorio de Zaragoza",
+      "url": "https://auditoriozaragoza.com/programacion/carmina-burana-amici-musicae/",
+      "imagen": "https://auditoriozaragoza.com/wp-content/uploads/2026/12/2026-12-Carmina-Burana-cartel-oficial-wpv_400x400_center_center.jpeg",
       "descripcion": "",
       "visto": "2026-12-02"
     },
@@ -3076,7 +3086,7 @@
       "url": "https://www.laganzua.net/conciertos/zetazen-zaragoza-1018248",
       "imagen": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/zetazen-2027.jpg",
       "descripcion": "",
-      "visto": "2026-11-26"
+      "visto": "2026-12-02"
     },
     {
       "titulo": "La Azotea",
