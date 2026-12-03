@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-03T13:07:28.566025",
-  "total": 367,
+  "actualizado": "2026-12-03T17:06:17.874185",
+  "total": 372,
   "eventos": [
     {
       "titulo": "Open Piano. Falla Imaginado.",
@@ -907,6 +907,16 @@
       "visto": "2026-12-03"
     },
     {
+      "titulo": "Los Modos",
+      "fecha": "2026-12-19",
+      "hora": "21:00",
+      "sala": "La Lata de Bombillas",
+      "url": "https://www.aragonmusical.com/agenda/los-modos-6/",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/12/Los_Modos.jpg",
+      "descripcion": "",
+      "visto": "2026-12-03"
+    },
+    {
       "titulo": "Blue Brothers Tribute Band",
       "fecha": "2026-12-19",
       "hora": "21:00",
@@ -1239,6 +1249,16 @@
       "visto": "2026-12-03"
     },
     {
+      "titulo": "Yo Diablo",
+      "fecha": "2026-12-28",
+      "hora": "20:30",
+      "sala": "Sala Z",
+      "url": "https://www.aragonmusical.com/agenda/yo-diablo/",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/12/event_l_7ee39d68-561e-4a3a-92f2-ee285df20750l.png",
+      "descripcion": "",
+      "visto": "2026-12-03"
+    },
+    {
       "titulo": "Concierto de Navidad",
       "fecha": "2026-12-29",
       "hora": "19:30",
@@ -1335,6 +1355,16 @@
       "sala": "Rock & Blues Café",
       "url": "https://www.aragonmusical.com/agenda/ariadna-redondo-32/",
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/11/foto-9.jpg",
+      "descripcion": "",
+      "visto": "2026-12-03"
+    },
+    {
+      "titulo": "The Rapants",
+      "fecha": "2027-01-08",
+      "hora": "20:00",
+      "sala": "Sala López",
+      "url": "https://www.aragonmusical.com/agenda/the-rapants-2/",
+      "imagen": "",
       "descripcion": "",
       "visto": "2026-12-03"
     },
@@ -1503,8 +1533,8 @@
       "fecha": "2027-01-15",
       "hora": "20:30",
       "sala": "La Lata de Bombillas",
-      "url": "https://www.laganzua.net/conciertos/axolotes-mexicanos-zaragoza-1018577",
-      "imagen": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/axolotes-mexicanos-2026.jpg",
+      "url": "https://www.aragonmusical.com/agenda/axolotes-mexicanos-3/",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2022/02/Axolotes-Mexicanos-e1643980678478.jpg",
       "descripcion": "",
       "visto": "2026-12-03"
     },
@@ -2369,6 +2399,16 @@
       "visto": "2026-12-03"
     },
     {
+      "titulo": "Ricardo Vicente",
+      "fecha": "2027-02-18",
+      "hora": "21:00",
+      "sala": "La Lata de Bombillas",
+      "url": "https://www.aragonmusical.com/agenda/ricardo-vicente-3/",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/12/b50aafc2-79c2-4d23-a81d-8ca5d978f6d5_cartel.png",
+      "descripcion": "",
+      "visto": "2026-12-03"
+    },
+    {
       "titulo": "Mujeres",
       "fecha": "2027-02-18",
       "hora": "22:00",
@@ -2573,10 +2613,10 @@
       "fecha": "2027-02-26",
       "hora": "20:00",
       "sala": "Sala López",
-      "url": "https://www.laganzua.net/conciertos/gara-duran-zaragoza-1018139",
-      "imagen": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/gara-duran-2026.jpg",
+      "url": "https://www.aragonmusical.com/agenda/gara-duran-2/",
+      "imagen": "",
       "descripcion": "",
-      "visto": "2026-11-30"
+      "visto": "2026-12-03"
     },
     {
       "titulo": "D.VALENTINO",
@@ -3073,10 +3113,10 @@
       "fecha": "2027-04-02",
       "hora": "20:30",
       "sala": "Sala López",
-      "url": "https://www.laganzua.net/conciertos/zetazen-zaragoza-1018248",
-      "imagen": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/zetazen-2027.jpg",
+      "url": "https://www.aragonmusical.com/agenda/zetazen-4/",
+      "imagen": "",
       "descripcion": "",
-      "visto": "2026-12-02"
+      "visto": "2026-12-03"
     },
     {
       "titulo": "La Azotea",
@@ -3117,6 +3157,16 @@
       "imagen": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/foyone-2027.jpg",
       "descripcion": "",
       "visto": "2026-11-24"
+    },
+    {
+      "titulo": "Inazio",
+      "fecha": "2027-04-03",
+      "hora": "21:00",
+      "sala": "Teatro de las Esquinas",
+      "url": "https://www.aragonmusical.com/agenda/inazio-2/",
+      "imagen": "",
+      "descripcion": "",
+      "visto": "2026-12-03"
     },
     {
       "titulo": "Jessie Lee & The Alchemist",
