@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-03T17:06:17.874185",
-  "total": 372,
+  "actualizado": "2026-12-03T20:23:20.767237",
+  "total": 373,
   "eventos": [
     {
       "titulo": "Open Piano. Falla Imaginado.",
@@ -3034,6 +3034,16 @@
       "hora": "22:00",
       "sala": "Sala Oasis",
       "url": "https://www.aragonmusical.com/agenda/de-acero/",
+      "imagen": "",
+      "descripcion": "",
+      "visto": "2026-12-03"
+    },
+    {
+      "titulo": "The Cruel Intentions - Shotgun Sally",
+      "fecha": "2027-03-20",
+      "hora": "19:00",
+      "sala": "Por determinar",
+      "url": "https://www.aragonmusical.com/agenda/the-cruel-intentions-shotgun-sally/",
       "imagen": "",
       "descripcion": "",
       "visto": "2026-12-03"
