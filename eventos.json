@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-04T15:41:02.672665",
-  "total": 372,
+  "actualizado": "2026-12-04T19:37:28.426271",
+  "total": 386,
   "eventos": [
     {
       "titulo": "URBAN FEMME FEST",
@@ -746,6 +746,16 @@
       "visto": "2026-12-04"
     },
     {
+      "titulo": "Relojes",
+      "fecha": "2026-12-18",
+      "hora": "21:00",
+      "sala": "Sala Z",
+      "url": "https://www.aragonmusical.com/agenda/relojes/",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2019/06/AmbarZmusic-Rosin-de-palo-Luis-Lorente-07.jpg",
+      "descripcion": "",
+      "visto": "2026-12-04"
+    },
+    {
       "titulo": "Sex Museum",
       "fecha": "2026-12-18",
       "hora": "21:00",
@@ -985,6 +995,16 @@
       "imagen": "https://applications-media.feverup.com/image/upload/f_auto,w_550,h_550/fever2/plan/photo/5c755a1c-0b29-11f0-827c-a2cfe8261701.jpg",
       "descripcion": "Versiones/Tributos · Entradas desde 29 €",
       "recurrente": true,
+      "visto": "2026-12-04"
+    },
+    {
+      "titulo": "16º Pequepop: The Cucumbers Kids",
+      "fecha": "2026-12-21",
+      "hora": "18:00",
+      "sala": "Centro Cívico Delicias",
+      "url": "https://www.aragonmusical.com/agenda/16o-pequepop-the-cucumbers-kids/",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/12/event_l_pequepop_2027_DEFI_copia.jpg",
+      "descripcion": "",
       "visto": "2026-12-04"
     },
     {
@@ -1379,6 +1399,16 @@
       "visto": "2026-12-04"
     },
     {
+      "titulo": "Corazn + Banda Invitada Sorpresa",
+      "fecha": "2027-01-08",
+      "hora": "21:00",
+      "sala": "La Lata de Bombillas",
+      "url": "https://www.aragonmusical.com/agenda/corazn-banda-invitada-sorpresa/",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/12/corazon_enero_27.jpg",
+      "descripcion": "",
+      "visto": "2026-12-04"
+    },
+    {
       "titulo": "Drugos",
       "fecha": "2027-01-09",
       "hora": "20:00",
@@ -1554,7 +1584,7 @@
       "hora": "21:30",
       "sala": "La Casa del Loco",
       "url": "https://www.aragonmusical.com/agenda/david-reeces-bangalore-choir/",
-      "imagen": "",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/12/Bangalore-Choir-2026.webp",
       "descripcion": "",
       "visto": "2026-12-04"
     },
@@ -1974,6 +2004,16 @@
       "hora": "20:00",
       "sala": "La Ley Seca",
       "url": "https://www.aragonmusical.com/agenda/shad-demn-karuma/",
+      "imagen": "",
+      "descripcion": "",
+      "visto": "2026-12-04"
+    },
+    {
+      "titulo": "Jhonny Mafia + Lost Tapes",
+      "fecha": "2027-01-30",
+      "hora": "21:00",
+      "sala": "Sala Creedence",
+      "url": "https://www.aragonmusical.com/agenda/jhonny-mafia-lost-tapes/",
       "imagen": "",
       "descripcion": "",
       "visto": "2026-12-04"
@@ -2539,6 +2579,16 @@
       "visto": "2026-12-04"
     },
     {
+      "titulo": "Ludovico Einaudi Esencial",
+      "fecha": "2027-02-21",
+      "hora": "21:00",
+      "sala": "Teatro de las Esquinas",
+      "url": "https://www.aragonmusical.com/agenda/ludovico-einaudi-esencial/",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/12/ludovico1.webp",
+      "descripcion": "",
+      "visto": "2026-12-04"
+    },
+    {
       "titulo": "The Monsters",
       "fecha": "2027-02-22",
       "hora": "21:00",
@@ -2593,8 +2643,8 @@
       "fecha": "2027-02-26",
       "hora": "20:00",
       "sala": "Sala López",
-      "url": "https://www.laganzua.net/conciertos/gara-duran-zaragoza-1018139",
-      "imagen": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/gara-duran-2026.jpg",
+      "url": "https://www.aragonmusical.com/agenda/gara-duran-2/",
+      "imagen": "",
       "descripcion": "",
       "visto": "2026-12-04"
     },
@@ -2659,6 +2709,16 @@
       "visto": "2026-12-04"
     },
     {
+      "titulo": "Spammerheads + Azote Mental",
+      "fecha": "2027-02-27",
+      "hora": "21:00",
+      "sala": "Sala Z",
+      "url": "https://www.aragonmusical.com/agenda/spammerheads-azote-mental/",
+      "imagen": "",
+      "descripcion": "",
+      "visto": "2026-12-04"
+    },
+    {
       "titulo": "Metrika",
       "fecha": "2027-02-27",
       "hora": "22:00",
@@ -2715,6 +2775,16 @@
       "sala": "La Lata de Bombillas",
       "url": "https://www.aragonmusical.com/agenda/alison-darwin-supercremalleras/",
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/11/event_l_1000270197.png",
+      "descripcion": "",
+      "visto": "2026-12-04"
+    },
+    {
+      "titulo": "The Cinelli Brothers",
+      "fecha": "2027-03-05",
+      "hora": "21:00",
+      "sala": "Rock & Blues Café",
+      "url": "https://www.aragonmusical.com/agenda/the-cinelli-brothers-2/",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/12/foto.jpg",
       "descripcion": "",
       "visto": "2026-12-04"
     },
@@ -3081,20 +3151,20 @@
     {
       "titulo": "Barry B",
       "fecha": "2027-03-31",
-      "hora": "21:00",
+      "hora": "22:00",
       "sala": "Sala Oasis",
-      "url": "https://www.laganzua.net/conciertos/barry-b-segunda-fecha-zaragoza-zaragoza-1018452",
-      "imagen": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/barry-b-2026.jpg",
+      "url": "https://www.aragonmusical.com/agenda/barry-b-6/",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/02/Barry-B.-Sala-Lopez-de-Zaragoza-20226.-Foto-de-Alejandro-Meavilla-para-Aragon-Musical-98.jpg",
       "descripcion": "",
-      "visto": "2026-11-25"
+      "visto": "2026-12-04"
     },
     {
       "titulo": "Barry B",
       "fecha": "2027-04-01",
       "hora": "22:00",
       "sala": "Sala Oasis",
-      "url": "https://www.aragonmusical.com/agenda/barry-b-6/",
-      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/02/Barry-B.-Sala-Lopez-de-Zaragoza-20226.-Foto-de-Alejandro-Meavilla-para-Aragon-Musical-98.jpg",
+      "url": "https://www.aragonmusical.com/agenda/barry-b-5/",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/02/Barry-B.-Sala-Lopez-de-Zaragoza-20226.-Foto-de-Alejandro-Meavilla-para-Aragon-Musical-100.jpg",
       "descripcion": "",
       "visto": "2026-12-04"
     },
@@ -3175,6 +3245,16 @@
       "sala": "Rock & Blues Café",
       "url": "https://www.aragonmusical.com/agenda/kind-of-metal-5tet/",
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/11/foto-20.jpg",
+      "descripcion": "",
+      "visto": "2026-12-04"
+    },
+    {
+      "titulo": "Mda",
+      "fecha": "2027-04-04",
+      "hora": "22:00",
+      "sala": "Sala Oasis",
+      "url": "https://www.aragonmusical.com/agenda/mda-3/",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/11/MDA-scaled-1-e1793991289240.jpg",
       "descripcion": "",
       "visto": "2026-12-04"
     },
@@ -3379,12 +3459,32 @@
       "visto": "2026-12-04"
     },
     {
+      "titulo": "Marwán",
+      "fecha": "2027-04-22",
+      "hora": "22:00",
+      "sala": "Sala Oasis",
+      "url": "https://www.aragonmusical.com/agenda/marwan-9/",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2018/09/343401_description_Marwan_foto1_169_JPG_baja.jpg",
+      "descripcion": "",
+      "visto": "2026-12-04"
+    },
+    {
       "titulo": "Félis",
       "fecha": "2027-04-23",
       "hora": "21:00",
       "sala": "Rock & Blues Café",
       "url": "https://www.aragonmusical.com/agenda/felis/",
       "imagen": "",
+      "descripcion": "",
+      "visto": "2026-12-04"
+    },
+    {
+      "titulo": "Ana Carla Maza",
+      "fecha": "2027-04-23",
+      "hora": "22:00",
+      "sala": "Sala Oasis",
+      "url": "https://www.aragonmusical.com/agenda/ana-carla-maza/",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/11/ANA-CARLA-MAZA-e1793991240730.jpg",
       "descripcion": "",
       "visto": "2026-12-04"
     },
@@ -3469,12 +3569,32 @@
       "visto": "2026-12-04"
     },
     {
+      "titulo": "El Kanka",
+      "fecha": "2027-04-30",
+      "hora": "22:00",
+      "sala": "Sala Oasis",
+      "url": "https://www.aragonmusical.com/agenda/el-kanka-12/",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2024/06/20240608-EBS-04-El-Kanka-Luis-Lorente-79.jpg",
+      "descripcion": "",
+      "visto": "2026-12-04"
+    },
+    {
       "titulo": "DIEGO RAMOS. HOMENAJE A JULIO IGLESIAS.",
       "fecha": "2027-05-01",
       "hora": "20:30",
       "sala": "Auditorio de Zaragoza",
       "url": "https://auditoriozaragoza.com/programacion/diego-ramos-homenaje-a-julio-iglesias/",
       "imagen": "https://auditoriozaragoza.com/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-01-at-19.15.39-wpv_400x400_center_center.jpeg",
+      "descripcion": "",
+      "visto": "2026-12-04"
+    },
+    {
+      "titulo": "Estados De Ánimo",
+      "fecha": "2027-05-01",
+      "hora": "22:00",
+      "sala": "Sala Oasis",
+      "url": "https://www.aragonmusical.com/agenda/estados-de-animo-2/",
+      "imagen": "",
       "descripcion": "",
       "visto": "2026-12-04"
     },
@@ -3603,10 +3723,10 @@
       "fecha": "2027-05-21",
       "hora": "22:00",
       "sala": "Sala Oasis",
-      "url": "https://www.laganzua.net/conciertos/los-punsetes-zaragoza-1017886",
-      "imagen": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/los-punsetes-2027.jpg",
+      "url": "https://www.aragonmusical.com/agenda/los-punsetes-4/",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2017/12/Los-Punsetes.jpg",
       "descripcion": "",
-      "visto": "2026-11-29"
+      "visto": "2026-12-04"
     },
     {
       "titulo": "Ópera: «La Traviata» de Verdi",
@@ -3660,6 +3780,16 @@
     },
     {
       "titulo": "Rata Blanca",
+      "fecha": "2027-05-23",
+      "hora": "22:00",
+      "sala": "Sala Oasis",
+      "url": "https://www.aragonmusical.com/agenda/rata-blanca-2/",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/11/Rata-Blanca.jpg",
+      "descripcion": "",
+      "visto": "2026-12-04"
+    },
+    {
+      "titulo": "Rata Blanca",
       "fecha": "2027-05-24",
       "hora": "22:00",
       "sala": "Sala Oasis",
@@ -3705,6 +3835,16 @@
       "sala": "Zaragoza",
       "url": "https://zgzconciertos.com/concierto/los-delinquentes/",
       "imagen": "https://zgzconciertos.com/wp-content/uploads/2022/03/LOS-DELINQUENTES.jpg",
+      "descripcion": "",
+      "visto": "2026-12-04"
+    },
+    {
+      "titulo": "Burning",
+      "fecha": "2027-05-29",
+      "hora": "22:00",
+      "sala": "Sala Oasis",
+      "url": "https://www.aragonmusical.com/agenda/burning/",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/10/burning-e1792148427693.jpg",
       "descripcion": "",
       "visto": "2026-12-04"
     },
