@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-05T02:11:30.690955",
-  "total": 376,
+  "actualizado": "2026-12-05T16:06:24.408571",
+  "total": 377,
   "eventos": [
     {
       "titulo": "SITO SEVILLA Y MARIO ALLUE – PODAST EL TONTO DE LA CLASE",
@@ -1892,9 +1892,9 @@
       "fecha": "2027-01-30",
       "hora": "20:00",
       "sala": "Sala López",
-      "url": "https://www.aragonmusical.com/agenda/carmen-113-5/",
-      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2023/09/carmen_113_marcel_asso.jpg",
-      "descripcion": "",
+      "url": "https://conciertos.club/zaragoza/conciertos/119336-carmen-113",
+      "imagen": "https://doc.conciertos.club/doc/c/2027/carmen113_20270130.jpg",
+      "descripcion": "Pop-rock/Indie · Entradas desde 15,47 €",
       "visto": "2026-12-05"
     },
     {
@@ -1922,19 +1922,29 @@
       "fecha": "2027-01-30",
       "hora": "21:00",
       "sala": "La Lata de Bombillas",
-      "url": "https://www.aragonmusical.com/agenda/levitants-3/",
-      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2020/01/The-Levitants.jpg",
-      "descripcion": "",
+      "url": "https://conciertos.club/zaragoza/conciertos/124139-levitants",
+      "imagen": "https://conciertos.club/doc/a/2025/a_levitants.jpg",
+      "descripcion": "Post-Punk · Entradas desde 17,60 €",
       "visto": "2026-12-05"
     },
     {
-      "titulo": "Polvora",
+      "titulo": "Pölvora",
       "fecha": "2027-01-30",
       "hora": "21:00",
       "sala": "Rock & Blues Café",
-      "url": "https://www.aragonmusical.com/agenda/polvora-6/",
-      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/10/foto-8.jpg",
-      "descripcion": "",
+      "url": "https://conciertos.club/zaragoza/conciertos/130319-polvora",
+      "imagen": "https://doc.conciertos.club/doc/c/2027/polvora_20270130.jpg",
+      "descripcion": "Rock/Rock Alternativo · Entradas desde 15 €",
+      "visto": "2026-12-05"
+    },
+    {
+      "titulo": "Synchronicity. Tributo a The Police",
+      "fecha": "2027-01-30",
+      "hora": "21:00",
+      "sala": "La Casa Del Loco",
+      "url": "https://conciertos.club/zaragoza/conciertos/125950-synchronicity-tributo-a-the-police",
+      "imagen": "https://doc.conciertos.club/doc/c/2027/synchronic_20270130.jpg",
+      "descripcion": "Versiones/Tributos · Entradas desde 22 €",
       "visto": "2026-12-05"
     },
     {
@@ -1942,9 +1952,9 @@
       "fecha": "2027-01-30",
       "hora": "22:00",
       "sala": "Sala Oasis",
-      "url": "https://www.aragonmusical.com/agenda/elyella-4/",
-      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2020/02/ELYELLA-scaled-e1581006630649.jpg",
-      "descripcion": "",
+      "url": "https://conciertos.club/zaragoza/conciertos/130364-elyella",
+      "imagen": "https://doc.conciertos.club/doc/c/2027/elyella_20270130.jpg",
+      "descripcion": "Electrónica/Dance",
       "visto": "2026-12-05"
     },
     {
@@ -3072,8 +3082,8 @@
       "fecha": "2027-04-02",
       "hora": "20:30",
       "sala": "Sala López",
-      "url": "https://www.laganzua.net/conciertos/zetazen-zaragoza-1018248",
-      "imagen": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/zetazen-2027.jpg",
+      "url": "https://www.aragonmusical.com/agenda/zetazen-4/",
+      "imagen": "",
       "descripcion": "",
       "visto": "2026-12-05"
     },
