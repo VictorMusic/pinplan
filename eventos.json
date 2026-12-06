@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-06T01:24:19.252243",
-  "total": 367,
+  "actualizado": "2026-12-06T16:08:49.499793",
+  "total": 370,
   "eventos": [
     {
       "titulo": "TE QUIERO, GOYA Dirigido por Pilar Almalé",
@@ -1138,6 +1138,16 @@
       "visto": "2026-12-06"
     },
     {
+      "titulo": "Mambo! Party",
+      "fecha": "2027-01-02",
+      "hora": "21:00",
+      "sala": "La Casa del Loco",
+      "url": "https://www.aragonmusical.com/agenda/mambo-party-3/",
+      "imagen": "",
+      "descripcion": "",
+      "visto": "2026-12-06"
+    },
+    {
       "titulo": "The Roadhouse",
       "fecha": "2027-01-02",
       "hora": "21:00",
@@ -1864,6 +1874,26 @@
       "sala": "Auditorio de Zaragoza",
       "url": "https://auditoriozaragoza.com/programacion/orquesta-sinfonica-csma/",
       "imagen": "https://auditoriozaragoza.com/wp-content/uploads/2022/10/SinfónicaCSMA-wpv_400x400_center_center.jpg",
+      "descripcion": "",
+      "visto": "2026-12-06"
+    },
+    {
+      "titulo": "Disney Journeys. Candlelight",
+      "fecha": "2027-01-31",
+      "hora": "16:30",
+      "sala": "Acuario de Zaragoza",
+      "url": "https://conciertos.club/zaragoza/conciertos/132378-disney-journeys-candlelight",
+      "imagen": "https://applications-media.feverup.com/image/upload/f_auto,w_550,h_550/fever2/plan/photo/c5dbbea2-2fff-4239-b559-a47c9d1b47cc.jpg",
+      "descripcion": "Versiones/Tributos · Entradas desde 23 €",
+      "visto": "2026-12-06"
+    },
+    {
+      "titulo": "Molan Los 90 Festival Zaragoza",
+      "fecha": "2027-01-31",
+      "hora": "20:00",
+      "sala": "Auditorio de Zaragoza",
+      "url": "https://www.laganzua.net/conciertos/molan-los-90-festival-zaragoza-zaragoza-1017840",
+      "imagen": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/molan-los-90-zaragoza-2027.jpg",
       "descripcion": "",
       "visto": "2026-12-06"
     },
