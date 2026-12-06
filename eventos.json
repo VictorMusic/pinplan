@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-06T19:04:26.762093",
-  "total": 370,
+  "actualizado": "2026-12-06T22:17:33.294157",
+  "total": 371,
   "eventos": [
     {
       "titulo": "TE QUIERO, GOYA Dirigido por Pilar Almalé",
@@ -19,7 +19,7 @@
       "sala": "Rock & Blues Café",
       "url": "https://conciertos.club/zaragoza/conciertos/130310-billywood-crackers",
       "imagen": "https://doc.conciertos.club/doc/c/2026/billywoodcra_20261206.jpg",
-      "descripcion": "Americana/Folk Rock/Country · Entrada libre",
+      "descripcion": "Americana/Folk Rock/Country",
       "visto": "2026-12-06"
     },
     {
@@ -1174,6 +1174,16 @@
       "sala": "Rock & Blues Café",
       "url": "https://www.aragonmusical.com/agenda/ariadna-redondo-32/",
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/11/foto-9.jpg",
+      "descripcion": "",
+      "visto": "2026-12-06"
+    },
+    {
+      "titulo": "El Mantel De Noa",
+      "fecha": "2027-01-03",
+      "hora": "21:00",
+      "sala": "El Corazón Verde",
+      "url": "https://www.aragonmusical.com/agenda/el-mantel-de-noa-11/",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/12/event_l_1000038226.jpg",
       "descripcion": "",
       "visto": "2026-12-06"
     },
