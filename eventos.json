@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-09T04:29:39.098490",
-  "total": 364,
+  "actualizado": "2026-12-09T08:16:36.628477",
+  "total": 362,
   "eventos": [
     {
       "titulo": "The Sadies",
@@ -19,16 +19,6 @@
       "sala": "Rock & Blues Café",
       "url": "https://www.aragonmusical.com/agenda/noche-flamenco-11/",
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/11/foto-29.jpg",
-      "descripcion": "",
-      "visto": "2026-12-09"
-    },
-    {
-      "titulo": "ALVARO BOCETA – DESPECHAO",
-      "fecha": "2026-12-11",
-      "hora": "19:30",
-      "sala": "Belushi",
-      "url": "https://aragonenvivo.com/evento/alvaro-boceta-despechao/",
-      "imagen": "https://aragonenvivo.com/wp-content/uploads/imgi_4_9_1_914406_1785249567329.jpg",
       "descripcion": "",
       "visto": "2026-12-09"
     },
@@ -126,7 +116,7 @@
       "titulo": "MOLISSESION EN ELÉCTRICO CON FRANKI",
       "fecha": "2026-12-11",
       "hora": "20:00",
-      "sala": "Moliner 7 Cafe&Copas",
+      "sala": "Moliner7 Terraza",
       "url": "https://aragonenvivo.com/evento/molissesion-en-electrico-con-franki-8/",
       "imagen": "https://aragonenvivo.com/wp-content/uploads/moliner-7-LOGO-2.jpg",
       "descripcion": "",
@@ -154,16 +144,6 @@
       "visto": "2026-12-09"
     },
     {
-      "titulo": "MARCOS MAS Y JUAKO MALAVIRGEN – NADIE LO HABÍA PEDIDO",
-      "fecha": "2026-12-12",
-      "hora": "18:00",
-      "sala": "Belushi",
-      "url": "https://aragonenvivo.com/evento/marcos-mas-y-juako-malavirgen-nadie-lo-habia-pedido/",
-      "imagen": "https://aragonenvivo.com/wp-content/uploads/imgi_9_event_gallery_N5.png",
-      "descripcion": "",
-      "visto": "2026-12-09"
-    },
-    {
       "titulo": "El Chojín",
       "fecha": "2026-12-12",
       "hora": "20:00",
@@ -174,13 +154,13 @@
       "visto": "2026-12-09"
     },
     {
-      "titulo": "SEMOHÉ +BANDA",
+      "titulo": "Semohé",
       "fecha": "2026-12-12",
       "hora": "20:00",
-      "sala": "Moliner 7 Cafe&Copas",
-      "url": "https://aragonenvivo.com/evento/semohe-banda/",
-      "imagen": "https://aragonenvivo.com/wp-content/uploads/moliner-7-LOGO-2.jpg",
-      "descripcion": "",
+      "sala": "Moliner7 Terraza",
+      "url": "https://conciertos.club/zaragoza/conciertos/130467-semohe",
+      "imagen": "https://doc.conciertos.club/doc/c/2026/elultimoping_20261212.jpg",
+      "descripcion": "Mestizaje/Fusión · Entradas desde 10 €",
       "visto": "2026-12-09"
     },
     {
@@ -194,13 +174,13 @@
       "visto": "2026-12-09"
     },
     {
-      "titulo": "Semohé",
+      "titulo": "SEMOHÉ +BANDA",
       "fecha": "2026-12-12",
       "hora": "20:00",
-      "sala": "Moliner 7",
-      "url": "https://conciertos.club/zaragoza/conciertos/130467-semohe",
-      "imagen": "https://doc.conciertos.club/doc/c/2026/elultimoping_20261212.jpg",
-      "descripcion": "Mestizaje/Fusión · Entradas desde 10 €",
+      "sala": "Moliner 7 Cafe&Copas",
+      "url": "https://aragonenvivo.com/evento/semohe-banda/",
+      "imagen": "https://aragonenvivo.com/wp-content/uploads/moliner-7-LOGO-2.jpg",
+      "descripcion": "",
       "visto": "2026-12-09"
     },
     {
@@ -230,16 +210,6 @@
       "sala": "La Campana Underground",
       "url": "https://www.aragonmusical.com/agenda/los-boltancheros-2/",
       "imagen": "",
-      "descripcion": "",
-      "visto": "2026-12-09"
-    },
-    {
-      "titulo": "FELIPE MATEOS – PUES NO ESTOY TAN MAL",
-      "fecha": "2026-12-12",
-      "hora": "21:00",
-      "sala": "Belushi",
-      "url": "https://aragonenvivo.com/evento/felipe-mateos-pues-no-estoy-tan-mal-2/",
-      "imagen": "https://aragonenvivo.com/wp-content/uploads/imgi_9_event_gallery_pnetm_A4_compr.jpg",
       "descripcion": "",
       "visto": "2026-12-09"
     },
@@ -297,7 +267,7 @@
       "titulo": "AMOR ELÉCTRICO",
       "fecha": "2026-12-13",
       "hora": "12:30",
-      "sala": "Moliner 7 Cafe&Copas",
+      "sala": "Moliner7 Terraza",
       "url": "https://aragonenvivo.com/evento/amor-electrico-3/",
       "imagen": "https://aragonenvivo.com/wp-content/uploads/moliner-7-LOGO-2.jpg",
       "descripcion": "",
@@ -310,16 +280,6 @@
       "sala": "Sala López",
       "url": "https://www.aragonmusical.com/agenda/ester-vallejo-29/",
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/11/event_l_images-6.jpeg",
-      "descripcion": "",
-      "visto": "2026-12-09"
-    },
-    {
-      "titulo": "ARNAU GARCIA – HORA FINAL",
-      "fecha": "2026-12-13",
-      "hora": "19:00",
-      "sala": "Belushi",
-      "url": "https://aragonenvivo.com/evento/arnau-garcia-hora-final/",
-      "imagen": "https://aragonenvivo.com/wp-content/uploads/event_m_HF_ZARAGOZA.001.jpg",
       "descripcion": "",
       "visto": "2026-12-09"
     },
@@ -508,7 +468,7 @@
       "titulo": "MOLISSESION EN ELÉCTRICO CON FRANKI",
       "fecha": "2026-12-18",
       "hora": "20:00",
-      "sala": "Moliner 7 Cafe&Copas",
+      "sala": "Moliner7 Terraza",
       "url": "https://aragonenvivo.com/evento/molissesion-en-electrico-con-franki-9/",
       "imagen": "https://aragonenvivo.com/wp-content/uploads/moliner-7-LOGO-2.jpg",
       "descripcion": "",
@@ -546,12 +506,12 @@
       "visto": "2026-12-09"
     },
     {
-      "titulo": "Induma + direi",
+      "titulo": "INDUMA+DIREI",
       "fecha": "2026-12-19",
       "hora": "20:00",
-      "sala": "Sala Moliner 7",
-      "url": "https://www.aragonmusical.com/agenda/induma-direi-2/",
-      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/06/e89031a6b830d59b1fe67fe04d77dabf9ca02251.jpg",
+      "sala": "Moliner7 Terraza",
+      "url": "https://aragonenvivo.com/evento/indumadirei/",
+      "imagen": "https://aragonenvivo.com/wp-content/uploads/moliner-7-LOGO-2.jpg",
       "descripcion": "",
       "visto": "2026-12-09"
     },
@@ -659,7 +619,7 @@
       "titulo": "Vermut Molinero",
       "fecha": "2026-12-20",
       "hora": "12:30",
-      "sala": "Moliner 7 Cafe&Copas",
+      "sala": "Moliner7 Terraza",
       "url": "https://aragonenvivo.com/evento/vermut-molinero/",
       "imagen": "https://aragonenvivo.com/wp-content/uploads/moliner-7-LOGO-2.jpg",
       "descripcion": "",
@@ -800,7 +760,7 @@
       "titulo": "MOLISSESION EN ELÉCTRICO CON FRANKI",
       "fecha": "2026-12-25",
       "hora": "20:00",
-      "sala": "Moliner 7 Cafe&Copas",
+      "sala": "Moliner7 Terraza",
       "url": "https://aragonenvivo.com/evento/molissesion-en-electrico-con-franki-10/",
       "imagen": "https://aragonenvivo.com/wp-content/uploads/moliner-7-LOGO-2.jpg",
       "descripcion": "",
@@ -811,7 +771,7 @@
       "titulo": "VERTICAL",
       "fecha": "2026-12-26",
       "hora": "12:30",
-      "sala": "Moliner 7 Cafe&Copas",
+      "sala": "Moliner7 Terraza",
       "url": "https://aragonenvivo.com/evento/vertical-2/",
       "imagen": "https://aragonenvivo.com/wp-content/uploads/moliner-7-LOGO-2.jpg",
       "descripcion": "",
@@ -901,7 +861,7 @@
       "titulo": "SONGS SHANE SANG",
       "fecha": "2026-12-27",
       "hora": "12:30",
-      "sala": "Moliner 7 Cafe&Copas",
+      "sala": "Moliner7 Terraza",
       "url": "https://aragonenvivo.com/evento/songs-shane-sang/",
       "imagen": "https://aragonenvivo.com/wp-content/uploads/moliner-7-LOGO-2.jpg",
       "descripcion": "",
@@ -935,6 +895,16 @@
       "url": "https://conciertos.club/zaragoza/conciertos/123999-carlos-nunez",
       "imagen": "https://conciertos.club/doc/a/2017/a_carlosnunez.jpg",
       "descripcion": "Folk · Entradas desde 25 €",
+      "visto": "2026-12-09"
+    },
+    {
+      "titulo": "Jazz & Jam Vol Vii",
+      "fecha": "2026-12-27",
+      "hora": "20:00",
+      "sala": "Rock & Blues Café",
+      "url": "https://www.aragonmusical.com/agenda/jazz-jam-vol-vii/",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/12/foto-1.jpg",
+      "descripcion": "",
       "visto": "2026-12-09"
     },
     {
@@ -2504,6 +2474,16 @@
       "sala": "Auditorio de Zaragoza",
       "url": "https://auditoriozaragoza.com/programacion/grupo-enigma-4/",
       "imagen": "https://auditoriozaragoza.com/wp-content/uploads/2025/01/enigma-adaptada-a-web-wpv_400x400_center_center.png",
+      "descripcion": "",
+      "visto": "2026-12-09"
+    },
+    {
+      "titulo": "Seven",
+      "fecha": "2027-02-28",
+      "hora": "19:00",
+      "sala": "Rock & Blues Café",
+      "url": "https://www.aragonmusical.com/agenda/seven-48/",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/12/foto-2.jpg",
       "descripcion": "",
       "visto": "2026-12-09"
     },
