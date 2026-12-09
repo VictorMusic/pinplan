@@ -4,7 +4,7 @@
       "id": "sala-z",
       "nombre": "Sala Z",
       "direccion": "C. de Félix Latassa, 14",
-      "instagram": "@salazaragoza",
+      "instagram": "@sala_z_",
       "keywords": ["sala z", "salaz"],
       "lat": 41.643, "lng": -0.892,
       "tipo": "sala"
@@ -13,7 +13,7 @@
       "id": "sala-creedence",
       "nombre": "Sala Creedence",
       "direccion": "Pl. de San Lamberto, 3",
-      "instagram": "@creedencesound",
+      "instagram": "@sala_creedence",
       "keywords": ["creedence"],
       "lat": 41.653, "lng": -0.8854,
       "tipo": "sala"
@@ -31,7 +31,7 @@
       "id": "ley-seca",
       "nombre": "La Ley Seca",
       "direccion": "C. de Sevilla, 2",
-      "instagram": "@laleysecazgz",
+      "instagram": "@laleyseca",
       "keywords": ["ley seca", "leyseca", "dry law", "the dry law"],
       "lat": 41.6387, "lng": -0.8873,
       "tipo": "bar"
@@ -40,7 +40,7 @@
       "id": "lata-bombillas",
       "nombre": "La Lata de Bombillas",
       "direccion": "C. de Espoz y Mina, 19",
-      "instagram": "@lalatadebombillas",
+      "instagram": "@la_lata_de_bombillas",
       "keywords": ["lata de bombillas", "lata bombillas", "lalatadebombillas"],
       "lat": 41.6549, "lng": -0.8785,
       "tipo": "sala"
@@ -49,7 +49,7 @@
       "id": "sala-lo-intento",
       "nombre": "Sala lo Intento",
       "direccion": "C. de Florentino Ballesteros, 25",
-      "instagram": "@salalointento",
+      "instagram": "",
       "keywords": ["lo intento", "lointento"],
       "lat": 41.6434, "lng": -0.8663,
       "tipo": "sala"
@@ -58,7 +58,7 @@
       "id": "sala-oasis",
       "nombre": "Sala Oasis",
       "direccion": "C. de Basilio Boggiero, 28",
-      "instagram": "@salaoasiszgz",
+      "instagram": "@sala_oasis",
       "keywords": ["oasis", "salaoasis"],
       "lat": 41.6552, "lng": -0.8857,
       "tipo": "sala"
@@ -67,7 +67,7 @@
       "id": "rock-blues",
       "nombre": "Rock & Blues Café",
       "direccion": "C. del Cuatro de Agosto, 5",
-      "instagram": "@rockandbluescafe",
+      "instagram": "@rockandblues_zgz",
       "keywords": ["rock & blues", "rock and blues", "rockandbluescafe", "rock blues"],
       "lat": 41.6533, "lng": -0.8811,
       "tipo": "bar"
@@ -76,7 +76,7 @@
       "id": "pub-utopia",
       "nombre": "Pub Utopia",
       "direccion": "C. de Luis del Valle, 19",
-      "instagram": "@pubutopia",
+      "instagram": "@pub_utopia",
       "keywords": ["utopia", "pub utopia", "pubutopia"],
       "lat": 41.6435, "lng": -0.8957,
       "tipo": "bar"
@@ -94,7 +94,7 @@
       "id": "sala-arrebato",
       "nombre": "Sala Arrebato",
       "direccion": "C. de José Palafox, 28",
-      "instagram": "@salaarrebato",
+      "instagram": "@avvarrebato",
       "keywords": ["arrebato"],
       "lat": 41.6532, "lng": -0.8732,
       "tipo": "sala"
@@ -103,7 +103,7 @@
       "id": "corazon-verde",
       "nombre": "El Corazón Verde",
       "direccion": "C. de África, 8",
-      "instagram": "@elcorazonverdebar",
+      "instagram": "@elcorazonverdeterrazabar",
       "keywords": ["corazón verde", "corazon verde", "green heart", "elcorazonverde"],
       "lat": 41.6317, "lng": -0.8913,
       "tipo": "bar"
@@ -130,7 +130,7 @@
       "id": "pabellon-principe",
       "nombre": "Pabellón Príncipe Felipe",
       "direccion": "Av. de Cesáreo Alierta, 120",
-      "instagram": "@pabellonprincipefelipe",
+      "instagram": "",
       "keywords": ["príncipe felipe", "principe felipe", "pabellón príncipe"],
       "lat": 41.6354, "lng": -0.8659,
       "tipo": "recinto"
@@ -148,7 +148,7 @@
       "id": "estacion-norte",
       "nombre": "Estación del Norte",
       "direccion": "C. de Perdiguera, 7",
-      "instagram": "@estaciondelnortezgz",
+      "instagram": "",
       "keywords": ["estación del norte", "estacion del norte", "estacion norte"],
       "lat": 41.6601, "lng": -0.8718,
       "tipo": "espacio"
@@ -176,7 +176,7 @@
       "id": "refugio-crapula",
       "nombre": "El Refugio del Crápula",
       "direccion": "C. de Méndez Núñez, 39",
-      "instagram": "@elrefugiodeltcrapula",
+      "instagram": "@refugiodelcrapula",
       "keywords": ["refugio del crápula", "refugio crapula", "crapula", "crápula"],
       "lat": 41.6558, "lng": -0.8792,
       "tipo": "bar"
