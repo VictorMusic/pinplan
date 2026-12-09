@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-09T01:13:51.439904",
-  "total": 363,
+  "actualizado": "2026-12-09T04:29:39.098490",
+  "total": 364,
   "eventos": [
     {
       "titulo": "The Sadies",
@@ -2976,6 +2976,16 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/02/Barry-B.-Sala-Lopez-de-Zaragoza-20226.-Foto-de-Alejandro-Meavilla-para-Aragon-Musical-100.jpg",
       "descripcion": "",
       "visto": "2026-12-04"
+    },
+    {
+      "titulo": "Foyone",
+      "fecha": "2027-04-03",
+      "hora": "20:00",
+      "sala": "Sala López",
+      "url": "https://www.laganzua.net/conciertos/foyone-zaragoza-1017974",
+      "imagen": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/foyone-2027.jpg",
+      "descripcion": "",
+      "visto": "2026-12-09"
     },
     {
       "titulo": "Inazio",
