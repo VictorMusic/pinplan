@@ -1247,6 +1247,16 @@ def sort_events(events):
                                         1 if e.get("recurrente") else 0,
                                         e["hora"] or "99:99"))
 
+# Locales que no son de conciertos: sus eventos no se publican aunque una fuente los
+# clasifique como musica. Belushi es un club de comedia (monologos). Decision de Victor, 9 dic 2026.
+SALAS_EXCLUIDAS = ("belushi",)
+
+
+def es_sala_excluida(ev):
+    sala = (ev.get("sala") or "").lower()
+    return any(x in sala for x in SALAS_EXCLUIDAS)
+
+
 def main():
     print(f"\nPinPlan scraper — {datetime.now().strftime('%Y-%m-%d %H:%M')}")
     all_events = []
@@ -1357,6 +1367,11 @@ def main():
         all_events = fusionar_similares(all_events)
         if len(all_events) < antes:
             print(f"  Variantes fusionadas con eventos de runs anteriores: {antes - len(all_events)}")
+    excluidos = [e for e in all_events if es_sala_excluida(e)]
+    if excluidos:
+        print(f"  Quitados por ser de locales que no son de conciertos: {len(excluidos)} -> "
+              f"{sorted(set(e['sala'] for e in excluidos))}")
+        all_events = [e for e in all_events if not es_sala_excluida(e)]
     all_events = sort_events(all_events)
     print(f"Publicados: {len(all_events)}")
 
