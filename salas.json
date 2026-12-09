@@ -180,6 +180,14 @@
       "keywords": ["refugio del crápula", "refugio crapula", "crapula", "crápula"],
       "lat": 41.6558, "lng": -0.8792,
       "tipo": "bar"
+    },
+    {
+      "id": "moliner7-terraza",
+      "nombre": "Moliner7 Terraza",
+      "direccion": "Parque Castillo Palomar",
+      "instagram": "@moliner7terraza",
+      "keywords": ["moliner 7", "moliner7"],
+      "tipo": "bar"
     }
   ]
 }
