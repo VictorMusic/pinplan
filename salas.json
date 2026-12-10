@@ -188,6 +188,12 @@
       "instagram": "@moliner7terraza",
       "keywords": ["moliner 7", "moliner7"],
       "tipo": "bar"
+    },
+    {
+      "id": "la-casa-del-loco",
+      "nombre": "La Casa del Loco",
+      "keywords": ["casa del loco", "locozaragoza"],
+      "tipo": "sala"
     }
   ]
 }

@@ -65,6 +65,9 @@ if _salas_file.exists():
 def normalize_sala(sala_raw):
     if not sala_raw: return sala_raw
     s = sala_raw.lower().strip()
+    # Un local cerrado no se convierte en otro de nombre parecido (Moliner 7 Cafe&Copas
+    # no es Moliner7 Terraza): se deja tal cual y luego se descarta.
+    if es_nombre_excluido(s): return sala_raw
     for sala in _SALAS:
         for kw in sala['keywords']:
             if kw.lower() in s:
@@ -1250,11 +1253,33 @@ def sort_events(events):
 # Locales que no son de conciertos: sus eventos no se publican aunque una fuente los
 # clasifique como musica. Belushi es un club de comedia (monologos). Decision de Victor, 9 dic 2026.
 SALAS_EXCLUIDAS = ("belushi",)
+# Locales cerrados. Moliner 7 Cafe&Copas ya no existe (Victor, 10 dic 2026); su terraza
+# (Moliner7 Terraza) sigue y no se toca.
+SALAS_CERRADAS = (r"moliner\s*7\s*caf",)
+
+
+def es_nombre_excluido(sala):
+    sala = (sala or "").lower()
+    return (any(x in sala for x in SALAS_EXCLUIDAS)
+            or any(re.search(p, sala) for p in SALAS_CERRADAS))
 
 
 def es_sala_excluida(ev):
-    sala = (ev.get("sala") or "").lower()
-    return any(x in sala for x in SALAS_EXCLUIDAS)
+    return es_nombre_excluido(ev.get("sala"))
+
+
+def unificar_salas(events):
+    """Un nombre por sala: aplica los alias de salas.json y junta las variantes que solo
+    cambian en mayusculas ("La Casa Del Loco" y "La Casa del Loco")."""
+    oficiales = {s["nombre"].lower(): s["nombre"] for s in _SALAS}
+    vistos = {}
+    for ev in events:
+        sala = normalize_sala(ev.get("sala"))
+        if not sala:
+            continue
+        k = " ".join(sala.split()).lower()
+        ev["sala"] = oficiales.get(k) or vistos.setdefault(k, " ".join(sala.split()))
+    return events
 
 
 def main():
@@ -1372,7 +1397,7 @@ def main():
         print(f"  Quitados por ser de locales que no son de conciertos: {len(excluidos)} -> "
               f"{sorted(set(e['sala'] for e in excluidos))}")
         all_events = [e for e in all_events if not es_sala_excluida(e)]
-    all_events = sort_events(all_events)
+    all_events = sort_events(unificar_salas(all_events))
     print(f"Publicados: {len(all_events)}")
 
     output = {"actualizado": datetime.now().isoformat(), "total": len(all_events), "eventos": all_events}

@@ -35,7 +35,7 @@ body{font-family:var(--sans);color:var(--text);background:var(--bg);overscroll-b
 i.c{font-style:normal;color:var(--acc);}
 
 /* CABECERA */
-.app-header{position:fixed;top:0;left:0;right:0;z-index:50;max-width:420px;margin:0 auto;padding:.7rem 1.25rem .55rem;display:flex;align-items:center;justify-content:space-between;gap:.75rem;background:var(--bg);border-bottom:3px solid var(--text);}
+.app-header{position:fixed;top:0;left:0;right:0;z-index:110;max-width:420px;margin:0 auto;padding:.7rem 1.25rem .55rem;display:flex;align-items:center;justify-content:space-between;gap:.75rem;background:var(--bg);border-bottom:3px solid var(--text);}
 .logo{font-size:1.55rem;letter-spacing:-.04em;line-height:1;text-transform:none;color:var(--text);}
 .cab-der{display:flex;align-items:center;gap:.7rem;}
 .upd{display:flex;align-items:center;gap:.35rem;}
@@ -279,7 +279,9 @@ function validImg(u){return u&&typeof u==='string'&&u.startsWith('http')&&!u.inc
 function fallbackFor(t,i){let h=0;for(let j=0;j<t.length;j++)h=(h*31+t.charCodeAt(j))&0xfffffff;return FALLBACK[(h+i)%FALLBACK.length];}
 function esc(s){return String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');}
 function dec(s){if(!s)return'';var _t=document.createElement('textarea');_t.innerHTML=s;return _t.value;}
-function cleanSala(s){if(!s)return'';var _t=document.createElement('textarea');_t.innerHTML=s;s=_t.value;return s.replace(/,?\s*(Zaragoza|Zaragoza\s*,?\s*Espa[nñ]a?|Espa[nñ]a?|Spain|50\d{3})\b/gi,'').replace(/\s{2,}/g,' ').trim();}
+function cleanSala(s){if(!s)return'';var _t=document.createElement('textarea');_t.innerHTML=s;s=_t.value;return s.replace(/,?\s*(?<!\b(?:de|del)\s)(Zaragoza|Zaragoza\s*,?\s*Espa[nñ]a?|Espa[nñ]a?|Spain|50\d{3})\b/gi,'').replace(/\s{2,}/g,' ').trim();}
+var _canon={};
+function canonSala(s){var c=cleanSala(s);if(!c)return c;var k=c.toLowerCase();if(_canon[k])return _canon[k];var f=salasDB.find(function(x){return x.nombre.toLowerCase()===k;});var r=f?f.nombre:c;if(salasDB.length)_canon[k]=r;return r;}
 function getSalaInfo(salaNombre){
   if(!salaNombre||!salasDB.length)return null;
   var raw=(salaNombre||'').toLowerCase().trim();
@@ -296,7 +298,7 @@ function eventId(ev){var s=(ev.titulo+ev.fecha+ev.sala).slice(0,40);var h=0;for(
 function eventUrl(ev){return location.origin+location.pathname+'#ev-'+eventId(ev);}
 function dedupEvents(evs){const seen={};return evs.filter(e=>{const key=(e.titulo||'').toLowerCase().replace(/\s+/g,'').slice(0,30)+'|'+e.fecha;if(seen[key])return false;seen[key]=true;return true;});}
 function loadImg(src,fallback,cb){const im=new Image();im.referrerPolicy='no-referrer';im.crossOrigin='anonymous';im.onload=()=>cb(im);im.onerror=()=>{const fb=new Image();fb.referrerPolicy='no-referrer';fb.onload=()=>cb(fb);fb.onerror=()=>cb(null);fb.src=fallback;};im.src=src;}
-async function shareEvent(ev){var texto='¡Planazo! '+ev.titulo+' en '+cleanSala(ev.sala)+(ev.hora?' a las '+ev.hora:'');var url=eventUrl(ev);var sd={title:'PinPlan · '+ev.titulo,text:texto,url:url};if(navigator.share){try{await navigator.share(sd);}catch(e){}}else{try{await navigator.clipboard.writeText(texto+'\n'+url);alert('¡Copiado!');}catch(e){prompt('Copia:',texto+' '+url);}}}
+async function shareEvent(ev){var texto='¡Planazo! '+ev.titulo+' en '+canonSala(ev.sala)+(ev.hora?' a las '+ev.hora:'');var url=eventUrl(ev);var sd={title:'PinPlan · '+ev.titulo,text:texto,url:url};if(navigator.share){try{await navigator.share(sd);}catch(e){}}else{try{await navigator.clipboard.writeText(texto+'\n'+url);alert('¡Copiado!');}catch(e){prompt('Copia:',texto+' '+url);}}}
 
 // ── DAY CHIPS ───────────────────────────────────────────────────────────────
 function buildDayChips(){
@@ -360,7 +362,7 @@ function makeCard(ev,d,i){
   var infoDiv=document.createElement('div');infoDiv.className='ev-info';
   var titleDiv=document.createElement('div');titleDiv.className='ev-title';titleDiv.textContent=dec(ev.titulo);
   var salaDiv=document.createElement('div');salaDiv.className='ev-sala';
-  var salaClean=cleanSala(dec(ev.sala));
+  var salaClean=canonSala(dec(ev.sala));
   if(salaClean){salaDiv.innerHTML=PIN+esc(salaClean);}else{salaDiv.style.display='none';}
   salaDiv.style.cursor='pointer';
   if(salaClean){salaDiv.addEventListener('click',function(e){e.stopPropagation();showSalaDetail(salaClean);});}
@@ -453,7 +455,7 @@ function renderSalasBrowser(){
   var today=isoOf(nowMadrid());
   var bySala={};
   allEvents.filter(function(e){return e.fecha>=today;}).forEach(function(ev){
-    var key=cleanSala(ev.sala)||'Otros';
+    var key=canonSala(ev.sala)||'Otros';
     if(!bySala[key])bySala[key]=[];
     bySala[key].push(ev);
   });
@@ -478,7 +480,7 @@ function showSalaDetail(salaNombre){
     +(salaInfo&&salaInfo.instagram?'<div style="font-size:.7rem;color:var(--subtext);margin-top:.1rem;">'+esc(salaInfo.instagram)+'</div>':'');
   var listEl=document.getElementById('sala-detail-list');listEl.innerHTML='';
   var today=isoOf(nowMadrid());
-  var evs=allEvents.filter(function(e){return cleanSala(e.sala)===salaNombre&&e.fecha>=today;});
+  var evs=allEvents.filter(function(e){return canonSala(e.sala)===salaNombre&&e.fecha>=today;});
   evs.sort(function(a,b){return(a.fecha+(a.hora||'')).localeCompare(b.fecha+(b.hora||''));});
   if(!evs.length){
     var empty=document.createElement('div');empty.className='empty';
@@ -487,7 +489,7 @@ function showSalaDetail(salaNombre){
   } else {
     evs.forEach(function(ev,i){
       var card=makeCard(ev,ev.fecha,i);
-      card.addEventListener('click',function(){closeSala();setTimeout(function(){var d=new Date(ev.fecha+'T12:00:00');openPopup(ev,d,i);},250);});
+      card.addEventListener('click',function(){closeSala(true);setTimeout(function(){var d=new Date(ev.fecha+'T12:00:00');openPopup(ev,d,i);},250);});
       listEl.appendChild(card);
     });
   }
@@ -499,22 +501,29 @@ function showSalaDetail(salaNombre){
     msg.textContent='No hay conciertos próximos en esta sala.';
     salaEvWrap.appendChild(msg);
   }
+  abrirFicha();
   document.getElementById('sala-ov').classList.add('open');
   document.body.style.overflow='hidden';
 }
 
-function closeSala(){document.getElementById('sala-ov').classList.remove('open');document.body.style.overflow='';}
+// Cada ficha abierta ocupa una entrada del historial: la flecha atrás de Android la cierra en vez de salir de la web.
+var _cerrandoFicha=false;
+function abrirFicha(url){var u=url||location.pathname+location.search;if(history.state&&history.state.ficha)history.replaceState({ficha:1},'',u);else history.pushState({ficha:1},'',u);}
+function cerrarFicha(){if(_cerrandoFicha)return;if(history.state&&history.state.ficha){_cerrandoFicha=true;history.back();}}
+window.addEventListener('popstate',function(){if(_cerrandoFicha){_cerrandoFicha=false;return;}closePopup(true);closeSala(true);closeArtista(true);});
+function cerrarOv(id,soloVisual){var ov=document.getElementById(id);var abierta=ov.classList.contains('open');ov.classList.remove('open');document.body.style.overflow='';if(abierta&&soloVisual!==true)cerrarFicha();}
+function closeSala(soloVisual){cerrarOv('sala-ov',soloVisual);}
 
 // ── POPUP ─────────────────────────────────────────────────────────────────
 function openPopup(ev,d,i){
-  history.replaceState(null,'','#ev-'+eventId(ev));
+  abrirFicha(location.pathname+location.search+'#ev-'+eventId(ev));
   const pw=document.getElementById('pimg');pw.innerHTML='';
   const fb=fallbackFor(ev.titulo,i);const src=validImg(ev.imagen)?ev.imagen:fb;
   loadImg(src,fb,im=>{if(im){im.style.cssText='position:absolute;inset:0;width:100%;height:100%;object-fit:cover;';pw.appendChild(im);}else{pw.style.background='var(--panel)';}});
   document.getElementById('ptitle').textContent=ev.titulo;
-  var salaInfo=getSalaInfo(ev.sala)||getSalaInfo(cleanSala(ev.sala));
-  document.getElementById('psala').innerHTML=PIN+'<span style="text-decoration:underline;text-underline-offset:2px;text-decoration-color:var(--subtext);">'+esc(cleanSala(ev.sala))+'</span>';
-  document.getElementById('psala').onclick=function(){closePopup();setTimeout(function(){showSalaDetail(cleanSala(ev.sala));},200);};
+  var salaInfo=getSalaInfo(ev.sala)||getSalaInfo(canonSala(ev.sala));
+  document.getElementById('psala').innerHTML=PIN+'<span style="text-decoration:underline;text-underline-offset:2px;text-decoration-color:var(--subtext);">'+esc(canonSala(ev.sala))+'</span>';
+  document.getElementById('psala').onclick=function(){closePopup(true);setTimeout(function(){showSalaDetail(canonSala(ev.sala));},200);};
   var dirEl=document.getElementById('pdir');
   if(salaInfo&&salaInfo.direccion){dirEl.innerHTML='<svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/><circle cx="12" cy="9" r="2.5"/></svg>'+esc(salaInfo.direccion);dirEl.style.display='flex';}
   else{dirEl.style.display='none';}
@@ -522,12 +531,12 @@ function openPopup(ev,d,i){
   document.getElementById('phora').innerHTML=ev.hora?esc(ev.hora).replace(':','<i class="c">:</i>'):'—';
   const desc=ev.descripcion||'';const descEl=document.getElementById('pdesc');descEl.textContent=desc;descEl.style.display=desc?'block':'none';
   document.getElementById('bmaps').onclick=()=>window.open('https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(ev.sala+' Zaragoza'),'_blank');
-  document.getElementById('bshare').onclick=async()=>{var url=eventUrl(ev);var texto='¡Planazo! '+ev.titulo+(ev.sala&&ev.sala!=='Zaragoza'?' en '+cleanSala(ev.sala):'')+(ev.hora?' a las '+ev.hora:'')+' 📍 '+url;var sd={title:'PinPlan · '+ev.titulo,text:texto,url:url};if(navigator.share){try{await navigator.share(sd);}catch(e){}}else{try{await navigator.clipboard.writeText(texto);alert('¡Copiado!');}catch(e){prompt('Copia:',texto);}}};
+  document.getElementById('bshare').onclick=async()=>{var url=eventUrl(ev);var texto='¡Planazo! '+ev.titulo+(ev.sala&&ev.sala!=='Zaragoza'?' en '+canonSala(ev.sala):'')+(ev.hora?' a las '+ev.hora:'')+' 📍 '+url;var sd={title:'PinPlan · '+ev.titulo,text:texto,url:url};if(navigator.share){try{await navigator.share(sd);}catch(e){}}else{try{await navigator.clipboard.writeText(texto);alert('¡Copiado!');}catch(e){prompt('Copia:',texto);}}};
   document.getElementById('pov').classList.add('open');document.body.style.overflow='hidden';
 }
-function closePopup(){document.getElementById('pov').classList.remove('open');document.body.style.overflow='';history.replaceState(null,'',location.pathname+location.search);}
+function closePopup(soloVisual){cerrarOv('pov',soloVisual);}
 
-function checkHash(){var hash=location.hash;if(!hash||!hash.startsWith('#ev-'))return;var targetId=hash.slice(4);var ev=allEvents.find(function(e){return eventId(e)===targetId;});if(ev){var d=new Date(ev.fecha+'T12:00:00');openPopup(ev,d,0);}}
+function checkHash(){var hash=location.hash;if(!hash||!hash.startsWith('#ev-'))return;var targetId=hash.slice(4);var ev=allEvents.find(function(e){return eventId(e)===targetId;});if(ev){history.replaceState(null,'',location.pathname+location.search);var d=new Date(ev.fecha+'T12:00:00');openPopup(ev,d,0);}}
 
 // ── MAIN ─────────────────────────────────────────────────────────────────────
 // ── ARTISTAS ─────────────────────────────────────────────────────────────────
@@ -645,16 +654,17 @@ function showArtistaDetail(nombre){
   } else {
     evs.forEach(function(ev,i){
       var card=makeCard(ev,ev.fecha,i);
-      card.addEventListener('click',function(){closeArtista();setTimeout(function(){openPopup(ev,new Date(ev.fecha+'T12:00:00'),i);},250);});
+      card.addEventListener('click',function(){closeArtista(true);setTimeout(function(){openPopup(ev,new Date(ev.fecha+'T12:00:00'),i);},250);});
       listEl.appendChild(card);
     });
   }
   var cw=document.getElementById('artista-cta-wrap');cw.innerHTML='';cw.appendChild(makeCTA());
+  abrirFicha();
   document.getElementById('artista-ov').classList.add('open');
   document.body.style.overflow='hidden';
 }
 
-function closeArtista(){document.getElementById('artista-ov').classList.remove('open');document.body.style.overflow='';}
+function closeArtista(soloVisual){cerrarOv('artista-ov',soloVisual);}
 
 function loadAllEvents(){
   showSkeletons();
