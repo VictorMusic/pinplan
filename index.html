@@ -125,6 +125,23 @@ html[data-theme=day] .ev-img img,html[data-theme=day] .pop-img-wrap img{filter:g
 .footer-contact:active{color:var(--acc);}
 
 /* NAVEGACION */
+/* MAPA (Leaflet se descarga solo al abrir esta pestaña) */
+#mapa-wrap{padding:0 1.25rem;}
+#mapa{height:calc(100vh - 19rem);height:calc(100dvh - 19rem);min-height:300px;border:1.5px solid var(--border);background:var(--panel);}
+#mapa-nota{font-size:.72rem;color:var(--subtext);padding:.55rem 0 0;line-height:1.4;}
+.pm{width:30px;height:34px;border-radius:45%;background:var(--acc);color:var(--on);display:flex;align-items:center;justify-content:center;font-family:var(--mono);font-stretch:75%;font-weight:800;font-size:.85rem;box-shadow:0 0 0 2px var(--bg);}
+.leaflet-container{font-family:inherit;background:var(--panel);}
+#mapa .leaflet-tile-pane{filter:grayscale(1) invert(1) brightness(.9) contrast(.85);}
+html[data-theme=day] #mapa .leaflet-tile-pane{filter:grayscale(1) sepia(.15) contrast(.95);}
+#mapa .leaflet-popup-content-wrapper,#mapa .leaflet-popup-tip{background:var(--bg);color:var(--text);border-radius:0;box-shadow:none;border:1.5px solid var(--text);}
+#mapa .leaflet-popup-content{margin:.7rem .8rem;min-width:190px;}
+#mapa a.leaflet-popup-close-button{color:var(--subtext);}
+.mp-sala{font-family:var(--mono);font-stretch:75%;font-weight:800;text-transform:uppercase;font-size:.8rem;color:var(--text);background:none;border:none;padding:0 0 .35rem;cursor:pointer;text-decoration:underline;text-underline-offset:2px;text-decoration-color:var(--subtext);text-align:left;}
+.mp-ev{display:flex;gap:.5rem;width:100%;text-align:left;background:none;border:none;border-top:1px solid var(--border);padding:.4rem 0;color:var(--text);cursor:pointer;font-size:.78rem;line-height:1.25;}
+.mp-ev b{font-family:var(--mono);font-stretch:75%;font-weight:800;flex-shrink:0;}
+#mapa .leaflet-control-attribution{background:var(--bg)!important;color:var(--subtext)!important;font-size:.55rem!important;}
+#mapa .leaflet-control-attribution a{color:var(--subtext)!important;}
+#mapa .leaflet-bar a{background:var(--bg)!important;color:var(--text)!important;border-color:var(--border)!important;border-radius:0!important;}
 .bottom-nav{position:fixed;bottom:0;left:0;right:0;z-index:50;max-width:420px;margin:0 auto;background:var(--bg);border-top:1px solid var(--border);display:flex;padding-bottom:env(safe-area-inset-bottom,0);}
 .bnav-btn{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;padding:.6rem .5rem .55rem;cursor:pointer;border:none;background:none;color:var(--subtext);}
 .bnav-btn:active{opacity:.6;}
@@ -184,6 +201,7 @@ html[data-theme=day] .ev-img img,html[data-theme=day] .pop-img-wrap img{filter:g
 
   <!-- LISTA -->
   <div id="event-list"></div>
+  <div id="mapa-wrap" style="display:none"><div id="mapa" role="region" aria-label="Mapa de conciertos"></div><div id="mapa-nota"></div></div>
 
   <div class="lema" role="text" aria-label="It's time:to live"><div class="lema-pista"><div class="lema-grupo" aria-hidden="true"><span>It's time<i class="c">:</i>to live</span><span>It's time<i class="c">:</i>to live</span><span>It's time<i class="c">:</i>to live</span><span>It's time<i class="c">:</i>to live</span><span>It's time<i class="c">:</i>to live</span><span>It's time<i class="c">:</i>to live</span></div><div class="lema-grupo" aria-hidden="true"><span>It's time<i class="c">:</i>to live</span><span>It's time<i class="c">:</i>to live</span><span>It's time<i class="c">:</i>to live</span><span>It's time<i class="c">:</i>to live</span><span>It's time<i class="c">:</i>to live</span><span>It's time<i class="c">:</i>to live</span></div></div></div>
   <footer class="footer">
@@ -196,6 +214,10 @@ html[data-theme=day] .ev-img img,html[data-theme=day] .pop-img-wrap img{filter:g
   <button class="bnav-btn active" id="bnav-lista" onclick="setNavTab('lista')">
     <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg>
     <span>Agenda</span>
+  </button>
+  <button class="bnav-btn" id="bnav-mapa" onclick="setNavTab('mapa')">
+    <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="1 6 1 22 8 18 16 22 23 18 23 2 16 6 8 2 1 6"/><line x1="8" y1="2" x2="8" y2="18"/><line x1="16" y1="6" x2="16" y2="22"/></svg>
+    <span>Mapa</span>
   </button>
   <button class="bnav-btn" id="bnav-salas" onclick="setNavTab('salas')">
     <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
@@ -350,13 +372,20 @@ function buildDayChips(){
 // ── BOTTOM NAV ──────────────────────────────────────────────────────────────
 function setNavTab(tab){
   currentTab=tab;
-  ['lista','salas'].forEach(function(t){
+  ['lista','mapa','salas'].forEach(function(t){
     var el=document.getElementById('bnav-'+t);
     if(el)el.classList.toggle('active',t===tab);
   });
   var sb=document.getElementById('sala-browser');if(sb)sb.remove();
   var ab=document.getElementById('artista-browser');if(ab)ab.remove();
-  if(tab==='lista'){
+  document.getElementById('mapa-wrap').style.display=tab==='mapa'?'block':'none';
+  document.querySelector('.lema').style.display=tab==='mapa'?'none':'';
+  if(tab==='mapa'){
+    document.getElementById('event-list').style.display='none';
+    document.getElementById('date-nav-wrap').style.display='flex';
+    document.getElementById('filtros').style.display='flex';
+    renderMapa();
+  } else if(tab==='lista'){
     document.getElementById('event-list').style.display='flex';
     document.getElementById('date-nav-wrap').style.display='flex';
     document.getElementById('filtros').style.display='flex';
@@ -423,6 +452,7 @@ function makeCTA(){
 
 // ── AGENDA (LIST) ────────────────────────────────────────────────────────────
 function renderAgenda(){
+  if(currentTab==='mapa'){renderMapa();return;}
   var list=document.getElementById('event-list');
   if(!list)return;
   list.style.display='flex';
@@ -465,6 +495,72 @@ function renderAgenda(){
   }
   evs.forEach(function(ev,i){list.appendChild(makeCard(ev,d,i));});
   list.appendChild(makeCTA());
+}
+
+// ── MAPA ───────────────────────────────────────────────────────────────────
+// Leaflet (unos 40 KB) solo se descarga la primera vez que se abre el mapa:
+// quien solo mira la agenda no carga nada de más.
+var _mapa=null,_capaPuntos=null,_leafletCargando=null;
+function cargarLeaflet(){
+  if(window.L)return Promise.resolve();
+  if(_leafletCargando)return _leafletCargando;
+  _leafletCargando=new Promise(function(ok,ko){
+    var css=document.createElement('link');css.rel='stylesheet';css.href='https://unpkg.com/leaflet@1.9.4/dist/leaflet.css';
+    css.integrity='sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=';css.crossOrigin='';document.head.appendChild(css);
+    var js=document.createElement('script');js.src='https://unpkg.com/leaflet@1.9.4/dist/leaflet.js';
+    js.integrity='sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=';js.crossOrigin='';
+    js.onload=function(){ok();};js.onerror=function(){_leafletCargando=null;ko();};document.head.appendChild(js);
+  });
+  return _leafletCargando;
+}
+function fondoMapa(){
+  // Mapa estandar de OpenStreetMap (sin clave); el tono lo pone el CSS segun el tema
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,
+    attribution:'&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>'}).addTo(_mapa);
+}
+function renderMapa(){
+  var nota=document.getElementById('mapa-nota');
+  cargarLeaflet().then(function(){
+    if(!_mapa){
+      _mapa=L.map('mapa',{zoomControl:true,attributionControl:true}).setView([41.6505,-0.8890],13);
+      _mapa.attributionControl.setPrefix(false);
+      fondoMapa();
+      _capaPuntos=L.layerGroup().addTo(_mapa);
+      document.getElementById('mapa').addEventListener('click',function(e){
+        var b=e.target.closest('[data-ev],[data-sala]');if(!b)return;
+        if(b.dataset.sala){showSalaDetail(b.dataset.sala);return;}
+        var ev=_mapaEventos[+b.dataset.ev];if(ev)openPopup(ev,new Date(ev.fecha+'T12:00:00'),+b.dataset.ev);
+      });
+    }
+    _mapa.invalidateSize();
+    pintarPuntos(nota);
+  }).catch(function(){nota.textContent='No se ha podido cargar el mapa. Revisa la conexión y vuelve a intentarlo.';});
+}
+var _mapaEventos=[];
+function pintarPuntos(nota){
+  _capaPuntos.clearLayers();
+  var evs=eventsOn(offset);_mapaEventos=evs;
+  var porSala={},sinSitio=0;
+  evs.forEach(function(ev,i){
+    var info=salaPorConfirmar(ev.sala)?null:(getSalaInfo(ev.sala)||getSalaInfo(canonSala(ev.sala)));
+    if(!info||typeof info.lat!=='number'){sinSitio++;return;}
+    (porSala[info.nombre]=porSala[info.nombre]||{info:info,evs:[]}).evs.push(i);
+  });
+  var puntos=[];
+  Object.keys(porSala).forEach(function(n){
+    var g=porSala[n],ll=[g.info.lat,g.info.lng];puntos.push(ll);
+    var html='<button class="mp-sala" data-sala="'+esc(g.info.nombre)+'">'+esc(g.info.nombre)+'</button>'
+      +g.evs.map(function(i){var ev=evs[i];return'<button class="mp-ev" data-ev="'+i+'"><b>'+esc(ev.hora||'—')+'</b><span>'+esc(dec(ev.titulo))+'</span></button>';}).join('');
+    L.marker(ll,{icon:L.divIcon({className:'',html:'<div class="pm">'+g.evs.length+'</div>',iconSize:[30,34],iconAnchor:[15,17],popupAnchor:[0,-16]}),
+      title:g.info.nombre+' · '+g.evs.length+' concierto'+(g.evs.length>1?'s':''),alt:g.info.nombre}).bindPopup(html).addTo(_capaPuntos);
+  });
+  if(puntos.length>1)_mapa.fitBounds(puntos,{padding:[40,40],maxZoom:15});
+  else if(puntos.length===1)_mapa.setView(puntos[0],15);
+  else _mapa.setView([41.6505,-0.8890],13);
+  var d=dateAt(offset),dia=offset===0?'hoy':offset===1?'mañana':'el '+DAYS_S[d.getDay()].toLowerCase()+' '+d.getDate();
+  var t=evs.length?(evs.length+' concierto'+(evs.length>1?'s':'')+' '+dia+' en '+Object.keys(porSala).length+' sala'+(Object.keys(porSala).length!==1?'s':'')+'. Toca un punto para verlos.'):('No hay conciertos '+dia+(filtro.gratis||filtro.propios?' con estos filtros.':'.'));
+  if(sinSitio)t+=' '+sinSitio+' sin ubicación en el mapa (están en la agenda).';
+  nota.textContent=t;
 }
 
 // ── SALAS BROWSER ────────────────────────────────────────────────────────────

@@ -187,12 +187,79 @@
       "direccion": "Parque Castillo Palomar",
       "instagram": "@moliner7terraza",
       "keywords": ["moliner 7", "moliner7"],
+      "lat": 41.6555, "lng": -0.9124,
       "tipo": "bar"
     },
     {
       "id": "la-casa-del-loco",
       "nombre": "La Casa del Loco",
+      "direccion": "C. Mayor, 10",
       "keywords": ["casa del loco", "locozaragoza"],
+      "lat": 41.6538, "lng": -0.8769,
+      "tipo": "sala"
+    },
+    {
+      "id": "acuario-zaragoza",
+      "nombre": "Acuario de Zaragoza",
+      "direccion": "Expo Zaragoza 2008",
+      "keywords": ["acuario de zaragoza", "acuario zaragoza"],
+      "lat": 41.6692, "lng": -0.8986,
+      "tipo": "espacio"
+    },
+    {
+      "id": "nh-gran-hotel",
+      "nombre": "Gran Hotel de Zaragoza NH Collection",
+      "direccion": "C. de Joaquín Costa, 5",
+      "keywords": ["gran hotel de zaragoza", "nh collection gran hotel"],
+      "lat": 41.649, "lng": -0.8815,
+      "tipo": "espacio"
+    },
+    {
+      "id": "cc-almozara",
+      "nombre": "Centro Cívico la Almozara",
+      "direccion": "Av. de Puerta Sancho",
+      "keywords": ["centro civico la almozara", "centro cívico la almozara"],
+      "lat": 41.6619, "lng": -0.9007,
+      "tipo": "espacio"
+    },
+    {
+      "id": "cc-universidad",
+      "nombre": "Centro Cívico Universidad",
+      "direccion": "C. Violante de Hungría",
+      "keywords": ["centro civico universidad", "centro cívico universidad"],
+      "lat": 41.6395, "lng": -0.9008,
+      "tipo": "espacio"
+    },
+    {
+      "id": "cc-delicias",
+      "nombre": "Centro Cívico Delicias",
+      "direccion": "C. Alfamén",
+      "keywords": ["centro civico delicias", "centro cívico delicias"],
+      "lat": 41.6558, "lng": -0.9065,
+      "tipo": "espacio"
+    },
+    {
+      "id": "palacio-congresos",
+      "nombre": "Palacio de Congresos",
+      "direccion": "Expo Zaragoza 2008",
+      "keywords": ["palacio de congresos"],
+      "lat": 41.6687, "lng": -0.9065,
+      "tipo": "espacio"
+    },
+    {
+      "id": "teatro-principal",
+      "nombre": "Teatro Principal de Zaragoza",
+      "direccion": "C. del Coso, 57",
+      "keywords": ["teatro principal"],
+      "lat": 41.652, "lng": -0.8792,
+      "tipo": "teatro"
+    },
+    {
+      "id": "hide-club",
+      "nombre": "Hïde Club",
+      "direccion": "Av. de César Augusto",
+      "keywords": ["hide club", "hïde club"],
+      "lat": 41.6521, "lng": -0.8846,
       "tipo": "sala"
     }
   ]
