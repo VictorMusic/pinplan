@@ -202,10 +202,12 @@ def is_junk_title(titulo):
     if sl in JUNK_TITLES: return True
     if sl in _SALA_SLUGS: return True
     if re.fullmatch(r"(ver|abrir|mira)( .{0,20})?", sl): return True
+    # Botones de venta que algunas webs maquetan como si fueran eventos ("INFO Y/O TICKETS AQUÍ")
+    if re.search(r"\b(tickets?|entradas) aqui\b|^(info|informacion)( y ?o)? (tickets?|entradas)\b", sl): return True
     return False
 
-def make_event(titulo, fecha, hora, sala, url, imagen="", descripcion=""):
-    return {
+def make_event(titulo, fecha, hora, sala, url, imagen="", descripcion="", precio=None, estado=""):
+    ev = {
         "titulo": normalize(titulo),
         "fecha": fecha or "",
         "hora": hora or "",
@@ -214,6 +216,15 @@ def make_event(titulo, fecha, hora, sala, url, imagen="", descripcion=""):
         "imagen": imagen or "",
         "descripcion": normalize(descripcion),
     }
+    # Campos opcionales: solo aparecen si la fuente los da (precio 0 = gratis)
+    if precio is not None: ev["precio"] = precio
+    if estado: ev["estado"] = estado
+    return ev
+
+def _precio_num(txt):
+    """'15,84 € + GASTOS' -> 15.84; None si no hay cifra."""
+    m = re.search(r"(\d+(?:[.,]\d{1,2})?)\s*€", txt or "")
+    return float(m.group(1).replace(",", ".")) if m else None
 
 def extract_tribe(soup, sala_default, base_url):
     events = []
@@ -365,9 +376,14 @@ def scrape_conciertos_club():
         titulo = _titulo_sin_gritos(titulo.rstrip(" ."))
         inicio = meta("startDate")
         if not titulo or len(titulo) < 3 or not inicio: continue
-        estado = item.select_one("a.nombre strong.color2")
-        if "cancel" in meta("eventStatus").lower() or (estado and "cancel" in estado.get_text().lower()):
-            cancelados += 1; continue
+        marca = item.select_one("a.nombre strong.color2")
+        marca_txt = (meta("eventStatus") + " " + (marca.get_text() if marca else "")).lower()
+        # Los cancelados se marcan (no se descartan): asi el rescate de runs
+        # anteriores no los vuelve a publicar como si siguieran en pie.
+        estado = ("cancelado" if "cancel" in marca_txt else
+                  "aplazado" if ("aplaz" in marca_txt or "postpon" in marca_txt or "reschedul" in marca_txt) else
+                  "agotado" if ("agotad" in marca_txt or "soldout" in marca_txt.replace(" ", "")) else "")
+        if estado == "cancelado": cancelados += 1
         lugar = item.find(attrs={"itemprop": "location"})
         sala = meta("name", lugar) if lugar else ""
         localidad = meta("addressLocality", lugar).split(",")[0] if lugar else ""
@@ -382,15 +398,20 @@ def scrape_conciertos_club():
         estilo = item.select_one("span.estilo")
         precio = item.select_one("span.precio_wrap")
         partes = []
+        precio_num = None
         if estilo: partes.append(normalize(estilo.get_text()).lstrip("/ ").strip())
         if precio:
             ptxt = normalize(precio.get_text(" "))
-            if "libre" in ptxt.lower(): partes.append("Entrada libre")
+            if "libre" in ptxt.lower():
+                partes.append("Entrada libre"); precio_num = 0.0
             else:
                 mp = re.search(r"(\d+(?:[,.]\d+)?)\s*€", ptxt)
-                if mp: partes.append(f"Entradas desde {mp.group(1)} €")
+                if mp:
+                    partes.append(f"Entradas desde {mp.group(1)} €")
+                    precio_num = _precio_num(mp.group(0))
         enlace = meta("url") or "https://conciertos.club/zaragoza"
-        evs.append(make_event(titulo, fecha, hora, sala or "Zaragoza", enlace, imagen, " · ".join(partes)))
+        evs.append(make_event(titulo, fecha, hora, sala or "Zaragoza", enlace, imagen, " · ".join(partes),
+                              precio=precio_num, estado=estado))
     con_hora = sum(1 for e in evs if e["hora"])
     print(f"  conciertos.club: {len(evs)} ({con_hora} con hora, {fuera} fuera de la ciudad, {cancelados} cancelados)")
     return evs
@@ -534,10 +555,41 @@ def scrape_enjoyzaragoza():
     print(f"  enjoyzaragoza: {len(evs)}"); return evs
 
 def scrape_sala_lopez():
+    """salalopez.com/eventos: cada concierto es una tarjeta .dmach-grid-item con
+    "TITULO | ANTICIPADA: 15,84 € + GASTOS | 11/12/2026 | HORARIO: 20:00HS | ...".
+    (Cambio de web en 2026: el lector generico dejo de encontrar eventos.)"""
+    r = get("https://salalopez.com/eventos/")
+    if not r:
+        print("  sala lopez: sin respuesta"); return []
+    soup = BeautifulSoup(r.text, "lxml")
     evs = []
-    for url in ["https://salalopez.com/eventos/"]:
-        evs = scrape_generic(url, "Sala López", "https://salalopez.com")
-        if evs: break
+    for it in soup.select(".dmach-grid-item"):
+        partes = [normalize(x) for x in it.get_text("|", strip=True).split("|") if normalize(x)]
+        if not partes: continue
+        texto = " | ".join(partes)
+        mf = re.search(r"(\d{2})/(\d{2})/(\d{4})", texto)
+        if not mf: continue
+        fecha = f"{mf.group(3)}-{mf.group(2)}-{mf.group(1)}"
+        hora = parse_time(re.search(r"HORARIO:?\s*([\d:.]+)", texto, re.I).group(1)) if re.search(r"HORARIO:?\s*[\d:.]+", texto, re.I) else ""
+        # El titulo son las piezas anteriores al precio o a la fecha
+        titulo_partes = []
+        for x in partes:
+            if re.match(r"(ANTICIPADA|TAQUILLA|PRECIO|ENTRADA|\d{2}/\d{2}/\d{4}|HORARIO)", x, re.I): break
+            titulo_partes.append(x)
+        titulo = " ".join(titulo_partes[:2]) if titulo_partes else ""
+        if len(titulo) < 3: continue
+        precio = None
+        mp = re.search(r"ANTICIPADA:?\s*([^|]*)", texto, re.I) or re.search(r"(?:TAQUILLA|PRECIO):?\s*([^|]*)", texto, re.I)
+        if mp: precio = _precio_num(mp.group(1))
+        if re.search(r"entrada (libre|gratuita)|gratis", texto, re.I): precio = 0.0
+        estado = "agotado" if re.search(r"agotad", texto, re.I) else ""
+        if re.search(r"cancelad", texto, re.I): estado = "cancelado"
+        if re.search(r"aplazad", texto, re.I): estado = "aplazado"
+        # El primer enlace es el ZIP de la autorizacion de menores: se salta
+        enlace = next((a["href"] for a in it.select("a[href]") if not re.search(r"\.(zip|pdf)$", a["href"], re.I)), "https://salalopez.com/eventos/")
+        img = it.select_one("img")
+        img = (img.get("src") or img.get("data-src") or "") if img else ""
+        evs.append(make_event(titulo, fecha, hora, "Sala López", enlace, img, precio=precio, estado=estado))
     print(f"  sala lopez: {len(evs)}"); return evs
 
 def scrape_sala_oasis():
@@ -564,53 +616,76 @@ def scrape_lata_bombillas():
         if evs: break
     print(f"  lata bombillas: {len(evs)}"); return evs
 
-# rockandbluescafe.com no publica su agenda en HTML: la incrusta en un iframe
-# de su plataforma de entradas, donde cada evento lleva la fecha exacta en la
-# ruta de su cartel (backoffice/eventos/27-08-2026-COPACABANA/foto.jpg).
-RB_IFRAME = "https://www.sweetcaroline.app/programacion8.php"
+# rockandbluescafe.com estreno web en 2026 con su agenda en /conciertos/: cada
+# concierto es una tarjeta .rb-event-card cuya URL lleva la fecha exacta
+# (/conciertos/sex-museum-zaragoza-18-12-2026/). El iframe de sweetcaroline.app
+# que se leia antes da 404.
+RB_AGENDA = "https://www.rockandbluescafe.com/conciertos/"
+
+def _capitalizar(t):
+    """'JAZZ & JAM VOL VII' -> 'Jazz & Jam Vol VII'; los numeros romanos y DJ se quedan."""
+    if any(c.islower() for c in t): return t
+    return " ".join(w if re.fullmatch(r"[IVXL]+|DJ|[A-Z]\.?", w) else w.capitalize() for w in t.split(" "))
 
 def scrape_rock_blues():
-    r = get(RB_IFRAME)
+    r = get(RB_AGENDA)
     if not r:
-        print("  rock&blues: sin respuesta del iframe de programacion")
-        return []
-    soup = BeautifulSoup(r.text, "html.parser")
+        print("  rock&blues: sin respuesta"); return []
+    soup = BeautifulSoup(r.text, "lxml")
     evs = []
-    for a in soup.select("a.listing-item-container"):
-        titulo_el = a.select_one(".listing-item-content h3, .listing-item-content h4")
-        if not titulo_el: continue
-        titulo = normalize(titulo_el.get_text())
-        if not titulo or len(titulo) < 3: continue
-        img_el = a.select_one("img")
-        img_src = (img_el.get("data-src") or img_el.get("src") or "") if img_el else ""
-        fecha = ""
-        m = re.search(r"(\d{2})-(\d{2})-(\d{4})", img_src)
-        if m:
-            fecha = f"{m.group(3)}-{m.group(2)}-{m.group(1)}"
-        else:
-            # Respaldo: el texto suelto tipo "27 AGOSTO", sin ano
-            sueltos = [sp.get_text() for sp in a.select(".listing-item-content span")]
-            for txt in sueltos:
-                f = parse_date(txt)
-                if f: fecha = f; break
-        href = a.get("href", "") or RB_IFRAME
-        # Los enlaces del iframe son relativos: sin esto la tarjeta apuntaba a
-        # pinplan.es/programacion10.php?idevento=... y daba 404
-        if href and not href.startswith("http"):
-            href = "https://www.sweetcaroline.app/" + href.lstrip("/")
-        if img_src and not img_src.startswith("http"):
-            img_src = "https://www.sweetcaroline.app/" + img_src.lstrip("/")
-        evs.append(make_event(titulo, fecha, "", "Rock & Blues Café", href, img_src.split("?")[0]))
-    con_fecha = sum(1 for e in evs if e["fecha"])
-    print(f"  rock&blues: {len(evs)} ({con_fecha} con fecha)")
+    for card in soup.select(".rb-event-card"):
+        tit = card.select_one(".rb-event-title")
+        enlace_el = card.select_one("a[href]")
+        if not tit or not enlace_el: continue
+        titulo = normalize(tit.get_text())
+        href = enlace_el["href"]
+        mf = re.search(r"(\d{2})-(\d{2})-(\d{4})/?$", href)
+        if len(titulo) < 3 or not mf: continue
+        fecha = f"{mf.group(3)}-{mf.group(2)}-{mf.group(1)}"
+        fecha_txt = card.select_one(".rb-event-date")
+        hora = parse_time(fecha_txt.get_text()) if fecha_txt else ""
+        cinta = card.select_one(".rb-ribbon")
+        cinta_txt = cinta.get_text().lower() if cinta else ""
+        precio = 0.0 if ("free" in (cinta.get("class") or []) if cinta else False) or "libre" in cinta_txt else None
+        estado = "agotado" if "agotad" in cinta_txt else ("cancelado" if "cancel" in cinta_txt else ("aplazado" if "aplaz" in cinta_txt else ""))
+        img = card.select_one("img")
+        img = (img.get("src") or img.get("data-src") or "") if img else ""
+        evs.append(make_event(_capitalizar(titulo), fecha, hora, "Rock & Blues Café", href, img, precio=precio, estado=estado))
+    print(f"  rock&blues: {len(evs)} ({sum(1 for e in evs if e['hora'])} con hora)")
     return evs
 
+ESQ_URL = ("https://www.teatrodelasesquinas.com/es/programacion-de-teatro-y-conciertos.html"
+           "?ordre=data_propera_funcio&daterange=&filtre_espais%5B%5D=all&cf%5B9%5D%5B%5D=17&filtre_historic=0")
+
 def scrape_teatro_esquinas():
+    """Catalogo de la plataforma Eventis: cada obra es un .box_product con
+    .titol, .data-inici ("VI 18.12.26"), .hora opcional y la etiqueta MUSICA (v-17).
+    La clase del bloque dice el estado de la venta (entrades-exhaurides = agotado)."""
+    r = get(ESQ_URL)
+    if not r:
+        print("  teatro esquinas: sin respuesta"); return []
+    soup = BeautifulSoup(r.text, "lxml")
     evs = []
-    for url in ["https://www.teatrodelasesquinas.com/es/programacion-de-teatro-y-conciertos.html?ordre=data_propera_funcio&daterange=&filtre_espais%5B%5D=all&cf%5B9%5D%5B%5D=17&filtre_historic=0",
-                "https://www.teatrodelasesquinas.com/es/programacion-de-teatro-y-conciertos.html"]:
-        evs = scrape_generic(url, "Teatro de las Esquinas", "https://www.teatrodelasesquinas.com")
-        if evs: break
+    for b in soup.select(".box_product"):
+        if not b.select_one(".v-17"): continue   # solo musica
+        tit = b.select_one("a.titol")
+        di = b.select_one(".data-inici")
+        if not tit or not di: continue
+        mf = re.search(r"(\d{1,2})\.(\d{1,2})\.(\d{2})", di.get_text())
+        if not mf: continue
+        fecha = f"20{mf.group(3)}-{int(mf.group(2)):02d}-{int(mf.group(1)):02d}"
+        hora_el = b.select_one(".hora")
+        hora = parse_time(hora_el.get_text()) if hora_el else ""
+        sub = b.select_one(".subtitol")
+        clases = " ".join(b.get("class") or [])
+        estado = ("agotado" if "exhaur" in clases else
+                  "cancelado" if "cancel" in clases else
+                  "aplazado" if "ajorn" in clases else "")
+        img = b.select_one("img")
+        img = img.get("src", "") if img else ""
+        if img.startswith("/"): img = "https://www.teatrodelasesquinas.com" + img.split("?")[0]
+        evs.append(make_event(_titulo_sin_gritos(normalize(tit.get_text())), fecha, hora, "Teatro de las Esquinas",
+                              tit.get("href", ESQ_URL), img, normalize(sub.get_text()) if sub else "", estado=estado))
     print(f"  teatro esquinas: {len(evs)}"); return evs
 
 def scrape_auditorio():
@@ -1120,6 +1195,48 @@ _TITULO_RUIDO = re.compile(r"\b(the|los|las|el|la|feat|ft|usa|uk|esp|tributo a|e
 def _titulo_clave(t):
     return re.sub(r"\s+", "", _TITULO_RUIDO.sub(" ", _slug(t)))
 
+_PRIORIDAD_ESTADO = {"": 0, "agotado": 1, "aplazado": 2, "cancelado": 3}
+_CAMPOS_HEREDABLES = ("imagen", "hora", "descripcion", "precio", "url")
+
+def _calidad_titulo(t):
+    """Titulo mejor escrito: con minusculas, con tildes y, a igualdad, el mas completo
+    ('Band of Friends. Tributo a Rory Gallagher' gana a 'Band Of Friends').
+    'Xoel López' gana a 'Xoel Lopez'; 'Ariadna Redondo' a 'ARIADNA REDONDO'."""
+    t = t or ""
+    # "Concierto de X en Zaragoza" no aporta nada sobre "X": no cuenta como mas completo
+    util = re.sub(r"\b(concierto de|en zaragoza|zaragoza \d{4})\b", "", t, flags=re.I).strip()
+    return (any(c.islower() for c in t), sum(c in "áéíóúüñÁÉÍÓÚÜÑ" for c in t), len(util))
+
+def _heredar(ganador, perdedor):
+    """Al fusionar dos fichas del mismo concierto, el ganador se queda con lo que
+    solo traia el perdedor (precio de la web de la sala, imagen de otra fuente...).
+    El estado mas grave gana: si una fuente dice cancelado, esta cancelado."""
+    for k in _CAMPOS_HEREDABLES:
+        if ganador.get(k) in (None, "") and perdedor.get(k) not in (None, ""):
+            ganador[k] = perdedor[k]
+    if _PRIORIDAD_ESTADO.get(perdedor.get("estado", ""), 0) > _PRIORIDAD_ESTADO.get(ganador.get("estado", ""), 0):
+        ganador["estado"] = perdedor["estado"]
+    if _calidad_titulo(perdedor.get("titulo")) > _calidad_titulo(ganador.get("titulo")):
+        ganador["titulo"] = perdedor["titulo"]
+    return ganador
+
+_PALABRAS_VACIAS = {"de", "del", "y", "en", "a", "al", "con", "por", "para", "un", "una", "the", "los", "las",
+                    "el", "la", "concierto", "zaragoza", "gira", "tour", "presenta"}
+
+def _palabras(t):
+    return {w for w in re.split(r"[^a-z0-9]+", _slug(t)) if len(w) > 1 and w not in _PALABRAS_VACIAS
+            and not re.fullmatch(r"20\d\d", w)}
+
+def _mismo_pase(a, b):
+    """Misma sala, dia y hora (no vacia) y titulos que comparten nombre:
+    'MORRICONE Y 100 AÑOS DE CINE' y 'MORRICONE + 100 AÑOS DE CINE. Royal Film...'.
+    Se exigen varias palabras en comun: el Auditorio junta salas con pases a la misma hora."""
+    if not a.get("hora") or a.get("hora") != b.get("hora"): return False
+    A, B = _palabras(a["titulo"]), _palabras(b["titulo"])
+    if not A or not B: return False
+    comunes = len(A & B)
+    return comunes >= 3 or (comunes >= 2 and comunes / min(len(A), len(B)) >= 0.75)
+
 def _riqueza(e):
     """Cuanta informacion aporta un evento; a igualdad, mejor el titulo mas limpio."""
     return (bool(e["imagen"]) + bool(e["hora"]) + bool(e["descripcion"]), -len(e["titulo"]))
@@ -1140,7 +1257,8 @@ def fusionar_similares(events):
                 otra = _titulo_clave(ya["titulo"])
                 if not clave or not otra: continue
                 parecido = (clave == otra or clave in otra or otra in clave
-                            or SequenceMatcher(None, clave, otra).ratio() >= 0.85)
+                            or SequenceMatcher(None, clave, otra).ratio() >= 0.85
+                            or _mismo_pase(e, ya))
                 if parecido:
                     gemelo = ya
                     break
@@ -1148,6 +1266,7 @@ def fusionar_similares(events):
                 elegidos.append(e)
                 continue
             ganador, perdedor = (e, gemelo) if _riqueza(e) > _riqueza(gemelo) else (gemelo, e)
+            _heredar(ganador, perdedor)
             # Si una variante se ha confirmado hoy, el concierto sigue vivo aunque
             # la otra venga rescatada de un run anterior: nos quedamos con la fecha
             # de confirmacion mas reciente para que no caduque antes de tiempo.
@@ -1170,7 +1289,8 @@ def deduplicate(events):
             ex = seen[key]
             score_new = bool(e["imagen"]) + bool(e["hora"]) + bool(e["descripcion"]) + (e["sala"] not in ["Zaragoza",""])
             score_ex  = bool(ex["imagen"]) + bool(ex["hora"]) + bool(ex["descripcion"]) + (ex["sala"] not in ["Zaragoza",""])
-            if score_new > score_ex: seen[key] = e
+            if score_new > score_ex: seen[key] = _heredar(e, ex)
+            else: _heredar(ex, e)
     unicos = list(seen.values())
     fusionados = fusionar_similares(unicos)
     if len(fusionados) < len(unicos):
@@ -1218,7 +1338,7 @@ def filter_future(events):
 
 DIAS_DE_GRACIA = 10
 
-def fusionar_con_anterior(nuevos, ruta_anterior):
+def fusionar_con_anterior(nuevos, ruta_anterior, bloqueados=frozenset()):
     """Conserva los eventos ya conocidos cuya fuente no ha respondido en este run.
 
     El scraper regeneraba el fichero desde cero, asi que una caida puntual de una
@@ -1243,12 +1363,170 @@ def fusionar_con_anterior(nuevos, ruta_anterior):
     rescatados = 0
     for viejo in previos:
         clave = (_titulo_clave(viejo.get("titulo", "")), viejo.get("fecha", ""))
-        if clave in indice: continue
+        if clave in indice or clave in bloqueados: continue
         if not viejo.get("fecha") or viejo["fecha"] < hoy: continue
         if viejo.get("visto", "") < limite: continue
         indice[clave] = viejo
         rescatados += 1
     return list(indice.values()), rescatados
+
+# ── Datos derivados con reglas fijas: tipo, precio, estado y artistas ─────────
+# Todo se calcula aqui, en Python y sin IA: no cuesta nada en cada pasada.
+
+_MARCA_ESTADO = re.compile(
+    r"\s*[\(\[\-–·|:]*\s*\b(agotad[oa]s?|entradas agotadas|sold\s*out|cancelad[oa]|suspendid[oa]|aplazad[oa])\b\s*[\)\]!]*\s*", re.I)
+
+def _estado_de(texto):
+    t = (texto or "").lower()
+    if re.search(r"\b(cancelad|suspendid)", t): return "cancelado"
+    if re.search(r"\baplazad", t): return "aplazado"
+    if re.search(r"\bagotad|sold\s*out", t): return "agotado"
+    return ""
+
+_RE_CANDLE = re.compile(r"candlelight", re.I)
+_RE_TRIBUTO = re.compile(r"\b(tributo|tribute|homenaje a|versiones de|plays the music of)\b|versiones/tributos", re.I)
+_RE_JAM = re.compile(r"\bjam\b|jam session|open mic|micro abierto", re.I)
+_RE_DJ = re.compile(r"\bdj\b|\bdjs\b|dj set|sesi[oó]n de dj|\bsesi[oó]n\b", re.I)
+_RE_CLASICA = re.compile(
+    r"\b(orquesta sinf|sinf[oó]nic|filarm[oó]nic|camerata|cuarteto de cuerda|quinteto|coro|ópera|opera|zarzuela|"
+    r"recital|lied|barroc|ballet|la traviata|carmina burana|requiem|r[eé]quiem|oratorio|conservatorio|jonde|"
+    r"banda sinf|concierto de año nuevo|concierto de navidad|piano solo)\b", re.I)
+_RE_ORQUESTA_VERBENA = re.compile(r"\borquesta (la |los |las )?[a-z]+\b.*\b(verbena|fiestas|baile)\b", re.I)
+# "Orchestra" en el nombre no basta: Balkan Paradise Orchestra es una banda de metales
+_RE_NO_CLASICA = re.compile(r"\b(balkan|swing|big band|jazz|funk|soul|ska|cumbia|salsa|latin|rock|pop|dj)\b", re.I)
+_SALAS_CLASICA = ("auditorio de zaragoza", "teatro principal")
+
+def clasificar(ev):
+    """directo (grupos y artistas), tributo, clasica, candlelight, jam o dj."""
+    t = ev.get("titulo", "")
+    d = ev.get("descripcion", "")
+    sala = (ev.get("sala") or "").lower()
+    if _RE_CANDLE.search(t): return "candlelight"
+    if _RE_TRIBUTO.search(t) or _RE_TRIBUTO.search(d): return "tributo"
+    if _RE_JAM.search(t): return "jam"
+    if _RE_DJ.search(t) and not re.search(r"\+", t): return "dj"
+    if re.search(r"\bcl[aá]sica\b|\bl[ií]rica\b|\b[oó]pera\b", d, re.I): return "clasica"
+    if _RE_NO_CLASICA.search(t): return "directo"
+    if _RE_CLASICA.search(t) and not _RE_ORQUESTA_VERBENA.search(t):
+        return "clasica"
+    # "Orquesta" a secas en el Auditorio o el Principal: casi siempre es clasica;
+    # en otra sala puede ser un grupo pop con "Orquesta" en el nombre.
+    if re.search(r"\b(orquesta|orquestra|orchestra|philharmonic|coro)\b", t, re.I) and any(x in sala for x in _SALAS_CLASICA):
+        return "clasica"
+    return "directo"
+
+def artistas_de(ev):
+    """Solo se separa por ' + ': con '&' o ' y ' se romperian nombres como
+    'Noe & The Bobifaces' o 'Doctor Bailongo Y Los Hipertensos'."""
+    if ev.get("tipo") not in ("directo", "jam", "dj"): return []
+    t = re.sub(r"\s*[\(\[].*?[\)\]]\s*", " ", ev.get("titulo", ""))
+    partes = [p.strip(" .,-–") for p in re.split(r"\s+\+\s*|\s*\+\s+", t)]
+    return [p for p in partes if len(p) >= 2
+            and not re.search(r"invitad|sorpresa|y m[aá]s\b|por confirmar", p, re.I)]
+
+def enriquecer(events):
+    for ev in events:
+        # Estado escrito en el titulo ("AGOTADO - X", "X (Cancelado)"): pasa al campo
+        # y se limpia del titulo para que no se anuncie con la marca pegada.
+        est = _estado_de(ev.get("titulo"))
+        if est:
+            limpio = normalize(_MARCA_ESTADO.sub(" ", ev["titulo"]))
+            if len(limpio) >= 3: ev["titulo"] = limpio
+        est = est or _estado_de(ev.get("descripcion"))
+        if _PRIORIDAD_ESTADO.get(est, 0) > _PRIORIDAD_ESTADO.get(ev.get("estado", ""), 0):
+            ev["estado"] = est
+        if ev.get("estado") == "": ev.pop("estado")
+        if "precio" not in ev:
+            d = ev.get("descripcion", "")
+            if re.search(r"entrada (libre|gratuita)|acceso (libre|gratuito)|\bgratis\b|\bgratuit[oa]\b", d, re.I):
+                ev["precio"] = 0.0
+            else:
+                # El precio mas bajo que se cite ("Plateas: 26 €, Anfiteatro: 18 €" -> 18)
+                cifras = [float(x.replace(",", ".")) for x in re.findall(r"(\d+(?:[.,]\d{1,2})?)\s*€", d)]
+                cifras = [c for c in cifras if 0 < c < 500]
+                if cifras: ev["precio"] = min(cifras)
+        ev["tipo"] = clasificar(ev)
+        arts = artistas_de(ev)
+        if len(arts) >= 2: ev["artistas"] = arts
+        else: ev.pop("artistas", None)
+    return events
+
+# ── Fichas de detalle: descripcion e imagen que el listado no trae ─────────────
+FICHAS_POR_PASADA = 60          # tope de paginas de detalle por pasada
+FICHAS_SEGUNDOS = 120           # y de tiempo, para no alargar el flujo
+DIAS_REVISION = 7               # una ficha sin datos no se vuelve a pedir en una semana
+DOMINIOS_FICHA = ("aragonmusical.com", "auditoriozaragoza.com", "aragonenvivo.com", "conciertos.club",
+                  "jacksonlive.es", "laganzua.net", "zgzconciertos.com", "rockandbluescafe.com",
+                  "teatrodelasesquinas.com", "salaoasis.com", "enjoyzaragoza.es", "arenarock.es")
+_TEXTO_RELLENO = re.compile(r"^(agenda de conciertos|compra (tus )?entradas|entradas para|descubre|consulta la agenda)", re.I)
+
+def _meta(soup, *nombres):
+    for n in nombres:
+        el = soup.find("meta", attrs={"property": n}) or soup.find("meta", attrs={"name": n})
+        if el and el.get("content", "").strip(): return el["content"].strip()
+    return ""
+
+def _recortar(texto, maximo=420):
+    texto = normalize(re.sub(r"<[^>]+>", " ", _html.unescape(texto or "")))
+    texto = re.sub(r"\s*(\[…\]|\[\.\.\.\]|…)\s*$", "", texto)
+    if len(texto) <= maximo: return texto
+    corte = texto[:maximo]
+    punto = max(corte.rfind(". "), corte.rfind("! "), corte.rfind("? "))
+    return (corte[:punto + 1] if punto > maximo * 0.5 else corte.rsplit(" ", 1)[0] + "…").strip()
+
+def _leer_ficha(url):
+    r = get(url, timeout=(10, 15), retries=1)
+    if not r: return "", ""
+    soup = BeautifulSoup(r.text, "lxml")
+    textos = [_meta(soup, "og:description"), _meta(soup, "description")]
+    for bloque in _jsonld_bloques(r.text):
+        for ev in _jsonld_eventos(bloque):
+            textos.append(str(ev.get("description") or ""))
+    texto = max((_recortar(t) for t in textos if t), key=len, default="")
+    if _TEXTO_RELLENO.search(texto) or len(texto) < 25: texto = ""
+    imagen = _meta(soup, "og:image", "twitter:image")
+    if AM_IMG_GENERICA in imagen or re.search(r"logo|favicon|placeholder|nofoto", imagen, re.I): imagen = ""
+    return texto, imagen
+
+def completar_fichas(events, previos):
+    """Rellena descripcion e imagen desde la pagina de cada concierto.
+
+    Lo ya conseguido en pasadas anteriores se hereda por URL, asi que cada ficha
+    se pide una sola vez; las que no dan nada se marcan y no se piden en una semana.
+    Al final se quitan los textos e imagenes que se repiten en muchos conciertos
+    (rellenos genericos de la fuente)."""
+    hoy = date.today().isoformat()
+    limite = (date.today() - timedelta(days=DIAS_REVISION)).isoformat()
+    por_url = {p.get("url"): p for p in previos if p.get("url")}
+    for e in events:
+        p = por_url.get(e.get("url"))
+        if not p: continue
+        if not e.get("descripcion") and p.get("descripcion"): e["descripcion"] = p["descripcion"]
+        if not e.get("imagen") and p.get("imagen"): e["imagen"] = p["imagen"]
+        if p.get("revisado"): e["revisado"] = p["revisado"]
+    pendientes = [e for e in events
+                  if (not e.get("descripcion") or not e.get("imagen"))
+                  and any(d in e.get("url", "") for d in DOMINIOS_FICHA)
+                  and e.get("revisado", "") < limite]
+    pendientes.sort(key=lambda e: e["fecha"])          # primero lo mas cercano
+    inicio, leidas, textos, imagenes = time.time(), 0, 0, 0
+    for e in pendientes[:FICHAS_POR_PASADA]:
+        if time.time() - inicio > FICHAS_SEGUNDOS: break
+        texto, imagen = _leer_ficha(e["url"])
+        leidas += 1
+        e["revisado"] = hoy
+        if texto and not e.get("descripcion"): e["descripcion"] = texto; textos += 1
+        if imagen and not e.get("imagen"): e["imagen"] = imagen; imagenes += 1
+        time.sleep(0.3)
+    from collections import Counter
+    rep_txt = Counter(e["descripcion"] for e in events if len(e.get("descripcion", "")) > 60)
+    rep_img = Counter(e["imagen"] for e in events if e.get("imagen"))
+    for e in events:
+        if rep_txt.get(e.get("descripcion"), 0) >= 4: e["descripcion"] = ""
+        if rep_img.get(e.get("imagen"), 0) >= 6 and "candlelight" not in e["titulo"].lower(): e["imagen"] = ""
+    print(f"  Fichas de detalle: {leidas} leidas de {len(pendientes)} pendientes "
+          f"(+{textos} descripciones, +{imagenes} imagenes)")
+    return events
 
 def sort_events(events):
     return sorted(events, key=lambda e: (e["fecha"] or "9999",
@@ -1269,8 +1547,12 @@ def es_nombre_excluido(sala):
             or any(re.search(p, sala) for p in SALAS_CERRADAS))
 
 
+_RE_COMEDIA = re.compile(r"\b(comedy|comedia|mon[oó]logos?|stand[\s-]?up)\b", re.I)
+
 def es_sala_excluida(ev):
-    return es_nombre_excluido(ev.get("sala"))
+    """Locales que no son de conciertos, y espectaculos de humor en cualquier local
+    (mismo criterio que Belushi: PinPlan es solo musica)."""
+    return es_nombre_excluido(ev.get("sala")) or bool(_RE_COMEDIA.search(ev.get("titulo", "")))
 
 
 def unificar_salas(events):
@@ -1306,9 +1588,7 @@ def main():
         ("Taquilla ZGZ",        scrape_taquilla_zgz),
         ("Aragón Musical",       scrape_aragonmusical),
         ("Taquilla.com",         scrape_taquilla),
-        ("Songkick",             scrape_songkick),
         ("Green Heart",          scrape_green_heart),
-        ("Setlist.fm",           scrape_setlistfm),
         ("La Casa del Loco",    scrape_casa_loco),
         ("Arenarock",           scrape_arenarock),
         ("La Ganzua",           scrape_laganzua),
@@ -1349,6 +1629,7 @@ def main():
     if junk:
         print(f"  Descartados por no ser un concierto: {len(junk)} -> {sorted(set(e['titulo'] for e in junk))[:8]}")
     all_events = [e for e in all_events if not (is_junk_title(e["titulo"]) or is_junk_url(e["url"]))]
+    enriquecer(all_events)   # antes de fusionar: el estado del titulo cuenta al elegir
     deduped = deduplicate(all_events)
     print(f"Tras dedup: {len(deduped)}")
     filtered = filter_future(deduped)
@@ -1387,7 +1668,25 @@ def main():
     print("=" * 64)
 
     out_path = pathlib.Path(__file__).parent.parent / 'eventos.json'
-    all_events, rescatados = fusionar_con_anterior(all_events, out_path)
+    try:
+        anterior = json.loads(out_path.read_text(encoding="utf-8"))
+        if not isinstance(anterior, dict): anterior = {}
+    except (OSError, ValueError):
+        anterior = {}
+    hoy = date.today().isoformat()
+
+    # Cancelados y aplazados: fuera de la agenda y bloqueados para el rescate,
+    # tambien los de pasadas anteriores mientras su fecha no haya pasado.
+    caidos = [e for e in all_events if e.get("estado") in ("cancelado", "aplazado")]
+    all_events = [e for e in all_events if e.get("estado") not in ("cancelado", "aplazado")]
+    cancelados = {(_titulo_clave(c["titulo"]), c["fecha"]): c for c in anterior.get("cancelados", [])
+                  if c.get("fecha", "") >= hoy}
+    for e in caidos:
+        cancelados[(_titulo_clave(e["titulo"]), e["fecha"])] = {
+            "titulo": e["titulo"], "fecha": e["fecha"], "sala": e["sala"], "estado": e["estado"], "url": e["url"]}
+    if caidos:
+        print(f"  Cancelados o aplazados (no se publican): {len(caidos)} -> {sorted(set(e['titulo'] for e in caidos))[:8]}")
+    all_events, rescatados = fusionar_con_anterior(all_events, out_path, frozenset(cancelados))
     if rescatados:
         print(f"  Conservados de runs anteriores (su fuente no respondio hoy): {rescatados}")
         # Los rescatados entran por clave exacta y se saltan la fusion de titulos
@@ -1402,10 +1701,32 @@ def main():
         print(f"  Quitados por ser de locales que no son de conciertos: {len(excluidos)} -> "
               f"{sorted(set(e['sala'] for e in excluidos))}")
         all_events = [e for e in all_events if not es_sala_excluida(e)]
-    all_events = sort_events(unificar_salas(all_events))
+    all_events = completar_fichas(unificar_salas(all_events), anterior.get("eventos", []))
+    all_events = enriquecer(all_events)
+    # Una ficha puede decir "cancelado" aunque el listado no lo dijera
+    for e in [e for e in all_events if e.get("estado") in ("cancelado", "aplazado")]:
+        cancelados[(_titulo_clave(e["titulo"]), e["fecha"])] = {
+            "titulo": e["titulo"], "fecha": e["fecha"], "sala": e["sala"], "estado": e["estado"], "url": e["url"]}
+    all_events = sort_events([e for e in all_events if e.get("estado") not in ("cancelado", "aplazado")])
     print(f"Publicados: {len(all_events)}")
+    from collections import Counter as _C
+    print(f"  Tipos: {dict(_C(e['tipo'] for e in all_events))}")
+    print(f"  Con precio: {sum(1 for e in all_events if 'precio' in e)} "
+          f"(gratis: {sum(1 for e in all_events if e.get('precio') == 0)}), "
+          f"agotados: {sum(1 for e in all_events if e.get('estado') == 'agotado')}")
 
-    output = {"actualizado": datetime.now().isoformat(), "total": len(all_events), "eventos": all_events}
+    # Salud de cada fuente: desde cuando no trae nada. avisos.py abre una issue
+    # cuando una fuente lleva dos dias vacia y la cierra cuando vuelve.
+    salud_prev = anterior.get("fuentes", {}) if isinstance(anterior.get("fuentes"), dict) else {}
+    fuentes = {}
+    for name, n, err in por_fuente:
+        prev = salud_prev.get(name, {})
+        fuentes[name] = {"n": n, "error": err,
+                         "ultimo_ok": hoy if n else prev.get("ultimo_ok", ""),
+                         "vacia_desde": "" if n else (prev.get("vacia_desde") or hoy)}
+
+    output = {"actualizado": datetime.now().isoformat(), "total": len(all_events), "eventos": all_events,
+              "cancelados": sorted(cancelados.values(), key=lambda c: c["fecha"]), "fuentes": fuentes}
     with open(out_path, "w", encoding="utf-8") as f:
         json.dump(output, f, ensure_ascii=False, indent=2)
     print(f"Guardado en {out_path} ✓")

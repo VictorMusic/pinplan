@@ -16,6 +16,7 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: write
+      issues: write
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -32,3 +33,7 @@ jobs:
           git add eventos.json
           git diff --staged --quiet || git commit -m "chore: eventos $(date -u '+%Y-%m-%d %H:%M')"
           git push
+      # Issue si una fuente lleva 2 dias sin conciertos; se cierra sola al volver
+      - run: python scraper/avisos.py
+        env:
+          GH_TOKEN: ${{ github.token }}
