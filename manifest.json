@@ -1,12 +1,12 @@
 {
-  "name": "PinPlan Zaragoza",
-  "short_name": "PinPlan",
+  "name": "Pin:Plan Zaragoza",
+  "short_name": "Pin:Plan",
   "description": "Los conciertos de hoy en Zaragoza, en un vistazo",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
-  "background_color": "#000000",
-  "theme_color": "#000000",
+  "background_color": "#0a0a0a",
+  "theme_color": "#0a0a0a",
   "orientation": "portrait",
   "lang": "es",
   "icons": [
