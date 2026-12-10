@@ -282,6 +282,8 @@ function dec(s){if(!s)return'';var _t=document.createElement('textarea');_t.inne
 function cleanSala(s){if(!s)return'';var _t=document.createElement('textarea');_t.innerHTML=s;s=_t.value;return s.replace(/,?\s*(?<!\b(?:de|del)\s)(Zaragoza|Zaragoza\s*,?\s*Espa[nñ]a?|Espa[nñ]a?|Spain|50\d{3})\b/gi,'').replace(/\s{2,}/g,' ').trim();}
 var _canon={};
 function canonSala(s){var c=cleanSala(s);if(!c)return c;var k=c.toLowerCase();if(_canon[k])return _canon[k];var f=salasDB.find(function(x){return x.nombre.toLowerCase()===k;});var r=f?f.nombre:c;if(salasDB.length)_canon[k]=r;return r;}
+// Fuentes que no dicen la sala: el concierto se publica, pero no aparece como sala.
+function salaPorConfirmar(s){var k=(cleanSala(s)||'').toLowerCase();return !k||k==='zaragoza'||k==='por determinar'||k==='por confirmar';}
 function getSalaInfo(salaNombre){
   if(!salaNombre||!salasDB.length)return null;
   var raw=(salaNombre||'').toLowerCase().trim();
@@ -365,7 +367,8 @@ function makeCard(ev,d,i){
   var salaClean=canonSala(dec(ev.sala));
   if(salaClean){salaDiv.innerHTML=PIN+esc(salaClean);}else{salaDiv.style.display='none';}
   salaDiv.style.cursor='pointer';
-  if(salaClean){salaDiv.addEventListener('click',function(e){e.stopPropagation();showSalaDetail(salaClean);});}
+  if(salaPorConfirmar(ev.sala)){salaDiv.innerHTML=PIN+'Sala por confirmar';salaDiv.style.display='';salaDiv.style.cursor='default';}
+  else if(salaClean){salaDiv.addEventListener('click',function(e){e.stopPropagation();showSalaDetail(salaClean);});}
   infoDiv.appendChild(titleDiv);infoDiv.appendChild(salaDiv);
   var horaWrap=document.createElement('div');horaWrap.className='hora-wrap';
   var horaDiv=document.createElement('div');horaDiv.className='hora';horaDiv.innerHTML=(ev.hora?esc(ev.hora).replace(':','<i class="c">:</i>'):'<span style="color:var(--subtext);font-size:.8rem">—</span>')+'<div style="font-size:.7rem;color:var(--subtext);text-align:center;margin-top:4px">›</div>';
@@ -454,7 +457,7 @@ function renderSalasBrowser(){
   browser.appendChild(hdr);
   var today=isoOf(nowMadrid());
   var bySala={};
-  allEvents.filter(function(e){return e.fecha>=today;}).forEach(function(ev){
+  allEvents.filter(function(e){return e.fecha>=today&&!salaPorConfirmar(e.sala);}).forEach(function(ev){
     var key=canonSala(ev.sala)||'Otros';
     if(!bySala[key])bySala[key]=[];
     bySala[key].push(ev);
@@ -524,6 +527,7 @@ function openPopup(ev,d,i){
   var salaInfo=getSalaInfo(ev.sala)||getSalaInfo(canonSala(ev.sala));
   document.getElementById('psala').innerHTML=PIN+'<span style="text-decoration:underline;text-underline-offset:2px;text-decoration-color:var(--subtext);">'+esc(canonSala(ev.sala))+'</span>';
   document.getElementById('psala').onclick=function(){closePopup(true);setTimeout(function(){showSalaDetail(canonSala(ev.sala));},200);};
+  if(salaPorConfirmar(ev.sala)){var ps=document.getElementById('psala');ps.innerHTML=PIN+'<span>Sala por confirmar</span>';ps.onclick=null;}
   var dirEl=document.getElementById('pdir');
   if(salaInfo&&salaInfo.direccion){dirEl.innerHTML='<svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/><circle cx="12" cy="9" r="2.5"/></svg>'+esc(salaInfo.direccion);dirEl.style.display='flex';}
   else{dirEl.style.display='none';}
@@ -531,7 +535,8 @@ function openPopup(ev,d,i){
   document.getElementById('phora').innerHTML=ev.hora?esc(ev.hora).replace(':','<i class="c">:</i>'):'—';
   const desc=ev.descripcion||'';const descEl=document.getElementById('pdesc');descEl.textContent=desc;descEl.style.display=desc?'block':'none';
   document.getElementById('bmaps').onclick=()=>window.open('https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(ev.sala+' Zaragoza'),'_blank');
-  document.getElementById('bshare').onclick=async()=>{var url=eventUrl(ev);var texto='¡Planazo! '+ev.titulo+(ev.sala&&ev.sala!=='Zaragoza'?' en '+canonSala(ev.sala):'')+(ev.hora?' a las '+ev.hora:'')+' 📍 '+url;var sd={title:'PinPlan · '+ev.titulo,text:texto,url:url};if(navigator.share){try{await navigator.share(sd);}catch(e){}}else{try{await navigator.clipboard.writeText(texto);alert('¡Copiado!');}catch(e){prompt('Copia:',texto);}}};
+  document.getElementById('bmaps').style.display=salaPorConfirmar(ev.sala)?'none':'';
+  document.getElementById('bshare').onclick=async()=>{var url=eventUrl(ev);var texto='¡Planazo! '+ev.titulo+(!salaPorConfirmar(ev.sala)?' en '+canonSala(ev.sala):'')+(ev.hora?' a las '+ev.hora:'')+' 📍 '+url;var sd={title:'PinPlan · '+ev.titulo,text:texto,url:url};if(navigator.share){try{await navigator.share(sd);}catch(e){}}else{try{await navigator.clipboard.writeText(texto);alert('¡Copiado!');}catch(e){prompt('Copia:',texto);}}};
   document.getElementById('pov').classList.add('open');document.body.style.overflow='hidden';
 }
 function closePopup(soloVisual){cerrarOv('pov',soloVisual);}

@@ -62,15 +62,20 @@ _salas_file = pathlib.Path(__file__).parent.parent / 'salas.json'
 if _salas_file.exists():
     _SALAS = json.loads(_salas_file.read_text())['salas']
 
+def _sin_tildes(t):
+    import unicodedata
+    return "".join(c for c in unicodedata.normalize("NFD", t) if unicodedata.category(c) != "Mn")
+
 def normalize_sala(sala_raw):
     if not sala_raw: return sala_raw
-    s = sala_raw.lower().strip()
+    # Sin tildes: "Sala Utopía" tiene que casar con el alias "utopia" de Pub Utopia.
+    s = _sin_tildes(sala_raw.lower().strip())
     # Un local cerrado no se convierte en otro de nombre parecido (Moliner 7 Cafe&Copas
     # no es Moliner7 Terraza): se deja tal cual y luego se descarta.
     if es_nombre_excluido(s): return sala_raw
     for sala in _SALAS:
         for kw in sala['keywords']:
-            if kw.lower() in s:
+            if _sin_tildes(kw.lower()) in s:
                 return sala['nombre']
     return sala_raw
 
@@ -1271,13 +1276,13 @@ def es_sala_excluida(ev):
 def unificar_salas(events):
     """Un nombre por sala: aplica los alias de salas.json y junta las variantes que solo
     cambian en mayusculas ("La Casa Del Loco" y "La Casa del Loco")."""
-    oficiales = {s["nombre"].lower(): s["nombre"] for s in _SALAS}
+    oficiales = {_sin_tildes(s["nombre"].lower()): s["nombre"] for s in _SALAS}
     vistos = {}
     for ev in events:
         sala = normalize_sala(ev.get("sala"))
         if not sala:
             continue
-        k = " ".join(sala.split()).lower()
+        k = _sin_tildes(" ".join(sala.split()).lower())
         ev["sala"] = oficiales.get(k) or vistos.setdefault(k, " ".join(sala.split()))
     return events
 
