@@ -73,6 +73,13 @@ html[data-theme=day] .tema .ic-luna{display:block;}
 .hora-wrap>div:nth-child(2){font-family:var(--mono);font-stretch:75%;font-size:.6rem!important;color:var(--subtext)!important;text-align:left!important;}
 .ev-info{min-width:0;}
 .ev-title{font-size:.86rem;line-height:1.2;letter-spacing:-.01em;color:var(--text);overflow-wrap:anywhere;}
+.ev-meta{display:flex;flex-wrap:wrap;gap:.3rem;margin-top:.35rem;}
+.tag{font-family:var(--mono);font-stretch:75%;font-weight:800;text-transform:uppercase;font-size:.56rem;letter-spacing:.03em;line-height:1;padding:.22rem .32rem;border:1px solid var(--border);color:var(--subtext);}
+.tag.acc{border-color:var(--acc);color:var(--acc);}
+.filtros{display:flex;gap:.35rem;padding:0 1.25rem .55rem;}
+.filtro{font-family:var(--mono);font-stretch:75%;font-weight:800;text-transform:uppercase;font-size:.62rem;letter-spacing:.02em;padding:.4rem .6rem;border:1.5px solid var(--border);background:transparent;color:var(--subtext);cursor:pointer;}
+.filtro[aria-pressed=true]{border-color:var(--acc);color:var(--text);box-shadow:inset 0 -3px 0 var(--acc);}
+.pop-meta{display:flex;flex-wrap:wrap;gap:.35rem;margin-top:.55rem;}
 .ev-sala{font-size:.76rem;color:var(--subtext);display:flex;align-items:center;gap:.25rem;margin-top:.28rem;}
 .ev-sala svg{display:none;}
 .ev-img{order:3;width:46px;height:53px;overflow:hidden;background:var(--panel);clip-path:url(#punto);}
@@ -168,6 +175,10 @@ html[data-theme=day] .ev-img img,html[data-theme=day] .pop-img-wrap img{filter:g
 
 <div class="app">
   <div class="day-chips" id="date-nav-wrap"></div>
+  <div class="filtros" id="filtros" role="group" aria-label="Filtrar conciertos">
+    <button class="filtro" type="button" data-f="gratis" aria-pressed="false">Gratis</button>
+    <button class="filtro" type="button" data-f="propios" aria-pressed="false">Temas propios</button>
+  </div>
 
 
 
@@ -222,6 +233,7 @@ html[data-theme=day] .ev-img img,html[data-theme=day] .pop-img-wrap img{filter:g
         <div class="pop-left">
           <div class="pop-title" id="ptitle"></div>
           <div class="pop-sala" id="psala" style="cursor:pointer;"></div>
+      <div class="pop-meta" id="pmeta"></div>
       <div class="pop-dir" id="pdir" style="font-size:.7rem;color:var(--subtext);margin-top:2px;display:flex;align-items:center;gap:.25rem;padding-left:1px;"></div>
         </div>
         <div class="pop-right">
@@ -269,7 +281,15 @@ try{
 function nowMadrid(){return new Date(new Date().toLocaleString('en-US',{timeZone:'Europe/Madrid'}));}
 function isoOf(d){return`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;}
 function dateAt(n){const d=nowMadrid();d.setDate(d.getDate()+n);return d;}
-function eventsOn(off){const iso=isoOf(dateAt(off));return allEvents.filter(function(e){return e.fecha===iso;});}
+// Filtros: Gratis (precio 0) y Temas propios (grupos y artistas: sin tributos, clásica, Candlelight, jams ni DJ)
+var filtro={gratis:false,propios:false};
+function pasaFiltro(e){if(filtro.gratis&&e.precio!==0)return false;if(filtro.propios&&e.tipo&&e.tipo!=='directo')return false;return true;}
+function eventsOn(off){const iso=isoOf(dateAt(off));return allEvents.filter(function(e){return e.fecha===iso&&pasaFiltro(e);});}
+var TIPO_TXT={tributo:'Tributo',clasica:'Clásica',candlelight:'Candlelight',jam:'Jam',dj:'DJ'};
+function precioTxt(p){if(p===0)return'Gratis';if(typeof p!=='number')return'';return'Desde '+(p%1?p.toFixed(2).replace('.',','):p)+' €';}
+function etiquetas(ev,largo){var t=[];if(ev.estado==='agotado')t.push(['Agotado',1]);if(TIPO_TXT[ev.tipo])t.push([TIPO_TXT[ev.tipo],0]);
+  if(ev.precio===0)t.push(['Gratis',1]);else if(largo&&typeof ev.precio==='number'&&!/€|libre/i.test(ev.descripcion||''))t.push([precioTxt(ev.precio),0]);
+  return t.map(function(x){return'<span class="tag'+(x[1]?' acc':'')+'">'+esc(x[0])+'</span>';}).join('');}
 function nextDayWithEvents(from){for(let i=from;i<=MAX_DAYS;i++){if(eventsOn(i).length)return i;}return -1;}
 function goToDay(idx){if(idx<0||idx>MAX_DAYS||idx===offset)return;offset=idx;userPickedDay=true;try{localStorage.setItem('pinplan_offset',String(offset));localStorage.setItem('pinplan_offset_date',isoOf(nowMadrid()));}catch(e){}buildDayChips();renderAgenda();centerActiveChip();}
 function centerActiveChip(){const c=document.querySelector('#date-nav-wrap .chip.active');if(c)c.scrollIntoView({block:'nearest',inline:'center'});}
@@ -299,7 +319,7 @@ function getSalaInfo(salaNombre){
 function eventId(ev){var s=(ev.titulo+ev.fecha+ev.sala).slice(0,40);var h=0;for(var i=0;i<s.length;i++)h=(h*31+s.charCodeAt(i))&0x7fffffff;return h.toString(36);}
 function eventUrl(ev){return location.origin+location.pathname+'#ev-'+eventId(ev);}
 function dedupEvents(evs){const seen={};return evs.filter(e=>{const key=(e.titulo||'').toLowerCase().replace(/\s+/g,'').slice(0,30)+'|'+e.fecha;if(seen[key])return false;seen[key]=true;return true;});}
-function loadImg(src,fallback,cb){const im=new Image();im.referrerPolicy='no-referrer';im.crossOrigin='anonymous';im.onload=()=>cb(im);im.onerror=()=>{const fb=new Image();fb.referrerPolicy='no-referrer';fb.onload=()=>cb(fb);fb.onerror=()=>cb(null);fb.src=fallback;};im.src=src;}
+function loadImg(src,fallback,cb){const im=new Image();im.referrerPolicy='no-referrer';im.onload=()=>cb(im);im.onerror=()=>{const fb=new Image();fb.referrerPolicy='no-referrer';fb.onload=()=>cb(fb);fb.onerror=()=>cb(null);fb.src=fallback;};im.src=src;}
 async function shareEvent(ev){var texto='¡Planazo! '+ev.titulo+' en '+canonSala(ev.sala)+(ev.hora?' a las '+ev.hora:'');var url=eventUrl(ev);var sd={title:'PinPlan · '+ev.titulo,text:texto,url:url};if(navigator.share){try{await navigator.share(sd);}catch(e){}}else{try{await navigator.clipboard.writeText(texto+'\n'+url);alert('¡Copiado!');}catch(e){prompt('Copia:',texto+' '+url);}}}
 
 // ── DAY CHIPS ───────────────────────────────────────────────────────────────
@@ -339,14 +359,17 @@ function setNavTab(tab){
   if(tab==='lista'){
     document.getElementById('event-list').style.display='flex';
     document.getElementById('date-nav-wrap').style.display='flex';
+    document.getElementById('filtros').style.display='flex';
     renderAgenda();
   } else if(tab==='artistas'){
     document.getElementById('event-list').style.display='none';
     document.getElementById('date-nav-wrap').style.display='none';
+    document.getElementById('filtros').style.display='none';
     renderArtistasBrowser();
   } else {
     document.getElementById('event-list').style.display='none';
     document.getElementById('date-nav-wrap').style.display='none';
+    document.getElementById('filtros').style.display='none';
     renderSalasBrowser();
   }
 }
@@ -366,10 +389,10 @@ function makeCard(ev,d,i){
   var salaDiv=document.createElement('div');salaDiv.className='ev-sala';
   var salaClean=canonSala(dec(ev.sala));
   if(salaClean){salaDiv.innerHTML=PIN+esc(salaClean);}else{salaDiv.style.display='none';}
-  salaDiv.style.cursor='pointer';
-  if(salaPorConfirmar(ev.sala)){salaDiv.innerHTML=PIN+'Sala por confirmar';salaDiv.style.display='';salaDiv.style.cursor='default';}
-  else if(salaClean){salaDiv.addEventListener('click',function(e){e.stopPropagation();showSalaDetail(salaClean);});}
+  // Toda la tarjeta abre el concierto; la sala se abre desde dentro de su ficha
+  if(salaPorConfirmar(ev.sala)){salaDiv.innerHTML=PIN+'Sala por confirmar';salaDiv.style.display='';}
   infoDiv.appendChild(titleDiv);infoDiv.appendChild(salaDiv);
+  var tg=etiquetas(ev,false);if(tg){var meta=document.createElement('div');meta.className='ev-meta';meta.innerHTML=tg;infoDiv.appendChild(meta);}
   var horaWrap=document.createElement('div');horaWrap.className='hora-wrap';
   var horaDiv=document.createElement('div');horaDiv.className='hora';horaDiv.innerHTML=(ev.hora?esc(ev.hora).replace(':','<i class="c">:</i>'):'<span style="color:var(--subtext);font-size:.8rem">—</span>')+'<div style="font-size:.7rem;color:var(--subtext);text-align:center;margin-top:4px">›</div>';
   var dateLabel2=document.createElement('div');dateLabel2.style.cssText='font-size:.65rem;color:var(--subtext);text-align:right;';
@@ -426,6 +449,7 @@ function renderAgenda(){
     var esHoy=offset===0,esMañana=offset===1;
     var msg=esHoy?'Nada publicado aún para hoy.':esMañana?'Nada publicado para mañana aún.':'Nada publicado para este día.';
     var sub='Las salas suelen anunciar con pocos días de antelación. Vuelve pronto o prueba otro día.';
+    if(filtro.gratis||filtro.propios){msg='Nada con estos filtros este día.';sub='Quita algún filtro o prueba otro día.';}
     empty.innerHTML='<div class="empty-title">'+msg+'</div><div class="empty-sub">'+sub+'</div>';
     list.appendChild(empty);
     var nx=nextDayWithEvents(offset+1);
@@ -531,6 +555,7 @@ function openPopup(ev,d,i){
   var dirEl=document.getElementById('pdir');
   if(salaInfo&&salaInfo.direccion){dirEl.innerHTML='<svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/><circle cx="12" cy="9" r="2.5"/></svg>'+esc(salaInfo.direccion);dirEl.style.display='flex';}
   else{dirEl.style.display='none';}
+  var pm=document.getElementById('pmeta');pm.innerHTML=etiquetas(ev,true);pm.style.display=pm.innerHTML?'':'none';
   document.getElementById('pdia').textContent=diaCorto(d);
   document.getElementById('phora').innerHTML=ev.hora?esc(ev.hora).replace(':','<i class="c">:</i>'):'—';
   const desc=ev.descripcion||'';const descEl=document.getElementById('pdesc');descEl.textContent=desc;descEl.style.display=desc?'block':'none';
@@ -711,6 +736,8 @@ document.addEventListener('touchend',e=>{
     else if(dx>0&&offset>0){offset--;buildDayChips();renderAgenda();}
   }
 },{passive:true});
+document.querySelectorAll('#filtros .filtro').forEach(function(b){b.addEventListener('click',function(){
+  var f=b.dataset.f;filtro[f]=!filtro[f];b.setAttribute('aria-pressed',filtro[f]?'true':'false');buildDayChips();renderAgenda();});});
 document.addEventListener('keydown',e=>{
   if(e.key==='Escape'){closePopup();closeSala();closeArtista();}
   if(e.key==='ArrowRight'&&offset<MAX_DAYS){offset++;buildDayChips();renderAgenda();}
