@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-10T08:41:06.828208",
-  "total": 392,
+  "actualizado": "2026-12-10T12:20:30.082695",
+  "total": 390,
   "eventos": [
     {
       "titulo": "BORINA FOLK JAM",
@@ -36,7 +36,7 @@
       "titulo": "Pedrá! Tributo a Extremoduro",
       "fecha": "2026-12-11",
       "hora": "21:00",
-      "sala": "La Casa Del Loco",
+      "sala": "La Casa del Loco",
       "url": "https://conciertos.club/zaragoza/conciertos/125917-pedra-tributo-a-extremoduro",
       "imagen": "https://doc.conciertos.club/doc/c/2026/pedratribu_20261211.jpg",
       "descripcion": "Versiones/Tributos · Entradas desde 18,55 €",
@@ -113,17 +113,6 @@
       "visto": "2026-12-10"
     },
     {
-      "titulo": "MOLISSESION EN ELÉCTRICO CON FRANKI",
-      "fecha": "2026-12-11",
-      "hora": "20:00",
-      "sala": "Moliner7 Terraza",
-      "url": "https://aragonenvivo.com/evento/molissesion-en-electrico-con-franki-8/",
-      "imagen": "https://aragonenvivo.com/wp-content/uploads/moliner-7-LOGO-2.jpg",
-      "descripcion": "",
-      "recurrente": true,
-      "visto": "2026-12-10"
-    },
-    {
       "titulo": "Reventador!",
       "fecha": "2026-12-12",
       "hora": "12:30",
@@ -154,16 +143,6 @@
       "visto": "2026-12-10"
     },
     {
-      "titulo": "Semohé",
-      "fecha": "2026-12-12",
-      "hora": "20:00",
-      "sala": "Moliner7 Terraza",
-      "url": "https://conciertos.club/zaragoza/conciertos/130467-semohe",
-      "imagen": "https://doc.conciertos.club/doc/c/2026/elultimoping_20261212.jpg",
-      "descripcion": "Mestizaje/Fusión · Entradas desde 10 €",
-      "visto": "2026-12-10"
-    },
-    {
       "titulo": "RUIDO",
       "fecha": "2026-12-12",
       "hora": "20:00",
@@ -174,14 +153,14 @@
       "visto": "2026-12-10"
     },
     {
-      "titulo": "SEMOHÉ +BANDA",
+      "titulo": "Semohé",
       "fecha": "2026-12-12",
       "hora": "20:00",
-      "sala": "Moliner 7 Cafe&Copas",
-      "url": "https://aragonenvivo.com/evento/semohe-banda/",
-      "imagen": "https://aragonenvivo.com/wp-content/uploads/moliner-7-LOGO-2.jpg",
-      "descripcion": "",
-      "visto": "2026-12-09"
+      "sala": "Moliner7 Terraza",
+      "url": "https://conciertos.club/zaragoza/conciertos/130467-semohe",
+      "imagen": "https://doc.conciertos.club/doc/c/2026/elultimoping_20261212.jpg",
+      "descripcion": "Mestizaje/Fusión · Entradas desde 10 €",
+      "visto": "2026-12-10"
     },
     {
       "titulo": "Apartamentos Acapulco",
@@ -217,7 +196,7 @@
       "titulo": "Lizzy and The Banshees. Tributo a Siouxsie & The Banshees",
       "fecha": "2026-12-12",
       "hora": "21:00",
-      "sala": "La Casa Del Loco",
+      "sala": "La Casa del Loco",
       "url": "https://conciertos.club/zaragoza/conciertos/115892-lizzy-and-the-banshees-tributo-a-siouxsie-the-banshees",
       "imagen": "",
       "descripcion": "Versiones/Tributos · Entradas desde 24,64 €",
@@ -247,7 +226,7 @@
       "titulo": "Surströmming + Eli Lovis + Dreem Ripper",
       "fecha": "2026-12-12",
       "hora": "21:00",
-      "sala": "Sala Utopía",
+      "sala": "Pub Utopia",
       "url": "https://www.aragonmusical.com/agenda/surstromming-eli-lovis-dreem-ripper/",
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2023/12/Eli-Lovis-scaled.jpg",
       "descripcion": "",
@@ -261,16 +240,6 @@
       "url": "https://conciertos.club/zaragoza/conciertos/125905-klack-tributo-a-motorhead",
       "imagen": "https://doc.conciertos.club/doc/c/2026/klacktribu_20261212.jpg",
       "descripcion": "Versiones/Tributos · Entradas desde 5 €",
-      "visto": "2026-12-10"
-    },
-    {
-      "titulo": "AMOR ELÉCTRICO",
-      "fecha": "2026-12-13",
-      "hora": "12:30",
-      "sala": "Moliner7 Terraza",
-      "url": "https://aragonenvivo.com/evento/amor-electrico-3/",
-      "imagen": "https://aragonenvivo.com/wp-content/uploads/moliner-7-LOGO-2.jpg",
-      "descripcion": "",
       "visto": "2026-12-10"
     },
     {
@@ -408,7 +377,7 @@
       "titulo": "The Fall of Atlantis",
       "fecha": "2026-12-18",
       "hora": "20:30",
-      "sala": "Sala Utopía",
+      "sala": "Pub Utopia",
       "url": "https://conciertos.club/zaragoza/conciertos/130533-the-fall-of-atlantis",
       "imagen": "",
       "descripcion": "Metal/Rock duro",
@@ -495,17 +464,6 @@
       "visto": "2026-12-10"
     },
     {
-      "titulo": "MOLISSESION EN ELÉCTRICO CON FRANKI",
-      "fecha": "2026-12-18",
-      "hora": "20:00",
-      "sala": "Moliner7 Terraza",
-      "url": "https://aragonenvivo.com/evento/molissesion-en-electrico-con-franki-9/",
-      "imagen": "https://aragonenvivo.com/wp-content/uploads/moliner-7-LOGO-2.jpg",
-      "descripcion": "",
-      "recurrente": true,
-      "visto": "2026-12-10"
-    },
-    {
       "titulo": "Ed Sheeran y Coldplay. Candlelight",
       "fecha": "2026-12-19",
       "hora": "18:00",
@@ -546,12 +504,12 @@
       "visto": "2026-12-10"
     },
     {
-      "titulo": "INDUMA+DIREI",
+      "titulo": "Induma + direi",
       "fecha": "2026-12-19",
       "hora": "20:00",
       "sala": "Moliner7 Terraza",
-      "url": "https://aragonenvivo.com/evento/indumadirei/",
-      "imagen": "https://aragonenvivo.com/wp-content/uploads/moliner-7-LOGO-2.jpg",
+      "url": "https://www.aragonmusical.com/agenda/induma-direi-2/",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/06/e89031a6b830d59b1fe67fe04d77dabf9ca02251.jpg",
       "descripcion": "",
       "visto": "2026-12-10"
     },
@@ -682,16 +640,6 @@
       "sala": "Auditorio de Zaragoza",
       "url": "https://auditoriozaragoza.com/programacion/orquesta-escuela-10-anos-tocando-y-luchando/",
       "imagen": "https://auditoriozaragoza.com/wp-content/uploads/2026/12/image001-scaled-wpv_400x400_center_center.jpg",
-      "descripcion": "",
-      "visto": "2026-12-10"
-    },
-    {
-      "titulo": "Vermut Molinero",
-      "fecha": "2026-12-20",
-      "hora": "12:30",
-      "sala": "Moliner7 Terraza",
-      "url": "https://aragonenvivo.com/evento/vermut-molinero/",
-      "imagen": "https://aragonenvivo.com/wp-content/uploads/moliner-7-LOGO-2.jpg",
       "descripcion": "",
       "visto": "2026-12-10"
     },
@@ -1691,7 +1639,7 @@
       "titulo": "Mandrágora Negra + Ethernal",
       "fecha": "2027-01-23",
       "hora": "21:00",
-      "sala": "Sala Utopía",
+      "sala": "Pub Utopia",
       "url": "https://conciertos.club/zaragoza/conciertos/130619-mandragora-negra-ethernal",
       "imagen": "",
       "descripcion": "Metal/Rock duro",
@@ -1785,6 +1733,16 @@
       "url": "https://conciertos.club/zaragoza/conciertos/132379-queen-vs-abba-candlelight",
       "imagen": "https://applications-media.feverup.com/image/upload/f_auto,w_550,h_550/fever2/plan/photo/f94fd216-1945-11f0-bf40-961efeb2b763.jpg",
       "descripcion": "Versiones/Tributos · Entradas desde 27 €",
+      "visto": "2026-12-10"
+    },
+    {
+      "titulo": "El negro misterio",
+      "fecha": "2027-01-25",
+      "hora": "19:30",
+      "sala": "Auditorio de Zaragoza",
+      "url": "https://auditoriozaragoza.com/programacion/el-negro-misterio/",
+      "imagen": "https://auditoriozaragoza.com/wp-content/uploads/2026/12/Vestir-y-dirigir-los-pilares-de-una-pelicula-1-wpv_400x400_center_center.png",
+      "descripcion": "",
       "visto": "2026-12-10"
     },
     {
@@ -1921,7 +1879,7 @@
       "titulo": "Synchronicity. Tributo a The Police",
       "fecha": "2027-01-30",
       "hora": "21:00",
-      "sala": "La Casa Del Loco",
+      "sala": "La Casa del Loco",
       "url": "https://conciertos.club/zaragoza/conciertos/125950-synchronicity-tributo-a-the-police",
       "imagen": "https://doc.conciertos.club/doc/c/2027/synchronic_20270130.jpg",
       "descripcion": "Versiones/Tributos · Entradas desde 22 €",
@@ -2231,7 +2189,7 @@
       "titulo": "Streamer + Redshark",
       "fecha": "2027-02-13",
       "hora": "19:45",
-      "sala": "Sala Utopía",
+      "sala": "Pub Utopia",
       "url": "https://www.aragonmusical.com/agenda/streamer-redshark/",
       "imagen": "",
       "descripcion": "",
@@ -2324,6 +2282,16 @@
       "sala": "Sala Creedence",
       "url": "https://www.aragonmusical.com/agenda/sigilo/",
       "imagen": "",
+      "descripcion": "",
+      "visto": "2026-12-10"
+    },
+    {
+      "titulo": "Total eclipse",
+      "fecha": "2027-02-15",
+      "hora": "19:30",
+      "sala": "Auditorio de Zaragoza",
+      "url": "https://auditoriozaragoza.com/programacion/total-eclipse/",
+      "imagen": "https://auditoriozaragoza.com/wp-content/uploads/2026/12/Vestir-y-dirigir-los-pilares-de-una-pelicula-2-wpv_400x400_center_center.png",
       "descripcion": "",
       "visto": "2026-12-10"
     },
@@ -2451,7 +2419,7 @@
       "titulo": "Spino + Cöntraband",
       "fecha": "2027-02-20",
       "hora": "21:00",
-      "sala": "Sala Utopía",
+      "sala": "Pub Utopia",
       "url": "https://www.aragonmusical.com/agenda/spino-contraband/",
       "imagen": "",
       "descripcion": "",
@@ -2708,6 +2676,16 @@
       "visto": "2026-12-10"
     },
     {
+      "titulo": "Ese oscuro objeto del deseo",
+      "fecha": "2027-03-01",
+      "hora": "19:30",
+      "sala": "Auditorio de Zaragoza",
+      "url": "https://auditoriozaragoza.com/programacion/ese-oscuro-objeto-del-deseo/",
+      "imagen": "https://auditoriozaragoza.com/wp-content/uploads/2026/12/portada-1-wpv_400x400_center_center.png",
+      "descripcion": "",
+      "visto": "2026-12-10"
+    },
+    {
       "titulo": "Orquesta Sinfónica de Amberes",
       "fecha": "2027-03-03",
       "hora": "19:30",
@@ -2771,7 +2749,7 @@
       "titulo": "Terminal Violence & Radity",
       "fecha": "2027-03-05",
       "hora": "21:30",
-      "sala": "Sala Utopía",
+      "sala": "Pub Utopia",
       "url": "https://www.aragonmusical.com/agenda/terminal-violence-radity/",
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/11/event_l_WhatsApp_Image_2026-11-11_at_11.05.27__2_.jpeg",
       "descripcion": "",
@@ -3541,7 +3519,7 @@
       "titulo": "Mind Traveller + No Drop For Us",
       "fecha": "2027-04-24",
       "hora": "21:00",
-      "sala": "Sala Utopía",
+      "sala": "Pub Utopia",
       "url": "https://www.aragonmusical.com/agenda/mind-traveller-no-drop-for-us/",
       "imagen": "",
       "descripcion": "",
@@ -3861,7 +3839,7 @@
       "titulo": "Lörihen",
       "fecha": "2027-05-27",
       "hora": "20:00",
-      "sala": "Sala Utopía",
+      "sala": "Pub Utopia",
       "url": "https://www.aragonmusical.com/agenda/lorihen/",
       "imagen": "",
       "descripcion": "",
