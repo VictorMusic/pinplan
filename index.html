@@ -76,9 +76,6 @@ html[data-theme=day] .tema .ic-luna{display:block;}
 .ev-meta{display:flex;flex-wrap:wrap;gap:.3rem;margin-top:.35rem;}
 .tag{font-family:var(--mono);font-stretch:75%;font-weight:800;text-transform:uppercase;font-size:.56rem;letter-spacing:.03em;line-height:1;padding:.22rem .32rem;border:1px solid var(--border);color:var(--subtext);}
 .tag.acc{border-color:var(--acc);color:var(--acc);}
-.filtros{display:flex;gap:.35rem;padding:0 1.25rem .55rem;}
-.filtro{font-family:var(--mono);font-stretch:75%;font-weight:800;text-transform:uppercase;font-size:.62rem;letter-spacing:.02em;padding:.4rem .6rem;border:1.5px solid var(--border);background:transparent;color:var(--subtext);cursor:pointer;}
-.filtro[aria-pressed=true]{border-color:var(--acc);color:var(--text);box-shadow:inset 0 -3px 0 var(--acc);}
 .pop-meta{display:flex;flex-wrap:wrap;gap:.35rem;margin-top:.55rem;}
 .ev-sala{font-size:.76rem;color:var(--subtext);display:flex;align-items:center;gap:.25rem;margin-top:.28rem;}
 .ev-sala svg{display:none;}
@@ -192,10 +189,6 @@ html[data-theme=day] #mapa .leaflet-tile-pane{filter:grayscale(1) sepia(.15) con
 
 <div class="app">
   <div class="day-chips" id="date-nav-wrap"></div>
-  <div class="filtros" id="filtros" role="group" aria-label="Filtrar conciertos">
-    <button class="filtro" type="button" data-f="gratis" aria-pressed="false">Gratis</button>
-    <button class="filtro" type="button" data-f="propios" aria-pressed="false">Temas propios</button>
-  </div>
 
 
 
@@ -282,7 +275,8 @@ html[data-theme=day] #mapa .leaflet-tile-pane{filter:grayscale(1) sepia(.15) con
 const DAYS_S=['DOM','LUN','MAR','MIÉ','JUE','VIE','SÁB'];
 const DAYS_L=['Domingo','Lunes','Martes','Miércoles','Jueves','Viernes','Sábado'];
 const MONTHS_A=['ENE','FEB','MAR','ABR','MAY','JUN','JUL','AGO','SEP','OCT','NOV','DIC'];
-const FALLBACK=['https://images.unsplash.com/photo-1540039155733-5bb30b4f2a96?w=600&q=85','https://images.unsplash.com/photo-1514320291840-2e0a9bf2a9ae?w=600&q=85','https://images.unsplash.com/photo-1501386761578-eaa54b915b37?w=600&q=85','https://images.unsplash.com/photo-1429962714451-bb934ecdc4ec?w=600&q=85','https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=600&q=85','https://images.unsplash.com/photo-1468164016595-6108e4c60c8b?w=600&q=85','https://images.unsplash.com/photo-1460723237483-7a6dc9d0b212?w=600&q=85','https://images.unsplash.com/photo-1598387993441-a364f854c3e1?w=600&q=85','https://images.unsplash.com/photo-1571397133301-3f1a73cbe57f?w=600&q=85','https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=600&q=85'];
+// Sin foto del concierto: público de espaldas o sala, nunca músicos que parezcan el grupo
+const FALLBACK=['https://images.unsplash.com/photo-1514320291840-2e0a9bf2a9ae?w=600&q=85','https://images.unsplash.com/photo-1429962714451-bb934ecdc4ec?w=600&q=85','https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=600&q=85','https://images.unsplash.com/photo-1459749411175-04bf5292ceea?w=600&q=85','https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=600&q=85','https://images.unsplash.com/photo-1524368535928-5b5e00ddc76b?w=600&q=85','https://images.unsplash.com/photo-1533174072545-7a4b6ad7a6c3?w=600&q=85','https://images.unsplash.com/photo-1501281668745-f7f57925c3b4?w=600&q=85','https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?w=600&q=85','https://images.unsplash.com/photo-1565035010268-a3816f98589a?w=600&q=85'];
 const PIN=`<svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/><circle cx="12" cy="9" r="2.5"/></svg>`;
 const _m=['pinplan','.','eventos','@','gmail','.','com'].join('');
 const MAX_DAYS=90;
@@ -303,10 +297,7 @@ try{
 function nowMadrid(){return new Date(new Date().toLocaleString('en-US',{timeZone:'Europe/Madrid'}));}
 function isoOf(d){return`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;}
 function dateAt(n){const d=nowMadrid();d.setDate(d.getDate()+n);return d;}
-// Filtros: Gratis (precio 0) y Temas propios (grupos y artistas: sin tributos, clásica, Candlelight, jams ni DJ)
-var filtro={gratis:false,propios:false};
-function pasaFiltro(e){if(filtro.gratis&&e.precio!==0)return false;if(filtro.propios&&e.tipo&&e.tipo!=='directo')return false;return true;}
-function eventsOn(off){const iso=isoOf(dateAt(off));return allEvents.filter(function(e){return e.fecha===iso&&pasaFiltro(e);});}
+function eventsOn(off){const iso=isoOf(dateAt(off));return allEvents.filter(function(e){return e.fecha===iso;});}
 var TIPO_TXT={tributo:'Tributo',clasica:'Clásica',candlelight:'Candlelight',jam:'Jam',dj:'DJ'};
 function precioTxt(p){if(p===0)return'Gratis';if(typeof p!=='number')return'';return'Desde '+(p%1?p.toFixed(2).replace('.',','):p)+' €';}
 function etiquetas(ev,largo){var t=[];if(ev.estado==='agotado')t.push(['Agotado',1]);if(TIPO_TXT[ev.tipo])t.push([TIPO_TXT[ev.tipo],0]);
@@ -383,22 +374,18 @@ function setNavTab(tab){
   if(tab==='mapa'){
     document.getElementById('event-list').style.display='none';
     document.getElementById('date-nav-wrap').style.display='flex';
-    document.getElementById('filtros').style.display='flex';
     renderMapa();
   } else if(tab==='lista'){
     document.getElementById('event-list').style.display='flex';
     document.getElementById('date-nav-wrap').style.display='flex';
-    document.getElementById('filtros').style.display='flex';
     renderAgenda();
   } else if(tab==='artistas'){
     document.getElementById('event-list').style.display='none';
     document.getElementById('date-nav-wrap').style.display='none';
-    document.getElementById('filtros').style.display='none';
     renderArtistasBrowser();
   } else {
     document.getElementById('event-list').style.display='none';
     document.getElementById('date-nav-wrap').style.display='none';
-    document.getElementById('filtros').style.display='none';
     renderSalasBrowser();
   }
 }
@@ -479,7 +466,6 @@ function renderAgenda(){
     var esHoy=offset===0,esMañana=offset===1;
     var msg=esHoy?'Nada publicado aún para hoy.':esMañana?'Nada publicado para mañana aún.':'Nada publicado para este día.';
     var sub='Las salas suelen anunciar con pocos días de antelación. Vuelve pronto o prueba otro día.';
-    if(filtro.gratis||filtro.propios){msg='Nada con estos filtros este día.';sub='Quita algún filtro o prueba otro día.';}
     empty.innerHTML='<div class="empty-title">'+msg+'</div><div class="empty-sub">'+sub+'</div>';
     list.appendChild(empty);
     var nx=nextDayWithEvents(offset+1);
@@ -558,7 +544,7 @@ function pintarPuntos(nota){
   else if(puntos.length===1)_mapa.setView(puntos[0],15);
   else _mapa.setView([41.6505,-0.8890],13);
   var d=dateAt(offset),dia=offset===0?'hoy':offset===1?'mañana':'el '+DAYS_S[d.getDay()].toLowerCase()+' '+d.getDate();
-  var t=evs.length?(evs.length+' concierto'+(evs.length>1?'s':'')+' '+dia+' en '+Object.keys(porSala).length+' sala'+(Object.keys(porSala).length!==1?'s':'')+'. Toca un punto para verlos.'):('No hay conciertos '+dia+(filtro.gratis||filtro.propios?' con estos filtros.':'.'));
+  var t=evs.length?(evs.length+' concierto'+(evs.length>1?'s':'')+' '+dia+' en '+Object.keys(porSala).length+' sala'+(Object.keys(porSala).length!==1?'s':'')+'. Toca un punto para verlos.'):('No hay conciertos '+dia+'.');
   if(sinSitio)t+=' '+sinSitio+' sin ubicación en el mapa (están en la agenda).';
   nota.textContent=t;
 }
@@ -832,8 +818,6 @@ document.addEventListener('touchend',e=>{
     else if(dx>0&&offset>0){offset--;buildDayChips();renderAgenda();}
   }
 },{passive:true});
-document.querySelectorAll('#filtros .filtro').forEach(function(b){b.addEventListener('click',function(){
-  var f=b.dataset.f;filtro[f]=!filtro[f];b.setAttribute('aria-pressed',filtro[f]?'true':'false');buildDayChips();renderAgenda();});});
 document.addEventListener('keydown',e=>{
   if(e.key==='Escape'){closePopup();closeSala();closeArtista();}
   if(e.key==='ArrowRight'&&offset<MAX_DAYS){offset++;buildDayChips();renderAgenda();}
