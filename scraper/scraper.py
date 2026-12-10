@@ -1216,6 +1216,8 @@ def _heredar(ganador, perdedor):
             ganador[k] = perdedor[k]
     if _PRIORIDAD_ESTADO.get(perdedor.get("estado", ""), 0) > _PRIORIDAD_ESTADO.get(ganador.get("estado", ""), 0):
         ganador["estado"] = perdedor["estado"]
+    if ganador.get("tipo", "directo") == "directo" and perdedor.get("tipo", "directo") != "directo":
+        ganador["tipo"] = perdedor["tipo"]
     if _calidad_titulo(perdedor.get("titulo")) > _calidad_titulo(ganador.get("titulo")):
         ganador["titulo"] = perdedor["titulo"]
     return ganador
@@ -1396,10 +1398,10 @@ _RE_ORQUESTA_VERBENA = re.compile(r"\borquesta (la |los |las )?[a-z]+\b.*\b(verb
 _RE_NO_CLASICA = re.compile(r"\b(balkan|swing|big band|jazz|funk|soul|ska|cumbia|salsa|latin|rock|pop|dj)\b", re.I)
 _SALAS_CLASICA = ("auditorio de zaragoza", "teatro principal")
 
-def clasificar(ev):
+def clasificar(ev, con_descripcion=True):
     """directo (grupos y artistas), tributo, clasica, candlelight, jam o dj."""
     t = ev.get("titulo", "")
-    d = ev.get("descripcion", "")
+    d = ev.get("descripcion", "") if con_descripcion else ""
     sala = (ev.get("sala") or "").lower()
     if _RE_CANDLE.search(t): return "candlelight"
     if _RE_TRIBUTO.search(t) or _RE_TRIBUTO.search(d): return "tributo"
@@ -1424,7 +1426,12 @@ def artistas_de(ev):
     return [p for p in partes if len(p) >= 2
             and not re.search(r"invitad|sorpresa|y m[aá]s\b|por confirmar", p, re.I)]
 
-def enriquecer(events):
+def enriquecer(events, con_descripcion=True):
+    """Estado y precio salen SOLO de campos de la fuente (precio de la tarjeta, cinta
+    de "acceso libre", clase de agotado) o de una marca en el titulo; nunca del texto
+    libre: "aparcamiento gratuito" o "nueva fecha del concierto aplazado" darian
+    conciertos gratis o cancelados falsos. El tipo se calcula una sola vez, con el
+    titulo y la descripcion corta del listado, antes de traer las fichas."""
     for ev in events:
         # Estado escrito en el titulo ("AGOTADO - X", "X (Cancelado)"): pasa al campo
         # y se limpia del titulo para que no se anuncie con la marca pegada.
@@ -1432,20 +1439,11 @@ def enriquecer(events):
         if est:
             limpio = normalize(_MARCA_ESTADO.sub(" ", ev["titulo"]))
             if len(limpio) >= 3: ev["titulo"] = limpio
-        est = est or _estado_de(ev.get("descripcion"))
         if _PRIORIDAD_ESTADO.get(est, 0) > _PRIORIDAD_ESTADO.get(ev.get("estado", ""), 0):
             ev["estado"] = est
         if ev.get("estado") == "": ev.pop("estado")
-        if "precio" not in ev:
-            d = ev.get("descripcion", "")
-            if re.search(r"entrada (libre|gratuita)|acceso (libre|gratuito)|\bgratis\b|\bgratuit[oa]\b", d, re.I):
-                ev["precio"] = 0.0
-            else:
-                # El precio mas bajo que se cite ("Plateas: 26 €, Anfiteatro: 18 €" -> 18)
-                cifras = [float(x.replace(",", ".")) for x in re.findall(r"(\d+(?:[.,]\d{1,2})?)\s*€", d)]
-                cifras = [c for c in cifras if 0 < c < 500]
-                if cifras: ev["precio"] = min(cifras)
-        ev["tipo"] = clasificar(ev)
+        if "tipo" not in ev:
+            ev["tipo"] = clasificar(ev, con_descripcion)
         arts = artistas_de(ev)
         if len(arts) >= 2: ev["artistas"] = arts
         else: ev.pop("artistas", None)
@@ -1497,8 +1495,14 @@ def completar_fichas(events, previos):
     (rellenos genericos de la fuente)."""
     hoy = date.today().isoformat()
     limite = (date.today() - timedelta(days=DIAS_REVISION)).isoformat()
-    por_url = {p.get("url"): p for p in previos if p.get("url")}
+    # Una URL que usan varios conciertos es un listado (salalopez.com/eventos/,
+    # conciertos.club/zaragoza...), no una ficha: ni se hereda ni se lee.
+    from collections import Counter
+    usos = Counter(e.get("url") for e in events)
+    compartidas = {u for u, n in usos.items() if n >= 2}
+    por_url = {p.get("url"): p for p in previos if p.get("url") and p.get("url") not in compartidas}
     for e in events:
+        if e.get("url") in compartidas: continue
         p = por_url.get(e.get("url"))
         if not p: continue
         if not e.get("descripcion") and p.get("descripcion"): e["descripcion"] = p["descripcion"]
@@ -1506,6 +1510,7 @@ def completar_fichas(events, previos):
         if p.get("revisado"): e["revisado"] = p["revisado"]
     pendientes = [e for e in events
                   if (not e.get("descripcion") or not e.get("imagen"))
+                  and e.get("url") not in compartidas
                   and any(d in e.get("url", "") for d in DOMINIOS_FICHA)
                   and e.get("revisado", "") < limite]
     pendientes.sort(key=lambda e: e["fecha"])          # primero lo mas cercano
@@ -1518,12 +1523,12 @@ def completar_fichas(events, previos):
         if texto and not e.get("descripcion"): e["descripcion"] = texto; textos += 1
         if imagen and not e.get("imagen"): e["imagen"] = imagen; imagenes += 1
         time.sleep(0.3)
-    from collections import Counter
     rep_txt = Counter(e["descripcion"] for e in events if len(e.get("descripcion", "")) > 60)
     rep_img = Counter(e["imagen"] for e in events if e.get("imagen"))
     for e in events:
         if rep_txt.get(e.get("descripcion"), 0) >= 4: e["descripcion"] = ""
         if rep_img.get(e.get("imagen"), 0) >= 6 and "candlelight" not in e["titulo"].lower(): e["imagen"] = ""
+    print(f"  URLs de listado compartidas (sin ficha): {len(compartidas)}")
     print(f"  Fichas de detalle: {leidas} leidas de {len(pendientes)} pendientes "
           f"(+{textos} descripciones, +{imagenes} imagenes)")
     return events
@@ -1547,7 +1552,7 @@ def es_nombre_excluido(sala):
             or any(re.search(p, sala) for p in SALAS_CERRADAS))
 
 
-_RE_COMEDIA = re.compile(r"\b(comedy|comedia|mon[oó]logos?|stand[\s-]?up)\b", re.I)
+_RE_COMEDIA = re.compile(r"open mic comedy|comedy club|\bstand[\s-]?up\b|\bmon[oó]logos?\b|noche de humor", re.I)
 
 def es_sala_excluida(ev):
     """Locales que no son de conciertos, y espectaculos de humor en cualquier local
@@ -1702,7 +1707,7 @@ def main():
               f"{sorted(set(e['sala'] for e in excluidos))}")
         all_events = [e for e in all_events if not es_sala_excluida(e)]
     all_events = completar_fichas(unificar_salas(all_events), anterior.get("eventos", []))
-    all_events = enriquecer(all_events)
+    all_events = enriquecer(all_events, con_descripcion=False)   # textos de fichas: no cuentan
     # Una ficha puede decir "cancelado" aunque el listado no lo dijera
     for e in [e for e in all_events if e.get("estado") in ("cancelado", "aplazado")]:
         cancelados[(_titulo_clave(e["titulo"]), e["fecha"])] = {
