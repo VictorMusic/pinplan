@@ -106,7 +106,12 @@ html[data-theme=day] .ev-img img,html[data-theme=day] .pop-img-wrap img{filter:g
 .empty-sub{font-size:.85rem;color:var(--subtext);line-height:1.5;}
 
 /* PIE */
-.lema{font-size:2.3rem;line-height:.95;letter-spacing:-.05em;padding:2.2rem 1.25rem 0;color:var(--text);}
+.lema{margin-top:2.2rem;overflow:hidden;color:var(--text);font-size:1.05rem;line-height:1;letter-spacing:-.02em;white-space:nowrap;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);}
+.lema-pista{display:flex;width:max-content;animation:cinta 28s linear infinite;}
+.lema-grupo{display:flex;flex-shrink:0;}
+.lema-grupo span{padding-right:2.2em;}
+@keyframes cinta{from{transform:translateX(0);}to{transform:translateX(-50%);}}
+@media (prefers-reduced-motion:reduce){.lema-pista{animation:none;}}
 .footer{margin-top:1.4rem;padding:.9rem 1.25rem 2rem;display:flex;align-items:center;justify-content:space-between;border-top:3px solid var(--text);}
 .footer-version,.footer-contact{font-size:.62rem;color:var(--subtext);background:none;border:none;outline:none;padding:0;margin:0;cursor:default;font-weight:400;}
 .footer-contact{cursor:pointer;color:var(--text);font-weight:800;text-decoration:none;}
@@ -169,7 +174,7 @@ html[data-theme=day] .ev-img img,html[data-theme=day] .pop-img-wrap img{filter:g
   <!-- LISTA -->
   <div id="event-list"></div>
 
-  <div class="lema">It's time<br>to live</div>
+  <div class="lema" role="text" aria-label="It's time:to live"><div class="lema-pista"><div class="lema-grupo" aria-hidden="true"><span>It's time<i class="c">:</i>to live</span><span>It's time<i class="c">:</i>to live</span><span>It's time<i class="c">:</i>to live</span><span>It's time<i class="c">:</i>to live</span><span>It's time<i class="c">:</i>to live</span><span>It's time<i class="c">:</i>to live</span></div><div class="lema-grupo" aria-hidden="true"><span>It's time<i class="c">:</i>to live</span><span>It's time<i class="c">:</i>to live</span><span>It's time<i class="c">:</i>to live</span><span>It's time<i class="c">:</i>to live</span><span>It's time<i class="c">:</i>to live</span><span>It's time<i class="c">:</i>to live</span></div></div></div>
   <footer class="footer">
     <span class="footer-version">V 0.1 · probando probando</span>
     <span style="display:flex;gap:1.1rem;align-items:center"><a class="footer-contact" href="https://www.instagram.com/pinplan_zaragoza/" target="_blank" rel="noopener">Instagram</a><button class="footer-contact" id="contact-btn">Contacto</button></span>
