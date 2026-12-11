@@ -199,7 +199,7 @@ html[data-theme=day] #mapa .leaflet-tile-pane{filter:grayscale(1) sepia(.15) con
   <div class="lema" role="text" aria-label="It's time:to live"><div class="lema-pista"><div class="lema-grupo" aria-hidden="true"><span>It's time<i class="c">:</i>to live</span><span>It's time<i class="c">:</i>to live</span><span>It's time<i class="c">:</i>to live</span><span>It's time<i class="c">:</i>to live</span><span>It's time<i class="c">:</i>to live</span><span>It's time<i class="c">:</i>to live</span></div><div class="lema-grupo" aria-hidden="true"><span>It's time<i class="c">:</i>to live</span><span>It's time<i class="c">:</i>to live</span><span>It's time<i class="c">:</i>to live</span><span>It's time<i class="c">:</i>to live</span><span>It's time<i class="c">:</i>to live</span><span>It's time<i class="c">:</i>to live</span></div></div></div>
   <footer class="footer">
     <span class="footer-version">V 0.1 · probando probando</span>
-    <span style="display:flex;gap:1.1rem;align-items:center"><a class="footer-contact" href="https://www.instagram.com/pinplan_zaragoza/" target="_blank" rel="noopener">Instagram</a><button class="footer-contact" id="contact-btn">Contacto</button></span>
+    <span style="display:flex;gap:1.1rem;align-items:center"><a class="footer-contact" data-umami-event="instagram" href="https://www.instagram.com/pinplan_zaragoza/" target="_blank" rel="noopener">Instagram</a><button class="footer-contact" id="contact-btn">Contacto</button></span>
   </footer>
 </div>
 
@@ -304,12 +304,13 @@ function etiquetas(ev,largo){var t=[];if(ev.estado==='agotado')t.push(['Agotado'
   if(ev.precio===0)t.push(['Gratis',1]);else if(largo&&typeof ev.precio==='number'&&!/€|libre/i.test(ev.descripcion||''))t.push([precioTxt(ev.precio),0]);
   return t.map(function(x){return'<span class="tag'+(x[1]?' acc':'')+'">'+esc(x[0])+'</span>';}).join('');}
 function nextDayWithEvents(from){for(let i=from;i<=MAX_DAYS;i++){if(eventsOn(i).length)return i;}return -1;}
-function goToDay(idx){if(idx<0||idx>MAX_DAYS||idx===offset)return;offset=idx;userPickedDay=true;try{localStorage.setItem('pinplan_offset',String(offset));localStorage.setItem('pinplan_offset_date',isoOf(nowMadrid()));}catch(e){}buildDayChips();renderAgenda();centerActiveChip();}
+function goToDay(idx){if(idx<0||idx>MAX_DAYS||idx===offset)return;offset=idx;userPickedDay=true;trk('cambiar-dia',{dias:idx});try{localStorage.setItem('pinplan_offset',String(offset));localStorage.setItem('pinplan_offset_date',isoOf(nowMadrid()));}catch(e){}buildDayChips();renderAgenda();centerActiveChip();}
 function centerActiveChip(){const c=document.querySelector('#date-nav-wrap .chip.active');if(c)c.scrollIntoView({block:'nearest',inline:'center'});}
 function dateLabel(d,off){const dow=DAYS_S[d.getDay()],day=d.getDate(),mon=MONTHS_A[d.getMonth()];if(off===0)return`${DAYS_L[d.getDay()]} ${day} ${mon}`;if(off===1)return`Mañana · ${dow} ${day} ${mon}`;return`${dow} ${day} ${mon}`;}
 function diaCorto(d){return`${DAYS_S[d.getDay()]} ${d.getDate()}`;}
 function validImg(u){return u&&typeof u==='string'&&u.startsWith('http')&&!u.includes('placeholder')&&!u.includes('lorem')&&!u.includes('default')&&!u.includes('no-image')&&u.length>20;}
 function fallbackFor(t,i){let h=0;for(let j=0;j<t.length;j++)h=(h*31+t.charCodeAt(j))&0xfffffff;return FALLBACK[(h+i)%FALLBACK.length];}
+function trk(n,d){try{if(window.umami&&typeof umami.track==='function')umami.track(n,d);}catch(e){}}
 function esc(s){return String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');}
 function dec(s){if(!s)return'';var _t=document.createElement('textarea');_t.innerHTML=s;return _t.value;}
 function cleanSala(s){if(!s)return'';var _t=document.createElement('textarea');_t.innerHTML=s;s=_t.value;return s.replace(/,?\s*(?<!\b(?:de|del)\s)(Zaragoza|Zaragoza\s*,?\s*Espa[nñ]a?|Espa[nñ]a?|Spain|50\d{3})\b/gi,'').replace(/\s{2,}/g,' ').trim();}
@@ -349,7 +350,7 @@ function buildDayChips(){
     (function(idx,el){
       el.addEventListener('click',function(){
         if(offset===idx)return;
-        offset=idx;
+        offset=idx;trk('cambiar-dia',{dias:idx});
         try{localStorage.setItem('pinplan_offset',String(offset));localStorage.setItem('pinplan_offset_date',isoOf(nowMadrid()));}catch(e){}
         buildDayChips();
         renderAgenda();
@@ -362,6 +363,7 @@ function buildDayChips(){
 
 // ── BOTTOM NAV ──────────────────────────────────────────────────────────────
 function setNavTab(tab){
+  if(tab!==currentTab)trk('pestana',{pestana:tab});
   currentTab=tab;
   ['lista','mapa','salas'].forEach(function(t){
     var el=document.getElementById('bnav-'+t);
@@ -429,10 +431,10 @@ function makeCTA(){
   var wrap=document.createElement('div');wrap.className='cta-wrap';
   var cta1=document.createElement('div');cta1.className='cta-box';
   cta1.innerHTML='<div class="cta-title">Publica tu concierto</div>';
-  cta1.addEventListener('click',function(){window.location.href='mailto:'+_m+'?subject=PinPlan - Publicar concierto';});
+  cta1.addEventListener('click',function(){trk('cta-publicar-concierto');window.location.href='mailto:'+_m+'?subject=PinPlan - Publicar concierto';});
   var cta2=document.createElement('div');cta2.className='cta-box';
   cta2.innerHTML='<div class="cta-title">Anúnciate aquí</div>';
-  cta2.addEventListener('click',function(){window.location.href='mailto:'+_m+'?subject=PinPlan - Publicidad';});
+  cta2.addEventListener('click',function(){trk('cta-publicidad');window.location.href='mailto:'+_m+'?subject=PinPlan - Publicidad';});
   wrap.appendChild(cta1);wrap.appendChild(cta2);
   return wrap;
 }
@@ -582,6 +584,7 @@ function renderSalasBrowser(){
 
 // ── SALA DETAIL ──────────────────────────────────────────────────────────────
 function showSalaDetail(salaNombre){
+  trk('ver-sala',{sala:salaNombre});
   var salaInfo=getSalaInfo(salaNombre);
   var hdr=document.getElementById('sala-detail-header');
   hdr.innerHTML='<div style="font-family:var(--mono);font-stretch:75%;font-weight:800;text-transform:uppercase;font-size:1.5rem;color:var(--text);letter-spacing:-.01em;line-height:1.1;">'+esc(salaNombre)+'</div>'
@@ -625,6 +628,7 @@ function closeSala(soloVisual){cerrarOv('sala-ov',soloVisual);}
 
 // ── POPUP ─────────────────────────────────────────────────────────────────
 function openPopup(ev,d,i){
+  trk('abrir-concierto',{titulo:String(ev.titulo||'').slice(0,200),sala:canonSala(ev.sala),fecha:ev.fecha});
   abrirFicha(location.pathname+location.search+'#ev-'+eventId(ev));
   const pw=document.getElementById('pimg');pw.innerHTML='';
   const fb=fallbackFor(ev.titulo,i);const src=validImg(ev.imagen)?ev.imagen:fb;
@@ -641,14 +645,14 @@ function openPopup(ev,d,i){
   document.getElementById('pdia').textContent=diaCorto(d);
   document.getElementById('phora').innerHTML=ev.hora?esc(ev.hora).replace(':','<i class="c">:</i>'):'—';
   const desc=ev.descripcion||'';const descEl=document.getElementById('pdesc');descEl.textContent=desc;descEl.style.display=desc?'block':'none';
-  document.getElementById('bmaps').onclick=()=>window.open('https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(ev.sala+' Zaragoza'),'_blank');
+  document.getElementById('bmaps').onclick=()=>{trk('google-maps',{titulo:String(ev.titulo||'').slice(0,200),sala:canonSala(ev.sala)});window.open('https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(ev.sala+' Zaragoza'),'_blank');};
   document.getElementById('bmaps').style.display=salaPorConfirmar(ev.sala)?'none':'';
-  document.getElementById('bshare').onclick=async()=>{var url=eventUrl(ev);var texto='¡Planazo! '+ev.titulo+(!salaPorConfirmar(ev.sala)?' en '+canonSala(ev.sala):'')+(ev.hora?' a las '+ev.hora:'')+' 📍 '+url;var sd={title:'PinPlan · '+ev.titulo,text:texto,url:url};if(navigator.share){try{await navigator.share(sd);}catch(e){}}else{try{await navigator.clipboard.writeText(texto);alert('¡Copiado!');}catch(e){prompt('Copia:',texto);}}};
+  document.getElementById('bshare').onclick=async()=>{trk('compartir',{titulo:String(ev.titulo||'').slice(0,200),sala:canonSala(ev.sala)});var url=eventUrl(ev);var texto='¡Planazo! '+ev.titulo+(!salaPorConfirmar(ev.sala)?' en '+canonSala(ev.sala):'')+(ev.hora?' a las '+ev.hora:'')+' 📍 '+url;var sd={title:'PinPlan · '+ev.titulo,text:texto,url:url};if(navigator.share){try{await navigator.share(sd);}catch(e){}}else{try{await navigator.clipboard.writeText(texto);alert('¡Copiado!');}catch(e){prompt('Copia:',texto);}}};
   document.getElementById('pov').classList.add('open');document.body.style.overflow='hidden';
 }
 function closePopup(soloVisual){cerrarOv('pov',soloVisual);}
 
-function checkHash(){var hash=location.hash;if(!hash||!hash.startsWith('#ev-'))return;var targetId=hash.slice(4);var ev=allEvents.find(function(e){return eventId(e)===targetId;});if(ev){history.replaceState(null,'',location.pathname+location.search);var d=new Date(ev.fecha+'T12:00:00');openPopup(ev,d,0);}}
+function checkHash(){var hash=location.hash;if(!hash||!hash.startsWith('#ev-'))return;var targetId=hash.slice(4);var ev=allEvents.find(function(e){return eventId(e)===targetId;});if(ev){trk('llega-por-enlace',{titulo:String(ev.titulo||'').slice(0,200)});history.replaceState(null,'',location.pathname+location.search);var d=new Date(ev.fecha+'T12:00:00');openPopup(ev,d,0);}}
 
 // ── MAIN ─────────────────────────────────────────────────────────────────────
 // ── ARTISTAS ─────────────────────────────────────────────────────────────────
@@ -731,6 +735,7 @@ function renderArtistasBrowser(){
 }
 
 function showArtistaDetail(nombre){
+  trk('ver-artista',{artista:nombre});
   var hdr=document.getElementById('artista-header');
   var listEl=document.getElementById('artista-list');
 
@@ -805,8 +810,8 @@ document.getElementById('artista-close').addEventListener('click',closeArtista);
 document.getElementById('px').addEventListener('click',closePopup);
 document.getElementById('sala-ov').addEventListener('click',function(e){if(e.target===e.currentTarget)closeSala();});
 document.getElementById('sala-close').addEventListener('click',closeSala);
-document.getElementById('tema-btn').addEventListener('click',function(){var h=document.documentElement;var d=h.dataset.theme==='day';if(d){delete h.dataset.theme;}else{h.dataset.theme='day';}try{localStorage.setItem('pinplan_tema',d?'night':'day');}catch(e){}var m=document.querySelector('meta[name=theme-color]');if(m)m.content=d?'#0a0a0a':'#f3f1ea';});
-document.getElementById('contact-btn').addEventListener('click',()=>{window.location.href='mailto:'+_m+'?subject=PinPlan feedback';});
+document.getElementById('tema-btn').addEventListener('click',function(){var h=document.documentElement;var d=h.dataset.theme==='day';trk('tema',{tema:d?'noche':'dia'});if(d){delete h.dataset.theme;}else{h.dataset.theme='day';}try{localStorage.setItem('pinplan_tema',d?'night':'day');}catch(e){}var m=document.querySelector('meta[name=theme-color]');if(m)m.content=d?'#0a0a0a':'#f3f1ea';});
+document.getElementById('contact-btn').addEventListener('click',()=>{trk('contacto');window.location.href='mailto:'+_m+'?subject=PinPlan feedback';});
 
 let tx=0,ty=0;
 document.addEventListener('touchstart',e=>{tx=e.touches[0].clientX;ty=e.touches[0].clientY;},{passive:true});
