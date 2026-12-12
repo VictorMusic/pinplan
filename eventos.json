@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-12T07:28:27.405325",
-  "total": 392,
+  "actualizado": "2026-12-12T10:23:27.950216",
+  "total": 393,
   "eventos": [
     {
       "titulo": "Reventador!",
@@ -3925,6 +3925,18 @@
       "revisado": "2026-12-11"
     },
     {
+      "titulo": "Iberia Sumergida",
+      "fecha": "2027-04-03",
+      "hora": "21:00",
+      "sala": "La Casa del Loco",
+      "url": "https://www.aragonmusical.com/agenda/iberia-sumergida-11/",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2023/02/w-IBERIA-SUMERGIDA-BASE-JAVI.jpeg",
+      "descripcion": "EN BREVES INFO COMPLETA Y ENTRADAS DEL EVENTO IBERIA SUMERGIDA 20 Años Heroicos Iberia Sumergida tributo a Héroes del Silencio, Galardonado con el premio COVER DE ORO, lleva desde 2007 girando por",
+      "tipo": "directo",
+      "visto": "2026-12-12",
+      "revisado": "2026-12-12"
+    },
+    {
       "titulo": "Inazio",
       "fecha": "2027-04-03",
       "hora": "21:00",
@@ -4896,7 +4908,7 @@
       "vacia_desde": ""
     },
     "Aragón Musical": {
-      "n": 334,
+      "n": 336,
       "error": "",
       "ultimo_ok": "2026-12-12",
       "vacia_desde": ""
