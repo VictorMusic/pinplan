@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-12T10:23:27.950216",
-  "total": 393,
+  "actualizado": "2026-12-12T22:55:28.570191",
+  "total": 394,
   "eventos": [
     {
       "titulo": "Reventador!",
@@ -33,13 +33,13 @@
       "sala": "Sala López",
       "url": "https://conciertos.club/zaragoza/conciertos/119561-el-chojin",
       "imagen": "https://doc.conciertos.club/doc/c/2026/2026-9-25-concierto-de-el-chojin-en-bilbao-gira-balance-220261212.jpg",
-      "descripcion": "Hip-Hop · Entradas desde 25,45 €",
-      "precio": 25.45,
+      "descripcion": "Hip-Hop",
       "tipo": "directo",
+      "precio": 24.0,
       "visto": "2026-12-12"
     },
     {
-      "titulo": "Ruido",
+      "titulo": "RUIDO",
       "fecha": "2026-12-12",
       "hora": "20:00",
       "sala": "El Refugio del Crápula",
@@ -57,8 +57,7 @@
       "sala": "Moliner7 Terraza",
       "url": "https://conciertos.club/zaragoza/conciertos/130467-semohe",
       "imagen": "https://doc.conciertos.club/doc/c/2026/elultimoping_20261212.jpg",
-      "descripcion": "Mestizaje/Fusión · Entradas desde 10 €",
-      "precio": 10.0,
+      "descripcion": "Mestizaje/Fusión",
       "tipo": "directo",
       "visto": "2026-12-12"
     },
@@ -69,8 +68,7 @@
       "sala": "La Lata de Bombillas",
       "url": "https://conciertos.club/zaragoza/conciertos/116377-apartamentos-acapulco",
       "imagen": "https://conciertos.club/doc/a/2024/a_apartamentosacapulco.jpg",
-      "descripcion": "Pop-rock/Indie · Entradas desde 18 €",
-      "precio": 18.0,
+      "descripcion": "Pop-rock/Indie",
       "tipo": "directo",
       "visto": "2026-12-12"
     },
@@ -735,6 +733,17 @@
       "tipo": "clasica",
       "visto": "2026-12-12",
       "revisado": "2026-12-10"
+    },
+    {
+      "titulo": "16º Pequepop: The Cucumbers Kids",
+      "fecha": "2026-12-22",
+      "hora": "18:00",
+      "sala": "Centro Cívico Delicias",
+      "url": "https://www.aragonmusical.com/agenda/16o-pequepop-the-cucumbers-kids/",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/12/event_l_pequepop_2027_DEFI_copia.jpg",
+      "descripcion": "",
+      "tipo": "directo",
+      "visto": "2026-12-12"
     },
     {
       "titulo": "Seven",
@@ -3755,17 +3764,17 @@
       "fecha": "2027-03-20",
       "hora": "20:30",
       "sala": "Auditorio de Zaragoza",
-      "url": "https://www.aragonmusical.com/agenda/hermanos-martinez-ninos-del-brasil-nacha-pop/",
-      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2024/09/20240927-Vive-Latino-Sabado-Luis-Lorente-072.jpg",
-      "descripcion": "El Noveno Certamen Pop-Rock 90’s en Zaragoza reúne a Niños del Brasil, Hermanos Martínez y Nacha Pop el 20 de marzo de 2027 en la Sala Multiusos del Auditorio de Zaragoza. Parranda Producciones presenta una noche para disfrutar del pop-rock en directo, compartir canciones y vivir tres conciertos en una misma cita. Ven con los",
+      "url": "https://www.laganzua.net/conciertos/nacha-pop-ninos-del-brasil-hermanos-martinez-zaragoza-1019361",
+      "imagen": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/certamen-pop-rock-2027-zaragoza.jpg",
+      "descripcion": "Nacha Pop + Niños Del Brasil + Hermanos Martínez dará un concierto en Zaragoza el 20 de marzo de 2027 en Sala Multiusos Auditorio De Zaragoza. Entradas disponibles desde 38,5 € euros para este concierto de Pop Rock. Consulta toda la información de la gira, horarios y compra de entradas.",
       "tipo": "directo",
+      "visto": "2026-12-12",
+      "revisado": "2026-12-12",
       "artistas": [
         "Hermanos Martínez",
         "Niños Del Brasil",
         "Nacha Pop"
-      ],
-      "visto": "2026-12-12",
-      "revisado": "2026-12-11"
+      ]
     },
     {
       "titulo": "Rata",
@@ -4908,7 +4917,7 @@
       "vacia_desde": ""
     },
     "Aragón Musical": {
-      "n": 336,
+      "n": 326,
       "error": "",
       "ultimo_ok": "2026-12-12",
       "vacia_desde": ""
