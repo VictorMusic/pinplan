@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-12T03:58:45.886063",
-  "total": 391,
+  "actualizado": "2026-12-12T07:28:27.405325",
+  "total": 392,
   "eventos": [
     {
       "titulo": "Reventador!",
@@ -2390,27 +2390,14 @@
     {
       "titulo": "Sienna · Gira LINCE · Zaragoza",
       "fecha": "2027-02-06",
-      "hora": "20:00",
+      "hora": "21:00",
       "sala": "Sala López",
-      "url": "https://www.aragonmusical.com/agenda/sienna-5/",
-      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2021/11/unnamed.jpg",
-      "descripcion": "",
-      "tipo": "directo",
+      "url": "https://conciertos.club/zaragoza/conciertos/119562-sienna",
+      "imagen": "https://conciertos.club/doc/a/2019/a_sienna.jpg",
+      "descripcion": "Pop-rock/Indie · Entradas desde 19,80 €",
       "precio": 19.8,
-      "visto": "2026-12-12",
-      "revisado": "2026-12-11"
-    },
-    {
-      "titulo": "Belqu Festival",
-      "fecha": "2027-02-06",
-      "hora": "20:00",
-      "sala": "Auditorio de Zaragoza",
-      "url": "https://www.aragonmusical.com/agenda/belqu-festival/",
-      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2025/11/Slappy.webp",
-      "descripcion": "BELQU Festival reúne en Zaragoza a las grandes promesas de la música urbana La música urbana tiene una nueva cita marcada en el calendario de Zaragoza. El próximo sábado 6 de febrero de 2027, la Sala Multiusos de la capital aragonesa abrirá sus puertas para acoger la primera edición de BELQU Festival. Esta propuesta cultural",
       "tipo": "directo",
-      "visto": "2026-12-12",
-      "revisado": "2026-12-11"
+      "visto": "2026-12-12"
     },
     {
       "titulo": "Puño Dragón",
@@ -2421,6 +2408,18 @@
       "imagen": "https://www.teatrodelasesquinas.com/img/image/fotos/3711.png",
       "descripcion": "Inverfest",
       "tipo": "directo",
+      "precio": 27.5,
+      "visto": "2026-12-12"
+    },
+    {
+      "titulo": "BELQU Festival",
+      "fecha": "2027-02-06",
+      "hora": "21:00",
+      "sala": "Auditorio de Zaragoza",
+      "url": "https://conciertos.club/zaragoza/conciertos/130432-belqu-festival",
+      "imagen": "https://doc.conciertos.club/doc/c/2027/belqufestiva_20270206.jpg",
+      "descripcion": "Urbana/Reggaeton/Trap",
+      "tipo": "directo",
       "visto": "2026-12-12"
     },
     {
@@ -2430,8 +2429,9 @@
       "sala": "La Lata de Bombillas",
       "url": "https://www.aragonmusical.com/agenda/ninos-2/",
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/10/ninosbravos800.webp",
-      "descripcion": "",
+      "descripcion": "Entradas desde 16,50 €",
       "tipo": "directo",
+      "precio": 16.5,
       "visto": "2026-12-12",
       "revisado": "2026-12-11"
     },
@@ -2440,24 +2440,39 @@
       "fecha": "2027-02-06",
       "hora": "21:00",
       "sala": "Rock & Blues Café",
-      "url": "https://www.aragonmusical.com/agenda/the-steepwater-band-4/",
-      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/10/foto.jpg",
-      "descripcion": "",
+      "url": "https://conciertos.club/zaragoza/conciertos/130318-the-steepwater-band",
+      "imagen": "https://conciertos.club/doc/a/2023/a_thesteepwaterband.jpg",
+      "descripcion": "Rock/Rock Alternativo · Entradas desde 15 €",
+      "precio": 15.0,
       "tipo": "directo",
-      "visto": "2026-12-12",
-      "revisado": "2026-12-11"
+      "visto": "2026-12-12"
+    },
+    {
+      "titulo": "Sylvania + La Dama Negra",
+      "fecha": "2027-02-06",
+      "hora": "21:00",
+      "sala": "Pub Utopia",
+      "url": "https://conciertos.club/zaragoza/conciertos/124877-sylvania-la-dama-negra",
+      "imagen": "https://doc.conciertos.club/doc/c/2026/sylvaniala_20261107.jpg",
+      "descripcion": "Metal/Rock duro",
+      "tipo": "directo",
+      "artistas": [
+        "Sylvania",
+        "La Dama Negra"
+      ],
+      "visto": "2026-12-12"
     },
     {
       "titulo": "La Cabra Mecánica",
       "fecha": "2027-02-06",
       "hora": "22:00",
       "sala": "Sala Oasis",
-      "url": "https://www.aragonmusical.com/agenda/la-cabra-mecanica/",
-      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/11/LA-CABRA-MECANICA-scaled-1.jpg",
-      "descripcion": "",
+      "url": "https://conciertos.club/zaragoza/conciertos/130362-la-cabra-mecanica",
+      "imagen": "https://doc.conciertos.club/doc/c/2027/lacabramecan_20270206.jpg",
+      "descripcion": "Pop-rock/Indie · Entradas desde 24,50 €",
+      "precio": 24.5,
       "tipo": "directo",
-      "visto": "2026-12-12",
-      "revisado": "2026-12-11"
+      "visto": "2026-12-12"
     },
     {
       "titulo": "Solistas Y Coro Sinfónico Amici Musicae",
@@ -4923,7 +4938,7 @@
       "vacia_desde": ""
     },
     "Conciertos.club": {
-      "n": 115,
+      "n": 117,
       "error": "",
       "ultimo_ok": "2026-12-12",
       "vacia_desde": ""
