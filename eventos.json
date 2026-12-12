@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-12T00:11:59.144635",
+  "actualizado": "2026-12-12T03:58:45.886063",
   "total": 391,
   "eventos": [
     {
@@ -3059,13 +3059,12 @@
       "fecha": "2027-02-26",
       "hora": "20:00",
       "sala": "Sala López",
-      "url": "https://www.laganzua.net/conciertos/gara-duran-zaragoza-1018139",
-      "imagen": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/gara-duran-2026.jpg",
-      "descripcion": "Gara Durán dará un concierto en Zaragoza el 26 de febrero de 2027 en Sala López. Entradas disponibles desde 20 € euros para este concierto de Indie Pop. Consulta toda la información de la gira, horarios y compra de entradas.",
-      "tipo": "directo",
+      "url": "https://inverfest.com/events/gara-duran-3/",
+      "imagen": "https://salalopez.com/wp-content/uploads/2026/11/GARA-DURAN-INVERFEST-LOPEZ.png",
+      "descripcion": "",
       "precio": 20.0,
-      "visto": "2026-12-12",
-      "revisado": "2026-12-12"
+      "tipo": "directo",
+      "visto": "2026-12-12"
     },
     {
       "titulo": "El Imitador",
