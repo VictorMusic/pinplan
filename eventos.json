@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-13T05:52:27.977835",
-  "total": 381,
+  "actualizado": "2026-12-13T08:21:12.148710",
+  "total": 382,
   "eventos": [
     {
       "titulo": "Desconcierto con ESTER VALLEJO",
@@ -4409,6 +4409,18 @@
       "revisado": "2026-12-12"
     },
     {
+      "titulo": "Sick Brains",
+      "fecha": "2027-05-14",
+      "hora": "21:00",
+      "sala": "Rock & Blues Café",
+      "url": "https://www.rockandbluescafe.com/conciertos/sick-brains-zaragoza-14-05-2027/",
+      "imagen": "https://www.sweetcaroline.app/backoffice/eventos/14-05-2027-SICK-BRAINS/foto.jpg",
+      "descripcion": "Nada más y nada menos que 35 años llevan Sick Brains operativos desde su fundación. Por este motivo, la banda prepara una serie de conciertos a nivel estatal para celebrar tan significativa fecha. No es fácil mantener un grupo vivo durante tantos años, Sick Brains, por suerte lo ha logrado, y por ello, el próximo 21 de marzo celebrará un concierto en la ciudad que los vio nacer.",
+      "tipo": "directo",
+      "visto": "2026-12-13",
+      "revisado": "2026-12-13"
+    },
+    {
       "titulo": "Indigo",
       "fecha": "2027-05-14",
       "hora": "21:00",
@@ -4713,7 +4725,7 @@
       "vacia_desde": ""
     },
     "Rock & Blues Café": {
-      "n": 71,
+      "n": 72,
       "error": "",
       "ultimo_ok": "2026-12-13",
       "vacia_desde": ""
@@ -4767,7 +4779,7 @@
       "vacia_desde": ""
     },
     "La Casa del Loco": {
-      "n": 93,
+      "n": 97,
       "error": "",
       "ultimo_ok": "2026-12-13",
       "vacia_desde": ""
@@ -4779,7 +4791,7 @@
       "vacia_desde": ""
     },
     "La Ganzua": {
-      "n": 22,
+      "n": 23,
       "error": "",
       "ultimo_ok": "2026-12-13",
       "vacia_desde": ""
