@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-13T16:32:26.559819",
-  "total": 383,
+  "actualizado": "2026-12-13T22:36:03.678529",
+  "total": 385,
   "eventos": [
     {
       "titulo": "Desconcierto con ESTER VALLEJO",
@@ -52,26 +52,26 @@
       "sala": "El Corazón Verde",
       "url": "https://conciertos.club/zaragoza/conciertos/130468-the-soulful-trio",
       "imagen": "https://doc.conciertos.club/doc/c/2026/thesoulfultr_20261213.jpg",
-      "descripcion": "Jazz/Swing · Entradas desde 12 €",
-      "precio": 12.0,
+      "descripcion": "Jazz/Swing",
       "tipo": "directo",
       "visto": "2026-12-13",
       "titulo_limpio": "The Soulful Trio",
-      "texto": "«The Soulful Trio» se celebra en El Corazón Verde el domingo 13 de diciembre a las 19:30. Es un plan por la tarde. Entradas desde 12 €."
+      "texto": "«The Soulful Trio» se celebra en El Corazón Verde el domingo 13 de diciembre a las 19:30. Es un plan por la tarde."
     },
     {
-      "titulo": "NOE & the Bobifaces",
+      "titulo": "Noe & The Bobifaces",
       "fecha": "2026-12-13",
       "hora": "20:00",
       "sala": "Rock & Blues Café",
-      "url": "https://conciertos.club/zaragoza/conciertos/124015-noe-the-bobifaces",
-      "imagen": "https://doc.conciertos.club/doc/c/2026/noethebobi_20261213.jpg",
-      "descripcion": "Entrada libre",
-      "precio": 0.0,
+      "url": "https://aragonenvivo.com/evento/noe-the-bobifaces/",
+      "imagen": "https://aragonenvivo.com/wp-content/uploads/imgi_3_cartelweb-2.jpg",
+      "descripcion": "Comenzaron su andadura, como “Soul Motion”, siendo la formación residente encargada de abrir las Jam Sessions organizadas en el Juan Sebastian Bar, local de conciertos ubicado en Huesca, pionero y ... Leer más",
       "tipo": "directo",
+      "precio": 0.0,
       "visto": "2026-12-13",
-      "titulo_limpio": "NOE & the Bobifaces",
-      "texto": "«NOE & the Bobifaces» se celebra en Rock & Blues Café el domingo 13 de diciembre a las 20:00. Música en directo por la noche. Se puede ir sin pagar entrada."
+      "revisado": "2026-12-13",
+      "titulo_limpio": "Noe & The Bobifaces",
+      "texto": "«Noe & The Bobifaces» se celebra en Rock & Blues Café el domingo 13 de diciembre a las 20:00. Música en directo por la noche. Se puede ir sin pagar entrada."
     },
     {
       "titulo": "Lo Mejor de Hans Zimmer. Candlelight",
@@ -80,13 +80,12 @@
       "sala": "Acuario de Zaragoza",
       "url": "https://conciertos.club/zaragoza/conciertos/132368-lo-mejor-de-hans-zimmer-candlelight",
       "imagen": "https://applications-media.feverup.com/image/upload/f_auto,w_550,h_550/fever2/plan/photo/5c755a1c-0b29-11f0-827c-a2cfe8261701.jpg",
-      "descripcion": "Versiones/Tributos · Entradas desde 29 €",
-      "precio": 29.0,
+      "descripcion": "Versiones/Tributos",
       "tipo": "candlelight",
       "recurrente": true,
       "visto": "2026-12-13",
       "titulo_limpio": "Lo Mejor de Hans Zimmer. Candlelight",
-      "texto": "Cita en Acuario de Zaragoza el domingo 13 de diciembre a las 18:30: «Lo Mejor de Hans Zimmer. Candlelight». Música en directo por la tarde. Entradas desde 29 €. Es un concierto a la luz de las velas."
+      "texto": "Cita en Acuario de Zaragoza el domingo 13 de diciembre a las 18:30: «Lo Mejor de Hans Zimmer. Candlelight». Música en directo por la tarde. Es un concierto a la luz de las velas."
     },
     {
       "titulo": "Camerata Virtuosi",
@@ -1949,6 +1948,24 @@
       "visto": "2026-12-13",
       "titulo_limpio": "Funambulista",
       "texto": "«Funambulista» se celebra en Teatro de las Esquinas el viernes 22 de enero a las 21:00. Es un plan por la noche. Entradas desde 27,50 €."
+    },
+    {
+      "titulo": "Ángel Negro + Khymaira",
+      "fecha": "2027-01-22",
+      "hora": "21:00",
+      "sala": "Pub Utopia",
+      "url": "https://www.aragonmusical.com/agenda/angel-negro-khymaira/",
+      "imagen": "",
+      "descripcion": "¡ZARAGOZA! ¡Ángeles, llevábamos mucho tiempo deseando que llegara este momento! No pisábamos Zaragoza desde nuestra primera cita en 2024, cuando acompañábamos a los impresionantes Heathen en su gira por todo el país. ¡Nos recibisteis como nunca y llevamos el recuerdo en el corazón! Empezaremos el año con un reencuentro muy especial, acompañados por Khymaira, presentando",
+      "tipo": "directo",
+      "artistas": [
+        "Ángel Negro",
+        "Khymaira"
+      ],
+      "visto": "2026-12-13",
+      "revisado": "2026-12-13",
+      "titulo_limpio": "Ángel Negro + Khymaira",
+      "texto": "El viernes 22 de enero a las 21:00, Pub Utopia acoge «Ángel Negro + Khymaira». Es un plan por la noche."
     },
     {
       "titulo": "MaiteQuiero",
@@ -4423,6 +4440,20 @@
       "texto": "«Inazio» llega a Teatro de las Esquinas el sábado 3 de abril a las 21:00. Música en directo por la noche."
     },
     {
+      "titulo": "Justdiego & Taival",
+      "fecha": "2027-04-03",
+      "hora": "21:00",
+      "sala": "La Ley Seca",
+      "url": "https://www.aragonmusical.com/agenda/justdiego-taival/",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/12/event_l_IMG_7413.png",
+      "descripcion": "Justdiego banda Zaragozana y Taival desde Manresa juntan sus directos potentes de Rock Indie en un concierto para presentar temas de sus recientes discos.",
+      "tipo": "directo",
+      "visto": "2026-12-13",
+      "revisado": "2026-12-13",
+      "titulo_limpio": "Justdiego & Taival",
+      "texto": "El sábado 3 de abril a las 21:00, La Ley Seca acoge «Justdiego & Taival». Es un plan por la noche."
+    },
+    {
       "titulo": "Kind Of Metal 5tet",
       "fecha": "2027-04-04",
       "hora": "21:00",
@@ -5540,7 +5571,7 @@
       "vacia_desde": ""
     },
     "Aragón Musical": {
-      "n": 324,
+      "n": 328,
       "error": "",
       "ultimo_ok": "2026-12-13",
       "vacia_desde": ""
@@ -5570,7 +5601,7 @@
       "vacia_desde": ""
     },
     "La Ganzua": {
-      "n": 23,
+      "n": 21,
       "error": "",
       "ultimo_ok": "2026-12-13",
       "vacia_desde": ""
