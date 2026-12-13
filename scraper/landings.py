@@ -29,6 +29,7 @@ import datetime as dt
 import hashlib
 import html
 import json
+import os
 import pathlib
 import re
 import shutil
@@ -153,6 +154,7 @@ class Ciudad:
         self.zona = ZoneInfo(conf["zona"])
         self.base = f"/{cid}"
         crudo = json.loads((RAIZ / conf["eventos"]).read_text(encoding="utf-8"))
+        self.crudo = crudo
         self.salas = json.loads((RAIZ / conf["salas"]).read_text(encoding="utf-8"))["salas"]
         self.por_nombre = {s["nombre"].lower(): s for s in self.salas}
         self.memoria = {k: v for k, v in memoria.get(cid, {}).items() if k.split("|")[0] >= hoy.isoformat()}
@@ -239,8 +241,15 @@ class Ciudad:
         self.usados.add(s)
         return s
 
+    def sala_texto(self, ev):
+        """Nombre de la sala para los textos; None si la fuente no la dice."""
+        if ev["_sala"]:
+            return ev["_sala"]["nombre"]
+        n = re.sub(rf",?\s*({re.escape(self.nombre)}|España|Spain|50\d{{3}})\b", "", limpio(ev.get("sala")), flags=re.I).strip(" ,")
+        return None if n.lower() in SIN_SALA or n.lower() == self.nombre.lower() else n
+
     def nombre_sala(self, ev):
-        return ev["_sala"]["nombre"] if ev["_sala"] else "Sala por confirmar"
+        return self.sala_texto(ev) or "Sala por confirmar"
 
     def url(self, *partes):
         return "/".join([self.base, *partes]) + "/"
@@ -493,16 +502,21 @@ def inicio_iso(ev, zona):
 
 def textos_concierto(ev, c):
     """Texto propio a partir de los datos. Devuelve (resumen corto, párrafo)."""
-    t, s, sem = ev["_t"], ev["_sala"]["nombre"], ev["_slug"]
+    t = ev["_t"]
+    s = c.sala_texto(ev)
+    sem = ev.get("_slug") or f"{ev['fecha']}-{t}"
     dia = fecha_larga(ev["_d"])
     hora = ev.get("hora") or ""
     a_las = f" a las {hora}" if hora else ""
-    entrada = elegir([
-        f"«{t}» se celebra en {s} el {dia}{a_las}.",
-        f"El {dia}{a_las}, {s} acoge «{t}».",
-        f"Cita en {s} el {dia}{a_las}: «{t}».",
-        f"«{t}» llega a {s} el {dia}{a_las}.",
-    ], sem)
+    if s:
+        entrada = elegir([
+            f"«{t}» se celebra en {s} el {dia}{a_las}.",
+            f"El {dia}{a_las}, {s} acoge «{t}».",
+            f"Cita en {s} el {dia}{a_las}: «{t}».",
+            f"«{t}» llega a {s} el {dia}{a_las}.",
+        ], sem)
+    else:
+        entrada = f"«{t}» se celebra en {c.nombre} el {dia}{a_las}. La sala está por confirmar."
     frases = [entrada]
     if hora:
         h = int(hora[:2])
@@ -521,7 +535,7 @@ def textos_concierto(ev, c):
     resumen = " ".join(frases)
 
     otros = len([x for x in c.dias.get(ev["_d"], []) if x is not ev])
-    en_sala = len([x for x in c.por_sala.get(ev["_sala"]["id"], []) if x is not ev])
+    en_sala = len([x for x in c.por_sala.get(ev["_sala"]["id"], []) if x is not ev]) if ev["_sala"] else 0
     contexto = []
     if otros:
         contexto.append(f"Ese día hay {otros} concierto{'s' if otros != 1 else ''} más en {c.nombre}.")
@@ -625,6 +639,26 @@ def pagina_404():
                   cuerpo, indexar=False)
 
 
+def anotar_eventos(c):
+    """Añade a eventos.json el título limpio y el texto propio de cada concierto,
+    para que la app muestre lo mismo que las landings y no el texto de la fuente.
+    No toca «titulo»: de él salen los enlaces #ev- ya compartidos."""
+    for ev in c.crudo.get("eventos", []):
+        if "_t" in ev:
+            ev["titulo_limpio"] = ev["_t"]
+            ev["texto"] = textos_concierto(ev, c)[0]
+        else:  # pasados o duplicados: no se muestran
+            ev.pop("titulo_limpio", None)
+            ev.pop("texto", None)
+    limpio_json = {**c.crudo,
+                   "eventos": [{k: v for k, v in ev.items() if not k.startswith("_")} for ev in c.crudo.get("eventos", [])],
+                   "cancelados": [{k: v for k, v in x.items() if not k.startswith("_")} for x in c.crudo.get("cancelados", [])]}
+    destino = RAIZ / c.conf["eventos"]
+    tmp = destino.with_suffix(".tmp")
+    tmp.write_text(json.dumps(limpio_json, ensure_ascii=False, indent=2), encoding="utf-8")
+    os.replace(tmp, destino)  # escritura atómica: la app nunca lee un JSON a medias
+
+
 # ── salida ──────────────────────────────────────────────────────────────────
 def generar(hoy=None):
     try:
@@ -643,6 +677,7 @@ def generar(hoy=None):
             if ev["_pagina"]:
                 ficheros[c.url("concierto", ev["_slug"])] = pagina_concierto(ev, c)
         nueva_memoria[cid] = dict(sorted(c.memoria.items()))
+        anotar_eventos(c)
         shutil.rmtree(RAIZ / cid, ignore_errors=True)
 
     for ruta, contenido in ficheros.items():
