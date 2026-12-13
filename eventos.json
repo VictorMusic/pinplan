@@ -1,175 +1,7 @@
 {
-  "actualizado": "2026-12-12T22:55:28.570191",
-  "total": 394,
+  "actualizado": "2026-12-13T02:35:15.916970",
+  "total": 381,
   "eventos": [
-    {
-      "titulo": "Reventador!",
-      "fecha": "2026-12-12",
-      "hora": "12:30",
-      "sala": "La Lata de Bombillas",
-      "url": "https://aragonenvivo.com/evento/reventador/",
-      "imagen": "https://aragonenvivo.com/wp-content/uploads/phpThumb_generated_thumbnail-21.jpg",
-      "descripcion": "Un minuto y una gota de Reventador! Sin voz y con vergüenza, como dos veces desnudos, traen su instro-surf los antes conocidos como A-Tunes. Amplis y guitarras hechos a mano por ellos mismos para ofrecerte el sonido limpio y cristalino que te haga volver a 1965. Si te gustan The Astronauts, Dick Dale, The Ventures o incluso Buzzcoks este es tu sitio.",
-      "tipo": "directo",
-      "visto": "2026-12-12",
-      "revisado": "2026-12-11"
-    },
-    {
-      "titulo": "Sotabosc",
-      "fecha": "2026-12-12",
-      "hora": "16:00",
-      "sala": "Centro Cívico la Almozara",
-      "url": "https://www.aragonmusical.com/agenda/sotabosc/",
-      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/12/71-DSC05942.jpg",
-      "descripcion": "Nace 50003 YARD, un nuevo ciclo de reggae en el Centro Cívico La Almozara El ciclo arranca el sábado 12 de diciembre con Sotabosc, proyecto autogestionado de Barcelona que combina reggae, dub y compromiso social. La jornada contará también con una sesión de Skank 45 desde la apertura de puertas. La cultura reggae y soundsystem",
-      "tipo": "directo",
-      "visto": "2026-12-12",
-      "revisado": "2026-12-10"
-    },
-    {
-      "titulo": "El Chojín",
-      "fecha": "2026-12-12",
-      "hora": "20:00",
-      "sala": "Sala López",
-      "url": "https://conciertos.club/zaragoza/conciertos/119561-el-chojin",
-      "imagen": "https://doc.conciertos.club/doc/c/2026/2026-9-25-concierto-de-el-chojin-en-bilbao-gira-balance-220261212.jpg",
-      "descripcion": "Hip-Hop",
-      "tipo": "directo",
-      "precio": 24.0,
-      "visto": "2026-12-12"
-    },
-    {
-      "titulo": "RUIDO",
-      "fecha": "2026-12-12",
-      "hora": "20:00",
-      "sala": "El Refugio del Crápula",
-      "url": "https://aragonenvivo.com/evento/ruido/",
-      "imagen": "https://aragonenvivo.com/wp-content/uploads/cartel-de-concierto-ruido-en-zaragoza.jpg",
-      "descripcion": "RUIDO ¡Zaragoza, es hora de hacer RUIDO! El próximo 12 de diciembre, a las 20:00, vendrá al Refugio del Crápula el grupo andorrano Ruido. Ven a dejar atrás la rutina, compartir una noche diferente y",
-      "tipo": "directo",
-      "visto": "2026-12-12",
-      "revisado": "2026-12-11"
-    },
-    {
-      "titulo": "Semohé",
-      "fecha": "2026-12-12",
-      "hora": "20:00",
-      "sala": "Moliner7 Terraza",
-      "url": "https://conciertos.club/zaragoza/conciertos/130467-semohe",
-      "imagen": "https://doc.conciertos.club/doc/c/2026/elultimoping_20261212.jpg",
-      "descripcion": "Mestizaje/Fusión",
-      "tipo": "directo",
-      "visto": "2026-12-12"
-    },
-    {
-      "titulo": "Apartamentos Acapulco",
-      "fecha": "2026-12-12",
-      "hora": "20:30",
-      "sala": "La Lata de Bombillas",
-      "url": "https://conciertos.club/zaragoza/conciertos/116377-apartamentos-acapulco",
-      "imagen": "https://conciertos.club/doc/a/2024/a_apartamentosacapulco.jpg",
-      "descripcion": "Pop-rock/Indie",
-      "tipo": "directo",
-      "visto": "2026-12-12"
-    },
-    {
-      "titulo": "Sr. Isasi + Cucumbers",
-      "fecha": "2026-12-12",
-      "hora": "20:30",
-      "sala": "La Casa del Loco",
-      "url": "https://www.aragonmusical.com/agenda/sr-isasi-cucumbers/",
-      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/03/Los-Cucumbers.jpg",
-      "descripcion": "Sr Isasi y The Cucumbers protagonizan una «Batalla de Rock» en La Casa del Loco Dos bandas aragonesas, dos propuestas diferentes y una misma pasión por la música en directo. Sr Isasi y The Cucumbers se subirán al escenario de La Casa del Loco el próximo 12 de diciembre, a las 20:30 h, para ofrecer una noche de guitarras, grandes canciones y mucha energía.",
-      "tipo": "directo",
-      "artistas": [
-        "Sr. Isasi",
-        "Cucumbers"
-      ],
-      "visto": "2026-12-12",
-      "revisado": "2026-12-10"
-    },
-    {
-      "titulo": "Los Boltancheros",
-      "fecha": "2026-12-12",
-      "hora": "20:30",
-      "sala": "La Campana Underground",
-      "url": "https://www.aragonmusical.com/agenda/los-boltancheros-2/",
-      "imagen": "",
-      "descripcion": "El origen de \"Los BolTanCheros\" surgió en una conversación de músicos recordando viejas canciones que, a pesar del paso de muchos años, seguían rondando por nuestras cabezas con insistencia, de ahí surgió la idea de formar un grupo para recrear esas canciones que forman parte de nuestra memoria musical y que nos vienen acompañando a",
-      "tipo": "directo",
-      "visto": "2026-12-12",
-      "revisado": "2026-12-10"
-    },
-    {
-      "titulo": "Lizzy and The Banshees. Tributo a Siouxsie & The Banshees",
-      "fecha": "2026-12-12",
-      "hora": "21:00",
-      "sala": "La Casa del Loco",
-      "url": "https://conciertos.club/zaragoza/conciertos/115892-lizzy-and-the-banshees-tributo-a-siouxsie-the-banshees",
-      "imagen": "",
-      "descripcion": "Versiones/Tributos · Entradas desde 24,64 €",
-      "precio": 24.64,
-      "tipo": "tributo",
-      "visto": "2026-12-12",
-      "revisado": "2026-12-10"
-    },
-    {
-      "titulo": "Bunbury",
-      "fecha": "2026-12-12",
-      "hora": "21:00",
-      "sala": "Pabellón Príncipe Felipe",
-      "url": "https://conciertos.club/zaragoza/conciertos/114264-bunbury",
-      "imagen": "https://conciertos.club/doc/a/2020/a_bunbury.jpg",
-      "descripcion": "Pop-rock/Indie · Entradas desde 88 €",
-      "precio": 88.0,
-      "tipo": "directo",
-      "visto": "2026-12-12"
-    },
-    {
-      "titulo": "Marcú + Direi",
-      "fecha": "2026-12-12",
-      "hora": "21:00",
-      "sala": "Sala Creedence",
-      "url": "https://conciertos.club/zaragoza/conciertos/130470-marcu-direi",
-      "imagen": "https://doc.conciertos.club/doc/c/2026/marcudireien_20261212.jpg",
-      "descripcion": "Varios · Entradas desde 10 €",
-      "precio": 10.0,
-      "tipo": "directo",
-      "artistas": [
-        "Marcú",
-        "Direi"
-      ],
-      "visto": "2026-12-12"
-    },
-    {
-      "titulo": "Surströmming + Eli Lovis + Dreem Ripper",
-      "fecha": "2026-12-12",
-      "hora": "21:00",
-      "sala": "Pub Utopia",
-      "url": "https://www.aragonmusical.com/agenda/surstromming-eli-lovis-dreem-ripper/",
-      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2023/12/Eli-Lovis-scaled.jpg",
-      "descripcion": "",
-      "tipo": "directo",
-      "artistas": [
-        "Surströmming",
-        "Eli Lovis",
-        "Dreem Ripper"
-      ],
-      "visto": "2026-12-12",
-      "revisado": "2026-12-10"
-    },
-    {
-      "titulo": "Klack. Tributo a Motorhead",
-      "fecha": "2026-12-12",
-      "hora": "22:00",
-      "sala": "Sala Z",
-      "url": "https://conciertos.club/zaragoza/conciertos/125905-klack-tributo-a-motorhead",
-      "imagen": "https://doc.conciertos.club/doc/c/2026/klacktribu_20261212.jpg",
-      "descripcion": "Versiones/Tributos · Entradas desde 5 €",
-      "precio": 5.0,
-      "tipo": "tributo",
-      "visto": "2026-12-12"
-    },
     {
       "titulo": "Desconcierto con ESTER VALLEJO",
       "fecha": "2026-12-13",
@@ -180,7 +12,7 @@
       "descripcion": "Ester Vallejo es una cantante, percusionista y compositora aragonesa cuya música propone una combinación rica y emotiva de sonidos de raíz, armonías vocales y letras con profundos mensajes. Todo ello envuelto en la sensibilidad y la honestidad que caracteriza sus propuestas artísticas. Tras su primer álbum, Maremágnum (2020), Ester sigue explorando la fusión entre lo",
       "tipo": "directo",
       "precio": 10.5,
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-10"
     },
     {
@@ -192,7 +24,7 @@
       "imagen": "https://aragonenvivo.com/wp-content/uploads/d1432d27f73f.webp",
       "descripcion": "THE SWING CATS – Música para escuchar, música para bailar. Este domingo nos trasladamos a la Época Dorada Americana de la mano de cinco músicos zaragozanos que, desde 2017, recuperan la esencia y la",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-10"
     },
     {
@@ -204,7 +36,7 @@
       "imagen": "https://auditoriozaragoza.com/wp-content/uploads/2026/01/BRENNO-AMBROSINI-scaled-e1769776901755-wpv_400x400_center_center.jpg",
       "descripcion": "Programa Tres sonatas de Beethoven: Sonata n.º 21 en Do mayor, Op. 53 “Waldstein” Sonata n.º 23 en Fa menor, Op. 57 “Appassionata” Sonata n.º 32 en Do menor, Op. 111 (su testamento poético) Precio entradas Plateas: 26 € Anfiteatros: 20 € Escenario: 11 €",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-10"
     },
     {
@@ -217,7 +49,7 @@
       "descripcion": "Jazz/Swing · Entradas desde 12 €",
       "precio": 12.0,
       "tipo": "directo",
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "NOE & the Bobifaces",
@@ -229,7 +61,7 @@
       "descripcion": "Entrada libre",
       "precio": 0.0,
       "tipo": "directo",
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "Lo Mejor de Hans Zimmer. Candlelight",
@@ -242,7 +74,7 @@
       "precio": 29.0,
       "tipo": "candlelight",
       "recurrente": true,
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "Camerata Virtuosi",
@@ -253,7 +85,7 @@
       "imagen": "https://auditoriozaragoza.com/wp-content/uploads/2026/08/camerata-virtuosi-wpv_400x400_center_center.jpg",
       "descripcion": "Solistas: JOAQUÍN PÁLL PALOMARES, violín solista JOAQUÍN PALOMARES, violín solista REZART KAPETANI, violín ABRAHAM PARRA, violín CHRISTIAN CASANOVA, violín DAVID FONS, viola HERWIG CORYN, violonchelo SERAFÍN RUBENS, contrabajo De Venecia a Buenos Aires: tres siglos de un mismo paisaje musical En la historia de la música existen pocas...",
       "tipo": "clasica",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-10"
     },
     {
@@ -265,7 +97,7 @@
       "imagen": "https://doc.conciertos.club/doc/c/2026/cyrilkamer_20261214.jpg",
       "descripcion": "Hip-Hop",
       "tipo": "directo",
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "Open Piano. Trío Elián.",
@@ -276,7 +108,7 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/11/event_l_Open_piano._EliC3A1n.jpg",
       "descripcion": "Enrique Bagaría PIANOAnne Matxain VIOLÍNJosep Trescolí VIOLONCHELO",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-10"
     },
     {
@@ -289,7 +121,7 @@
       "descripcion": "Versiones/Tributos · Entrada libre",
       "precio": 0.0,
       "tipo": "tributo",
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "Gracias, Balsa",
@@ -301,7 +133,7 @@
       "descripcion": "",
       "tipo": "directo",
       "precio": 10.95,
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -313,7 +145,7 @@
       "imagen": "https://aragonenvivo.com/wp-content/uploads/unnamed-3-4.jpg",
       "descripcion": "Tendremos la oportunidad de escuchar las canciones del disco de LAGRIMAS de MERMELADA en directo 38 años después en un contundente directo y disfrutaremos también del sonido garagero de una de las bandas locales más difundidas en el mundo entero, LOS FURTIVOS. Todo ello en una fiesta amenizada por el DJ Javi Gayoso del Pub INTERFERENCIAS.",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -325,7 +157,7 @@
       "imagen": "",
       "descripcion": "Metal/Rock duro",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-10",
       "artistas": [
         "The Fall Of Atlantis",
@@ -341,7 +173,7 @@
       "imagen": "https://aragonenvivo.com/wp-content/uploads/de085f078896.webp",
       "descripcion": "GORKA HIPOLITO \"Somos Cenutrios\" es un espectáculo de stand up (un monólogo de comedia de toda la vida) construido sobre una filosofía muy clara: somos cenutrios, y la mayoría de las veces ni siquiera",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-10"
     },
     {
@@ -354,7 +186,7 @@
       "descripcion": "Rock and roll/Garage · Entradas desde 25 €",
       "precio": 25.0,
       "tipo": "directo",
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "Fernandocosta",
@@ -366,7 +198,7 @@
       "descripcion": "Gira \"Amor y Dolor\" - Inverfest -",
       "tipo": "directo",
       "precio": 35.0,
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "Entreveradas",
@@ -378,7 +210,7 @@
       "descripcion": "Folk · Entradas desde 12 €",
       "precio": 12.0,
       "tipo": "directo",
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "Relojes",
@@ -389,7 +221,7 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2019/06/AmbarZmusic-Rosin-de-palo-Luis-Lorente-07.jpg",
       "descripcion": "RELOJES Una movida de Rosin de Palo, Mejor Sordo, Maiky Maik, Alberto Monreal y Alba Calva. Una instalación/ performance acción sonora donde cada segundo cuenta. Formación anterior mente conocida como MUELLES, ahora llegan con todos los RELOJES.",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-10"
     },
     {
@@ -401,7 +233,7 @@
       "imagen": "https://s3.eu-central-1.amazonaws.com/images.jacksonlive.es/upload/concerts/hd/446021763393457.jpg",
       "descripcion": "El artista de música urbana Fernandocosta ha confirmado las fechas de su esperada gira \"Amor de Barrio Tour\", que recorrerá siete ciudades españolas a partir de...",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-10"
     },
     {
@@ -414,7 +246,7 @@
       "descripcion": "Versiones/Tributos · Entradas desde 45 €",
       "precio": 45.0,
       "tipo": "tributo",
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "Copacabana",
@@ -426,7 +258,7 @@
       "descripcion": "Versiones/Tributos · Entradas desde 25 €",
       "precio": 25.0,
       "tipo": "tributo",
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "Ed Sheeran y Coldplay. Candlelight",
@@ -438,7 +270,7 @@
       "descripcion": "Versiones/Tributos · Entradas desde 29 €",
       "precio": 29.0,
       "tipo": "candlelight",
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "Pablo P , Fernando P. y Mariano B. – DOCTOR BAILONGO Y LOS HIPERTENSOS",
@@ -449,7 +281,7 @@
       "imagen": "https://aragonenvivo.com/wp-content/uploads/cartel-navideno-vintage-de-doctor-bailongo.jpg",
       "descripcion": "DOCTOR BAILONGO \"Dr. Bailongo y los Hipertensos\" ¿Quién dijo que el blues era solo tristeza? Pablo Pellicer , Fernando Pardos y Mariano Bartolomé presentan Dr. Bailongo y los Hipertensos, un trío que",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-10"
     },
     {
@@ -461,7 +293,7 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/12/event_l_INECC81SyDAVIDcartelNewCCNORTE26_A4_B.jpg",
       "descripcion": "Un concierto único. Dos voces increíbles con el mismo ADN.PADRE E HIJA juntos en el escenario. Un formato acústico lleno de calidad, talento y complicidad. Guitarra, teclado y sus dos voces virtuosas llenas de magia interpretando grandes canciones de toda la vida y temas propios. Acompañados al piano y bajo por el gran multi instrumentista",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-10"
     },
     {
@@ -477,7 +309,7 @@
         "Induma",
         "direi"
       ],
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-10"
     },
     {
@@ -489,7 +321,7 @@
       "imagen": "https://conciertos.club/doc/a/2018/a_diegoelcigala.jpg",
       "descripcion": "Flamenco/Copla",
       "tipo": "directo",
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "Delacueva",
@@ -501,7 +333,7 @@
       "descripcion": "Pop-rock/Indie · Entradas desde 12 €",
       "precio": 12.0,
       "tipo": "directo",
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "Shake-a-round Los Torontos",
@@ -513,7 +345,7 @@
       "descripcion": "Rock and roll/Garage · Entradas desde 15 €",
       "precio": 15.0,
       "tipo": "directo",
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "Depedro",
@@ -525,7 +357,7 @@
       "descripcion": "Gira Furia y Calma",
       "tipo": "directo",
       "precio": 30.0,
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "El Bis y los Preslis",
@@ -536,7 +368,7 @@
       "imagen": "https://aragonenvivo.com/wp-content/uploads/e92267b191f9.webp",
       "descripcion": "El Bis y los Preslis «BLUES CHRISTMAS». El Bis y los Preslis es una banda zaragozana dedicada a rendir homenaje al legado de Elvis Presley, combinando fidelidad musical con un estilo escénico vibrante",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -548,7 +380,7 @@
       "imagen": "https://aragonenvivo.com/wp-content/uploads/05dbe2b470c8.webp",
       "descripcion": "El grupo zaragozano Los Modos presenta su nuevo disco en vinilo titulado Cuarenta: un EP de 12 pulgadas a 45 rpm con cuatro pildorazos muy Modos. Y el mejor modo de hacerlo es con un concierto muy",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -560,7 +392,7 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/12/event_l_1000038165.jpg",
       "descripcion": "Cristian Baquero, músico Zaragozano y afinador de pianos, vuelve al Corazón Verde para conmemorar el aniversario de la muerte de Freddie Mercury. Músico de formación clásica pero corazón rockero, Cristian nos acerca el repertorio de Queen de una forma íntima y personal con su espectáculo \"Una Noche Con La Reina\". Un formato que desnuda el",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-10"
     },
     {
@@ -572,7 +404,7 @@
       "imagen": "https://doc.conciertos.club/doc/c/2026/poster-1785666329.jpg",
       "descripcion": "Blue Brothers Tribute Band. Concierto en Sala Z, Zaragoza (Zaragoza) el Sábado 19 de Diciembre de 2026.",
       "tipo": "tributo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-10"
     },
     {
@@ -585,7 +417,7 @@
       "descripcion": "Flamenco/Copla · Entradas desde 68 €",
       "precio": 68.0,
       "tipo": "directo",
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "Clásicos Navideños. Candlelight",
@@ -597,7 +429,7 @@
       "descripcion": "Clásica · Entradas desde 23 €",
       "precio": 23.0,
       "tipo": "candlelight",
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "TEENAGE CHANEL ¡¡CHRISTMAS PARTY!!",
@@ -609,7 +441,7 @@
       "descripcion": "",
       "tipo": "directo",
       "precio": 12.0,
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -621,7 +453,7 @@
       "imagen": "https://aragonenvivo.com/wp-content/uploads/bf5839a315f7.webp",
       "descripcion": "Bateristas Zaragoza, es una pequeña asociación que aglutina a gran parte de los músicos amantes de la batería de Zaragoza. Entre las diversas actividades que realizan a lo largo del año (Masterclass",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -633,7 +465,7 @@
       "imagen": "https://auditoriozaragoza.com/wp-content/uploads/2026/12/image001-scaled-wpv_400x400_center_center.jpg",
       "descripcion": "Organiza Asociación Orquesta Escuela Zaragoza La Orquesta Escuela Zaragoza celebra su décimo aniversario con un concierto muy especial en el Auditorio de Zaragoza. Bajo el título «Orquesta Escuela: 10 años tocando y luchando», la Orquesta Escuela Solidaria nos invita a recorrer algunos de los momentos más representativos de...",
       "tipo": "clasica",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-10"
     },
     {
@@ -646,7 +478,7 @@
       "descripcion": "",
       "tipo": "directo",
       "precio": 15.0,
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -659,7 +491,7 @@
       "descripcion": "Clásica · Entradas desde 23 €",
       "precio": 23.0,
       "tipo": "candlelight",
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "Cercegada",
@@ -670,7 +502,7 @@
       "imagen": "https://aragonenvivo.com/wp-content/uploads/fa424f8e985a.webp",
       "descripcion": "Cercegada existe desde 2023, desde entonces ha ido evolucionando hasta alcanzar su formación actual. Durante estos años hemos estado ensayando las canciones que nosotros mismos componemos y dando",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -683,7 +515,7 @@
       "descripcion": "Americana/Folk Rock/Country · Entrada libre",
       "precio": 0.0,
       "tipo": "directo",
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "Lo Mejor de Hans Zimmer. Candlelight",
@@ -696,7 +528,7 @@
       "precio": 29.0,
       "tipo": "candlelight",
       "recurrente": true,
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "16º Pequepop: The Cucumbers Kids",
@@ -719,7 +551,7 @@
       "imagen": "https://auditoriozaragoza.com/wp-content/uploads/2026/11/CONCIERTO-NAVIDAD-HARMONIA-2026-wpv_400x400_center_center.jpeg",
       "descripcion": "La Orquesta Laudística HARMONÍA se funda el año 1979, bajo la dirección de Don Antonio Galindo Trasobares, con la intención de difundir la música clásica ejecutada con instrumentos de pulso y púa. Ha sido rondalla oficial en los principales certámenes de jota aragonesa. Participó en la grabación de...",
       "tipo": "clasica",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-10"
     },
     {
@@ -731,7 +563,7 @@
       "imagen": "https://auditoriozaragoza.com/wp-content/uploads/2026/12/Carmina-Burana-21-de-diciembre-Coro-Amici-Musicae-horizontal-wpv_400x400_center_center.png",
       "descripcion": "El Coro Amici Musicae produce y presenta este gran espectáculo musical y coreográfico, con una coreografía contemporánea diseñada ‘ad hoc’ y con toda la fuerza de la música compuesta por Carl Orff sobre textos medievales ordenados como cantata o gran poema sinfónico, el famoso Carmina Burana. Todas las...",
       "tipo": "clasica",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-10"
     },
     {
@@ -743,7 +575,7 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/12/event_l_pequepop_2027_DEFI_copia.jpg",
       "descripcion": "",
       "tipo": "directo",
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "Seven",
@@ -755,7 +587,7 @@
       "descripcion": "Versiones/Tributos · Entrada libre",
       "precio": 0.0,
       "tipo": "tributo",
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "El Lago de los Cisnes",
@@ -766,7 +598,7 @@
       "imagen": "https://auditoriozaragoza.com/wp-content/uploads/2026/04/banners-ballet-internacional-cisnes-ads-Google-display-1080x1080-169.jpg",
       "descripcion": "El aclamado Ballet Clásico Internacional, ganador de varios premios nacionales al mejor espectáculo de danza, representará la gran joya del ballet clásico: El lago de los cisnes. En su fiesta de cumpleaños, el Príncipe Sigfrido recibe la noticia de que en el próximo baile deberá elegir esposa. A...",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-10"
     },
     {
@@ -779,7 +611,7 @@
       "descripcion": "¡Noche de Micro Abierto con Con V de Voz en Rock and Blues! En Rock and Blues Café, nos encanta ser el escenario donde la magia del talento local cobra vida. Por eso, cada mes abrimos nuestras puertas",
       "tipo": "directo",
       "precio": 0.0,
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-12"
     },
     {
@@ -791,7 +623,7 @@
       "imagen": "https://www.teatrodelasesquinas.com/img/image/fotos/portadawebconciertonavidad2026.webp",
       "descripcion": "Concierto de Navidad",
       "tipo": "directo",
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "Florida & Hermosso",
@@ -803,7 +635,7 @@
       "descripcion": "Los culpables de que nadie sepa quién es Florida y quién es Hermosso… (y tampoco importa). Hermosso, con doble s. Isabel Palacín + César Gimeno. Desde 2015, electrúñica de autor y fiesta con criterio",
       "tipo": "directo",
       "precio": 0.0,
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-12"
     },
     {
@@ -815,7 +647,7 @@
       "imagen": "https://aragonenvivo.com/wp-content/uploads/ec337e2c11ed.webp",
       "descripcion": "ROBERTO GANDUL Y LAURA RUIZ Giulietta y Federico\" son Laura Ruiz Martínez (Los Gandules, Los Ases del Jiloca, Hillbilly Mongows) y Roberto Montañés (Los Gandules, Berzas...). Giulietta y Federico se",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-12"
     },
     {
@@ -827,7 +659,7 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/11/event_l_Giulietta__Post_de_Instagram__4_5__.png",
       "descripcion": "\"Giuletta y Federico\" son Laura Ruiz Martínez (Los Gandules, Los Ases del Jiloca, Hillbilly Mongows) y Roberto Montañés (Los Gandules, Berzas...). Giuletta y Federico se conocieron en el restaurante Rugantino de Trastevere en la famosa fiesta de cumpleaños de la condesa Olghina di Robilant en 1958, mientras trabajaban de camareros. Los bajos salarios del restaurante",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-10"
     },
     {
@@ -840,19 +672,19 @@
       "descripcion": "Rock/Rock Alternativo · Entrada libre",
       "precio": 0.0,
       "tipo": "directo",
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "Callese Señora (noche)",
       "fecha": "2026-12-26",
       "hora": "12:30",
       "sala": "Rock & Blues Café",
-      "url": "https://www.rockandbluescafe.com/conciertos/callese-senora-zaragoza-26-12-2026/",
-      "imagen": "https://www.sweetcaroline.app/backoffice/eventos/26-12-2026-CALLESE-SE%C3%91ORA/foto.jpg",
-      "descripcion": "CALLESE SEÑORA en Zaragoza el 26 de diciembre de 2026 a las 12:30 en Rock & Blues Café Zaragoza. VERSIONES. Información y entradas.",
+      "url": "https://aragonenvivo.com/evento/callese-senora-4/",
+      "imagen": "https://aragonenvivo.com/wp-content/uploads/842bd2681134.webp",
+      "descripcion": "Grupo tributo a los primeros discos de Siniestro Total.",
       "tipo": "directo",
-      "visto": "2026-12-12",
-      "revisado": "2026-12-10"
+      "visto": "2026-12-13",
+      "revisado": "2026-12-13"
     },
     {
       "titulo": "Cállese señora. Tributo a Siniestro Total",
@@ -864,19 +696,18 @@
       "descripcion": "Versiones/Tributos · Entradas desde 14 €",
       "precio": 14.0,
       "tipo": "tributo",
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
-      "titulo": "Vertical",
+      "titulo": "Descubriendo a Extremoduro",
       "fecha": "2026-12-26",
-      "hora": "12:30",
-      "sala": "Moliner7 Terraza",
-      "url": "https://www.aragonmusical.com/agenda/vertical-2/",
-      "imagen": "",
-      "descripcion": "",
+      "hora": "17:00",
+      "sala": "Teatro de las Esquinas",
+      "url": "https://aragonenvivo.com/evento/descubriendo-a-extremoduro/",
+      "imagen": "https://aragonenvivo.com/wp-content/uploads/17ae31ed16f3.webp",
+      "descripcion": "Rock en familia",
       "tipo": "directo",
-      "visto": "2026-12-12",
-      "revisado": "2026-12-10"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "Funk Attack, R de Rumba y Pendejo",
@@ -887,7 +718,7 @@
       "imagen": "",
       "descripcion": "Un homenaje a las salas que marcaron nuestra historia. TE DEBO UN BAILE reúne a quienes dieron vida a las salas de música de Zaragoza. Cada edición está dedicada a un espacio que cerró sus puertas y recupera su música, sus recuerdos y las relaciones que nacieron allí. El punto de partida son las aportaciones",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-10"
     },
     {
@@ -900,10 +731,10 @@
       "descripcion": "Clásica · Entradas desde 23 €",
       "precio": 23.0,
       "tipo": "candlelight",
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
-      "titulo": "Múltipla",
+      "titulo": "Múltipla. Primer pase. 19h",
       "fecha": "2026-12-26",
       "hora": "18:30",
       "sala": "La Lata de Bombillas",
@@ -912,7 +743,7 @@
       "descripcion": "Entradas desde 11,99 €",
       "precio": 11.99,
       "tipo": "directo",
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "MORRICONE + 100 AÑOS DE CINE. Royal Film Concert Orchestra",
@@ -923,7 +754,7 @@
       "imagen": "https://doc.conciertos.club/doc/c/2026/morriconey10_20261226.jpg",
       "descripcion": "Versiones/Tributos",
       "tipo": "tributo",
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "Tributo a Michael Jackson. Candlelight",
@@ -935,7 +766,7 @@
       "descripcion": "Versiones/Tributos · Entradas desde 22 €",
       "precio": 22.0,
       "tipo": "candlelight",
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "La Séptima Farola",
@@ -946,31 +777,20 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2023/05/WhatsApp-Image-2026-03-10-at-21.22.48.jpeg",
       "descripcion": "LA SÉPTIMA FAROLA — ENTRE NOTAS Y SILENCIOS ¡Despedimos el año a lo grande! La Séptima Farola llega a Sala La Ley Seca con su gira «Entre Notas y Silencios» en un concierto muy especial para cerrar el año como se merece: con música, emoción y mucha energía en directo. Una noche para cantar, sentir",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
       "titulo": "Alma Animal",
       "fecha": "2026-12-26",
-      "hora": "22:00",
+      "hora": "21:30",
       "sala": "La Casa del Loco",
-      "url": "https://www.aragonmusical.com/agenda/alma-animal-2/",
-      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2019/10/alma-animal.jpg",
+      "url": "https://aragonenvivo.com/evento/alma-animal-2/",
+      "imagen": "https://aragonenvivo.com/wp-content/uploads/15b59cafb878.webp",
       "descripcion": "⏰ 21:30h Apertura Puertas ⏰ 22:00h Concierto ENTRADAS LIBRE ALMA ANIMAL PRESENTA SU NUEVO DISCO «TODOLOGÍA» Alma Animal vuelve a casa. El próximo sábado 26 de diciembre de 2026, la formación",
       "tipo": "directo",
-      "visto": "2026-12-12",
-      "revisado": "2026-12-10"
-    },
-    {
-      "titulo": "Descubriendo a Extremoduro",
-      "fecha": "2026-12-26",
-      "hora": "",
-      "sala": "Teatro de las Esquinas",
-      "url": "https://www.teatrodelasesquinas.com/es/programacion/c/937-descubriendo-a-extremoduro.html",
-      "imagen": "https://www.teatrodelasesquinas.com/img/image/fotos/descubriendoaextremoduroportadaweb.webp",
-      "descripcion": "Rock en familia",
-      "tipo": "directo",
-      "visto": "2026-12-12"
+      "visto": "2026-12-13",
+      "revisado": "2026-12-13"
     },
     {
       "titulo": "Songs Shane Sang",
@@ -981,7 +801,7 @@
       "imagen": "",
       "descripcion": "",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-10"
     },
     {
@@ -994,7 +814,7 @@
       "descripcion": "Versiones/Tributos · Entradas desde 23 €",
       "precio": 23.0,
       "tipo": "candlelight",
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "Gran Concierto de Año Nuevo 2027 de Zaragoza",
@@ -1005,7 +825,7 @@
       "imagen": "https://auditoriozaragoza.com/wp-content/uploads/2026/06/Concierto-ano-nuevo-2027-scaled-wpv_400x400_center_center.jpg",
       "descripcion": "Orquesta Sinfónica Ciudad de Zaragoza Laura Pérez Soria, directora invitada Eduardo Aladrén, tenor Estudio de Danza María de Ávila El Gran Concierto de Año Nuevo se ha consolidado como una de las tradiciones musicales y culturales más arraigadas de la Navidad aragonesa. Desde hace ya quince años, Zaragoza...",
       "tipo": "clasica",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-10"
     },
     {
@@ -1018,7 +838,7 @@
       "descripcion": "Gira The Seventh Chieftain",
       "tipo": "directo",
       "precio": 25.0,
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "Jazz & Jam Vol VII",
@@ -1030,7 +850,7 @@
       "descripcion": "El trompetista Álvaro Ocón y el saxofonista y flautista Dani Miguel representan una nueva generación del jazz aragonés con proyección internacional. Sus trayectorias confluyen en el Jazzcampus de Basilea, donde han ampliado su formación en contacto con grandes referentes de la escena internacional.",
       "precio": 0.0,
       "tipo": "jam",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-10"
     },
     {
@@ -1042,7 +862,7 @@
       "imagen": "https://auditoriozaragoza.com/wp-content/uploads/2026/11/esenZia-wpv_400x400_center_center.jpeg",
       "descripcion": "El legado nos sostiene, el recuerdo nos hace volver y la emoción encuentra su voz cuando la música y el baile se unen. Se cumplen diez años de historia, diez años desde que nuestro corazón empezó a la latir más fuerte, siendo un compás que está más vivo...",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-10"
     },
     {
@@ -1054,7 +874,7 @@
       "imagen": "",
       "descripcion": "No es una broma pesada... Es el mejor concierto para acabar este maldito 2026!!!",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-10"
     },
     {
@@ -1066,7 +886,7 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/12/event_l_7ee39d68-561e-4a3a-92f2-ee285df20750l.png",
       "descripcion": "¡MAGNO ACONTECIMIENTO EN LA HEROICA E INMORTAL CIUDAD DE ZARAGOZA! El próximo lunes veintiocho de diciembre de dos mil veintiséis, el insigne dúo valenciano YO DIABLO comparecerá ante la afición aragonesa en la prestigiosa SALA Z, donde estos dos diestros darán cumplida muestra de su arte y bravura, alternando las suertes de su nuevo repertorio",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-10"
     },
     {
@@ -1078,7 +898,7 @@
       "imagen": "https://doc.conciertos.club/doc/c/2026/elmesiasconc_20261229.jpg",
       "descripcion": "Clásica",
       "tipo": "clasica",
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "Eternamente Pablo. Tributo a Pablo Milanés",
@@ -1090,7 +910,7 @@
       "descripcion": "Homenaje a Pablo Milanés",
       "tipo": "tributo",
       "precio": 25.0,
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "Lynn Milanés",
@@ -1101,7 +921,7 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2022/03/IMG_3671.jpg",
       "descripcion": "El homenaje más emotivo a Pablo Milanés llega de la mano de su hija, Lynn Milanés, en un recorrido por los grandes éxitos de uno de los artistas más universales de la música en español. Un repertorio único interpretado por la extraordinaria voz del músico cubano Andrés James, tras su paso por La Voz de",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-10"
     },
     {
@@ -1113,7 +933,7 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/11/utt_clasica_immersiva_zaragoza_30_12_1080x1350-e1795513256404.jpg",
       "descripcion": "Clásica Inmersiva es un espectáculo musical en vivo donde la música clásica se encuentra con la tecnología visual inmersiva. La interpretación en directo, las proyecciones de gran formato y la iluminación se unen para crear una experiencia audiovisual única. ‍ El programa reúne obras de Franz Schubert, Frédéric Chopin, Ludovico Einaudi y Yann Tiersen, guiando",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-10"
     },
     {
@@ -1126,7 +946,7 @@
       "descripcion": "Entrada libre",
       "precio": 0.0,
       "tipo": "directo",
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "El Capitan Elefante",
@@ -1137,7 +957,7 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/12/event_l_EL_CAPITAN_ELEFANTE_3.jpeg",
       "descripcion": "De las cenizas del grupo baracaldés Arde Asia nace en 2013 El Capitan Elefante, formación de pop rock liderada por Javier Marcos (ex-Arde Asia) y completada por Jaime Marcos, Josean Valle y Lander Urgoiti. Toman su nombre de una novela de Martin Page, una historia en el contexto de una época de estupidez política y",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-10"
     },
     {
@@ -1150,7 +970,7 @@
       "descripcion": "",
       "precio": 20.0,
       "tipo": "directo",
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "The Eric Clapton Experience",
@@ -1161,7 +981,7 @@
       "imagen": "https://www.teatrodelasesquinas.com/img/image/fotos/clapton2.webp",
       "descripcion": "Vive una noche mágica con THE ERIC CLAPTON EXPERIENCE, la gira definitiva tributo a “Slowhand”. La banda, liderada por el virtuoso Xavier Soranells, recorre más de cinco décadas de historia musical, desde los míticos riffs de Cream, The Bluesbreakers y Derek & The Dominos, hasta los éxitos más emblemáticos de la carrera en solitario de Clapton, como “Layla” y “Tears in Heaven”.",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-10"
     },
     {
@@ -1173,7 +993,7 @@
       "imagen": "https://s3.eu-central-1.amazonaws.com/images.jacksonlive.es/upload/concerts/hd/544331795369370.jpg",
       "descripcion": "",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-10"
     },
     {
@@ -1185,7 +1005,7 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/02/21-20260205-La-doloritas-Rock-and-Blues-Luis-Lorente_.jpg",
       "descripcion": "Tenemos el enorme placer de anunciar la quinta edición de THE GREAT BIG CHRISTMAS-NEW YEAR PARTY que se celebrará el próximo sábado 2 de enero en la legendaria sala La Lata de Bombillas un evento posible gracias a la fundamental implicación de Javier Benito. Las fiestas navideñas son días de celebración, pero también el momento",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-10"
     },
     {
@@ -1198,7 +1018,7 @@
       "descripcion": "Versiones/Tributos · Entrada libre",
       "precio": 0.0,
       "tipo": "tributo",
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "Mambo! Party",
@@ -1209,7 +1029,7 @@
       "imagen": "",
       "descripcion": "Comenzar el año con garbo y estilo es un gesto que puede tener varias consecuencias, todas ellas interesantes. Por un lado, supone dar una pirueta de las que marcan el camino e, incluso, llegan a cambiar vidas (o los colores que las adornan); también se trata de una ocasión perfecta para huir de los lugares",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-10"
     },
     {
@@ -1221,7 +1041,7 @@
       "imagen": "https://auditoriozaragoza.com/wp-content/uploads/2026/11/1_FC_2027_01_03-wpv_400x400_center_center.jpg",
       "descripcion": "SINFÓNICA CIUDAD DE ZARAGOZA ESTUDIO DE DANZA MARÍA DE AVILA (Coreografías de Antonio Ayesta y Claudia Faci) LAURA PÉREZ SORIA, DIRECTORA INVITADA SINFÓNICA CIUDAD DE ZARAGOZA La Sinfónica Ciudad de Zaragoza se ha presentado en los principales ciclos del Auditorio de Zaragoza además de en otras ciudades...",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-10"
     },
     {
@@ -1234,7 +1054,7 @@
       "descripcion": "Ariadna Redondo es una cantante, pianista y compositora aragonesa cuyo universo musical parte de la voz y el piano para explorar nuevas formas de expresión. Su música tiene sus raíces en el pop de autor, enriquecido por influencias de distintos géneros, la electrónica y la experimentación sonora.",
       "precio": 0.0,
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-10"
     },
     {
@@ -1246,7 +1066,7 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/12/event_l_1000038226.jpg",
       "descripcion": "Comenzamos 2027 con El Mantel de Noa, el dúo formado por Miguel Ángel Fraile y Pilar Gonzalvo, dedicado a las músicas de raíz europea. Cuenta en su repertorio con temas de origen sefardí, andalusí, tradicional ibérico, de Aragón, así como de diversos países europeos (Armenia, Irlanda, Italia, Bulgaria, Serbia, Rumanía, Suecia, Ucrania) y temas de",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-10"
     },
     {
@@ -1259,7 +1079,7 @@
       "descripcion": "",
       "precio": 16.5,
       "tipo": "directo",
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "+dMANÁ (Tributo a Maná)",
@@ -1271,7 +1091,7 @@
       "descripcion": "Versiones/Tributos · Entradas desde 32 €",
       "precio": 32.0,
       "tipo": "tributo",
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "AMAR ES COMBATIR SHOW – 20 ANIVERSARIO",
@@ -1294,7 +1114,7 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/12/corazon_enero_27.jpg",
       "descripcion": "Corazón ya tiene fecha para su próximo lanzamiento. El cuarteto zaragozano publicará el 22 de diciembre de 2026 su nuevo EP, titulado ‘Memorias, máquinas y dirigibles’. El EP verá la luz dentro del catálogo de Repetidor, sello independiente de referencia en la escena estatal. El EP estará compuesto por ‘Ceoloco McPherson’, ‘El Nido’, ‘El Corazón",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-10"
     },
     {
@@ -1306,7 +1126,7 @@
       "imagen": "",
       "descripcion": "DAMN NAZION vuelve a la Sala Creedence. ¡Con Z de Zaragoza! Un nuevo comienzo de año y un singular regalo de Reyes. DAMN NAZION regresa a la Sala Creedence, un lugar muy especial para esta banda",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-10"
     },
     {
@@ -1318,7 +1138,7 @@
       "imagen": "",
       "descripcion": "Bbanda cuyo nexo común ha sido la escuela municipal de música moderna, enfocada en versiones y caras B de clásicos del rock. Cream, Jimmy Hendrix, Bowie, Tom Petty, The Cranberries, Sade o Brian Adams",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-10"
     },
     {
@@ -1331,7 +1151,7 @@
       "descripcion": "Rock/Rock Alternativo · Entradas desde 17,50 €",
       "precio": 17.5,
       "tipo": "directo",
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "Tributo A Estopa Y Melendi",
@@ -1342,7 +1162,7 @@
       "imagen": "",
       "descripcion": "⏰ 20:00h Apertura Puertas ⏰ 20:30h Comienzo Conciertos ENTRADAS 🎟️ Anticipada 16€ + g.g. 🎟️ Taquilla 20€ Prepárate para una noche inolvidable con el festival Partiendo La Pana, dos tributos integrados",
       "tipo": "tributo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-10"
     },
     {
@@ -1355,7 +1175,7 @@
       "descripcion": "Moonshine Wagon es una banda de bluegrass heavy de ritmo acelerado formada en el País Vasco en 2013. En 10 años han grabado 4 álbumes de estudio y han realizado más de 1000 conciertos en toda Europa y parte de América, convirtiéndose en una de las bandas más activas y reconocidas de su escena.",
       "precio": 0.0,
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-10"
     },
     {
@@ -1367,7 +1187,7 @@
       "imagen": "https://www.teatrodelasesquinas.com/img/image/fotos/3789.png",
       "descripcion": "Tributo a Héroes del Silencio",
       "tipo": "tributo",
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "Modelo",
@@ -1379,7 +1199,7 @@
       "descripcion": "Pop-rock/Indie · Entradas desde 29,70 €",
       "tipo": "directo",
       "precio": 29.7,
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "Non Servium",
@@ -1390,7 +1210,7 @@
       "imagen": "https://doc.conciertos.club/doc/c/2027/nonservium_20270109.jpg",
       "descripcion": "Punk/Hardcore",
       "tipo": "directo",
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "Joven Orquesta y Coro de Bandas Sonoras",
@@ -1401,7 +1221,7 @@
       "imagen": "https://auditoriozaragoza.com/wp-content/uploads/2026/11/Foto-JOBS-scaled-wpv_400x400_center_center.jpg",
       "descripcion": "Director: Frank de Vuyst Directora coro: Noelia Torres JOVEN ORQUESTA DE BANDAS SONORAS La Joven Orquesta de Bandas Sonoras (JOBS), fundada en Zaragoza en Abril de 2008, es la unión de la ilusión del cine, con la pasión por la música. Está formada principalmente por jóvenes músicos...",
       "tipo": "clasica",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-10"
     },
     {
@@ -1413,7 +1233,7 @@
       "imagen": "https://auditoriozaragoza.com/wp-content/uploads/2026/11/Viena-ficha-16x9-lamparas-v2-wpv_400x400_center_center.jpg",
       "descripcion": "Verena Tranker, soprano Clemens Kerschbaumer, tenor Guillaume Pasch, violín y dirección La Vienna Salon Orchestra culmina en Zaragoza su primera gira por España. Fundada por Udo Zwölfer, legendario concertino de la Volksoper de Viena, la Vienna Salon Orchestra (en alemán Salonorchester Alt Wien) ha mantenido viva durante décadas...",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-10"
     },
     {
@@ -1426,7 +1246,7 @@
       "descripcion": "Versiones/Tributos · Entradas desde 21 €",
       "precio": 21.0,
       "tipo": "candlelight",
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "Beefhead",
@@ -1438,7 +1258,7 @@
       "descripcion": "Rock/Rock Alternativo · Entrada libre",
       "precio": 0.0,
       "tipo": "directo",
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "Coldplay & Imagine Dragons. Candlelight",
@@ -1450,7 +1270,7 @@
       "descripcion": "Versiones/Tributos · Entradas desde 41 €",
       "precio": 41.0,
       "tipo": "candlelight",
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "Cosimo & The Hot Coals",
@@ -1461,7 +1281,7 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/11/foto-26.jpg",
       "descripcion": "SEIS CABALLEROS ITALIANOS CON EL NUEVO SONIDO DE LOS FELICES AÑOS VEINTE Considerados una de las nuevas estrellas del swing y el jazz italiano, y reconocidos internacionalmente en TikTok e Instagram, con más de 20 millones de visualizaciones y el reconocimiento de artistas de renombre como Michael Bublé, Cosimo and the Hot Coals están conquistando",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-10"
     },
     {
@@ -1474,7 +1294,7 @@
       "descripcion": "Rock/Rock Alternativo · Entrada libre",
       "precio": 0.0,
       "tipo": "directo",
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "Violinísticas",
@@ -1485,7 +1305,7 @@
       "imagen": "https://www.teatrodelasesquinas.com/img/image/fotos/violinisticas3.webp",
       "descripcion": "La revolución musical",
       "tipo": "directo",
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "MIGUEL COSTAS (Siniestro Total) en Zaragoza",
@@ -1497,7 +1317,7 @@
       "descripcion": "Pop-rock/Indie · Entradas desde 22,70 €",
       "precio": 22.7,
       "tipo": "directo",
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "Pancho Varona",
@@ -1508,7 +1328,7 @@
       "imagen": "https://doc.conciertos.club/doc/c/2027/panchovarona_20270115.jpg",
       "descripcion": "Cantautores",
       "tipo": "directo",
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "3 (tres)",
@@ -1519,7 +1339,7 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/12/event_l_3_SEPIA.jpg",
       "descripcion": "3 (TRES). Trío formado por el pianista Jean Pierre Dechamps, el bajista Carlos Galán y José Antonio Valet a la guitarra; ofrecen una reinterpretación muy personal de la música occidental del siglo XX, con gran influencia del Jazz entre otros estilos. Sesión doble: viernes y sábado.",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-10"
     },
     {
@@ -1531,7 +1351,7 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2022/02/Axolotes-Mexicanos-e1643980678478.jpg",
       "descripcion": "Una gira especial con la que se despiden de buena parte de su repertorio clásico antes de iniciar una nueva etapa musical. AXOLOTES MEXICANOS presentan «Las Canciones Malditas: La Gira», una gira especial con la que se despiden de buena parte de su repertorio clásico antes de iniciar una nueva etapa musical. La banda celebrará",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -1544,7 +1364,7 @@
       "descripcion": "Punk/Hardcore · Entradas desde 15 €",
       "precio": 15.0,
       "tipo": "directo",
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "David Reece's Bangalore Choir",
@@ -1555,7 +1375,7 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/12/Bangalore-Choir-2026.webp",
       "descripcion": "Zaragoza recibe a David Reece's Bangalore Choir. David Reece es una de las voces con más historia del hard rock y el heavy metal. Cantó en Eat the Heat (1989), de Accept, y es el fundador de Bangalore Choir. Su álbum debut, On Target (1992), salió en Giant Records. Más de treinta años después, la",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-10"
     },
     {
@@ -1568,7 +1388,7 @@
       "descripcion": "Pop-rock/Indie · Entradas desde 20 €",
       "precio": 20.0,
       "tipo": "directo",
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "Los Bien Bien",
@@ -1580,7 +1400,7 @@
       "descripcion": "Punk/Hardcore · Entrada libre",
       "precio": 0.0,
       "tipo": "directo",
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "Tributo a Frank Sinatra y Louis Armstrong. The Jazz Room",
@@ -1592,7 +1412,7 @@
       "descripcion": "Jazz/Swing · Entradas desde 22 €",
       "precio": 22.0,
       "tipo": "tributo",
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "MESCALINA HOMENAJE ICONOS DEL ROCK LATINO",
@@ -1604,7 +1424,19 @@
       "descripcion": "",
       "precio": 19.25,
       "tipo": "directo",
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
+    },
+    {
+      "titulo": "Tributo a Los Rodríguez + Jarabe de Palo + Maná en Zaragoza",
+      "fecha": "2027-01-16",
+      "hora": "19:30",
+      "sala": "Sala López",
+      "url": "https://www.jacksonlive.es/concierto/tributo-a-los-rodriguez-jarabe-de-palo-mana-en-zaragoza",
+      "imagen": "https://s3.eu-central-1.amazonaws.com/images.jacksonlive.es/upload/concerts/hd/527231786468633.jpg",
+      "descripcion": "Mescalina trae #RaízLatina a la Sala López de Zaragoza, tributo a Los Rodríguez, Jarabe de Palo y Maná.Un repaso al rock en español más soleado de los 90 y 2000...",
+      "tipo": "tributo",
+      "visto": "2026-12-13",
+      "revisado": "2026-12-13"
     },
     {
       "titulo": "Joven Orquesta Nacional de España (JONDE)",
@@ -1615,7 +1447,7 @@
       "imagen": "https://auditoriozaragoza.com/wp-content/uploads/2025/06/Joven-Orquesta-Nacional-de-Espana-JONDE-2025-©-Michal-Novak-7-wpv_400x400_center_center.jpg",
       "descripcion": "Jaime Martín, director Ramón Ortega, oboe solista Pablo Barragán, clarinete solista Mª José García Zamora, fagot solista Adrián Díaz Martínez, trompa solista",
       "tipo": "clasica",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-10"
     },
     {
@@ -1632,7 +1464,7 @@
         "Bloodhunter",
         "Death Legacy"
       ],
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "3 (tres)",
@@ -1643,7 +1475,7 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/12/event_l_3_B_N.jpg",
       "descripcion": "3 (TRES). Trío formado por el pianista Jean Pierre Dechamps, el bajista Carlos Galán y José Antonio Valet a la guitarra; ofrecen una reinterpretación muy personal de la música occidental del siglo XX, con gran influencia del Jazz entre otros estilos. Sesión doble: viernes y sábado.",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-10"
     },
     {
@@ -1656,7 +1488,7 @@
       "descripcion": "Americana/Folk Rock/Country · Entrada libre",
       "precio": 0.0,
       "tipo": "directo",
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "#RaízLatina. Mescalina",
@@ -1668,7 +1500,7 @@
       "descripcion": "Versiones/Tributos · Entradas desde 19,56 €",
       "precio": 19.56,
       "tipo": "tributo",
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "Sho-Hai",
@@ -1680,7 +1512,7 @@
       "descripcion": "Hip-Hop · Entradas desde 27,50 €",
       "precio": 27.5,
       "tipo": "directo",
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "Incerteza",
@@ -1691,7 +1523,7 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2018/10/O-Zaguer-Chilo-Luis-Lorente-14.jpg",
       "descripcion": "Incerteza es una banda de rock alternativo fundada en Zaragoza en el año 2017. Desde su formación siempre tuvieron claro que sus variadas influencias tenían que ser la principal arma para construir un",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-10"
     },
     {
@@ -1704,7 +1536,7 @@
       "descripcion": "Rock and roll/Garage · Entradas desde 31 €",
       "precio": 31.0,
       "tipo": "directo",
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "Joven Orquesta Nacional de España (JONDE)",
@@ -1715,7 +1547,7 @@
       "imagen": "https://auditoriozaragoza.com/wp-content/uploads/2025/06/Joven-Orquesta-Nacional-de-Espana-JONDE-2025-©-Michal-Novak-7-wpv_400x400_center_center.jpg",
       "descripcion": "Joven Orquesta Nacional de España (JONDE) Jaime Martín, director invitado Ramón Ortega, oboe solista Pablo Barragán, clarinete solista Mª José García Zamora, fagot solista Adrián Díaz Martínez, trompa solista Joven Orquesta Nacional de España (JONDE) La Joven Orquesta Nacional de España (JONDE), perteneciente al INAEM (Ministerio de Cultura),...",
       "tipo": "clasica",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-10"
     },
     {
@@ -1728,7 +1560,7 @@
       "descripcion": "Versiones/Tributos · Entradas desde 19 €",
       "precio": 19.0,
       "tipo": "candlelight",
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "JD Harmo Quartet",
@@ -1740,7 +1572,7 @@
       "descripcion": "Blues/RNB · Entrada libre",
       "precio": 0.0,
       "tipo": "directo",
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "La ley innata. Candlelight",
@@ -1752,7 +1584,7 @@
       "descripcion": "Versiones/Tributos · Entradas desde 18 €",
       "precio": 18.0,
       "tipo": "candlelight",
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "El cascanueces",
@@ -1764,7 +1596,7 @@
       "descripcion": "Danza/Ballet · Entradas desde 38 €",
       "precio": 38.0,
       "tipo": "directo",
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "Blues del Mediterráneo",
@@ -1775,7 +1607,7 @@
       "imagen": "https://www.teatrodelasesquinas.com/img/image/fotos/portadawebbluesdelmediterraneo.webp",
       "descripcion": "Con Miguel Ángel Berna y Chanel Haynes",
       "tipo": "directo",
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "The Pink Stones + Restos",
@@ -1791,7 +1623,7 @@
         "The Pink Stones",
         "Restos"
       ],
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "CIENTOCERO. Tributo a Supersubmarina",
@@ -1803,7 +1635,7 @@
       "descripcion": "Versiones/Tributos · Entradas desde 16,50 €",
       "precio": 16.5,
       "tipo": "tributo",
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "RON Vudu",
@@ -1815,7 +1647,7 @@
       "descripcion": "Rock/Rock Alternativo · Entrada libre",
       "precio": 0.0,
       "tipo": "directo",
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "Funambulista",
@@ -1827,7 +1659,7 @@
       "descripcion": "Inverfest",
       "tipo": "directo",
       "precio": 27.5,
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "MaiteQuiero",
@@ -1839,7 +1671,7 @@
       "descripcion": "Entradas desde 16,50 €",
       "precio": 16.5,
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-10"
     },
     {
@@ -1852,7 +1684,7 @@
       "descripcion": "Pop-rock/Indie · Entradas desde 27,50 €",
       "precio": 27.5,
       "tipo": "directo",
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "Yerai Cortés",
@@ -1863,7 +1695,7 @@
       "imagen": "https://conciertos.club/doc/a/2024/a_yeraicortes.jpg",
       "descripcion": "Flamenco/Copla",
       "tipo": "directo",
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "Ainda Nao + Kale Borraja",
@@ -1878,7 +1710,7 @@
         "Ainda Nao",
         "Kale Borraja"
       ],
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-10"
     },
     {
@@ -1891,7 +1723,7 @@
       "descripcion": "Hip-Hop · Entradas desde 22 €",
       "precio": 22.0,
       "tipo": "directo",
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "Band of Friends. Tributo a Rory Gallagher",
@@ -1903,7 +1735,7 @@
       "descripcion": "Versiones/Tributos · Entradas desde 26 €",
       "precio": 26.0,
       "tipo": "tributo",
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "Xoel López",
@@ -1915,7 +1747,7 @@
       "descripcion": "Inverfest",
       "tipo": "directo",
       "precio": 38.0,
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "Mandrágora Negra + Ethernal",
@@ -1930,7 +1762,7 @@
         "Mandrágora Negra",
         "Ethernal"
       ],
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-10"
     },
     {
@@ -1942,7 +1774,7 @@
       "imagen": "",
       "descripcion": "⏰ 21:00h Apertura General ⏰ 21:30h Conciertos 🎟️ Entrada Anticipada 16,5€ +g.g. J.F.PROMOTICKETS.COM 🎟️ Entrada Taquilla ¡ZARAGOZA, VUELVEN LOS AÑOS LOCOS! El próximo sábado 23 de enero de 2027, La",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-10"
     },
     {
@@ -1955,7 +1787,7 @@
       "descripcion": "Rock/Rock Alternativo · Entradas desde 22 €",
       "precio": 22.0,
       "tipo": "directo",
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "La Milagrosa",
@@ -1967,7 +1799,7 @@
       "descripcion": "Pop-rock/Indie · Entradas desde 17,50 €",
       "precio": 17.5,
       "tipo": "directo",
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "Biella Nuei",
@@ -1978,7 +1810,7 @@
       "imagen": "https://auditoriozaragoza.com/wp-content/uploads/2026/11/biella_nuei-e1795454516887-wpv_400x400_center_center.jpg",
       "descripcion": "Luis Miguel Bajén (voz, flautas, chiflo, salterio, dulzaina y percusión) Inma Carné (voz, castañuelas, pandereta) Eduardo García (acordeón) Jorge Álvarez (gaita aragonesa, albogue, dulzaina, tarota, flautas) Thomas Kretzschmar (violín) Ernesto Cossío (guitarra española y acústica) Nacho Estévez (guitarra española) Javi Callén (contrabajo) José Luis Seguer (batería y percusión)...",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-10"
     },
     {
@@ -1990,7 +1822,7 @@
       "imagen": "https://doc.conciertos.club/doc/c/2027/malwinamaste_20270124.jpg",
       "descripcion": "Clásica",
       "tipo": "clasica",
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "Tributo a Michael Jackson. Candlelight",
@@ -2002,7 +1834,7 @@
       "descripcion": "Versiones/Tributos · Entradas desde 18 €",
       "precio": 18.0,
       "tipo": "candlelight",
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "Pacome Rotondo",
@@ -2014,7 +1846,7 @@
       "descripcion": "PACOME ROTONDO en Zaragoza el 24 de enero de 2027 a las 20:00 en Rock & Blues Café Zaragoza. HARD ROCK,ROCK. Acceso libre hasta completar aforo.",
       "precio": 0.0,
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-10"
     },
     {
@@ -2027,7 +1859,7 @@
       "descripcion": "Versiones/Tributos · Entradas desde 27 €",
       "precio": 27.0,
       "tipo": "candlelight",
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "El negro misterio",
@@ -2038,7 +1870,7 @@
       "imagen": "https://auditoriozaragoza.com/wp-content/uploads/2026/12/Vestir-y-dirigir-los-pilares-de-una-pelicula-1-wpv_400x400_center_center.png",
       "descripcion": "INTÉRPRETES Antonio Nuez, flauta Javier Belda, oboe Emilio Ferrando, clarinete Carlos Martínez, fagot Pau Martínez, trompa Fran Sanz, trompeta Juan Paul, trombón Víctor Parra, violín I Chus Castro, violín II Carlos Seco, viola Zsolt Tottzer, violoncello Esteve Colomes, contrabajo «Me inicié ya en mi infancia en el...",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-10"
     },
     {
@@ -2050,7 +1882,7 @@
       "imagen": "https://auditoriozaragoza.com/wp-content/uploads/2026/06/Sinfonica-de-Viena-Copyright-Peter-Rigaud-002-scaled-e1780386428760-wpv_400x400_center_center.jpg",
       "descripcion": "Petr Popelka, director Rudolf Buchbinder, piano Bicentenario del fallecimiento de Beethoven",
       "tipo": "clasica",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-10"
     },
     {
@@ -2062,7 +1894,7 @@
       "imagen": "https://www.teatrodelasesquinas.com/img/image/fotos/3948.png",
       "descripcion": "30º Aniversario Teatro Che y Moche",
       "tipo": "directo",
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "Veladas Ghibli Tributo",
@@ -2073,7 +1905,7 @@
       "imagen": "https://www.teatrodelasesquinas.com/img/image/fotos/3899.png",
       "descripcion": "Studio Ghibli Tributo es un concierto íntimo bajo la luz de las velas que rinde homenaje al universo mágico del legendario estudio japonés. Interpretado por un cuarteto excepcional —piano, violín, violonchelo y flauta— este espectáculo revive las composiciones más icónicas de Joe Hisaishi para películas como El viaje de Chihiro, Mi vecino Totoro o La princesa Mononoke.",
       "tipo": "tributo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-10"
     },
     {
@@ -2086,7 +1918,7 @@
       "descripcion": "Versiones/Tributos · Entrada libre",
       "precio": 0.0,
       "tipo": "tributo",
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "H. de Luco & Pablo C",
@@ -2097,7 +1929,7 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/12/949901e77aae-e1796829428599.webp",
       "descripcion": "H. de Luco & Pablo C publican “Eslabones” El dúo zaragozano presenta su segundo álbum, en el que conviven el boom bap clásico, el funk, el jazz y los sonidos alternativos en una combinación de",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-10"
     },
     {
@@ -2110,7 +1942,7 @@
       "descripcion": "Metal/Rock duro · Entradas desde 18,56 €",
       "precio": 18.56,
       "tipo": "directo",
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "Los Coringas",
@@ -2122,7 +1954,7 @@
       "descripcion": "Rock and roll/Garage · Entrada libre",
       "precio": 0.0,
       "tipo": "directo",
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "Perfecto Miserable",
@@ -2134,7 +1966,7 @@
       "descripcion": "Pop-rock/Indie · Entradas desde 18 €",
       "precio": 18.0,
       "tipo": "directo",
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "Cupido",
@@ -2146,7 +1978,7 @@
       "descripcion": "Pop-rock/Indie · Entradas desde 27 €",
       "precio": 27.0,
       "tipo": "directo",
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "Carmen 113",
@@ -2158,7 +1990,7 @@
       "descripcion": "Pop-rock/Indie · Entradas desde 15,47 €",
       "precio": 15.47,
       "tipo": "directo",
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "Shad Demn + Karuma",
@@ -2173,7 +2005,7 @@
         "Shad Demn",
         "Karuma"
       ],
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -2186,7 +2018,7 @@
       "descripcion": "Pop-rock/Indie · Entradas desde 22 €",
       "precio": 22.0,
       "tipo": "directo",
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "Pölvora",
@@ -2198,7 +2030,7 @@
       "descripcion": "Rock/Rock Alternativo · Entradas desde 15 €",
       "precio": 15.0,
       "tipo": "directo",
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "Jhonny Mafia + Lost Tapes",
@@ -2213,7 +2045,7 @@
         "Jhonny Mafia",
         "Lost Tapes"
       ],
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -2226,7 +2058,7 @@
       "descripcion": "Post-Punk · Entradas desde 17,60 €",
       "precio": 17.6,
       "tipo": "directo",
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "Synchronicity. Tributo a The Police",
@@ -2238,7 +2070,7 @@
       "descripcion": "Versiones/Tributos · Entradas desde 22 €",
       "precio": 22.0,
       "tipo": "tributo",
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "Elyella",
@@ -2249,7 +2081,7 @@
       "imagen": "https://doc.conciertos.club/doc/c/2027/elyella_20270130.jpg",
       "descripcion": "Electrónica/Dance",
       "tipo": "directo",
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "Orquesta Sinfónica Csma",
@@ -2260,7 +2092,7 @@
       "imagen": "https://auditoriozaragoza.com/wp-content/uploads/2022/10/SinfónicaCSMA-wpv_400x400_center_center.jpg",
       "descripcion": "COPLAND / GLASS BEETHOVEN “PURO ROCK DEL XIX” NO ES PARA RELAJARSE ES PARA SENTIR COMO TE TIEMBLA EL PECHO Acta Jiménez y Héctor Marqués, solistas de timbal Andrés Salado, director ORQUESTA SINFÓNICA CSMA La Orquesta Sinfónica del Conservatorio Superior de Música de Aragón inició su...",
       "tipo": "clasica",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -2273,7 +2105,7 @@
       "descripcion": "Versiones/Tributos · Entradas desde 23 €",
       "precio": 23.0,
       "tipo": "candlelight",
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "Molan Los 90 Festival Zaragoza",
@@ -2284,7 +2116,7 @@
       "imagen": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/molan-los-90-zaragoza-2027.jpg",
       "descripcion": "",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -2297,7 +2129,7 @@
       "descripcion": "Gira de Young Fresh Fellows en enero donde los norteamericanos han dedicado un disco entero a nuestro país, «Bocetos de España (dyc)», publicado por FOLC Records, donde reúnen doce canciones inspiradas en sus aventuras por nuestro país, con títulos como Gora Euskadi, La Vía Láctea, Barcelona Rag o Desde una furgoneta cerca de Burgos.",
       "precio": 0.0,
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -2310,7 +2142,7 @@
       "descripcion": "Cantautores · Entradas desde 13,54 €",
       "tipo": "directo",
       "precio": 13.54,
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "La Corredera",
@@ -2322,7 +2154,7 @@
       "descripcion": "",
       "precio": 18.0,
       "tipo": "directo",
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "Motown",
@@ -2333,7 +2165,7 @@
       "imagen": "https://doc.conciertos.club/doc/c/2027/motown_20270205.jpg",
       "descripcion": "Versiones/Tributos",
       "tipo": "tributo",
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "Festival De Tributos American Rock Stars",
@@ -2344,7 +2176,7 @@
       "imagen": "",
       "descripcion": "",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -2357,7 +2189,7 @@
       "descripcion": "Mestizaje/Fusión",
       "precio": 0.0,
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -2370,7 +2202,7 @@
       "descripcion": "O Cuarto Tour -Inverfest-",
       "tipo": "directo",
       "precio": 24.0,
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "Ester Vallejo",
@@ -2381,7 +2213,7 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/10/20261016-Ester-Vallejo-Plaza-de-Salamero-Luis-Lorente-19.jpg",
       "descripcion": "",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -2394,7 +2226,7 @@
       "descripcion": "Mestizaje/Fusión · Entradas desde 27,50 €",
       "precio": 27.5,
       "tipo": "directo",
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "Sienna · Gira LINCE · Zaragoza",
@@ -2406,7 +2238,7 @@
       "descripcion": "Pop-rock/Indie · Entradas desde 19,80 €",
       "precio": 19.8,
       "tipo": "directo",
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "Puño Dragón",
@@ -2418,7 +2250,7 @@
       "descripcion": "Inverfest",
       "tipo": "directo",
       "precio": 27.5,
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "BELQU Festival",
@@ -2429,7 +2261,7 @@
       "imagen": "https://doc.conciertos.club/doc/c/2027/belqufestiva_20270206.jpg",
       "descripcion": "Urbana/Reggaeton/Trap",
       "tipo": "directo",
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "Niños",
@@ -2441,7 +2273,7 @@
       "descripcion": "Entradas desde 16,50 €",
       "tipo": "directo",
       "precio": 16.5,
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -2454,7 +2286,7 @@
       "descripcion": "Rock/Rock Alternativo · Entradas desde 15 €",
       "precio": 15.0,
       "tipo": "directo",
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "Sylvania + La Dama Negra",
@@ -2469,7 +2301,7 @@
         "Sylvania",
         "La Dama Negra"
       ],
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "La Cabra Mecánica",
@@ -2481,7 +2313,7 @@
       "descripcion": "Pop-rock/Indie · Entradas desde 24,50 €",
       "precio": 24.5,
       "tipo": "directo",
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "Solistas Y Coro Sinfónico Amici Musicae",
@@ -2492,7 +2324,7 @@
       "imagen": "https://auditoriozaragoza.com/wp-content/uploads/2026/11/1b0594ae-a3de-47fe-8346-43d1e86d59a7-e1795455219531-wpv_400x400_center_center.jpg",
       "descripcion": "Amici Musicae (Coro Sinfónico) Fundado en 1989 en la Escuela Municipal de Música de Zaragoza bajo la iniciativa de su director hasta 2013, Andrés Ibiricu, el coro Amici Musicae es desde 2017 grupo residente del Auditorio de Zaragoza, institución que ha impulsado su estabilidad y proyección artística. Con...",
       "tipo": "clasica",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -2509,7 +2341,7 @@
         "Nadia Sheikh",
         "Comanche"
       ],
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -2521,7 +2353,7 @@
       "imagen": "https://auditoriozaragoza.com/wp-content/uploads/2026/08/laguirlande-wpv_400x400_center_center.jpg",
       "descripcion": "LUIS MARTÍNEZ, Traverso SERGIO SUÁREZ, Violín GUILLERMO TURINA, Violoncello LA GUIRLANDE, fundado por Luis Martínez Pueyo durante su estancia en la Schola Cantorum Basiliensis, es uno de los ensembles especializados en interpretación historicista de la música de los siglos XVIII y XIX más versátiles del panorama actual. Su...",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -2533,7 +2365,7 @@
       "imagen": "https://auditoriozaragoza.com/wp-content/uploads/2026/06/rco_klaus_makela_058_foto_eduardus_lee-scaled-e1780386773615-wpv_400x400_center_center.jpg",
       "descripcion": "Klaus Mäkelä, director Lisa Batiashvili, violín",
       "tipo": "clasica",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -2546,7 +2378,7 @@
       "descripcion": "",
       "precio": 0.0,
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -2558,7 +2390,7 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/10/foto-30.jpg",
       "descripcion": "",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -2570,7 +2402,7 @@
       "imagen": "https://auditoriozaragoza.com/wp-content/uploads/2026/09/KIKO-VENENO-HORIZONTAL-MOZART-wpv_400x400_center_center.png",
       "descripcion": "Vengan a disfrutarlo, como ellos lo disfrutan. Y si es con amigos mejor, que la cosa viene rumbera y luminosa, y estrenarse en el Inverfest empieza a ser tradición.",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -2583,7 +2415,7 @@
       "descripcion": "TRUE STRAYS en Zaragoza el 12 de febrero de 2027 a las 21:00 en Rock & Blues Café Zaragoza. AMERICANA,ROCK. Acceso libre hasta completar aforo.",
       "precio": 0.0,
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -2595,7 +2427,7 @@
       "imagen": "https://www.teatrodelasesquinas.com/img/image/fotos/3866.png",
       "descripcion": "Inverfest",
       "tipo": "directo",
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "Carlangas",
@@ -2606,7 +2438,7 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2024/12/Carlangas.webp",
       "descripcion": "",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -2618,7 +2450,7 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/09/los_invaders_26.jpg",
       "descripcion": "",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -2634,7 +2466,7 @@
         "Streamer",
         "Redshark"
       ],
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -2646,7 +2478,7 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/09/1a101e32-2658-46bd-bb2b-6777d1e8dce7.jpg",
       "descripcion": "",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -2658,7 +2490,7 @@
       "imagen": "https://auditoriozaragoza.com/wp-content/uploads/2026/11/ANTONITO-HORIZONTAL-MOZART-wpv_400x400_center_center.png",
       "descripcion": "Hay lugares a los que uno siempre termina volviendo y Antoñito Molina ha decidido volver al suyo. A una azotea. A una guitarra. A tres acordes. Y a aquel niño de 14 años que todavía no sabía hasta dónde podían llevarle sus canciones, pero que ya tenía muy claro lo...",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -2671,7 +2503,7 @@
       "descripcion": "Esta banda ibicenca de rock americano, fundada en 2010 y con varios discos a sus espaldas, es uno de los grupos habituales en locales de conciertos y festivales de la isla. Lo forman Soulman Sal (voz y guitarra), Francis Fastfingers (bajo), Artimus Gabe (batería) y Ferran Nogués (guitarra), que en 2021 sustituyó a Rock’n’Roll Banker, el anterior componente de la banda.",
       "precio": 0.0,
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -2683,7 +2515,7 @@
       "imagen": "https://www.teatrodelasesquinas.com/img/image/fotos/3735.png",
       "descripcion": "Inverfest",
       "tipo": "directo",
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "O´funk´illo",
@@ -2694,7 +2526,7 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2018/01/O´Funk´illo.jpg",
       "descripcion": "",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -2706,7 +2538,7 @@
       "imagen": "https://auditoriozaragoza.com/wp-content/uploads/2025/11/Diseno-sin-titulo-20-wpv_400x400_center_center.jpg",
       "descripcion": "Hilari Garcia Gázquez, director La Orquesta Filarmónica de la Universitat de València (OFUV) fue creada por Cristóbal Soler en 1995 para dar respuesta y cohesión a las diversas ofertas de agrupaciones instrumentales formadas por estudiantes. Tiene una plantilla de 80 jóvenes músicos, mayoritariamente universitarios, con una edad media...",
       "tipo": "clasica",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -2719,7 +2551,7 @@
       "descripcion": "Domingo 14 de febrero de 2027 · Sesión vermú · Rock & Blues, Zaragoza Este San Valentín, olvídate de Tinder, de las cenas románticas y de los corazones de peluche. The Bronson tiene una cita contigo y no piensa aceptar un no por respuesta.",
       "precio": 0.0,
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -2732,7 +2564,7 @@
       "descripcion": "JAMES OLIVER BAND en Zaragoza el 14 de febrero de 2027 a las 20:00 en Rock & Blues Café Zaragoza. ROCK,Rockabilly. Acceso libre hasta completar aforo.",
       "precio": 0.0,
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -2744,7 +2576,7 @@
       "imagen": "",
       "descripcion": "",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -2756,7 +2588,7 @@
       "imagen": "https://auditoriozaragoza.com/wp-content/uploads/2026/12/Vestir-y-dirigir-los-pilares-de-una-pelicula-2-wpv_400x400_center_center.png",
       "descripcion": "Como una suerte de dandi futurista, a finales de los años setenta, el contratenor alemán Klaus Nomi deslumbró a la escena musical neoyorquina tanto por su estética andrógina como por su singular voz, en la que confluían la ópera y el pop. Colaboró con David Bowie y compartió...",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -2769,7 +2601,7 @@
       "descripcion": "No es un grupo de versiones, no es una banda tributo...es CRETINO & THE CRETINERS, un show innovador donde se entremezclan más de 100 hits reconocibles en tiempo record y en el que el público participa constantemente dirigido por un showman único y genial.",
       "precio": 0.0,
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -2781,7 +2613,7 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/11/event_l_1.jpg",
       "descripcion": "",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -2793,7 +2625,7 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/12/b50aafc2-79c2-4d23-a81d-8ca5d978f6d5_cartel.png",
       "descripcion": "",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -2805,7 +2637,7 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2017/12/Mujeres.jpg",
       "descripcion": "",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -2817,7 +2649,7 @@
       "imagen": "",
       "descripcion": "",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -2830,7 +2662,7 @@
       "descripcion": "",
       "tipo": "directo",
       "precio": 20.0,
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -2843,7 +2675,7 @@
       "descripcion": "Año 2014, de las cenizas de Uzzhuaïa surgieron varias propuestas. Una de ellas, el proyecto que gestó su vocalista, Pau Monteagudo (Voz y guitarra), y terminó convirtiéndose en un trío, Corazones Eléctricos, que hoy completan Pete Sala (Bajo) y Quique Cuquerella (Batería).",
       "precio": 0.0,
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -2855,7 +2687,7 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/04/Paco-Pecado.jpg",
       "descripcion": "",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -2867,7 +2699,7 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2023/04/24PMA-web-3.jpg",
       "descripcion": "",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -2879,7 +2711,7 @@
       "imagen": "https://www.sweetcaroline.app/backoffice/eventos/20-02-2027-LOS-ESTANQUES/foto.jpg",
       "descripcion": "Hay bandas que siguen su propio camino. Como esos barcos que van rompiendo el hielo en el Ártico, avanzando sin freno y mirando siempre hacia adelante. Los Estanques es una de ellas, quizá la que más. Ajeno a cualquier elemento que no sea habitar su propio universo, el cuarteto ha suscrito un compromiso irrenunciable con la creatividad, el tesón y el amor a la música.",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -2891,7 +2723,7 @@
       "imagen": "https://www.teatrodelasesquinas.com/img/image/fotos/3779.png",
       "descripcion": "No está permitido el acceso con bebidas ni comida a la zona de anfiteatro. Descarga aquí la autorización para los menores de 16 años (que deben ir acompañados de padre, madre o tutor legal). En el caso de personas con movilidad reducida (PMR), rogamos contacten con el teatro antes de adquirir sus entrada a fin de poder ofrecerles la mejor adaptación posible.",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -2903,7 +2735,7 @@
       "imagen": "",
       "descripcion": "",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -2919,7 +2751,7 @@
         "Spino",
         "Cöntraband"
       ],
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -2931,7 +2763,7 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2025/12/20251220-KaseO-Pabellon-Principe-Felipe-Luis-Lorente-17.jpg",
       "descripcion": "",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -2943,7 +2775,7 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2024/12/Pignoise.-Sala-Oasis-Club-281124.-Por-@phastor_art-para-Aragon-Musical-1.jpg",
       "descripcion": "",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -2955,7 +2787,7 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/05/20260509-La-Frontera-Sala-Multiusos-Luis-Lorente-19.jpg",
       "descripcion": "",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -2967,7 +2799,7 @@
       "imagen": "https://auditoriozaragoza.com/wp-content/uploads/2024/05/ORA_WEB-wpv_400x400_center_center.jpg",
       "descripcion": "Andrei Kavalinski | trompeta Ricardo Casero | dirección musical Orquesta Reino de Aragón ORQUESTA REINO DE ARAGÓN RESIDENTE DEL AUDITORIO DE ZARAGOZA La ORA es una formación privada referente en el ámbito nacional, fundada en 2011 por el músico aragonés Sergio Guarné. Ha realizado más de 225...",
       "tipo": "clasica",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -2979,7 +2811,7 @@
       "imagen": "https://www.teatrodelasesquinas.com/img/image/fotos/ludovico1.webp",
       "descripcion": "Borja Niso",
       "tipo": "directo",
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "She Can't Afford Mascara - Ebm, Minimal-synth, Darkwave",
@@ -2990,7 +2822,7 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/11/event_l_Captura_de_pantalla_2026-11-19_a_las_23.14.40.png",
       "descripcion": "",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -3003,7 +2835,7 @@
       "descripcion": "The Pickin’Boppers es un cuarteto formado en Valencia en 2022 por músicos de larga trayectoria en el ámbito del Rhythm’n’Blues, Swing y el Rock’n’Roll. Gerard Vercher, David Garzinsky, Tonete Puerto y Jesús López JL, son un cocktail instrumental de alto octanaje con unos directos salvajes e intensos, donde no hay tregua ni forma de no contagiarse y ponerse a bailar.",
       "precio": 0.0,
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -3015,7 +2847,7 @@
       "imagen": "",
       "descripcion": "",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -3027,7 +2859,7 @@
       "imagen": "https://auditoriozaragoza.com/wp-content/uploads/2026/06/270617-Wayne-Marshall-76-Edit-002-scaled-e1780387123345-wpv_400x400_center_center.jpg",
       "descripcion": "Wayne Marshall, piano y director",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -3039,7 +2871,7 @@
       "imagen": "https://www.teatrodelasesquinas.com/img/image/fotos/3947.png",
       "descripcion": "30º Aniversario Teatro Che y Moche",
       "tipo": "directo",
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "Enchiriadis",
@@ -3050,7 +2882,7 @@
       "imagen": "https://auditoriozaragoza.com/wp-content/uploads/2026/08/enchiriadis-wpv_400x400_center_center.jpg",
       "descripcion": "ENCHIRIADIS Grupo Vocal Femenino LUIS AZCONA & MARIO VIDAL, percusiones NOEL REDOLAR, teclado JORGE APODACA, dirección ENCHIRIADIS, grupo Vocal Femenino toma su nombre del primer tratado de música polifónica, considerado la muestra escrita más anqgua de este género. Esta formación simboliza tanto la conqnuidad como la innovación musical...",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -3063,7 +2895,7 @@
       "descripcion": "MARTIN BRUHN en Zaragoza el 25 de febrero de 2027 a las 21:00 en Rock & Blues Café Zaragoza. FOLK,OTRAS MUSICAS. Acceso libre hasta completar aforo.",
       "precio": 0.0,
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -3075,7 +2907,7 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/05/27o-Premios-de-la-Musica-Aragonesa.-Auditorio-San-Francisco-de-Monzon-18426-Por-Jal-Lux-para-Aragon-Musical-3.jpg",
       "descripcion": "¡Macaco dará un nuevo concierto del tour \"Futuro Ancestral\" en Zaragoza el 25 de febrero ! El artista recibió este año, el Premio Global de los 27º Premios de la Música Aragonesa, celebrados en el Auditorio San Francisco de Monzón. https://youtu.be/wtS4A03kv3M?si=-kDaCYYVKeAfRb1- MACACO es un artista con una carrera dilatada de éxitos, premios y reconocimiento por",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -3088,7 +2920,7 @@
       "descripcion": "",
       "precio": 20.0,
       "tipo": "directo",
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "El Imitador",
@@ -3099,7 +2931,7 @@
       "imagen": "https://www.teatrodelasesquinas.com/img/image/fotos/imitador1_2.webp",
       "descripcion": "Julián Fontalvo",
       "tipo": "directo",
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "The Cherry Boppers & Patricia Reckless",
@@ -3111,7 +2943,7 @@
       "descripcion": "The Cherry Boppers está de vuelta con seis ardientes artefactos de funk promiscuo grabados en colaboración con la vocalista, también bilbaína, Patricia Reckless en este mini-álbum en formato vinilo de 10 pulgadas. Puro ritmo de los pies a la cabeza. En activo desde 2004 y convencidos defensores del jazz-funk y funk instrumental, son escasos los ejemplos de temas vocales en su discografía.",
       "precio": 0.0,
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -3123,7 +2955,7 @@
       "imagen": "https://auditoriozaragoza.com/wp-content/uploads/2026/10/D.VALENTINO-HORIZONTAL-MULTIUSOS-wpv_400x400_center_center.png",
       "descripcion": "R&B moderno con pulso de club. Después de su paso por la Riviera, la gira y su Su EP Ciao! y la ráfaga de singles, Prettygyal o no quiere bailar, entre otros, lo han colocado en el radar de la nueva escena y sin duda ha sido una de las...",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -3135,7 +2967,7 @@
       "imagen": "https://auditoriozaragoza.com/wp-content/uploads/2026/12/eb81ddd6-e983-44c1-8b5a-4b46a3fa03af-e1796984476280-wpv_400x400_center_center.jpg",
       "descripcion": "Adam Cohen llevará Everybody Knows Leonard Cohen a Zaragoza Diez años después, las canciones de Leonard Cohen volverán a los escenarios con Everybody Knows Leonard Cohen, una gira concebida y liderada por su hijo Adam Cohen para celebrar la obra y el legado de uno de los grandes compositores de nuestro...",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-12"
     },
     {
@@ -3151,7 +2983,7 @@
         "Error 97",
         "Capros"
       ],
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -3163,7 +2995,7 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2024/10/Ginebras.png",
       "descripcion": "Ginebras aterriza en Oasis Zaragoza con su gira “Donde nada es para tanto”, para convertir la noche en una fiesta de principio a fin.",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -3175,7 +3007,7 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/12/949daad9a203-e1796826648250.webp",
       "descripcion": "⏰ 21:00h Apertura Puertas ⏰ 21:30h Concierto 🎟️ Entradas Anticipadas 15€ + g.g. wouitick.com Bihotza es una banda de punk rock resultado de la fusión de dos conocidos músicos de nuestro país: Iván",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -3188,7 +3020,7 @@
       "descripcion": "",
       "precio": 16.0,
       "tipo": "directo",
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "Rodrigo Cuevas",
@@ -3199,7 +3031,7 @@
       "imagen": "https://auditoriozaragoza.com/wp-content/uploads/2026/06/RODRIGO-CUEVAS-HORIZONTAL-MULTIUSOS-wpv_400x400_center_center.png",
       "descripcion": "Dicen las buenas lenguas que no hay tres sin cuatro y, así, tras La Romería, nos complace anunciar el advenimiento de La Belleza, la nueva propuesta escénica de Rodrigo Cuevas, la cual apunta hacia donde los sueños y lo bello se funden con lo terrenal. Junto a las...",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -3211,7 +3043,7 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/11/PATRONATO_27.jpg",
       "descripcion": "Patronato emerge en Madrid en 2024 como una de esas alineaciones improbables que solo el azar -o una escena en combustión constante- podría propiciar. Integrado por miembros de Bueno Perdona, Bendiciones Buenas Noches, Lecciones de Vuelo, Javier Montané y Elena Carat, el grupo opera como un cruce entre reencuentro generacional y pacto secreto entre outsiders.",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -3227,7 +3059,7 @@
         "Spammerheads",
         "Azote Mental"
       ],
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -3239,7 +3071,7 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/09/SaveClip.App_799601895_18036331604833164_1508183846929361225_n_896.jpg",
       "descripcion": "Metrika se ha convertido en una de las voces más personales y provocadoras de la nueva escena urbana española. Con un universo propio donde conviven el trap, el reguetón, la estética oscura y una actitud abiertamente punk, la artista castellonense llega con La Orden, su nueva etapa musical. Un directo intenso, irreverente y sin filtros",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -3251,7 +3083,7 @@
       "imagen": "https://auditoriozaragoza.com/wp-content/uploads/2025/01/enigma-adaptada-a-web-wpv_400x400_center_center.png",
       "descripcion": "Antonio Nuez, flauta Alejandro Escuer, barítono Asier Puga, director Grupo Enigma- grupo residente del Auditorio de Zaragoza Princesa Leonor donde pasado y futuro se presentan El Grupo Enigma, fundado en 1995, es una de las orquestas de cámara de referencia del panorama nacional. Agrupación residente del Auditorio...",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -3264,7 +3096,7 @@
       "descripcion": "VERSIONES ( Tributo A Sabina )",
       "tipo": "tributo",
       "precio": 0.0,
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -3276,7 +3108,7 @@
       "imagen": "https://auditoriozaragoza.com/wp-content/uploads/2026/12/portada-1-wpv_400x400_center_center.png",
       "descripcion": "1 de marzo, 19:30 horas sala Luis Galve «Esta noche sin fin como el Caos primitivo». De profundis clamavi, Charles Baudelaire La transición del siglo XIX al XX conllevó numerosas tensiones sociales, políticas y artísticas. En las primeras décadas del siglo XX, entre revoluciones y guerras mundiales,...",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -3288,7 +3120,7 @@
       "imagen": "https://auditoriozaragoza.com/wp-content/uploads/2026/06/amberes_foto1_de_orig_simon_boxtel-wpv_400x400_center_center.jpg",
       "descripcion": "Marc Albrecht, director Augustin Hadelich, violín",
       "tipo": "clasica",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -3300,7 +3132,7 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/09/Balkan-Paradise-Orchestra-e1788975661563.avif",
       "descripcion": "🌟 ¡Balkan Paradise Orchestra llega hasta Zaragoza con nueva gira! Qué vas a disfrutar 🎤 Un directo de Balkan Paradise Orchestra en Zaragoza 👉 Un concierto lleno de energía y emoción 🎵 Una noche única en una de las mejores salas de la ciudad Información 📅 Fecha: 4 de marzo de 2027 🕐 Horario: -",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -3312,7 +3144,7 @@
       "imagen": "https://www.sweetcaroline.app/backoffice/eventos/04-03-2027-LEIF-DE-LEEUW-BAND/foto.jpg",
       "descripcion": "Leif de Leeuw Band. La Leif de Leeuw Band se ha consolidado como una de las formaciones más destacadas en la escena europea del blues y el rock sureño. Gracias a sus dinámicas actuaciones en directo, a una maestría guitarrística excepcional y a una energía contagiosa, transforman cada escenario en una experiencia musical memorable.",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -3324,7 +3156,7 @@
       "imagen": "https://www.sweetcaroline.app/backoffice/eventos/05-03-2027-THE-CINELLI-BROTHERS/foto.jpg",
       "descripcion": "The Cinelli Brothers Es un proyecto que nace de una pasión común por el blues eléctrico de Chicago y Texas de los años 60 y 70, cuando los hermanos Marco (guitarrista y cantante principal) y Alessandro (bateria) decidieron formar un equipo explosivo que mostraba un repertorio original al estilo de Chess, Stax y Motown.",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -3336,7 +3168,7 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/11/foto-17.jpg",
       "descripcion": "THE SUMMIT en Zaragoza el 5 de marzo de 2027 a las 21:00 en Rock & Blues Café Zaragoza. ROCK. Acceso libre hasta completar aforo. https://www.youtube.com/watch?v=kve-AYMbRLQ",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -3352,7 +3184,7 @@
         "Alison Darwin",
         "Supercremalleras"
       ],
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -3364,7 +3196,7 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/11/event_l_WhatsApp_Image_2026-11-11_at_11.05.27__2_.jpeg",
       "descripcion": "Terminal Violence y Radity giran por Zaragoza en su Thrash Brotherhood Tour de 2027. Tocarán en el Pub Utopía el próximo 5 de marzo de 2027, ¡no te lo pierdas! Anticipadas 12€ + G.G. y taquilla 15€. Puertas 21.30h",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -3376,7 +3208,7 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/09/un-balon-perdido-e1790098158721.jpeg",
       "descripcion": "Ill Pekeño & Ergo Pro llegan con un directo cargado de personalidad, energía y letras que conectan desde el primer minuto. Una cita imprescindible para los amantes del rap y la música urbana, donde el público podrá disfrutar de su sonido, su actitud sobre el escenario y una propuesta que ha conseguido hacerse un hueco",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -3388,7 +3220,7 @@
       "imagen": "https://auditoriozaragoza.com/wp-content/uploads/2026/10/ZARAGOZA-PURO-RELAJO-wpv_400x400_center_center.jpg",
       "descripcion": "Después de llenar plazas y fiestas, Puro Relajo llega al escenario del Auditorio de Zaragoza con su propuesta más íntima y cuidada, ‘Puro Relajo, castillos en el aire’, un viaje musical por esos sueños, amores y promesas que todos hemos hecho alguna vez y que, aunque parezcan imposibles,...",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -3401,7 +3233,7 @@
       "descripcion": "",
       "precio": 22.0,
       "tipo": "directo",
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "Anabel Lee",
@@ -3412,7 +3244,7 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2022/08/Anabel-Lee-Luis-Lorente-15.jpg",
       "descripcion": "El cuarteto formado por Víctor, Perdi, Jordi y Vio vuelve a subirse a los escenarios para presentar su tercer álbum, \"Todas las vidas\", un nuevo disco en el que el grupo se ha acercado más a un pop luminoso, sin perder su esencia punk rock. Así lo demuestran canciones como \"Ven a jugar\", \"Harto de",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -3425,7 +3257,7 @@
       "descripcion": "Jodie Cash lleva el country y el rock sureño en la sangre. No es para menos: creció entre amplificadores y guitarras gracias a su linaje musical, hija de los míticos Los Bombarderos, banda clave de la escena rockera española de los 80 y 90. Desde niña, su banda sonora incluyó a gigantes como Willie Nelson, The Eagles, Creedence Clearwater Revival y Loretta Lynn.",
       "precio": 0.0,
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -3437,7 +3269,7 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/11/ARAGON-MUSICAL-da-igual-COCIERTOS-ZARAGOZA-2027-arena-rock-la-casa-del-loco-.jpg",
       "descripcion": "21:00h Apertura Puertas 21:30h Concierto ENTRADAS Entradas Anticipadas Concierto 18€ +(g.g.) woutick.com Entrada Meet & Greet 50€ + 5€ g.g. No te pierdas la oportunidad de conocer a Da Igual en persona. Con tu entrada Meet & Greet podrás charlar con la banda, pasar un rato con ellos antes del concierto y llevarte algunos regalos",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -3449,7 +3281,7 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2024/06/Mafalda-Cardenal.jpg",
       "descripcion": "Mafalda Cardenal llega a la Sala Oasis de Zaragoza con Belonia en directo, la gira de presentación de su segundo álbum. La cantante y compositora alicantina, que conquistó al público con canciones como «Tu fan», «En mi balcón» o «Vete a la luna», inicia una nueva etapa musical con un sonido más luminoso y bailable,",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -3461,7 +3293,7 @@
       "imagen": "https://auditoriozaragoza.com/wp-content/uploads/2022/11/SINFONICA-CIUDAD-DE-ZARAGOZA-23-wpv_400x400_center_center.jpg",
       "descripcion": "“TRAVESÍAS CLÁSICAS” SINFÓNICA CIUDAD DE ZARAGOZA JUAN FERNANDO Y JOSÉ ENRIQUE MORENO GISTAÍN, piano JUAN LUIS MARTÍNEZ, director SINFÓNICA CIUDAD DE ZARAGOZA La Sinfónica Ciudad de Zaragoza se ha presentado en los principales ciclos del Auditorio de Zaragoza además de en otras ciudades como Huesca, Pamplona...",
       "tipo": "clasica",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -3474,7 +3306,7 @@
       "descripcion": "",
       "precio": 0.0,
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -3486,7 +3318,7 @@
       "imagen": "https://auditoriozaragoza.com/wp-content/uploads/2026/08/leo-di-maria-wpv_400x400_center_center.jpg",
       "descripcion": "LEO DE MARÍA, piano ZORNITSA ILARIONOVA, violín LEO DE MARÍA, piano, una mezcla singular de destreza técnica, gran sensibilidad y profunda pasión en sus interpretaciones han consolidado a Leo de María como uno de los pianistas más destacados de su generación. Nacido en Madrid en 1995, inició su...",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -3499,7 +3331,7 @@
       "descripcion": "JOHNNY MAFIA en Zaragoza el 10 de marzo de 2027 a las 21:00 en Rock & Blues Café Zaragoza. GARAGE,PUNK. Acceso libre hasta completar aforo.",
       "precio": 0.0,
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -3512,7 +3344,7 @@
       "descripcion": "",
       "precio": 16.0,
       "tipo": "directo",
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "Elliot Murphy & Band",
@@ -3523,7 +3355,7 @@
       "imagen": "https://www.teatrodelasesquinas.com/img/image/fotos/3806.png",
       "descripcion": "Elliott Murphy, una de las últimas grandes leyendas vivas del rock, conmemora el 50º aniversario de su mítico álbum «Just A Story From America». Tras agotar entradas en su última visita a Zaragoza (La Casa del Loco, Febrero 2026), Elliott y su banda ofrecerán un show con repertorio renovado, en el que tocará íntegramente el disco Just A Story From America para celebrar los 50 años de publicación del disco, más una…",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -3536,7 +3368,7 @@
       "descripcion": "¡Lo han vuelto a hacer damas y caballeros! Tras celebrar su 15 aniversario con un disco recopilatorio donde revisitaban algunos de sus temas más celebrados y acompañados en cada uno de una colaboración de lujo, A Contra Blues lanza su siguiente álbum que llevará por nombre ‘SPITFIRE’. El SPITFIRE significó un halo de esperanza en un momento de oscuridad.",
       "precio": 0.0,
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -3549,7 +3381,7 @@
       "descripcion": "La poderosa y una de las mejores bandas de Rhythm&blues, con letras en castellano, liderada por Javier Teixidor, líder histórico del grupo Mermelada, presentan su nuevo trabajo “DIEZ de DIEZ”. Acompañado de exmiembros de Los Elegantes, ambas bandas míticas de los 80/90, convierten sus directos en auténticas fiestas, aportando calidad y potencia.",
       "precio": 0.0,
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -3561,7 +3393,7 @@
       "imagen": "",
       "descripcion": "500 noches banda llega el sábado 12 de marzo de 2027 al Teatro de las Esquinas con su concierto tributo a Sabina. No hablamos de una imitación, sino del homenaje que Joaquín Sabina se merece. Un recorrido apasionado, elegante y profundamente fiel a la obra del genio de Úbeda, interpretado con respeto, calidad y una",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -3573,7 +3405,7 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/11/igexport-Dfo5GvfApDZ.jpg",
       "descripcion": "Álvaro de Luna llega a Zaragoza con un directo cargado de energía, emoción y grandes canciones. El artista sevillano, una de las voces más reconocibles del pop español actual, promete una noche inolvidable en la que sus melodías pegadizas, sus letras sinceras y su conexión con el público serán las grandes protagonistas. Una oportunidad para",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -3586,7 +3418,7 @@
       "descripcion": "",
       "precio": 19.8,
       "tipo": "directo",
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "Greasy Belly",
@@ -3598,7 +3430,7 @@
       "descripcion": "GREASY BELLY en Zaragoza el 13 de marzo de 2027 a las 21:00 en Rock & Blues Café Zaragoza. ROCK,SOUTHERN ROCK. Acceso libre hasta completar aforo.",
       "precio": 0.0,
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -3610,7 +3442,7 @@
       "imagen": "",
       "descripcion": "Sons of Aguirre & Scila llegan a Zaragoza con su explosiva mezcla de rap, metal y crítica social. La formación vuelve a los escenarios con su nuevo trabajo, Un día en la URSS, manteniendo intacta su esencia: letras afiladas, ironía, sarcasmo y guitarras contundentes. Una propuesta irreverente y cargada de energía que convierte cada concierto",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -3622,7 +3454,7 @@
       "imagen": "https://auditoriozaragoza.com/wp-content/uploads/2022/10/SinfónicaCSMA-wpv_400x400_center_center.jpg",
       "descripcion": "THE WIND IN THE WILLOWS Johan De MEIJ SINOPSIS UN VIAJE ENTRE LIBROS Y SONIDOS ¿Qué sucede cuando un compositor abre un libro y, en lugar de palabras, encuentra melodías? Un libro puede transportarnos a lugares desconocidos, presentarnos personajes inolvidables y hacernos sentir emociones que nunca...",
       "tipo": "clasica",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -3635,7 +3467,7 @@
       "descripcion": "Silvia & The Beerleaders Los 90 fueron una década que nos dio temazos extraordinarios y que forman parte de quienes somos. La última década antes de cambiar de milenio fue una fuente inagotable de música que todavía compartíamos en cassettes y cds y que grabábamos en vhs de los programas de música de la televisión.",
       "precio": 0.0,
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -3647,7 +3479,7 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/11/foto-19.jpg",
       "descripcion": "HOEHN en Zaragoza el 14 de marzo de 2027 a las 20:00 en Rock & Blues Café Zaragoza. MÚSICA INSTRUMENTAL. Acceso libre hasta completar aforo. https://www.youtube.com/watch?v=MypjhKABvIE",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -3659,7 +3491,7 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/09/paula.jpg",
       "descripcion": "Paula Koops presenta su Tour 2027, una nueva etapa en la que la artista muestra su lado más personal y evoluciona hacia un sonido más maduro sin perder la energía y la esencia pop que la han convertido en una de las voces emergentes del panorama nacional. Un directo renovado en el que sus nuevas",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -3671,7 +3503,7 @@
       "imagen": "https://auditoriozaragoza.com/wp-content/uploads/2025/06/13-ABR-Al-Ayre-Espanol-©-Michal-Novak-2023_MG_1507-1-wpv_400x400_center_center.jpg",
       "descripcion": "Residente del Auditorio de Zaragoza Princesa Leonor",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -3683,7 +3515,7 @@
       "imagen": "https://auditoriozaragoza.com/wp-content/uploads/2026/08/csmosuz-157-wpv_400x400_center_center.jpg",
       "descripcion": "ORQUESTA SINFÓNICA UNIVERSITARIA DE ZARAGOZA SERGIO FRANCO MARCO, director LA ORQUESTA SINFÓNICA UNIVERSITARIA DE ZARAGOZA (OSUZ) nace en 2022 como un proyecto joven y universitario. Fue creada por un grupo de estudiantes de diferentes facultades, organizados bajo la asociación de estudiantes de la Universidad de Zaragoza llamada Asociación...",
       "tipo": "clasica",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -3696,7 +3528,7 @@
       "descripcion": "CONNIE AND THE ROCKETS en Zaragoza el 19 de marzo de 2027 a las 21:00 en Rock & Blues Café Zaragoza. ROCK,ROCK AND ROLL. Acceso libre hasta completar aforo.",
       "precio": 0.0,
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -3708,7 +3540,7 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2016/06/ticket-icon-30.png",
       "descripcion": "Nadie Patín es una banda de skate pop nacida en Jerez y formada por dos amigos de toda la vida que han convertido esa complicidad en un proyecto artístico. Con un sonido que mezcla la inmediatez del pop alternativo, guitarras con nervio y una actitud fresca y despreocupada, el grupo ha ido construyendo una identidad",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -3720,7 +3552,7 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/10/Siempre-Heroes.jpg",
       "descripcion": "SIEMPRE HÉROES recorrerá 10 ciudades de España en 2027 con un espectáculo que combina los recuerdos de Pedro Andreu, batería original del grupo, con la música en directo de The Héroes Experience, banda galardonada con el Cover de Oro de Héroes del Silencio. SIEMPRE HÉROES – GIRA 2027 Fecha Ciudad Recinto 11 de febrero Valencia",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -3732,7 +3564,7 @@
       "imagen": "",
       "descripcion": "De Acero rinde homenaje a la trayectoria musical de Robe y Extremoduro, en un directo que recupera las canciones más emblemáticas de uno de los grandes referentes del rock español.",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -3744,7 +3576,7 @@
       "imagen": "",
       "descripcion": "La Asociación Cultural Rock Zaragoza El Batallador trae a Zaragoza a The Cruel Intentions y Shotgun Sally en una noche de rock duro y actitud. Una cita única, porque Zaragoza es fecha exclusiva de esta gira. The Cruel Intentions es una de las bandas de sleaze rock más potentes de la escena escandinava actual. Nacida",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -3756,7 +3588,7 @@
       "imagen": "https://auditoriozaragoza.com/wp-content/uploads/2026/11/WEB-ZARA-DJ-SYMPHONIC-NEW-1200x675-20-MAR-wpv_400x400_center_center.jpg",
       "descripcion": "Una fascinante combinación de orquesta sinfónica y DJ para interpretar temas de Coldplay, Daft Punk, Pont Aeri… Vive un concierto único con lo mejor del Pop. Intérpretes: DJ Symphonic Royal Film Concert Orchestra Director, Fernando Furones",
       "tipo": "dj",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -3764,17 +3596,17 @@
       "fecha": "2027-03-20",
       "hora": "20:30",
       "sala": "Auditorio de Zaragoza",
-      "url": "https://www.laganzua.net/conciertos/nacha-pop-ninos-del-brasil-hermanos-martinez-zaragoza-1019361",
-      "imagen": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/certamen-pop-rock-2027-zaragoza.jpg",
-      "descripcion": "Nacha Pop + Niños Del Brasil + Hermanos Martínez dará un concierto en Zaragoza el 20 de marzo de 2027 en Sala Multiusos Auditorio De Zaragoza. Entradas disponibles desde 38,5 € euros para este concierto de Pop Rock. Consulta toda la información de la gira, horarios y compra de entradas.",
+      "url": "https://www.aragonmusical.com/agenda/hermanos-martinez-ninos-del-brasil-nacha-pop/",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2024/09/20240927-Vive-Latino-Sabado-Luis-Lorente-072.jpg",
+      "descripcion": "El Noveno Certamen Pop-Rock 90’s en Zaragoza reúne a Niños del Brasil, Hermanos Martínez y Nacha Pop el 20 de marzo de 2027 en la Sala Multiusos del Auditorio de Zaragoza. Parranda Producciones presenta una noche para disfrutar del pop-rock en directo, compartir canciones y vivir tres conciertos en una misma cita. Ven con los",
       "tipo": "directo",
-      "visto": "2026-12-12",
-      "revisado": "2026-12-12",
       "artistas": [
         "Hermanos Martínez",
         "Niños Del Brasil",
         "Nacha Pop"
-      ]
+      ],
+      "visto": "2026-12-13",
+      "revisado": "2026-12-13"
     },
     {
       "titulo": "Rata",
@@ -3785,7 +3617,7 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/10/RATA_800.webp",
       "descripcion": "Rata irrumpió en la escena musical nacional a principios de 2025 con una propuesta irreverente, enérgica y sin complejos. Formado por Daniel Sabater (voz y batería) y Félix (bajo y producción), este dúo apuesta por un sonido que mezcla indie rock, punk y estribillos pop, con letras directas, inconformistas y melancólicas a partes iguales. Con",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -3797,7 +3629,7 @@
       "imagen": "https://www.sweetcaroline.app/backoffice/eventos/20-03-2027-SARRIA/foto.jpg",
       "descripcion": "Nacho Sarria se ha consolidado como una de las grandes promesas del rock español contemporáneo, con una trayectoria marcada por la autenticidad, la evolución constante y una profunda sensibilidad musical. Natural de Málaga, dio sus primeros pasos en la escena internacional a los 20 años, girando por el mundo como guitarrista rítmico y corista de Los Labios, banda sevillana en la que sustituyó a Álvaro Suite…",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -3809,7 +3641,7 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/12/862d9225d762.webp",
       "descripcion": "⏰ 20:30h Acceso Golden Ticket ⏰ 21:30h Acceso General ⏰ 22:00h Concierto ENTRADAS EN https://doitproduction.es/ 🎟️ Entrada Golden Ticket 40€ 🎟️ Entrada general 20€ Después de su paso por Operación",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -3821,7 +3653,7 @@
       "imagen": "https://auditoriozaragoza.com/wp-content/uploads/2024/11/25.03.30-ORA-AMICI-para-web-wpv_400x400_center_center.jpg",
       "descripcion": "Ricardo Casero | dirección musical Federica di Trapani | soprano Irene Molinari | mezzosoprano Jorge Franco | tenor Javier Povedano | barítono Coro Amici Musicae | Igor Tantos Orquesta Reino de Aragón ORQUESTA REINO DE ARAGÓN RESIDENTE DEL AUDITORIO DE ZARAGOZA La ORA es una...",
       "tipo": "clasica",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -3834,7 +3666,7 @@
       "descripcion": "La banda zaragozana Humphrey & The Farmers transita por los viejos caminos del blues, tomándolos como punto de partida para avanzar por las carreteras que recorren el amplio espectro de la música de raíz americana.",
       "precio": 0.0,
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -3846,7 +3678,7 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/02/Barry-B.-Sala-Lopez-de-Zaragoza-20226.-Foto-de-Alejandro-Meavilla-para-Aragon-Musical-98.jpg",
       "descripcion": "Segunda Fecha. Barry B llega a Zaragoza con una nueva fecha tras agotar las entradas de su primer concierto en la ciudad. El artista presentará su particular universo musical, que combina pop, guitarras y electrónica. Con temas como Silverado, No pega igual y Una vida en llamas, Barry B continúa explorando nuevos sonidos y emociones",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -3858,7 +3690,7 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/02/Barry-B.-Sala-Lopez-de-Zaragoza-20226.-Foto-de-Alejandro-Meavilla-para-Aragon-Musical-100.jpg",
       "descripcion": "",
       "tipo": "directo",
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "Zetazen",
@@ -3869,7 +3701,7 @@
       "imagen": "",
       "descripcion": "Zetazen destaca por su estilo personal dentro de la escena urbana, fusionando rap melódico, sensibilidad y letras introspectivas en una trayectoria marcada por la autenticidad y la evolución artística",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-12"
     },
     {
@@ -3882,7 +3714,7 @@
       "descripcion": "La historia de BRIOLES empieza en 1986, solo 41 años,nada, hace un rato. Como en el porno, éramos jóvenes y necesitábamos el dinero. El primer bolo fue el 8 de agosto de 1987. Desde siempre la intención ha sido hacer rock and roll de la A a la Z, una mezcla de Bo Diddley, Ramones, Link wray, Dr Feelgood, Benny Joy, The Clash y mil cosas mas, que al no cuadrar del todo con ninguna etiqueta ellos mismos decidieron…",
       "precio": 0.0,
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -3894,7 +3726,7 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/10/960x360px_La_Lata_de_Bombillas.jpg",
       "descripcion": "Pop-Rock-Indie desde Madrid. Directos que vuelan cabezas. Canciones que conectan. Potencia Joven. La Azotea nace en Madrid en 2020 de la mano de dos amigos de universidad. Tras varios cambios de formación y una evolución constante, en 2023 se consolida como quinteto y da forma a su primer álbum: “No Existe Otro Momento” (2024), un",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -3917,7 +3749,7 @@
       "imagen": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/foyone-2027.jpg",
       "descripcion": "Foyone dará un concierto en Zaragoza el 3 de abril de 2027 en Sala López. Entradas disponibles desde 24,2 € euros para este concierto de Urbana, HipHop Rap. Consulta toda la información de la gira, horarios y compra de entradas.",
       "tipo": "directo",
-      "visto": "2026-12-10",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -3930,7 +3762,7 @@
       "descripcion": "JESSIE LEE & THE ALCHEMIST en Zaragoza el 3 de abril de 2027 a las 21:00 en Rock & Blues Café Zaragoza. BLUES,ROCK. Acceso libre hasta completar aforo.",
       "precio": 0.0,
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -3942,7 +3774,7 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2023/02/w-IBERIA-SUMERGIDA-BASE-JAVI.jpeg",
       "descripcion": "EN BREVES INFO COMPLETA Y ENTRADAS DEL EVENTO IBERIA SUMERGIDA 20 Años Heroicos Iberia Sumergida tributo a Héroes del Silencio, Galardonado con el premio COVER DE ORO, lleva desde 2007 girando por",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-12"
     },
     {
@@ -3954,7 +3786,7 @@
       "imagen": "",
       "descripcion": "Ciclo: Inverfest Zaragoza 2026",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -3967,7 +3799,7 @@
       "descripcion": "Kind of Metal es un quinteto clásico —trompeta, saxo, piano, contrabajo y batería—, integrado por instrumentistas de primer nivel, con una sonoridad inspirada en los grandes grupos de hard-bop como Cannonball Adderley, Art Blakey o Charles Mingus, y con un marcado pulso de rhythm and blues instrumental. Los arreglos musicales han sido realizados por Anton Jarl, con la colaboración del arreglista Jordi Font.",
       "precio": 0.0,
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -3979,7 +3811,7 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/11/MDA-scaled-1-e1793991289240.jpg",
       "descripcion": "",
       "tipo": "directo",
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "Mda",
@@ -4001,7 +3833,7 @@
       "imagen": "https://auditoriozaragoza.com/wp-content/uploads/2026/06/nederlands_philharmonisch_foto1-wpv_400x400_center_center.jpg",
       "descripcion": "Lorenzo Viotti, director Gautier Capuçon, violoncello",
       "tipo": "clasica",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -4013,7 +3845,7 @@
       "imagen": "https://auditoriozaragoza.com/wp-content/uploads/2026/08/arnau-tomas-wpv_400x400_center_center.jpg",
       "descripcion": "ARNAU TOMÁS, violonchelo “El violonchelista Arnau Tomàs se enfrenta al inmenso reto de interpretar la integral de las seis Suites para violonchelo de J. S. Bach en un mismo concierto” ARNAU TOMÀS, nacido en Barcelona, es actualmente reconocido como uno de los violonchelistas más versátiles y polifacéticos de...",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -4025,7 +3857,7 @@
       "imagen": "https://www.sweetcaroline.app/backoffice/eventos/08-04-2027-LUIS-FERCAN/foto.jpg",
       "descripcion": "En 2027, Luis Fercán se embarca en una gira muy especial que recorrerá más de 30 ciudades de toda España. Una oportunidad única para disfrutar de su música en directo y despedir como se merece la etapa de Cerezos en flor, su último trabajo discográfico. Un viaje por las canciones, las emociones y la intensidad que caracterizan a uno de los directos más especiales del panorama musical actual.",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -4038,7 +3870,7 @@
       "descripcion": "Kenneth Brian Band es la esencia del southern rock moderno, uniendo tradición y frescura en un estilo inconfundible que respira autenticidad sureña. Con raíces profundas en el country, el blues y el rock clásico, esta banda liderada por el carismático Kenneth Brian crea una experiencia musical que es tanto emocional como electrizante.",
       "precio": 0.0,
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -4050,7 +3882,7 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2023/04/Mercedes-Canas.jpg",
       "descripcion": "⏰ 21:30h Apertura Puertas General ⏰ 22:00h Concierto ENTRADAS 🎟️ Concierto de Mercedes Cañas 🎟️ ENTRADA MEET % GREET 44,00 € Encuentro con la artista, acceso a prueba de sonido y concierto de Mercedes",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -4062,7 +3894,7 @@
       "imagen": "https://auditoriozaragoza.com/wp-content/uploads/2026/07/Imagen-Principal-Web-wpv_400x400_center_center.jpg",
       "descripcion": "El grupo Alchemy Project, lleva a los escenarios con exquisita fidelidad de sonido, instrumentación y escenografía, el que es considerado como uno de los directos más relevantes de la historia del Rock, «Alchemy de Dire Straits», grabado en el Hammersmith Odeon de Londres en 1983, y que será...",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -4078,7 +3910,7 @@
         "Amor Líquido",
         "Porfa"
       ],
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -4094,7 +3926,7 @@
         "Valiente Bosque",
         "Vuelo Fidji"
       ],
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -4106,7 +3938,7 @@
       "imagen": "https://auditoriozaragoza.com/wp-content/uploads/2026/09/11-ABRIL-1-wpv_400x400_center_center.jpg",
       "descripcion": "Atlántida Chamber Orchestra Julia Wroniszewska, violonchelo Manuel Tévar, director Una noche de grandes emociones: Puccini, el virtuosismo de Saint-Saëns y la grandeza de la Novena Sinfonía de Beethoven. Vive en directo la fuerza universal de la “Oda a la alegría”. PROGRAMA G. PUCCINI Preludio sinfónico C....",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -4118,7 +3950,7 @@
       "imagen": "https://www.sweetcaroline.app/backoffice/eventos/14-04-2027-THE-HANGING-STARS/foto.jpg",
       "descripcion": "Este está siendo un año de triunfos para los ingleses The Hanging Stars. Tras ser galardonados por la Americana Music Association y actuar en la Blue Room de la sede de Third Man Records bajo la atenta mirada de Jack White, ahora llega 'On A Golden Shore', su nuevo álbum y una nueva muestra de su peculiar americana cósmica.",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -4130,7 +3962,7 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/11/foto-21.jpg",
       "descripcion": "THE SKATALITES en Zaragoza el 15 de abril de 2027 a las 21:00 en Rock & Blues Café Zaragoza. SKA. Acceso libre hasta completar aforo. https://www.youtube.com/watch?v=xEZVu-pSQAU",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -4142,7 +3974,7 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2016/06/ticket-icon-30.png",
       "descripcion": "ELEPHANT STONE Elephant Stone(Montreal) es la creación psych-pop nominada al Premio Polaris Music de Rishi Dhir (vox, bajo, sitar) y sus colaboradores Miles Dupire (batería) y Gab Lambert (guitarra). Debutando en 2009, Elephant Stone ha lanzado 5 álbumes aclamados por la crítica y ha realizado numerosas giras por América del Norte y Europa, y ha",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -4154,7 +3986,7 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/11/NUEVOS_VICIOS.jpg",
       "descripcion": "Nuevos Vicios lanza su primer disco \"Noche de pánico\", un debut visceral, de guitarras y espíritu alternativo. Un trabajo que se mueve entre el indie y el rock alternativo, incorporando también influencias del grunge de los años 90. Un imaginario sonoro que convierte \"Noche de pánico\" en un pequeño homenaje a aquella época, atravesado por",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -4166,7 +3998,7 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/06/portadawebthewatchgenesis.webp",
       "descripcion": "The Watch Plays Genesis presenta su nueva gira TALES FROM 1970-1976, un repaso a lo mejor de los primeros años de Genesis. Tendrás la oportunidad de ver una actuación de alta intensidad con una esmerada selección para transportarte a principios de los años setenta. Cuando cierres los ojos parecerá que estás en un concierto de",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -4178,7 +4010,7 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2025/02/Rulo-y-la-Contrabanda.-Teatro-de-las-Esquinas.-Zaragoza-13-2-25.-Por-Alejandro-Meavilla-para-Aragon-Musical-65.jpg",
       "descripcion": "Rulo y la Contrabanda regresan a los escenarios con Zona Cero, un trabajo cargado de emoción, esperanza y rock. Un directo que combina letras llenas de historias, grandes canciones y la esencia inconfundible de la banda.",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -4191,7 +4023,7 @@
       "descripcion": "ASHLEY SHERLOCK en Zaragoza el 17 de abril de 2027 a las 21:00 en Rock & Blues Café Zaragoza. ROCK. Acceso libre hasta completar aforo.",
       "precio": 0.0,
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -4207,7 +4039,7 @@
         "Construimos Escaleras",
         "Duele"
       ],
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -4219,7 +4051,7 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/12/b00d21b40026.webp",
       "descripcion": "Después de mucho tiempo, El Factor Humano vuelve a lanzar música. En 2026, 10 años después del anterior, saldrá el próximo disco de El factor humano. Un Doble LP de 20 canciones, pasaje por colapsos y",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -4232,7 +4064,7 @@
       "descripcion": "ANDREU DOMENECH 4TET en Zaragoza el 18 de abril de 2027 a las 20:00 en Rock & Blues Café Zaragoza. Acceso libre hasta completar aforo.",
       "precio": 0.0,
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -4244,7 +4076,7 @@
       "imagen": "https://auditoriozaragoza.com/wp-content/uploads/2026/08/psb-wpv_400x400_center_center.jpg",
       "descripcion": "Quinteto de cuerdas de la Orquesta Filarmónica de Berlín LUIZ FELIPE COELHO, 1r. violín ROMANO TOMMASINI, 2o. violín WOLFGANG TALIRZ, viola TATJANA VASSILJEVA, violonchelo GUNARS UPATNIEKS, contrabajo PHILHARMONIC STRING QUINTET BERLIN (PSB) es único en su instrumentación: en vez de ampliar el cuarteto de cuerdas con una viola...",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -4257,7 +4089,7 @@
       "descripcion": "",
       "precio": 0.0,
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -4269,7 +4101,7 @@
       "imagen": "https://auditoriozaragoza.com/wp-content/uploads/2026/06/berner_symphonieorchester__buhnen_bern_berner_symphonieorchester-e1780388374579-wpv_400x400_center_center.jpg",
       "descripcion": "Krzysztof Urbański, director Sol Gabetta, cello",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-11"
     },
     {
@@ -4281,7 +4113,7 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2018/09/343401_description_Marwan_foto1_169_JPG_baja.jpg",
       "descripcion": "",
       "tipo": "directo",
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "Félis",
@@ -4292,7 +4124,7 @@
       "imagen": "https://www.sweetcaroline.app/backoffice/eventos/23-04-2027-F%C3%89LIS/foto.jpg",
       "descripcion": "Félis en una mirada Félis es el proyecto musical de Félix Arriezu: un artista navarro caracterizado por su voz especial y delicada, y por unas letras que capturan emociones humanas con sinceridad, sensibilidad y vulnerabilidad. Sus canciones hablan de los sueños, las pérdidas, el paso del tiempo, el amor, la amistad y los lugares que dejan huella.",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-12"
     },
     {
@@ -4304,7 +4136,7 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/11/ANA-CARLA-MAZA-e1793991240730.jpg",
       "descripcion": "",
       "tipo": "directo",
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "Marwán",
@@ -4326,7 +4158,7 @@
       "imagen": "https://auditoriozaragoza.com/wp-content/uploads/2026/12/WEB-ZARA-DJ-SYMPHONIC-CINEMA-LEGENDS-1200x675-24-ABR-wpv_400x400_center_center.jpg",
       "descripcion": "Las bandas sonoras más legendarias del cine, reinventadas con la fuerza de una gran orquesta sinfónica y la energía de un DJ. Prepárate para vivir la magia del cine como nunca antes la habías escuchado. DJ Symphonic – Cinema Legends es un espectáculo musical extraordinario en el que...",
       "tipo": "dj",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-12"
     },
     {
@@ -4342,7 +4174,7 @@
         "Mind Traveller",
         "No Drop For Us"
       ],
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-12"
     },
     {
@@ -4366,7 +4198,7 @@
       "descripcion": "THOMAS KRETZSCHMAR 4TET en Zaragoza el 25 de abril de 2027 a las 20:00 en Rock & Blues Café Zaragoza. Acceso libre hasta completar aforo.",
       "precio": 0.0,
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-12"
     },
     {
@@ -4378,7 +4210,7 @@
       "imagen": "https://auditoriozaragoza.com/wp-content/uploads/2026/12/Concierto-4-FOTO-wpv_400x400_center_center.jpg",
       "descripcion": "CONCIERTO DENTRO DE LA 32º TEMPORADA GRUPO ENIGMA: LAS FLORES DEL MAL «¡He de apagar pronto la vela, para esconderme en las tinieblas!». Examen de medianoche, Charles Baudelaire Este programa propone un recorrido por distintas formas de explorar el sonido y sus posibilidades expresivas a través de la...",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-12"
     },
     {
@@ -4391,7 +4223,7 @@
       "descripcion": "The Dukes of Harlem se presentan como algo más que una banda: un “movimiento” decidido a devolver el Rock ’n Roll auténtico al centro de la música. Con una actitud de libertad y rebeldía contra lo rutinario, su propuesta mezcla el dramatismo épico de Meat Loaf, la poesía callejera de Bruce Springsteen, la ironía afilada de Elvis Costello y la energía power-pop de grupos como The Raspberries.",
       "precio": 0.0,
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-12"
     },
     {
@@ -4403,7 +4235,7 @@
       "imagen": "https://auditoriozaragoza.com/wp-content/uploads/2026/08/Sin-titulo-1-scaled-wpv_400x400_center_center.jpg",
       "descripcion": "JUAN PARDO, trombón LARISA TEDTOEVA, piano JUAN PARDO GIL, Trombón, es un trombonista español de reconocido prestigio internacional y trombón solista de la Armenian National Philharmonic Orchestra. Como solista, ha actuado con la Armenian National Chamber Orchestra, la Armenian National Philharmonic Orchestra y el Jalisco Philharmonic Brass Ensemble....",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-12"
     },
     {
@@ -4415,7 +4247,7 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/10/na.avif",
       "descripcion": "Activos desde 2015, Nerve Agent ha recorrido salas y escenarios de todo el territorio nacional en varias extensas giras, consolidando una identidad propia dentro de la nueva ola que fusiona punk, rock y electrónica en España. Sus letras, atravesadas por referencias a su contexto geográfico y cultural, capturan la frustración y las inquietudes de una",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-12"
     },
     {
@@ -4427,7 +4259,7 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2024/06/20240608-EBS-04-El-Kanka-Luis-Lorente-79.jpg",
       "descripcion": "El Kanka regresa a los escenarios con La Calma, una propuesta que mantiene intacta su particular forma de entender la música. El cantautor malagueño combina poesía, humor y sensibilidad con melodías que fusionan diferentes estilos. Un directo cercano y vitalista, repleto de canciones que invitan a sonreír, emocionarse y disfrutar de las pequeñas cosas de",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-12"
     },
     {
@@ -4439,7 +4271,7 @@
       "imagen": "https://auditoriozaragoza.com/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-01-at-19.15.39-wpv_400x400_center_center.jpeg",
       "descripcion": "Diego Ramos llega a Zaragoza con su Gira Homenaje a Julio Iglesias, un espectáculo musical creado para revivir las canciones, la elegancia y la emoción de una de las voces más importantes de la música en español. El próximo 1 de mayo de 2027, la Sala Mozart del...",
       "tipo": "tributo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-12"
     },
     {
@@ -4451,7 +4283,7 @@
       "imagen": "",
       "descripcion": "",
       "tipo": "directo",
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "La Banda Sabinera",
@@ -4462,7 +4294,7 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/04/3250.png",
       "descripcion": "",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-12"
     },
     {
@@ -4485,7 +4317,7 @@
       "imagen": "https://auditoriozaragoza.com/wp-content/uploads/2026/08/images-24-wpv_400x400_center_center.jpg",
       "descripcion": "KAROL SZYMANOWSKI QUARTET AGATA SZYMCZEWSKA, violín ROBERT KOWALSKI, violín VOLODIA MYKYTKA, viola GUSTAW BAFELTOWSKI, cello KAROL SZYMANOWSKI QUARTET, desde su fundación en Varsovia en 1995, el se ha caracterizado por una búsqueda constante de nuevas inspiraciones y una apertura a lo impredecible. Grandes músicos han aportado sus voces...",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-12"
     },
     {
@@ -4497,7 +4329,7 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/11/Las_Dianas_mayo_27.jpg",
       "descripcion": "En los cinco años transcurridos desde la publicación de su primer single, “Te quiero (lejos)” (Casa Maracas, 2020), Las Dianas han perfeccionado su propuesta. Manteniendo intacta la espontaneidad y desenvoltura, han afinado la síntesis de pop corrosivo y punk de alta luminosidad que sostiene su punzante e irónico discurso. Con facilidad para la melodía pegadiza",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-12"
     },
     {
@@ -4509,7 +4341,7 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/11/ARAGON-MUSICAL-Linkoln-Park-Tributo-a-Linkin-Park-COCIERTOS-ZARAGOZA-2027-arena-rock-la-casa-del-loco-.jpg",
       "descripcion": "21:00h Apertura Puertas 21:30h Concierto ENTRADAS Entradas Anticipadas 19€ +1€ (g.g.) ticketboom.es Taquilla: 23€ Regresamos a las salas de todo el país durante 2026 y 2027 presentando nuestra nueva gira, en la que seguiremos haciendo sonar bien alto la música de nuestra banda favorita Además de dar un extenso repaso por los principales temazos de",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-12"
     },
     {
@@ -4521,7 +4353,7 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/09/sfdk.webp",
       "descripcion": "SFDK (Siempre Fuertes De Konciencia) es una de las formaciones históricas y más influyentes del rap en español, originaria del barrio de Pino Montano, en Sevilla. Fundada a principios de los años 90 (1993) por Zatu (Rowland Sánchez-Peláez, el vocalista) y Acción Sánchez (Óscar Sánchez, el DJ y productor), la banda comenzó como un grupo",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-12"
     },
     {
@@ -4533,7 +4365,7 @@
       "imagen": "https://auditoriozaragoza.com/wp-content/uploads/2026/10/sfdk-salto-de-fe-foto-warm-films-DSC09554-scaled-wpv_400x400_center_center.jpg",
       "descripcion": "Entradas a la venta el 13 de diciembre a las 12h.",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-12"
     },
     {
@@ -4549,7 +4381,7 @@
         "Mala Reputación",
         "Albertucho"
       ],
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-12"
     },
     {
@@ -4561,7 +4393,7 @@
       "imagen": "https://auditoriozaragoza.com/wp-content/uploads/2026/12/portada-wpv_400x400_center_center.jpg",
       "descripcion": "CONCIERTO DENTRO DE LA 32º TEMPORADA GRUPO ENIGMA: LAS FLORES DEL MAL «Como esos largos ecos que a lo lejos se funden, […] se responden perfumes, sonidos y colores». Correspondencias, Charles Baudelaire En 1838, Chopin, aquejado de una enfermedad pulmonar, viajó a Mallorca junto a la escritora George...",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-12"
     },
     {
@@ -4585,7 +4417,7 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/10/foto-31.jpg",
       "descripcion": "",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-12"
     },
     {
@@ -4597,7 +4429,7 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/11/Viva-Belgrado.webp",
       "descripcion": "Viva Belgrado actuará el próximo 15 de mayo de 2027 en Sala Oasis de Zaragoza, donde presentarán en directo las canciones de Mientras el Guadalquivir fluye y fluye y fluye, su quinto álbum de estudio. El disco, que vio la luz el pasado 23 de octubre, continúa una trayectoria marcada por la transformación constante sin",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-12"
     },
     {
@@ -4609,7 +4441,7 @@
       "imagen": "https://auditoriozaragoza.com/wp-content/uploads/2026/06/web-English-Chamber-Orchestra-wpv_400x400_center_center.jpg",
       "descripcion": "Roberto Forés, director Ramón Ortega Quero, oboe",
       "tipo": "clasica",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-12"
     },
     {
@@ -4621,7 +4453,7 @@
       "imagen": "https://www.sweetcaroline.app/backoffice/eventos/19-05-2027-THE-MAHARAJAS/foto.jpg",
       "descripcion": "THE MAHARAJAS , una de las bandas mas punteras de garaje rock por fin nos visitan presentando nuevo disco!!! MAHARAJAS una de las bandas garajeras más punteras, nos visitan este próximo mayo Los amantes del garaje rock están de suerte!!!!",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-12"
     },
     {
@@ -4633,7 +4465,7 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2017/12/Los-Punsetes.jpg",
       "descripcion": "",
       "tipo": "directo",
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "Ópera: «La Traviata» de Verdi",
@@ -4644,7 +4476,7 @@
       "imagen": "https://auditoriozaragoza.com/wp-content/uploads/2026/12/TRAVIATA-ZARAGOZA-1200x675-1-wpv_400x400_center_center.jpg",
       "descripcion": "«La Traviata» (La extraviada) es una ópera en tres actos con música de Giuseppe Verdi (Bussetto, 1813 – Milán, 1901) y libreto en italiano de Francesco Maria Piave que condensa y sigue fielmente la novela «La dame aux camélias» (1852) de Alexandre Dumas (hijo). Intérpretes: Excelentia Vocal...",
       "tipo": "clasica",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-12"
     },
     {
@@ -4657,7 +4489,7 @@
       "descripcion": "",
       "precio": 20.0,
       "tipo": "directo",
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "DÉCIMO CERTAMEN POP-ROCK 90S",
@@ -4668,7 +4500,7 @@
       "imagen": "https://auditoriozaragoza.com/wp-content/uploads/2026/09/1200x675-2-wpv_400x400_center_center.jpg",
       "descripcion": "",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-12"
     },
     {
@@ -4680,7 +4512,7 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2025/06/20250531-Obus-Auditorio-Sala-Multiusos-Luis-Lorente-34.jpg",
       "descripcion": "Décimo Certamen Pop-rock 90s Mägo de Oz, Stratovarius y Obús en Zaragoza el sábado 22 de mayo de 2027. Las tres bandas compartirán escenario en la Sala Multiusos del Auditorio de Zaragoza. Una noche dedicada al rock y al heavy metal que reunirá el sonido inconfundible de Mägo de Oz, el power metal internacional de",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-12"
     },
     {
@@ -4703,7 +4535,7 @@
       "imagen": "https://auditoriozaragoza.com/wp-content/uploads/2026/06/by_Anton_Galkin_6583-002-scaled-e1780388866901-wpv_400x400_center_center.jpg",
       "descripcion": "Teodor Currentzis, director",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-12"
     },
     {
@@ -4715,7 +4547,7 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/11/Rata-Blanca.jpg",
       "descripcion": "",
       "tipo": "directo",
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "Rata Blanca",
@@ -4737,7 +4569,7 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2022/02/IMG_R_0007.jpg",
       "descripcion": "Hay cosas que cambian, otras que permanecen y canciones que, por mucho tiempo que pase, siguen formando parte de nuestras vidas. Después de tantos años de historias compartidas, Los Secretos vuelven a la carretera en 2027 con una nueva gira que recorrerá las principales ciudades de España. Bajo el título de «Nada es como antes»,",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-12"
     },
     {
@@ -4749,7 +4581,7 @@
       "imagen": "",
       "descripcion": "LÖRIHEN REGRESA A ESPAÑA EN 2027 - TOUR BAJO LA CRUZ 20° ANIVERSARIO La reconocida banda argentina de Hard Rock y Heavy Metal LÖRIHEN anuncia su regreso a España en mayo de 2027,con una gira especial para celebrar los 20 años de “Bajo la Cruz”, uno de los discos más emblemáticos de su trayectoria. Fundada",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-12"
     },
     {
@@ -4762,7 +4594,7 @@
       "descripcion": "THE MUGGS en Zaragoza el 27 de mayo de 2027 a las 21:00 en Rock & Blues Café Zaragoza. ROCK. Acceso libre hasta completar aforo.",
       "precio": 0.0,
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-12"
     },
     {
@@ -4775,7 +4607,7 @@
       "descripcion": "",
       "precio": 19.25,
       "tipo": "directo",
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "Los Delinqüentes",
@@ -4786,7 +4618,7 @@
       "imagen": "https://zgzconciertos.com/wp-content/uploads/2022/03/LOS-DELINQUENTES.jpg",
       "descripcion": "28 de marzo en el auditorio.Los DelinqüentesEntradas: 48€ Gira 2026: Próximos conciertos de Los Delinqüentes",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-12"
     },
     {
@@ -4798,7 +4630,7 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/10/burning-e1792148427693.jpg",
       "descripcion": "",
       "tipo": "directo",
-      "visto": "2026-12-12"
+      "visto": "2026-12-13"
     },
     {
       "titulo": "Burning",
@@ -4820,7 +4652,7 @@
       "imagen": "https://auditoriozaragoza.com/wp-content/uploads/2026/08/Ruben-Lorenzo-para-web-wpv_400x400_center_center.jpg",
       "descripcion": "RUBEN LORENZO, piano CUARTETO DE CUERDA DE LA ORQUESTA NACIONAL DE ESPAÑA PABLO MARTÍN ACEVEDO, violín CRISTINA POZAS TARAPIELLA, viola ALBERTO ALONSO PÉREZ, violoncello JULIO PASTOR, contrabajo PABLO MARTÍN ACEVEDO, violín, en 1999, a la edad de trece años, ingresa en la Escuela Superior de Música Reina Sofía...",
       "tipo": "clasica",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-12"
     },
     {
@@ -4832,7 +4664,7 @@
       "imagen": "https://auditoriozaragoza.com/wp-content/uploads/2026/09/albanese-wpv_400x400_center_center.jpg",
       "descripcion": "Diez años después de su lanzamiento, regresamos al luminoso mundo del aclamado segundo álbum de Federico Albanese, The Blue Hour. Este especial concierto de aniversario invita al público a viajar una vez más a este reino enigmático suspendido entre la luz del día y la oscuridad. Un umbral...",
       "tipo": "directo",
-      "visto": "2026-12-12",
+      "visto": "2026-12-13",
       "revisado": "2026-12-12"
     }
   ],
@@ -4841,127 +4673,127 @@
     "ZGZ Conciertos": {
       "n": 40,
       "error": "",
-      "ultimo_ok": "2026-12-12",
+      "ultimo_ok": "2026-12-13",
       "vacia_desde": ""
     },
     "Aragón en Vivo": {
       "n": 50,
       "error": "",
-      "ultimo_ok": "2026-12-12",
+      "ultimo_ok": "2026-12-13",
       "vacia_desde": ""
     },
     "Enjoy Zaragoza": {
       "n": 11,
       "error": "",
-      "ultimo_ok": "2026-12-12",
+      "ultimo_ok": "2026-12-13",
       "vacia_desde": ""
     },
     "Sala López": {
       "n": 25,
       "error": "",
-      "ultimo_ok": "2026-12-12",
+      "ultimo_ok": "2026-12-13",
       "vacia_desde": ""
     },
     "Sala Oasis": {
       "n": 195,
       "error": "",
-      "ultimo_ok": "2026-12-12",
+      "ultimo_ok": "2026-12-13",
       "vacia_desde": ""
     },
     "Sala Creedence": {
       "n": 1,
       "error": "",
-      "ultimo_ok": "2026-12-12",
+      "ultimo_ok": "2026-12-13",
       "vacia_desde": ""
     },
     "La Lata de Bombillas": {
       "n": 3,
       "error": "",
-      "ultimo_ok": "2026-12-12",
+      "ultimo_ok": "2026-12-13",
       "vacia_desde": ""
     },
     "Rock & Blues Café": {
       "n": 71,
       "error": "",
-      "ultimo_ok": "2026-12-12",
+      "ultimo_ok": "2026-12-13",
       "vacia_desde": ""
     },
     "Teatro Esquinas": {
       "n": 24,
       "error": "",
-      "ultimo_ok": "2026-12-12",
+      "ultimo_ok": "2026-12-13",
       "vacia_desde": ""
     },
     "Auditorio Zaragoza": {
       "n": 76,
       "error": "",
-      "ultimo_ok": "2026-12-12",
+      "ultimo_ok": "2026-12-13",
       "vacia_desde": ""
     },
     "Auditorio RSS": {
       "n": 10,
       "error": "",
-      "ultimo_ok": "2026-12-12",
+      "ultimo_ok": "2026-12-13",
       "vacia_desde": ""
     },
     "Ibercaja Auditorio": {
       "n": 12,
       "error": "",
-      "ultimo_ok": "2026-12-12",
+      "ultimo_ok": "2026-12-13",
       "vacia_desde": ""
     },
     "Taquilla ZGZ": {
       "n": 1,
       "error": "",
-      "ultimo_ok": "2026-12-12",
+      "ultimo_ok": "2026-12-13",
       "vacia_desde": ""
     },
     "Aragón Musical": {
-      "n": 326,
+      "n": 325,
       "error": "",
-      "ultimo_ok": "2026-12-12",
+      "ultimo_ok": "2026-12-13",
       "vacia_desde": ""
     },
     "Taquilla.com": {
       "n": 1,
       "error": "",
-      "ultimo_ok": "2026-12-12",
+      "ultimo_ok": "2026-12-13",
       "vacia_desde": ""
     },
     "Green Heart": {
       "n": 3,
       "error": "",
-      "ultimo_ok": "2026-12-12",
+      "ultimo_ok": "2026-12-13",
       "vacia_desde": ""
     },
     "La Casa del Loco": {
       "n": 93,
       "error": "",
-      "ultimo_ok": "2026-12-12",
+      "ultimo_ok": "2026-12-13",
       "vacia_desde": ""
     },
     "Arenarock": {
       "n": 65,
       "error": "",
-      "ultimo_ok": "2026-12-12",
+      "ultimo_ok": "2026-12-13",
       "vacia_desde": ""
     },
     "La Ganzua": {
-      "n": 23,
+      "n": 21,
       "error": "",
-      "ultimo_ok": "2026-12-12",
+      "ultimo_ok": "2026-12-13",
       "vacia_desde": ""
     },
     "JacksOnLive": {
       "n": 10,
       "error": "",
-      "ultimo_ok": "2026-12-12",
+      "ultimo_ok": "2026-12-13",
       "vacia_desde": ""
     },
     "Conciertos.club": {
       "n": 117,
       "error": "",
-      "ultimo_ok": "2026-12-12",
+      "ultimo_ok": "2026-12-13",
       "vacia_desde": ""
     }
   }
