@@ -6,8 +6,9 @@
 <meta name="theme-color" content="#0a0a0a">
 <script>try{if(localStorage.getItem("pinplan_tema")==="day")document.documentElement.dataset.theme="day";}catch(e){}</script>
 <meta name="apple-mobile-web-app-capable" content="yes">
-<title>Pin:Plan · Zaragoza</title>
-<meta name="description" content="Los conciertos de hoy en Zaragoza, en un vistazo. Mira, elige y ve.">
+<title>Pin:Plan · Agenda de conciertos en Zaragoza</title>
+<meta name="description" content="Los conciertos de hoy en Zaragoza, en un vistazo: hora, sala y precio de toda la música en directo de la ciudad. Mira, elige y ve.">
+<link rel="canonical" href="https://pinplan.es/">
 <meta property="og:title" content="Pin:Plan · Zaragoza">
 <meta property="og:description" content="Los conciertos de hoy en Zaragoza, en un vistazo.">
 <meta property="og:type" content="website">
@@ -121,6 +122,9 @@ html[data-theme=day] .ev-img img,html[data-theme=day] .pop-img-wrap img{filter:g
 .footer-version,.footer-contact{font-size:.62rem;color:var(--subtext);background:none;border:none;outline:none;padding:0;margin:0;cursor:default;font-weight:400;}
 .footer-contact{cursor:pointer;color:var(--text);font-weight:800;text-decoration:none;}
 .footer-contact:active{color:var(--acc);}
+.footer-seo{display:flex;flex-wrap:wrap;gap:.4rem .9rem;padding:1.2rem 1.25rem 0;}
+.footer-seo a{font-family:var(--mono);font-stretch:75%;font-weight:800;text-transform:uppercase;font-size:.62rem;color:var(--subtext);text-decoration:none;}
+.footer-seo a:active{color:var(--acc);}
 
 /* NAVEGACION */
 /* MAPA (Leaflet se descarga solo al abrir esta pestaña) */
@@ -198,6 +202,7 @@ html[data-theme=day] #mapa .leaflet-tile-pane{filter:grayscale(1) sepia(.15) con
   <div id="mapa-wrap" style="display:none"><div id="mapa" role="region" aria-label="Mapa de conciertos"></div><div id="mapa-nota"></div></div>
 
   <div class="lema" role="text" aria-label="It's time:to live"><div class="lema-pista"><div class="lema-grupo" aria-hidden="true"><span>It's time<i class="c">:</i>to live</span><span>It's time<i class="c">:</i>to live</span><span>It's time<i class="c">:</i>to live</span><span>It's time<i class="c">:</i>to live</span><span>It's time<i class="c">:</i>to live</span><span>It's time<i class="c">:</i>to live</span></div><div class="lema-grupo" aria-hidden="true"><span>It's time<i class="c">:</i>to live</span><span>It's time<i class="c">:</i>to live</span><span>It's time<i class="c">:</i>to live</span><span>It's time<i class="c">:</i>to live</span><span>It's time<i class="c">:</i>to live</span><span>It's time<i class="c">:</i>to live</span></div></div></div>
+  <nav class="footer-seo" aria-label="Conciertos en Zaragoza"><a href="/zaragoza/conciertos-hoy/">Conciertos hoy</a><a href="/zaragoza/conciertos-fin-de-semana/">Este finde</a><a href="/zaragoza/conciertos/">Agenda completa</a><a href="/zaragoza/salas/">Salas</a></nav>
   <footer class="footer">
     <span class="footer-version">V 0.1 · probando probando</span>
     <span style="display:flex;gap:1.1rem;align-items:center"><a class="footer-contact" data-umami-event="instagram" href="https://www.instagram.com/pinplan_zaragoza/" target="_blank" rel="noopener">Instagram</a><button class="footer-contact" id="contact-btn">Contacto</button></span>

@@ -27,13 +27,23 @@ jobs:
       - run: cd scraper && python -u scraper.py
         env:
           SETLISTFM_API_KEY: ${{ secrets.SETLISTFM_API_KEY }}
+      # Páginas para buscadores (landings, una por concierto, sitemap).
+      # Si fallan, eventos.json se publica igual.
+      - run: python scraper/landings.py
+        continue-on-error: true
       - run: |
           git config user.name "PinPlanBot"
           git config user.email "bot@pinplan.app"
           git add eventos.json
+          # si landings.py falló, estas rutas pueden no existir: que no tumbe el commit de eventos
+          git add -A $(python scraper/landings.py --rutas) 2>/dev/null || true
           git diff --staged --quiet || git commit -m "chore: eventos $(date -u '+%Y-%m-%d %H:%M')"
           git push
       # Issue si una fuente lleva 2 dias sin conciertos; se cierra sola al volver
       - run: python scraper/avisos.py
+        env:
+          GH_TOKEN: ${{ github.token }}
+      # Issue con los conciertos que parecen duplicados entre fuentes; se cierra sola
+      - run: python scraper/duplicados.py
         env:
           GH_TOKEN: ${{ github.token }}

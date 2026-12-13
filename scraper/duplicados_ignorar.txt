@@ -1,0 +1,2 @@
+# Pares que parecen duplicados pero no lo son. Una línea por par:
+# fecha | título A | título B   (tal como salen en la issue «Posibles conciertos duplicados»)
