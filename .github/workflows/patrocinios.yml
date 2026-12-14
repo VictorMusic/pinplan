@@ -1,0 +1,36 @@
+name: Actualizar publicidad
+
+# Al subir, cambiar o borrar una imagen en patrocinios/, rehace patrocinios.json.
+on:
+  push:
+    branches: [main]
+    paths: ['patrocinios/**']
+  workflow_dispatch:
+
+env:
+  FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
+
+concurrency:
+  group: patrocinios
+  cancel-in-progress: false
+
+jobs:
+  patrocinios:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python scraper/patrocinios.py
+      - run: |
+          git config user.name "PinPlanBot"
+          git config user.email "bot@pinplan.app"
+          git add patrocinios.json
+          git diff --staged --quiet && exit 0
+          git commit -m "chore: publicidad $(date -u '+%Y-%m-%d %H:%M')"
+          # el scraper tambien empuja: si llega antes, se rebasa y se reintenta
+          for i in 1 2 3; do git pull --rebase -q && git push && exit 0; sleep 5; done
+          exit 1

@@ -1,1 +1,13 @@
-{"patrocinios": []}
+{
+ "patrocinios": [],
+ "genericos": [
+  {
+   "id": "generico-1",
+   "imagen": "patrocinios/generico-1.png?v=b8af14bd"
+  },
+  {
+   "id": "generico-2",
+   "imagen": "patrocinios/generico-2.png?v=ec588ca1"
+  }
+ ]
+}
