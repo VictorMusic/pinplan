@@ -346,7 +346,8 @@ function eventId(ev){var s=(ev.titulo+ev.fecha+ev.sala).slice(0,40);var h=0;for(
 function eventUrl(ev){return location.origin+location.pathname+'#ev-'+eventId(ev);}
 function dedupEvents(evs){const seen={};return evs.filter(e=>{const key=(e.titulo||'').toLowerCase().replace(/\s+/g,'').slice(0,30)+'|'+e.fecha;if(seen[key])return false;seen[key]=true;return true;});}
 function loadImg(src,fallback,cb){const im=new Image();im.referrerPolicy='no-referrer';im.onload=()=>cb(im);im.onerror=()=>{const fb=new Image();fb.referrerPolicy='no-referrer';fb.onload=()=>cb(fb);fb.onerror=()=>cb(null);fb.src=fallback;};im.src=src;}
-async function shareEvent(ev){var texto='¡Planazo! '+tit(ev)+' en '+canonSala(ev.sala)+(ev.hora?' a las '+ev.hora:'');var url=eventUrl(ev);var sd={title:'PinPlan · '+tit(ev),text:texto,url:url};if(navigator.share){try{await navigator.share(sd);}catch(e){}}else{try{await navigator.clipboard.writeText(texto+'\n'+url);alert('¡Copiado!');}catch(e){prompt('Copia:',texto+' '+url);}}}
+var COLETILLA='Todos los conciertos en pinplan.es';
+async function shareEvent(ev){var texto='¡Planazo! '+tit(ev)+' en '+canonSala(ev.sala)+(ev.hora?' a las '+ev.hora:'')+'\n'+COLETILLA;var url=eventUrl(ev);var sd={title:'PinPlan · '+tit(ev),text:texto,url:url};if(navigator.share){try{await navigator.share(sd);}catch(e){}}else{try{await navigator.clipboard.writeText(texto+'\n'+url);alert('¡Copiado!');}catch(e){prompt('Copia:',texto+' '+url);}}}
 
 // ── DAY CHIPS ───────────────────────────────────────────────────────────────
 function buildDayChips(){
@@ -457,17 +458,32 @@ function makeCTA(){
 // las imágenes de patrocinios/: anunciantes [{id,desde,hasta,imagen,url,alt}], fechas
 // incluidas, y carteles propios [{id,imagen}] para los días sin anunciante.
 // Las imágenes van en el repo: nada de terceros ni cookies.
-var patrocinios=[],genericos=[];
-function _rota(lista,iso){var n=0;for(var k=0;k<iso.length;k++)n+=iso.charCodeAt(k);return lista[n%lista.length];}
-function patrocinioDe(iso){
+// Días con 6 o más conciertos: un segundo banner abajo, encima de los botones (mismo
+// anunciante; si es cartel propio, el otro). Días sin conciertos: el anunciante si lo
+// hay y, si no, el cartel «Publica tu concierto» (publica-*.png).
+var patrocinios=[],genericos=[],publicaCarteles=[];
+function _rota(lista,iso,extra){var n=extra||0;for(var k=0;k<iso.length;k++)n+=iso.charCodeAt(k);return lista[n%lista.length];}
+function patrocinioDe(iso,extra){
   var act=patrocinios.filter(function(p){return p&&p.imagen&&p.url&&p.desde<=iso&&iso<=p.hasta;});
   if(act.length)return _rota(act,iso);   // si hay varios, rotan por día
   var gen=genericos.filter(function(g){return g&&g.imagen;});
-  return gen.length?Object.assign({propio:1},_rota(gen,iso)):null;
+  return gen.length?Object.assign({propio:1},_rota(gen,iso,extra)):null;
+}
+function publicaDe(iso){
+  var act=patrocinios.filter(function(p){return p&&p.imagen&&p.url&&p.desde<=iso&&iso<=p.hasta;});
+  if(act.length)return _rota(act,iso);
+  var pub=publicaCarteles.filter(function(g){return g&&g.imagen;});
+  return pub.length?Object.assign({publica:1},_rota(pub,iso)):null;
 }
 var _patroVistos={};
 function makePatro(p,iso){
   var a=document.createElement('a');a.className='patro';
+  if(p.publica){
+    a.href='#';
+    a.innerHTML='<img alt="Publica tu concierto: escríbenos" loading="lazy" src="'+esc(p.imagen)+'">';
+    a.addEventListener('click',function(e){e.preventDefault();trk('cta-publicar-concierto',{origen:'banner',id:p.id});window.location.href='mailto:'+_m+'?subject=PinPlan - Publicar concierto';});
+    return a;
+  }
   if(p.propio){
     // cartel propio «Anúnciate aquí»: abre el correo como el botón del final
     a.href='#';
@@ -526,6 +542,8 @@ function renderAgenda(){
       jump.addEventListener('click',function(){goToDay(nx);});
       list.appendChild(jump);
     }
+    var pub=publicaDe(isoOf(d));
+    if(pub)list.appendChild(makePatro(pub,isoOf(d)));
     list.appendChild(makeCTA());
     return;
   }
@@ -534,6 +552,7 @@ function renderAgenda(){
     list.appendChild(makeCard(ev,d,i));
     if(pat&&(i===2||(i===evs.length-1&&evs.length<3)))list.appendChild(makePatro(pat,isoOf(d)));
   });
+  if(pat&&evs.length>=6)list.appendChild(makePatro(patrocinioDe(isoOf(d),1),isoOf(d)));
   list.appendChild(makeCTA());
 }
 
@@ -699,7 +718,7 @@ function openPopup(ev,d,i){
   const desc=ev.texto||'';const descEl=document.getElementById('pdesc');descEl.textContent=desc;descEl.style.display=desc?'block':'none';
   document.getElementById('bmaps').onclick=()=>{trk('google-maps',{titulo:String(ev.titulo||'').slice(0,200),sala:canonSala(ev.sala)});window.open('https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(ev.sala+' Zaragoza'),'_blank');};
   document.getElementById('bmaps').style.display=salaPorConfirmar(ev.sala)?'none':'';
-  document.getElementById('bshare').onclick=async()=>{trk('compartir',{titulo:String(ev.titulo||'').slice(0,200),sala:canonSala(ev.sala)});var url=eventUrl(ev);var texto='¡Planazo! '+tit(ev)+(!salaPorConfirmar(ev.sala)?' en '+canonSala(ev.sala):'')+(ev.hora?' a las '+ev.hora:'')+' 📍 '+url;var sd={title:'PinPlan · '+tit(ev),text:texto,url:url};if(navigator.share){try{await navigator.share(sd);}catch(e){}}else{try{await navigator.clipboard.writeText(texto);alert('¡Copiado!');}catch(e){prompt('Copia:',texto);}}};
+  document.getElementById('bshare').onclick=async()=>{trk('compartir',{titulo:String(ev.titulo||'').slice(0,200),sala:canonSala(ev.sala)});var url=eventUrl(ev);var texto='¡Planazo! '+tit(ev)+(!salaPorConfirmar(ev.sala)?' en '+canonSala(ev.sala):'')+(ev.hora?' a las '+ev.hora:'')+'\n'+COLETILLA;var sd={title:'PinPlan · '+tit(ev),text:texto,url:url};if(navigator.share){try{await navigator.share(sd);}catch(e){}}else{try{await navigator.clipboard.writeText(texto+'\n'+url);alert('¡Copiado!');}catch(e){prompt('Copia:',texto+' '+url);}}};
   document.getElementById('pov').classList.add('open');document.body.style.overflow='hidden';
 }
 function closePopup(soloVisual){cerrarOv('pov',soloVisual);}
@@ -840,7 +859,7 @@ function loadAllEvents(){
   Promise.all([
     fetch('eventos.json?_='+Date.now()).then(r=>r.json()),
     fetch('salas.json').then(r=>r.json()).catch(()=>({salas:[]})),
-    fetch('patrocinios.json?_='+Date.now()).then(r=>r.ok?r.json():{}).then(j=>{patrocinios=(j&&j.patrocinios)||[];genericos=(j&&j.genericos)||[];}).catch(()=>{})
+    fetch('patrocinios.json?_='+Date.now()).then(r=>r.ok?r.json():{}).then(j=>{patrocinios=(j&&j.patrocinios)||[];genericos=(j&&j.genericos)||[];publicaCarteles=(j&&j.publica)||[];}).catch(()=>{})
   ]).then(function([data,salasData]){
     allEvents=dedupEvents(data.eventos||[]);
     salasDB=salasData.salas||[];

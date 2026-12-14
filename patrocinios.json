@@ -9,5 +9,11 @@
    "id": "generico-2",
    "imagen": "patrocinios/generico-2.png?v=ec588ca1"
   }
+ ],
+ "publica": [
+  {
+   "id": "publica-concierto",
+   "imagen": "patrocinios/publica-concierto.png?v=38de1086"
+  }
  ]
 }

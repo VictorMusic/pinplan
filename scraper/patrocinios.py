@@ -7,6 +7,7 @@ Para gestionar la publicidad basta con subir, cambiar o borrar imagenes ahi
               AAAA-MM-DD_AAAA-MM-DD_nombre.txt   1.a linea: enlace de destino
                                                  2.a linea (opcional): texto alternativo
   Cartel propio: generico-loquesea.png           sale los dias sin anunciante
+  Publica tu concierto: publica-loquesea.png     sale los dias sin conciertos ni anunciante
 
 Imagenes de 1200x300 en JPG, PNG o WEBP. Si un anunciante no tiene .txt con
 enlace, no sale (y se avisa en el registro). Solo biblioteca estandar.
@@ -31,15 +32,18 @@ def version(f):
 
 
 def leer():
-    patrocinios, genericos, avisos = [], [], []
+    patrocinios, genericos, publica, avisos = [], [], [], []
     if not CARPETA.is_dir():
-        return patrocinios, genericos, avisos
+        return patrocinios, genericos, publica, avisos
     for f in sorted(CARPETA.iterdir()):
         if f.suffix.lower() not in EXT:
             continue
         ruta = f"patrocinios/{f.name}?v={version(f)}"
         if f.stem.lower().startswith("generico"):
             genericos.append({"id": f.stem, "imagen": ruta})
+            continue
+        if f.stem.lower().startswith("publica"):
+            publica.append({"id": f.stem, "imagen": ruta})
             continue
         m = NOMBRE.match(f.stem)
         if not m:
@@ -60,16 +64,16 @@ def leer():
             continue
         patrocinios.append({"id": nombre, "desde": desde, "hasta": hasta, "imagen": ruta,
                             "url": lineas[0], "alt": lineas[1] if len(lineas) > 1 else nombre.replace("-", " ")})
-    return patrocinios, genericos, avisos
+    return patrocinios, genericos, publica, avisos
 
 
 def main():
-    patrocinios, genericos, avisos = leer()
+    patrocinios, genericos, publica, avisos = leer()
     for a in avisos:
         print("AVISO:", a, file=sys.stderr)
-    datos = {"patrocinios": patrocinios, "genericos": genericos}
+    datos = {"patrocinios": patrocinios, "genericos": genericos, "publica": publica}
     SALIDA.write_text(json.dumps(datos, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-    print(f"patrocinios.json: {len(patrocinios)} anunciantes, {len(genericos)} carteles propios")
+    print(f"patrocinios.json: {len(patrocinios)} anunciantes, {len(genericos)} carteles propios, {len(publica)} de publicar")
 
 
 if __name__ == "__main__":
