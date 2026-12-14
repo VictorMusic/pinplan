@@ -94,6 +94,10 @@ html[data-theme=day] .ev-img img,html[data-theme=day] .pop-img-wrap img{filter:g
 @keyframes shimmer{from{background:var(--sk);}to{background:var(--sk2);}}
 
 /* LLAMADAS */
+.patro{display:block;border-top:1px solid var(--border);padding:.6rem 0 .75rem;text-decoration:none;color:inherit;}
+.patro-tag{display:block;font-family:var(--mono);font-stretch:75%;font-weight:800;text-transform:uppercase;font-size:.58rem;letter-spacing:.08em;color:var(--subtext);margin-bottom:.35rem;}
+.patro img{display:block;width:100%;aspect-ratio:4/1;object-fit:cover;background:var(--panel);}
+.patro:active img{opacity:.85;}
 .cta-wrap{display:grid;grid-template-columns:1fr 1fr;gap:.5rem;margin:1rem 0 .25rem;}
 .cta-box{border:1.5px solid var(--border);padding:.8rem .6rem;cursor:pointer;background:transparent;text-align:center;}
 .cta-box:active{border-color:var(--acc);}
@@ -447,6 +451,32 @@ function makeCTA(){
   return wrap;
 }
 
+// ── PATROCINIO ───────────────────────────────────────────────────────────────
+// Un banner del tamaño de una tarjeta, tras el 3.er concierto del día (o al final si
+// hay 1-3). Sale de patrocinios.json: [{id,desde,hasta,imagen,url,alt}], fechas
+// incluidas. Sin patrocinador activo ese día no se pinta nada. La imagen va en el
+// repo (patrocinios/): nada de terceros ni cookies.
+var patrocinios=[];
+function patrocinioDe(iso){
+  var act=patrocinios.filter(function(p){return p&&p.imagen&&p.url&&p.desde<=iso&&iso<=p.hasta;});
+  if(!act.length)return null;
+  var n=0;for(var k=0;k<iso.length;k++)n+=iso.charCodeAt(k);
+  return act[n%act.length];   // si hay varios, rotan por día
+}
+var _patroVistos={};
+function makePatro(p,iso){
+  var a=document.createElement('a');a.className='patro';a.href=p.url;a.target='_blank';a.rel='sponsored noopener';
+  a.innerHTML='<span class="patro-tag">Publicidad</span><img alt="'+esc(p.alt||'Publicidad')+'" loading="lazy" src="'+esc(p.imagen)+'">';
+  a.addEventListener('click',function(){trk('patrocinio-clic',{id:p.id,dia:iso});});
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){
+      if(e.isIntersecting&&!_patroVistos[p.id+iso]){_patroVistos[p.id+iso]=1;trk('patrocinio-visto',{id:p.id,dia:iso});io.disconnect();}
+    });},{threshold:.5});
+    io.observe(a);
+  }
+  return a;
+}
+
 // ── AGENDA (LIST) ────────────────────────────────────────────────────────────
 function renderAgenda(){
   if(currentTab==='mapa'){renderMapa();return;}
@@ -489,7 +519,11 @@ function renderAgenda(){
     list.appendChild(makeCTA());
     return;
   }
-  evs.forEach(function(ev,i){list.appendChild(makeCard(ev,d,i));});
+  var pat=patrocinioDe(isoOf(d));
+  evs.forEach(function(ev,i){
+    list.appendChild(makeCard(ev,d,i));
+    if(pat&&(i===2||(i===evs.length-1&&evs.length<3)))list.appendChild(makePatro(pat,isoOf(d)));
+  });
   list.appendChild(makeCTA());
 }
 
@@ -795,7 +829,8 @@ function loadAllEvents(){
   showSkeletons();
   Promise.all([
     fetch('eventos.json?_='+Date.now()).then(r=>r.json()),
-    fetch('salas.json').then(r=>r.json()).catch(()=>({salas:[]}))
+    fetch('salas.json').then(r=>r.json()).catch(()=>({salas:[]})),
+    fetch('patrocinios.json?_='+Date.now()).then(r=>r.ok?r.json():{}).then(j=>{patrocinios=(j&&j.patrocinios)||[];}).catch(()=>{})
   ]).then(function([data,salasData]){
     allEvents=dedupEvents(data.eventos||[]);
     salasDB=salasData.salas||[];
