@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-14T14:12:45.913715",
+  "actualizado": "2026-12-14T15:05:10.598586",
   "total": 384,
   "eventos": [
     {
@@ -141,10 +141,10 @@
       "imagen": "https://www.teatrodelasesquinas.com/img/image/fotos/3591.png",
       "descripcion": "Gira \"Amor y Dolor\" - Inverfest -",
       "tipo": "directo",
-      "precio": 35.0,
+      "precio": 38.5,
       "visto": "2026-12-14",
       "titulo_limpio": "Fernandocosta",
-      "texto": "«Fernandocosta» se celebra en Teatro de las Esquinas el viernes 18 de diciembre a las 21:00. Es un plan por la noche. Entradas desde 35 €."
+      "texto": "«Fernandocosta» se celebra en Teatro de las Esquinas el viernes 18 de diciembre a las 21:00. Es un plan por la noche. Entradas desde 38,50 €."
     },
     {
       "titulo": "Entreveradas",
@@ -1501,10 +1501,11 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2022/02/Axolotes-Mexicanos-e1643980678478.jpg",
       "descripcion": "Una gira especial con la que se despiden de buena parte de su repertorio clásico antes de iniciar una nueva etapa musical. AXOLOTES MEXICANOS presentan «Las Canciones Malditas: La Gira», una gira especial con la que se despiden de buena parte de su repertorio clásico antes de iniciar una nueva etapa musical. La banda celebrará",
       "tipo": "directo",
+      "precio": 16.5,
       "visto": "2026-12-14",
       "revisado": "2026-12-11",
       "titulo_limpio": "Axolotes Mexicanos",
-      "texto": "Cita en La Lata de Bombillas el viernes 15 de enero a las 20:30: «Axolotes Mexicanos». Música en directo por la noche."
+      "texto": "Cita en La Lata de Bombillas el viernes 15 de enero a las 20:30: «Axolotes Mexicanos». Música en directo por la noche. Entradas desde 16,50 €."
     },
     {
       "titulo": "Mamá Ladilla",
@@ -1919,9 +1920,10 @@
       "imagen": "https://conciertos.club/doc/a/2024/a_yeraicortes.jpg",
       "descripcion": "Flamenco/Copla",
       "tipo": "directo",
+      "precio": 39.0,
       "visto": "2026-12-14",
       "titulo_limpio": "Yerai Cortés",
-      "texto": "«Yerai Cortés» llega a Auditorio de Zaragoza el sábado 23 de enero a las 20:00. Música en directo por la noche."
+      "texto": "«Yerai Cortés» llega a Auditorio de Zaragoza el sábado 23 de enero a las 20:00. Música en directo por la noche. Entradas desde 39 €."
     },
     {
       "titulo": "Ainda Nao + Kale Borraja",
@@ -2367,9 +2369,10 @@
       "imagen": "https://doc.conciertos.club/doc/c/2027/elyella_20270130.jpg",
       "descripcion": "Electrónica/Dance",
       "tipo": "directo",
+      "precio": 27.5,
       "visto": "2026-12-14",
       "titulo_limpio": "Elyella",
-      "texto": "El sábado 30 de enero a las 22:00, Sala Oasis acoge «Elyella». Es un plan por la noche."
+      "texto": "El sábado 30 de enero a las 22:00, Sala Oasis acoge «Elyella». Es un plan por la noche. Las entradas cuestan desde 27,50 €."
     },
     {
       "titulo": "Orquesta Sinfónica Csma",
@@ -2407,11 +2410,12 @@
       "url": "https://www.laganzua.net/conciertos/molan-los-90-festival-zaragoza-zaragoza-1017840",
       "imagen": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/molan-los-90-zaragoza-2027.jpg",
       "descripcion": "",
+      "precio": 26.0,
       "tipo": "directo",
       "visto": "2026-12-14",
       "revisado": "2026-12-11",
       "titulo_limpio": "Molan Los 90 Festival Zaragoza",
-      "texto": "Cita en Auditorio de Zaragoza el domingo 31 de enero a las 20:00: «Molan Los 90 Festival Zaragoza». Es un plan por la noche."
+      "texto": "Cita en Auditorio de Zaragoza el domingo 31 de enero a las 20:00: «Molan Los 90 Festival Zaragoza». Es un plan por la noche. Entradas desde 26 €."
     },
     {
       "titulo": "Young Fresh Fellows",
@@ -5467,10 +5471,11 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2023/10/20231011-David-Bisbal-Luis-Lorente-20.jpg",
       "descripcion": "David Bisbal anuncia su gira 'Eternos' con parada confirmada en Zaragoza David Bisbal ya tiene todo listo para salir a la carretera con su nueva gira, Tour Eternos, que recorrerá los principales escenarios del país. Entre las primeras fechas confirmadas destaca la de Zaragoza, donde actuará el próximo 12 de junio de 2027 en el",
       "tipo": "directo",
+      "precio": 55.0,
       "visto": "2026-12-14",
       "revisado": "2026-12-14",
       "titulo_limpio": "David Bisbal",
-      "texto": "«David Bisbal» llega a Pabellón Príncipe Felipe el sábado 12 de junio a las 21:30. Es un plan por la noche."
+      "texto": "«David Bisbal» llega a Pabellón Príncipe Felipe el sábado 12 de junio a las 21:30. Es un plan por la noche. Entradas desde 55 €."
     }
   ],
   "cancelados": [],

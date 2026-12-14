@@ -3531,5 +3531,1211 @@
 ]
 }
 ]
+},
+"pamplona": {
+"2026-12-17|baluarte": [
+{
+"slug": "2026-12-17-orquesta-sinfonica-de-navarra-baluarte",
+"palabras": [
+"navarra",
+"orquesta",
+"sinfonica"
+]
+}
+],
+"2026-12-17|zentral": [
+{
+"slug": "2026-12-17-fernando-costa-zentral",
+"palabras": [
+"costa",
+"fernando"
+]
+}
+],
+"2026-12-18|baluarte": [
+{
+"slug": "2026-12-18-fito-fitipaldis-aullidos-tour-baluarte",
+"palabras": [
+"aullidos",
+"fitipaldis",
+"fito"
+]
+}
+],
+"2026-12-18|sala-totem": [
+{
+"slug": "2026-12-18-non-servium-askazi-sala-totem",
+"palabras": [
+"askazi",
+"non",
+"servium"
+]
+},
+{
+"slug": "2026-12-18-void-frequency-2o-aniversario-sala-totem",
+"palabras": [
+"2o",
+"aniversario",
+"frequency",
+"void"
+]
+}
+],
+"2026-12-19|baluarte": [
+{
+"slug": "2026-12-19-fito-fitipaldis-baluarte",
+"palabras": [
+"fitipaldis",
+"fito"
+]
+}
+],
+"2026-12-19|sala-totem": [
+{
+"slug": "2026-12-19-kabrones-lepoka-sala-totem",
+"palabras": [
+"kabrones",
+"lepoka"
+]
+}
+],
+"2026-12-20|baluarte": [
+{
+"slug": "2026-12-20-jazzy-leap-the-beatles-baluarte",
+"palabras": [
+"beatles",
+"jazzy",
+"leap"
+]
+},
+{
+"slug": "2026-12-20-sara-baras-baluarte",
+"palabras": [
+"baras",
+"sara"
+]
+}
+],
+"2026-12-21|baluarte": [
+{
+"slug": "2026-12-21-el-lago-de-los-cisnes-baluarte",
+"palabras": [
+"cisnes",
+"lago"
+]
+}
+],
+"2026-12-22|baluarte": [
+{
+"slug": "2026-12-22-concierto-de-navidad-baluarte",
+"palabras": [
+"navidad"
+]
+}
+],
+"2026-12-22|zentral": [
+{
+"slug": "2026-12-22-peiremans-zentral",
+"palabras": [
+"peiremans"
+]
+}
+],
+"2026-12-23|zentral": [
+{
+"slug": "2026-12-23-peiremans-irunea-zentral",
+"palabras": [
+"irunea",
+"peiremans"
+]
+}
+],
+"2026-12-25|zentral": [
+{
+"slug": "2026-12-25-kiliki-ezezez-zentral",
+"palabras": [
+"ezezez",
+"kiliki"
+]
+}
+],
+"2026-12-26|baluarte": [
+{
+"slug": "2026-12-26-luz-casal-baluarte",
+"palabras": [
+"casal",
+"luz"
+]
+}
+],
+"2026-12-26|sala-totem": [
+{
+"slug": "2026-12-26-martin-sala-totem",
+"palabras": [
+"martin"
+]
+}
+],
+"2026-12-27|baluarte": [
+{
+"slug": "2026-12-27-la-gran-zarzuela-y-nuestra-jota-baluarte",
+"palabras": [
+"gran",
+"jota",
+"nuestra",
+"zarzuela"
+]
+}
+],
+"2026-12-27|zentral": [
+{
+"slug": "2026-12-27-blck-zentral",
+"palabras": [
+"blck"
+]
+}
+],
+"2026-12-28|baluarte": [
+{
+"slug": "2026-12-28-pica-pica-baluarte",
+"palabras": [
+"pica"
+]
+}
+],
+"2026-12-28|zentral": [
+{
+"slug": "2026-12-28-enaut-elorrieta-baobabs-will-destroy-your-planet-zentral",
+"palabras": [
+"baobabs",
+"destroy",
+"elorrieta",
+"enaut",
+"planet",
+"will",
+"your"
+]
+}
+],
+"2026-12-29|baluarte": [
+{
+"slug": "2026-12-29-alabama-gospel-choir-baluarte",
+"palabras": [
+"alabama",
+"choir",
+"gospel"
+]
+}
+],
+"2026-12-29|zentral": [
+{
+"slug": "2026-12-29-repion-puno-dragon-zentral",
+"palabras": [
+"dragon",
+"puno",
+"repion"
+]
+}
+],
+"2026-12-30|navarra-arena": [
+{
+"slug": "2026-12-30-suakai-y-la-comparsa-navarra-arena",
+"palabras": [
+"comparsa",
+"suakai"
+]
+}
+],
+"2026-12-30|zentral": [
+{
+"slug": "2026-12-30-sedientos-de-cumbia-jumelage-zentral",
+"palabras": [
+"cumbia",
+"jumelage",
+"sedientos"
+]
+}
+],
+"2027-01-02|sala-totem": [
+{
+"slug": "2027-01-02-aaron-romero-blackmoon-quasar-sala-totem",
+"palabras": [
+"aaron",
+"blackmoon",
+"quasar",
+"romero"
+]
+}
+],
+"2027-01-02|zentral": [
+{
+"slug": "2027-01-02-sparto-motobomba-zentral",
+"palabras": [
+"motobomba",
+"sparto"
+]
+}
+],
+"2027-01-04|baluarte": [
+{
+"slug": "2027-01-04-rodrigo-cuevas-baluarte",
+"palabras": [
+"cuevas",
+"rodrigo"
+]
+}
+],
+"2027-01-05|zentral": [
+{
+"slug": "2027-01-05-hofe-brava-zentral",
+"palabras": [
+"brava",
+"hofe"
+]
+}
+],
+"2027-01-07|baluarte": [
+{
+"slug": "2027-01-07-ano-nuevo-de-viena-baluarte",
+"palabras": [
+"ano",
+"nuevo",
+"viena"
+]
+}
+],
+"2027-01-08|sala-totem": [
+{
+"slug": "2027-01-08-los-zigarros-sala-totem",
+"palabras": [
+"zigarros"
+]
+}
+],
+"2027-01-08|zentral": [
+{
+"slug": "2027-01-08-saratoga-leo-jimenez-zentral",
+"palabras": [
+"jimenez",
+"leo",
+"saratoga"
+]
+}
+],
+"2027-01-09|zentral": [
+{
+"slug": "2027-01-09-nafarroa-1512-sembrando-kaos-ostikoka-zentral",
+"palabras": [
+"1512",
+"kaos",
+"nafarroa",
+"ostikoka",
+"sembrando"
+]
+}
+],
+"2027-01-13|baluarte": [
+{
+"slug": "2027-01-13-euskadiko-orkestra-baluarte",
+"palabras": [
+"euskadiko",
+"orkestra"
+]
+}
+],
+"2027-01-14|baluarte": [
+{
+"slug": "2027-01-14-orquesta-sinfonica-de-navarra-baluarte",
+"palabras": [
+"navarra",
+"orquesta",
+"sinfonica"
+]
+}
+],
+"2027-01-14|zentral": [
+{
+"slug": "2027-01-14-funzo-zentral",
+"palabras": [
+"funzo"
+]
+}
+],
+"2027-01-15|teatro-gayarre": [
+{
+"slug": "2027-01-15-laura-gallego-teatro-gayarre",
+"palabras": [
+"gallego",
+"laura"
+]
+}
+],
+"2027-01-15|zentral": [
+{
+"slug": "2027-01-15-neskatasuna-zentral",
+"palabras": [
+"neskatasuna"
+]
+},
+{
+"slug": "2027-01-15-estados-de-animo-zentral",
+"palabras": [
+"animo",
+"estados"
+]
+}
+],
+"2027-01-16|sala-totem": [
+{
+"slug": "2027-01-16-j-martina-silitia-sala-totem",
+"palabras": [
+"martina",
+"silitia"
+]
+}
+],
+"2027-01-16|zentral": [
+{
+"slug": "2027-01-16-los-ninos-del-caminito-zentral",
+"palabras": [
+"caminito",
+"ninos"
+]
+}
+],
+"2027-01-17|baluarte": [
+{
+"slug": "2027-01-17-johann-strauss-gran-concierto-de-ano-nuevo-baluarte",
+"palabras": [
+"ano",
+"gran",
+"johann",
+"nuevo",
+"strauss"
+]
+}
+],
+"2027-01-21|sala-totem": [
+{
+"slug": "2027-01-21-orden-ogan-ensiferum-angus-mcsix-sala-totem",
+"palabras": [
+"angus",
+"ensiferum",
+"mcsix",
+"ogan",
+"orden"
+]
+}
+],
+"2027-01-22|zentral": [
+{
+"slug": "2027-01-22-queen86-zentral",
+"palabras": [
+"queen86"
+]
+}
+],
+"2027-01-23|sala-totem": [
+{
+"slug": "2027-01-23-mango-wood-sala-totem",
+"palabras": [
+"mango",
+"wood"
+]
+},
+{
+"slug": "2027-01-23-lori-meyers-vibra-mahou-sala-totem",
+"palabras": [
+"lori",
+"mahou",
+"meyers",
+"vibra"
+]
+}
+],
+"2027-01-25|sala-totem": [
+{
+"slug": "2027-01-25-u-d-o-triple-anniversary-tour-striker-sala-totem",
+"palabras": [
+"anniversary",
+"striker",
+"triple"
+]
+}
+],
+"2027-01-27|baluarte": [
+{
+"slug": "2027-01-27-ensayo-general-de-la-opera-lucia-di-lammermoor-en-baluarte",
+"palabras": [
+"16",
+"30",
+"anos",
+"di",
+"ensayo",
+"exclusiva",
+"general",
+"jovenes",
+"lammermoor",
+"lucia",
+"opera"
+]
+}
+],
+"2027-01-27|sala-totem": [
+{
+"slug": "2027-01-27-orden-ogan-ensiferum-sala-totem",
+"palabras": [
+"ensiferum",
+"ogan",
+"orden"
+]
+}
+],
+"2027-01-28|zentral": [
+{
+"slug": "2027-01-28-hazas-zentral",
+"palabras": [
+"hazas"
+]
+}
+],
+"2027-01-29|zentral": [
+{
+"slug": "2027-01-29-depedro-zentral",
+"palabras": [
+"depedro"
+]
+}
+],
+"2027-01-30|sala-totem": [
+{
+"slug": "2027-01-30-monsieur-lecrepe-dei-sala-totem",
+"palabras": [
+"dei",
+"lecrepe",
+"monsieur"
+]
+},
+{
+"slug": "2027-01-30-teksuo-henkore-sala-totem",
+"palabras": [
+"henkore",
+"teksuo"
+]
+}
+],
+"2027-01-30|zentral": [
+{
+"slug": "2027-01-30-festival-grunge-is-not-dead-zentral",
+"palabras": [
+"dead",
+"festival",
+"grunge",
+"is",
+"not"
+]
+},
+{
+"slug": "2027-01-30-radiobleach-tributo-a-nirvana-black-hole-jam-tribu-zentral",
+"palabras": [
+"alice",
+"black",
+"chains",
+"fakers",
+"fighters",
+"foo",
+"hole",
+"in",
+"jam",
+"nirvana",
+"pearl",
+"project",
+"radiobleach",
+"rooster",
+"soundgarden"
+]
+}
+],
+"2027-02-05|baluarte": [
+{
+"slug": "2027-02-05-euskadiko-orkestra-baluarte",
+"palabras": [
+"euskadiko",
+"orkestra"
+]
+}
+],
+"2027-02-05|txintxarri": [
+{
+"slug": "2027-02-05-ashleys-grumpys-txintxarri",
+"palabras": [
+"ashleys",
+"grumpys"
+]
+}
+],
+"2027-02-05|zentral": [
+{
+"slug": "2027-02-05-exuvia-enfermedad-progresiva-pingo-potens-zentral",
+"palabras": [
+"enfermedad",
+"exuvia",
+"pingo",
+"potens",
+"progresiva"
+]
+},
+{
+"slug": "2027-02-05-ill-pekeno-ergo-pro-zentral",
+"palabras": [
+"ergo",
+"ill",
+"pekeno",
+"pro"
+]
+}
+],
+"2027-02-06|sala-totem": [
+{
+"slug": "2027-02-06-aizu-tributo-a-kortatu-berriz-tijuana-tributo-a-ti-sala-totem",
+"palabras": [
+"aizu",
+"berriz",
+"blue",
+"in",
+"kortatu",
+"tijuana"
+]
+},
+{
+"slug": "2027-02-06-jaloner-dabe-sala-totem",
+"palabras": [
+"dabe",
+"jaloner"
+]
+}
+],
+"2027-02-06|zentral": [
+{
+"slug": "2027-02-06-hechizo-homenaje-a-heroes-del-silencio-zentral",
+"palabras": [
+"hechizo",
+"heroes",
+"homenaje",
+"silencio"
+]
+},
+{
+"slug": "2027-02-06-rudiger-zentral",
+"palabras": [
+"rudiger"
+]
+}
+],
+"2027-02-07|baluarte": [
+{
+"slug": "2027-02-07-yuja-wang-piano-baluarte",
+"palabras": [
+"piano",
+"wang",
+"yuja"
+]
+}
+],
+"2027-02-10|sala-totem": [
+{
+"slug": "2027-02-10-obscura-pestilence-cryptic-shift-thus-dvrk-sala-totem",
+"palabras": [
+"cryptic",
+"dvrk",
+"obscura",
+"pestilence",
+"shift",
+"thus"
+]
+}
+],
+"2027-02-11|baluarte": [
+{
+"slug": "2027-02-11-orquesta-sinfonica-de-navarra-baluarte",
+"palabras": [
+"navarra",
+"orquesta",
+"sinfonica"
+]
+}
+],
+"2027-02-12|txintxarri": [
+{
+"slug": "2027-02-12-los-invaders-txintxarri",
+"palabras": [
+"invaders"
+]
+}
+],
+"2027-02-12|zentral": [
+{
+"slug": "2027-02-12-benito-kamelas-zentral",
+"palabras": [
+"benito",
+"kamelas"
+]
+}
+],
+"2027-02-13|sala-totem": [
+{
+"slug": "2027-02-13-we-rock-tributo-a-dio-sala-totem",
+"palabras": [
+"dio",
+"rock",
+"we"
+]
+}
+],
+"2027-02-13|zentral": [
+{
+"slug": "2027-02-13-los-rebeldes-zentral",
+"palabras": [
+"rebeldes"
+]
+}
+],
+"2027-02-18|zentral": [
+{
+"slug": "2027-02-18-mafalda-cardenal-zentral",
+"palabras": [
+"cardenal",
+"mafalda"
+]
+}
+],
+"2027-02-19|zentral": [
+{
+"slug": "2027-02-19-ginebras-zentral",
+"palabras": [
+"ginebras"
+]
+}
+],
+"2027-02-20|baluarte": [
+{
+"slug": "2027-02-20-izaro-baluarte",
+"palabras": [
+"izaro"
+]
+}
+],
+"2027-02-20|navarra-arena": [
+{
+"slug": "2027-02-20-remember-paradise-2027-navarra-arena",
+"palabras": [
+"paradise",
+"remember"
+]
+}
+],
+"2027-02-20|sala-totem": [
+{
+"slug": "2027-02-20-zea-mays-sala-totem",
+"palabras": [
+"mays",
+"zea"
+]
+},
+{
+"slug": "2027-02-20-jero-ramiro-valkyria-sala-totem",
+"palabras": [
+"jero",
+"ramiro",
+"valkyria"
+]
+}
+],
+"2027-02-21|zentral": [
+{
+"slug": "2027-02-21-clearwater-revival-zentral",
+"palabras": [
+"clearwater",
+"revival"
+]
+}
+],
+"2027-02-25|baluarte": [
+{
+"slug": "2027-02-25-orquesta-sinfonica-de-navarra-baluarte",
+"palabras": [
+"navarra",
+"orquesta",
+"sinfonica"
+]
+}
+],
+"2027-02-26|zentral": [
+{
+"slug": "2027-02-26-inazio-zentral",
+"palabras": [
+"inazio"
+]
+}
+],
+"2027-02-27|baluarte": [
+{
+"slug": "2027-02-27-javi-sancho-maemia-tour-baluarte",
+"palabras": [
+"javi",
+"maemia",
+"sancho"
+]
+}
+],
+"2027-02-27|sala-totem": [
+{
+"slug": "2027-02-27-eider-saez-jagoba-sala-totem",
+"palabras": [
+"eider",
+"jagoba",
+"saez"
+]
+}
+],
+"2027-02-27|zentral": [
+{
+"slug": "2027-02-27-dirty-honey-zentral",
+"palabras": [
+"dirty",
+"honey"
+]
+}
+],
+"2027-03-04|zentral": [
+{
+"slug": "2027-03-04-mercedes-canas-zentral",
+"palabras": [
+"canas",
+"mercedes"
+]
+}
+],
+"2027-03-05|sala-totem": [
+{
+"slug": "2027-03-05-los-enemigos-sala-totem",
+"palabras": [
+"enemigos"
+]
+}
+],
+"2027-03-05|zentral": [
+{
+"slug": "2027-03-05-gon-abril-zentral",
+"palabras": [
+"abril",
+"gon"
+]
+},
+{
+"slug": "2027-03-05-sho-hai-zentral",
+"palabras": [
+"hai",
+"sho"
+]
+}
+],
+"2027-03-06|sala-totem": [
+{
+"slug": "2027-03-06-k-o-p-rat-zinger-against-you-sala-totem",
+"palabras": [
+"against",
+"rat",
+"you",
+"zinger"
+]
+}
+],
+"2027-03-12|baluarte": [
+{
+"slug": "2027-03-12-euskadiko-orkestra-baluarte",
+"palabras": [
+"euskadiko",
+"orkestra"
+]
+}
+],
+"2027-03-12|sala-totem": [
+{
+"slug": "2027-03-12-hamlet-35-aniversario-sala-totem",
+"palabras": [
+"35",
+"aniversario",
+"hamlet"
+]
+}
+],
+"2027-03-12|zentral": [
+{
+"slug": "2027-03-12-sexy-zebras-zentral",
+"palabras": [
+"sexy",
+"zebras"
+]
+}
+],
+"2027-03-13|navarra-arena": [
+{
+"slug": "2027-03-13-harry-potter-y-la-piedra-filosofal-en-concierto-navarra-arena",
+"palabras": [
+"filosofal",
+"harry",
+"piedra",
+"potter"
+]
+}
+],
+"2027-03-13|sala-totem": [
+{
+"slug": "2027-03-13-chernobyl-hilotz-sala-totem",
+"palabras": [
+"chernobyl",
+"hilotz"
+]
+},
+{
+"slug": "2027-03-13-michael-schenker-group-feat-robin-mcauley-sala-totem",
+"palabras": [
+"feat",
+"group",
+"mcauley",
+"michael",
+"robin",
+"schenker"
+]
+}
+],
+"2027-03-18|baluarte": [
+{
+"slug": "2027-03-18-orquesta-sinfonica-de-navarra-baluarte",
+"palabras": [
+"navarra",
+"orquesta",
+"sinfonica"
+]
+}
+],
+"2027-03-19|zentral": [
+{
+"slug": "2027-03-19-lendakaris-muertos-zentral",
+"palabras": [
+"lendakaris",
+"muertos"
+]
+}
+],
+"2027-03-20|zentral": [
+{
+"slug": "2027-03-20-lucho-rk-zentral",
+"palabras": [
+"lucho",
+"rk"
+]
+}
+],
+"2027-04-09|baluarte": [
+{
+"slug": "2027-04-09-euskadiko-orkestra-baluarte",
+"palabras": [
+"euskadiko",
+"orkestra"
+]
+}
+],
+"2027-04-10|baluarte": [
+{
+"slug": "2027-04-10-funamviolistas-sinfonico-baluarte",
+"palabras": [
+"funamviolistas",
+"sinfonico"
+]
+}
+],
+"2027-04-10|sala-totem": [
+{
+"slug": "2027-04-10-dupla-sala-totem",
+"palabras": [
+"dupla"
+]
+}
+],
+"2027-04-10|zentral": [
+{
+"slug": "2027-04-10-tierra-santa-zentral",
+"palabras": [
+"santa",
+"tierra"
+]
+}
+],
+"2027-04-15|baluarte": [
+{
+"slug": "2027-04-15-orquesta-sinfonica-de-navarra-baluarte",
+"palabras": [
+"navarra",
+"orquesta",
+"sinfonica"
+]
+}
+],
+"2027-04-16|sala-totem": [
+{
+"slug": "2027-04-16-bihotza-sala-totem",
+"palabras": [
+"bihotza"
+]
+}
+],
+"2027-04-16|zentral": [
+{
+"slug": "2027-04-16-carla-collado-zentral",
+"palabras": [
+"carla",
+"collado"
+]
+},
+{
+"slug": "2027-04-16-nil-moliner-zentral",
+"palabras": [
+"moliner",
+"nil"
+]
+}
+],
+"2027-04-17|navarra-arena": [
+{
+"slug": "2027-04-17-kingdom-of-rock-2027-navarra-arena",
+"palabras": [
+"kingdom",
+"of",
+"rock"
+]
+}
+],
+"2027-04-17|zentral": [
+{
+"slug": "2027-04-17-nil-moliner-17-abril-zentral",
+"palabras": [
+"17",
+"abril",
+"moliner",
+"nil"
+]
+}
+],
+"2027-04-18|zentral": [
+{
+"slug": "2027-04-18-nil-moliner-zentral",
+"palabras": [
+"moliner",
+"nil"
+]
+}
+],
+"2027-04-23|baluarte": [
+{
+"slug": "2027-04-23-euskadiko-orkestra-baluarte",
+"palabras": [
+"euskadiko",
+"orkestra"
+]
+}
+],
+"2027-04-23|navarra-arena": [
+{
+"slug": "2027-04-23-dani-martin-navarra-arena",
+"palabras": [
+"dani",
+"martin"
+]
+}
+],
+"2027-04-23|zentral": [
+{
+"slug": "2027-04-23-la-126-zentral",
+"palabras": [
+"126"
+]
+}
+],
+"2027-04-24|navarra-arena": [
+{
+"slug": "2027-04-24-aaron-sevilla-navarra-arena",
+"palabras": [
+"aaron",
+"sevilla"
+]
+}
+],
+"2027-04-24|sala-totem": [
+{
+"slug": "2027-04-24-talco-fito-skins-skaregekasko-sala-totem",
+"palabras": [
+"fito",
+"skaregekasko",
+"skins",
+"talco"
+]
+},
+{
+"slug": "2027-04-24-tregua-sala-totem",
+"palabras": [
+"tregua"
+]
+}
+],
+"2027-04-24|zentral": [
+{
+"slug": "2027-04-24-alvaro-de-luna-zentral",
+"palabras": [
+"alvaro",
+"luna"
+]
+}
+],
+"2027-04-29|baluarte": [
+{
+"slug": "2027-04-29-orquesta-sinfonica-de-navarra-baluarte",
+"palabras": [
+"navarra",
+"orquesta",
+"sinfonica"
+]
+}
+],
+"2027-04-30|sala-totem": [
+{
+"slug": "2027-04-30-isabel-aaiun-la-potra-salvaje-sala-totem",
+"palabras": [
+"aaiun",
+"isabel",
+"potra",
+"salvaje"
+]
+}
+],
+"2027-05-02|navarra-arena": [
+{
+"slug": "2027-05-02-eros-ramazzotti-navarra-arena",
+"palabras": [
+"eros",
+"ramazzotti"
+]
+}
+],
+"2027-05-07|baluarte": [
+{
+"slug": "2027-05-07-gala-de-zarzuela-baluarte",
+"palabras": [
+"gala",
+"zarzuela"
+]
+}
+],
+"2027-05-08|zentral": [
+{
+"slug": "2027-05-08-koma-zentral",
+"palabras": [
+"koma"
+]
+}
+],
+"2027-05-13|baluarte": [
+{
+"slug": "2027-05-13-orquesta-sinfonica-de-navarra-baluarte",
+"palabras": [
+"navarra",
+"orquesta",
+"sinfonica"
+]
+}
+],
+"2027-05-14|zentral": [
+{
+"slug": "2027-05-14-chica-sobresalto-zentral",
+"palabras": [
+"chica",
+"sobresalto"
+]
+}
+],
+"2027-05-16|zentral": [
+{
+"slug": "2027-05-16-blackstars-bowie-experience-zentral",
+"palabras": [
+"blackstars",
+"bowie",
+"experience"
+]
+}
+],
+"2027-05-22|navarra-arena": [
+{
+"slug": "2027-05-22-pablo-alboran-navarra-arena",
+"palabras": [
+"alboran",
+"pablo"
+]
+}
+],
+"2027-05-22|zentral": [
+{
+"slug": "2027-05-22-tennessee-zentral",
+"palabras": [
+"tennessee"
+]
+}
+],
+"2027-05-23|zentral": [
+{
+"slug": "2027-05-23-500-noches-sabina-en-las-venas-zentral",
+"palabras": [
+"500",
+"noches",
+"sabina",
+"venas"
+]
+}
+],
+"2027-05-31|baluarte": [
+{
+"slug": "2027-05-31-euskadiko-orkestra-baluarte",
+"palabras": [
+"euskadiko",
+"orkestra"
+]
+}
+],
+"2027-06-04|zentral": [
+{
+"slug": "2027-06-04-burning-zentral",
+"palabras": [
+"burning"
+]
+}
+],
+"2027-06-10|baluarte": [
+{
+"slug": "2027-06-10-orquesta-sinfonica-de-navarra-baluarte",
+"palabras": [
+"navarra",
+"orquesta",
+"sinfonica"
+]
+}
+],
+"2027-06-11|navarra-arena": [
+{
+"slug": "2027-06-11-taburete-navarra-arena",
+"palabras": [
+"taburete"
+]
+}
+]
 }
 }
