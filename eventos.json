@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-14T11:44:48.169593",
-  "total": 383,
+  "actualizado": "2026-12-14T13:12:09.958911",
+  "total": 384,
   "eventos": [
     {
       "titulo": "Camerata Virtuosi",
@@ -5184,6 +5184,20 @@
       "texto": "«The Maharajas» se celebra en Rock & Blues Café el miércoles 19 de mayo a las 21:00. Es un plan por la noche."
     },
     {
+      "titulo": "The Tubs",
+      "fecha": "2027-05-21",
+      "hora": "21:00",
+      "sala": "Rock & Blues Café",
+      "url": "https://www.rockandbluescafe.com/conciertos/the-tubs-zaragoza-21-05-2027/",
+      "imagen": "https://www.sweetcaroline.app/backoffice/eventos/21-05-2027-THE-TUBS-/foto.jpg",
+      "descripcion": "De origen galés y afincados en Londres, The Tubs nacen de las cenizas de Joanna Gruesome. Liderados por Owen Williams, combinan las guitarras cristalinas del jangle pop, la energía del post-punk y las raíces del folk británico, con ecos de The Smiths, R.E.M. y Richard Thompson.",
+      "tipo": "directo",
+      "visto": "2026-12-14",
+      "revisado": "2026-12-14",
+      "titulo_limpio": "The Tubs",
+      "texto": "«The Tubs» llega a Rock & Blues Café el viernes 21 de mayo a las 21:00. Es un plan por la noche."
+    },
+    {
       "titulo": "Los Punsetes",
       "fecha": "2027-05-21",
       "hora": "22:00",
@@ -5480,13 +5494,13 @@
       "vacia_desde": ""
     },
     "Sala López": {
-      "n": 23,
+      "n": 24,
       "error": "",
       "ultimo_ok": "2026-12-14",
       "vacia_desde": ""
     },
     "Sala Oasis": {
-      "n": 200,
+      "n": 205,
       "error": "",
       "ultimo_ok": "2026-12-14",
       "vacia_desde": ""
@@ -5504,7 +5518,7 @@
       "vacia_desde": ""
     },
     "Rock & Blues Café": {
-      "n": 72,
+      "n": 73,
       "error": "",
       "ultimo_ok": "2026-12-14",
       "vacia_desde": ""
@@ -5570,7 +5584,7 @@
       "vacia_desde": ""
     },
     "La Ganzua": {
-      "n": 22,
+      "n": 23,
       "error": "",
       "ultimo_ok": "2026-12-14",
       "vacia_desde": ""
