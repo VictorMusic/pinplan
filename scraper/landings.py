@@ -2,16 +2,21 @@
 
 Se ejecuta en GitHub Actions justo después de scraper.py y escribe en la raíz del
 repo (la carpeta que sirve GitHub Pages). Todo cuelga de la ciudad, para poder
-sumar ciudades sin cambiar las URL que ya estén indexadas:
+sumar ciudades. Desde el 14 dic 2026 las URL son planas, con la ciudad en el nombre
+(decidido por Victor, más cerca de la raíz):
 
-  /<ciudad>/conciertos/                    agenda completa, por meses
-  /<ciudad>/conciertos-hoy/                hoy y los dos días siguientes
-  /<ciudad>/conciertos-fin-de-semana/      el próximo viernes a domingo
-  /<ciudad>/salas/  y  /<ciudad>/salas/<id>/
-  /<ciudad>/concierto/<fecha-titulo-sala>/ una página por concierto, con MusicEvent
+  /conciertos-<ciudad>/                           agenda completa, por meses
+  /conciertos-<ciudad>/<fecha-titulo-sala>/       una página por concierto, con MusicEvent
+  /conciertos-hoy-<ciudad>/                       hoy y los dos días siguientes
+  /conciertos-fin-de-semana-<ciudad>/             el próximo viernes a domingo
+  /salas-conciertos-<ciudad>/  y  /salas-conciertos-<ciudad>/<id>/
+  /<ciudad>/                                      la app (PWA) de la ciudad, sale de app.html
   /sitemap.xml  /robots.txt  /landings.css  /404.html   (comunes)
 
-Para sumar una ciudad: una entrada en CIUDADES con sus ficheros de datos.
+Las URL anteriores (/<ciudad>/conciertos-hoy/, /<ciudad>/concierto/<slug>/…) siguen
+existiendo como páginas puente que redirigen a la nueva (GitHub Pages no hace 301).
+
+Para sumar una ciudad: una entrada en CIUDADES con sus ficheros de datos y su mapa.
 
 Google solo muestra eventos en sus resultados desde páginas de un único evento,
 así que el marcado MusicEvent va solo en las páginas de concierto.
@@ -40,11 +45,25 @@ from zoneinfo import ZoneInfo
 RAIZ = pathlib.Path(__file__).resolve().parent.parent
 SITIO = "https://pinplan.es"
 
-# Una entrada por ciudad. "app" es la ruta de la agenda (la PWA) de esa ciudad.
+# Una entrada por ciudad. "app" es la ruta de la agenda (la PWA) de esa ciudad;
+# "cp", el inicio de sus códigos postales; "centro", el centro del mapa.
 CIUDADES = {
     "zaragoza": {"nombre": "Zaragoza", "region": "Aragón", "zona": "Europe/Madrid",
-                 "eventos": "eventos.json", "salas": "salas.json", "app": "/"},
+                 "eventos": "eventos.json", "salas": "salas.json", "app": "/zaragoza/",
+                 "cp": "50", "centro": [41.6505, -0.8890],
+                 "instagram": "https://www.instagram.com/pinplan_zaragoza/"},
 }
+# Ciudades anunciadas que aún no tienen datos: salen como «Próximamente», sin enlace.
+PROXIMAS = {"pamplona": "Pamplona"}
+# Páginas de cada ciudad: nombre lógico → carpeta plana ({c} es el id de la ciudad).
+RUTAS = {"conciertos": "conciertos-{c}", "concierto": "conciertos-{c}",
+         "conciertos-hoy": "conciertos-hoy-{c}", "conciertos-fin-de-semana": "conciertos-fin-de-semana-{c}",
+         "salas": "salas-conciertos-{c}"}
+
+
+def carpetas_ciudad(cid):
+    """Carpetas de la raíz que genera cada ciudad (se borran y rehacen en cada ejecución)."""
+    return sorted({v.format(c=cid) for v in RUTAS.values()} | {cid})
 COMUNES = ["sitemap.xml", "robots.txt", "landings.css", "404.html", "slugs.json"]
 
 DIAS = ["lunes", "martes", "miércoles", "jueves", "viernes", "sábado", "domingo"]
@@ -251,8 +270,12 @@ class Ciudad:
     def nombre_sala(self, ev):
         return self.sala_texto(ev) or "Sala por confirmar"
 
-    def url(self, *partes):
-        return "/".join([self.base, *partes]) + "/"
+    def url(self, nombre, *resto):
+        return "/" + "/".join([RUTAS[nombre].format(c=self.id), *resto]) + "/"
+
+    def url_vieja(self, nombre, *resto):
+        """La URL que tenía la misma página hasta el 14 dic 2026."""
+        return "/".join([self.base, nombre, *resto]) + "/"
 
 
 # ── plantilla ───────────────────────────────────────────────────────────────
@@ -336,6 +359,8 @@ def pagina(ruta, titulo, descripcion, cuerpo, *, ciudad=None, jsonld=None, index
     if imagen:
         extra += f'<meta property="og:image" content="{e(imagen)}">\n'
     app = ciudad.conf["app"] if ciudad else "/"
+    insta = (f'<a href="{ciudad.conf["instagram"]}" rel="noopener">Instagram</a>'
+             if ciudad and ciudad.conf.get("instagram") else "")
     if ciudad:
         nav = (f'<nav class="nav" aria-label="Más conciertos en {e(ciudad.nombre)}">'
                f'<a href="{ciudad.url("conciertos-hoy")}">Conciertos hoy</a>'
@@ -375,7 +400,7 @@ def pagina(ruta, titulo, descripcion, cuerpo, *, ciudad=None, jsonld=None, index
 {cuerpo}
 {nav}
 </div></main>
-<footer><div class="wrap"><span>{pie}</span><a href="{app}">Agenda</a><a href="https://www.instagram.com/pinplan_zaragoza/" rel="noopener">Instagram</a></div></footer>
+<footer><div class="wrap"><span>{pie}</span><a href="{app}">Agenda</a>{insta}<a href="/">Ciudades</a></div></footer>
 {(JS_PASADO % zona) if ocultar_pasado else ""}
 {f'<script defer src="/patrocinio.js?v={JS_PATRO_V}"></script>' if JS_PATRO_V and "data-patro" in cuerpo else ""}
 </body>
@@ -508,14 +533,14 @@ def paginas_salas(c):
         cuerpo = (f'<p class="miga"><a href="{c.url("salas")}">Salas de {e(c.nombre)}</a> / {e(nombre)}</p>'
                   f'<h1>Conciertos en {e(nombre)}</h1><p class="intro">{e(s.get("direccion"))}, {e(c.nombre)}. {e(intro)}</p>'
                   f'{btns}<ul class="lista">{lista}</ul>')
-        out[c.url("salas", s["id"])] = pagina(
+        out[("salas", s["id"])] = pagina(
             c.url("salas", s["id"]), f"Conciertos en {nombre} ({c.nombre}) · Pin:Plan",
             f"Próximos conciertos en {nombre}, {s.get('direccion')}, {c.nombre}: fechas, horas y precios actualizados.",
             cuerpo, ciudad=c, indexar=bool(evs))
     filas.insert(min(3, len(filas)), '<li data-patro="salas"></li>')  # banner tras la 3.a sala
     cuerpo = (f'<h1>Salas de conciertos en {e(c.nombre)}</h1><p class="intro">Las salas, bares y auditorios con '
               f'música en directo que seguimos en {e(c.nombre)}, con sus próximos conciertos.</p><ul class="lista">{"".join(filas)}</ul>')
-    out[c.url("salas")] = pagina(c.url("salas"), f"Salas de conciertos en {c.nombre} · Pin:Plan",
+    out[("salas",)] = pagina(c.url("salas"), f"Salas de conciertos en {c.nombre} · Pin:Plan",
                                  f"Salas, bares y auditorios con música en directo en {c.nombre} y sus próximos conciertos.",
                                  cuerpo, ciudad=c)
     return out
@@ -665,11 +690,40 @@ def pagina_404():
     cuerpo = ('<h1>Esta página ya no está en la agenda</h1>'
               '<p class="intro">Puede que el concierto ya se haya celebrado o que la página haya cambiado. '
               'Abre la agenda para ver lo que hay hoy.</p>'
-              '<div class="btns"><a class="btn pri" href="/">Abrir la agenda</a>'
-              + "".join(f'<a class="btn" href="/{cid}/conciertos-hoy/">Conciertos hoy en {e(conf["nombre"])}</a>'
+              f'<div class="btns"><a class="btn pri" href="{next(iter(CIUDADES.values()))["app"] if len(CIUDADES) == 1 else "/"}">Abrir la agenda</a>'
+              + "".join(f'<a class="btn" href="/{RUTAS["conciertos-hoy"].format(c=cid)}/">Conciertos hoy en {e(conf["nombre"])}</a>'
                         for cid, conf in CIUDADES.items()) + '</div>')
     return pagina("/404.html", "Página no encontrada · Pin:Plan", "Esta página ya no existe en Pin:Plan.",
                   cuerpo, indexar=False)
+
+
+def pagina_puente(destino):
+    """Página en la URL antigua que manda a la nueva: GitHub Pages no hace 301, y Google
+    trata el meta refresh inmediato con canonical como una redirección permanente."""
+    u = SITIO + destino
+    return (f'<!DOCTYPE html><html lang="es"><head><meta charset="UTF-8"><title>Pin:Plan</title>'
+            f'<link rel="canonical" href="{u}"><meta http-equiv="refresh" content="0; url={destino}">'
+            f'<script>location.replace({json.dumps(destino)}+location.search+location.hash)</script></head>'
+            f'<body><p>Esta página se ha movido a <a href="{destino}">{u}</a>.</p></body></html>\n')
+
+
+def pagina_app(c):
+    """La app de la ciudad: app.html con los datos de la ciudad."""
+    conf = c.conf
+    pp = {"cid": c.id, "nombre": c.nombre, "cp": conf.get("cp", ""), "centro": conf.get("centro"),
+          "eventos": "/" + conf["eventos"], "salas": "/" + conf["salas"], "instagram": conf.get("instagram", ""),
+          "ciudades": [{"cid": k, "nombre": v["nombre"], "url": v["app"]} for k, v in CIUDADES.items()]
+                      + [{"cid": k, "nombre": v, "url": ""} for k, v in PROXIMAS.items() if k not in CIUDADES],
+          "rutas": {k: "/" + v.format(c=c.id) + "/" for k, v in RUTAS.items()}}
+    t = (RAIZ / "app.html").read_text(encoding="utf-8")
+    for clave, valor in {"%%CID%%": c.id, "%%NOMBRE%%": e(c.nombre), "%%URL%%": SITIO + conf["app"],
+                         "%%INSTAGRAM%%": e(conf.get("instagram", "")),
+                         "%%PP%%": json.dumps(pp, ensure_ascii=False).replace("</", "<\\/"),
+                         **{f"%%R_{k.upper().replace('-', '_')}%%": v for k, v in pp["rutas"].items()}}.items():
+        t = t.replace(clave, valor)
+    falta = re.findall(r"%%[A-Z_]+%%", t)
+    assert not falta, f"app.html tiene marcas sin rellenar: {falta}"
+    return t
 
 
 def anotar_eventos(c):
@@ -698,27 +752,32 @@ def generar(hoy=None):
         memoria = json.loads((RAIZ / MEMORIA).read_text(encoding="utf-8"))
     except (OSError, ValueError):
         memoria = {}
-    ficheros, nueva_memoria = {}, {}
+    ficheros, puentes, nueva_memoria = {}, {}, {}
     for cid, conf in CIUDADES.items():
         dia = hoy or dt.datetime.now(ZoneInfo(conf["zona"])).date()
         c = Ciudad(cid, conf, dia, memoria)
-        ficheros[c.url("conciertos-hoy")] = pagina_hoy(c)
-        ficheros[c.url("conciertos-fin-de-semana")] = pagina_finde(c)
-        ficheros[c.url("conciertos")] = pagina_agenda(c)
-        ficheros.update(paginas_salas(c))
+        nuevas = {("conciertos-hoy",): pagina_hoy(c), ("conciertos-fin-de-semana",): pagina_finde(c),
+                  ("conciertos",): pagina_agenda(c)}
+        nuevas.update(paginas_salas(c))
         for ev in c.eventos + c.caidos:
             if ev["_pagina"]:
-                ficheros[c.url("concierto", ev["_slug"])] = pagina_concierto(ev, c)
+                nuevas[("concierto", ev["_slug"])] = pagina_concierto(ev, c)
+        for partes, contenido in nuevas.items():
+            ficheros[c.url(*partes)] = contenido
+            puentes[c.url_vieja(*partes)] = pagina_puente(c.url(*partes))
+        puentes[conf["app"]] = pagina_app(c)  # antes de borrar nada; tampoco va al sitemap
         nueva_memoria[cid] = dict(sorted(c.memoria.items()))
         anotar_eventos(c)
-        shutil.rmtree(RAIZ / cid, ignore_errors=True)
+        for carpeta in carpetas_ciudad(cid):
+            shutil.rmtree(RAIZ / carpeta, ignore_errors=True)
 
-    for ruta, contenido in ficheros.items():
+    for ruta, contenido in {**puentes, **ficheros}.items():
         p = RAIZ / ruta.strip("/") / "index.html"
         p.parent.mkdir(parents=True, exist_ok=True)
         p.write_text(contenido, encoding="utf-8")
 
-    urls = [f"{SITIO}/"] + [SITIO + r for r, cont in ficheros.items() if 'content="noindex' not in cont]
+    urls = ([f"{SITIO}/"] + [SITIO + conf["app"] for conf in CIUDADES.values()]
+            + [SITIO + r for r, cont in ficheros.items() if 'content="noindex' not in cont])
     sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     sm += [f"<url><loc>{html.escape(u)}</loc></url>" for u in urls] + ["</urlset>"]
     (RAIZ / "sitemap.xml").write_text("\n".join(sm) + "\n", encoding="utf-8")
@@ -728,12 +787,12 @@ def generar(hoy=None):
     (RAIZ / "404.html").write_text(pagina_404(), encoding="utf-8")
     (RAIZ / MEMORIA).write_text(json.dumps(nueva_memoria, ensure_ascii=False, indent=0) + "\n", encoding="utf-8")
 
-    n_conc = sum(1 for r in ficheros if "/concierto/" in r)
+    n_conc = sum(1 for r in ficheros if r.count("/") == 3 and r.startswith("/conciertos-") and not r.startswith(("/conciertos-hoy-", "/conciertos-fin-de-semana-")))
     print(f"Landings: {len(ficheros)} páginas ({n_conc} conciertos) en {len(CIUDADES)} ciudad(es), {len(urls)} URL en sitemap.xml")
 
 
 if __name__ == "__main__":
     if "--rutas" in sys.argv:
-        print(" ".join(list(CIUDADES) + COMUNES))
+        print(" ".join(sum((carpetas_ciudad(cid) for cid in CIUDADES), []) + COMUNES))
     else:
         generar()
