@@ -500,10 +500,11 @@ def paginas_salas(c):
         if ig:
             btns += f'<a class="btn" href="https://www.instagram.com/{e(ig)}/" rel="noopener">Instagram</a>'
         btns += "</div>"
-        filas = [tarjeta(ev, c, con_fecha=True, con_sala=False) for ev in evs]
-        if filas:  # como en la agenda: tras el 3.er concierto, o al final si hay menos
-            filas.insert(min(3, len(filas)), '<li data-patro="sala"></li>')
-        lista = "".join(filas)
+        # ojo: «filas» es la lista de todas las salas; aquí van los conciertos de esta
+        conc = [tarjeta(ev, c, con_fecha=True, con_sala=False) for ev in evs]
+        if conc:  # como en la agenda: tras el 3.er concierto, o al final si hay menos
+            conc.insert(min(3, len(conc)), '<li data-patro="sala"></li>')
+        lista = "".join(conc)
         cuerpo = (f'<p class="miga"><a href="{c.url("salas")}">Salas de {e(c.nombre)}</a> / {e(nombre)}</p>'
                   f'<h1>Conciertos en {e(nombre)}</h1><p class="intro">{e(s.get("direccion"))}, {e(c.nombre)}. {e(intro)}</p>'
                   f'{btns}<ul class="lista">{lista}</ul>')
@@ -511,6 +512,7 @@ def paginas_salas(c):
             c.url("salas", s["id"]), f"Conciertos en {nombre} ({c.nombre}) · Pin:Plan",
             f"Próximos conciertos en {nombre}, {s.get('direccion')}, {c.nombre}: fechas, horas y precios actualizados.",
             cuerpo, ciudad=c, indexar=bool(evs))
+    filas.insert(min(3, len(filas)), '<li data-patro="salas"></li>')  # banner tras la 3.a sala
     cuerpo = (f'<h1>Salas de conciertos en {e(c.nombre)}</h1><p class="intro">Las salas, bares y auditorios con '
               f'música en directo que seguimos en {e(c.nombre)}, con sus próximos conciertos.</p><ul class="lista">{"".join(filas)}</ul>')
     out[c.url("salas")] = pagina(c.url("salas"), f"Salas de conciertos en {c.nombre} · Pin:Plan",

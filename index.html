@@ -641,7 +641,9 @@ function renderSalasBrowser(){
     if(!bySala[key])bySala[key]=[];
     bySala[key].push(ev);
   });
-  Object.keys(bySala).sort().forEach(function(salaNombre){
+  var patS=patrocinioDe(today),nS=Object.keys(bySala).length;
+  Object.keys(bySala).sort().forEach(function(salaNombre,k){
+    if(patS&&k===Math.min(3,nS))browser.appendChild(makePatro(patS,today));   // banner tras la 3.a sala
     var chip=document.createElement('div');
     chip.style.cssText='border-top:1px solid var(--border);padding:.6rem .9rem;cursor:pointer;display:flex;align-items:center;justify-content:space-between;';
     var evCount=bySala[salaNombre].length;
@@ -649,6 +651,7 @@ function renderSalasBrowser(){
     chip.addEventListener('click',function(){showSalaDetail(salaNombre);});
     browser.appendChild(chip);
   });
+  if(patS&&nS>0&&nS<3)browser.appendChild(makePatro(patS,today));
   var listEl=document.getElementById('event-list');
   listEl.parentNode.insertBefore(browser,listEl.nextSibling);
 }
@@ -670,10 +673,12 @@ function showSalaDetail(salaNombre){
     empty.innerHTML='<div class="empty-title">Sin próximos eventos.</div>';
     listEl.appendChild(empty);
   } else {
+    var patD=patrocinioDe(today);
     evs.forEach(function(ev,i){
       var card=makeCard(ev,ev.fecha,i);
       card.addEventListener('click',function(){closeSala(true);setTimeout(function(){var d=new Date(ev.fecha+'T12:00:00');openPopup(ev,d,i);},250);});
       listEl.appendChild(card);
+      if(patD&&(i===2||(i===evs.length-1&&evs.length<3)))listEl.appendChild(makePatro(patD,today));   // como en la agenda
     });
   }
   var ctaWrap=document.getElementById('sala-cta-wrap');ctaWrap.innerHTML='';ctaWrap.appendChild(makeCTA());
