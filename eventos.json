@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-14T11:21:25.133788",
-  "total": 385,
+  "actualizado": "2026-12-14T11:44:48.169593",
+  "total": 383,
   "eventos": [
     {
       "titulo": "Camerata Virtuosi",
@@ -62,28 +62,29 @@
       "fecha": "2026-12-18",
       "hora": "19:00",
       "sala": "Sala López",
-      "url": "https://aragontickets.com/es/events/gracias-balsa",
-      "imagen": "https://salalopez.com/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-25-at-18.56.45.jpeg",
+      "url": "https://aragonenvivo.com/evento/gracias-balsa/",
+      "imagen": "https://aragonenvivo.com/wp-content/uploads/7a8101fd0766.webp",
       "descripcion": "",
-      "precio": 10.95,
       "tipo": "directo",
+      "precio": 10.95,
       "visto": "2026-12-14",
+      "revisado": "2026-12-14",
       "titulo_limpio": "Gracias, Balsa",
       "texto": "«Gracias, Balsa» llega a Sala López el viernes 18 de diciembre a las 19:00. Es un plan por la tarde. Entradas desde 10,95 €."
     },
     {
-      "titulo": "Lágrimas De Mermelada Y Los Furtivos",
+      "titulo": "LÁGRIMAS de MERMELADA y LOS FURTIVOS",
       "fecha": "2026-12-18",
       "hora": "20:00",
       "sala": "La Casa del Loco",
-      "url": "https://www.aragonmusical.com/agenda/lagrimas-de-mermelada-y-los-furtivos/",
-      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/11/lagrimas-de-mermelada-2026.jpg",
+      "url": "https://aragonenvivo.com/evento/lagrimas-de-mermelada-y-los-furtivos/",
+      "imagen": "https://aragonenvivo.com/wp-content/uploads/unnamed-3-4.jpg",
       "descripcion": "Tendremos la oportunidad de escuchar las canciones del disco de LAGRIMAS de MERMELADA en directo 38 años después en un contundente directo y disfrutaremos también del sonido garagero de una de las bandas locales más difundidas en el mundo entero, LOS FURTIVOS. Todo ello en una fiesta amenizada por el DJ Javi Gayoso del Pub INTERFERENCIAS.",
       "tipo": "directo",
       "visto": "2026-12-14",
       "revisado": "2026-12-14",
-      "titulo_limpio": "Lágrimas De Mermelada Y Los Furtivos",
-      "texto": "El viernes 18 de diciembre a las 20:00, La Casa del Loco acoge «Lágrimas De Mermelada Y Los Furtivos». Es un plan por la noche."
+      "titulo_limpio": "Lágrimas de Mermelada y los Furtivos",
+      "texto": "El viernes 18 de diciembre a las 20:00, La Casa del Loco acoge «Lágrimas de Mermelada y los Furtivos». Es un plan por la noche."
     },
     {
       "titulo": "The Fall Of Atlantis + Bank",
@@ -102,6 +103,20 @@
       ],
       "titulo_limpio": "The Fall Of Atlantis + Bank",
       "texto": "«The Fall Of Atlantis + Bank» se celebra en Pub Utopia el viernes 18 de diciembre a las 20:30. Es un plan por la noche."
+    },
+    {
+      "titulo": "GORKA HIPOLITO – SOMOS CENUTRIOS",
+      "fecha": "2026-12-18",
+      "hora": "21:00",
+      "sala": "El Refugio del Crápula",
+      "url": "https://aragonenvivo.com/evento/gorka-hipolito-somos-cenutrios/",
+      "imagen": "https://aragonenvivo.com/wp-content/uploads/de085f078896.webp",
+      "descripcion": "GORKA HIPOLITO \"Somos Cenutrios\" es un espectáculo de stand up (un monólogo de comedia de toda la vida) construido sobre una filosofía muy clara: somos cenutrios, y la mayoría de las veces ni siquiera",
+      "tipo": "directo",
+      "visto": "2026-12-14",
+      "revisado": "2026-12-10",
+      "titulo_limpio": "Gorka Hipolito – Somos Cenutrios",
+      "texto": "«Gorka Hipolito – Somos Cenutrios» llega a El Refugio del Crápula el viernes 18 de diciembre a las 21:00. Es un plan por la noche."
     },
     {
       "titulo": "Sex Museum",
@@ -174,20 +189,6 @@
       "texto": "El viernes 18 de diciembre a las 21:00, Auditorio de Zaragoza acoge «Hija de la Luna. Tributo a Mecano». Es un plan por la noche. Entradas desde 45 €. Es un tributo."
     },
     {
-      "titulo": "GORKA HIPOLITO – SOMOS CENUTRIOS",
-      "fecha": "2026-12-18",
-      "hora": "21:00",
-      "sala": "El Refugio del Crápula",
-      "url": "https://aragonenvivo.com/evento/gorka-hipolito-somos-cenutrios/",
-      "imagen": "https://aragonenvivo.com/wp-content/uploads/de085f078896.webp",
-      "descripcion": "GORKA HIPOLITO \"Somos Cenutrios\" es un espectáculo de stand up (un monólogo de comedia de toda la vida) construido sobre una filosofía muy clara: somos cenutrios, y la mayoría de las veces ni siquiera",
-      "tipo": "directo",
-      "visto": "2026-12-14",
-      "revisado": "2026-12-10",
-      "titulo_limpio": "Gorka Hipolito – Somos Cenutrios",
-      "texto": "«Gorka Hipolito – Somos Cenutrios» llega a El Refugio del Crápula el viernes 18 de diciembre a las 21:00. Es un plan por la noche."
-    },
-    {
       "titulo": "Copacabana",
       "fecha": "2026-12-18",
       "hora": "22:00",
@@ -244,19 +245,6 @@
       "texto": "«Inés Y David Angulo» se celebra en Estación del Norte el sábado 19 de diciembre a las 19:00. Es un plan por la tarde."
     },
     {
-      "titulo": "Diego El Cigala",
-      "fecha": "2026-12-19",
-      "hora": "20:00",
-      "sala": "Palacio de Congresos",
-      "url": "https://conciertos.club/zaragoza/conciertos/130532-diego-el-cigala",
-      "imagen": "https://conciertos.club/doc/a/2018/a_diegoelcigala.jpg",
-      "descripcion": "Flamenco/Copla",
-      "tipo": "directo",
-      "visto": "2026-12-14",
-      "titulo_limpio": "Diego El Cigala",
-      "texto": "«Diego El Cigala» llega a Palacio de Congresos el sábado 19 de diciembre a las 20:00. Música en directo por la noche."
-    },
-    {
       "titulo": "Induma + direi",
       "fecha": "2026-12-19",
       "hora": "20:00",
@@ -273,6 +261,19 @@
       "revisado": "2026-12-10",
       "titulo_limpio": "Induma + direi",
       "texto": "Cita en Moliner7 Terraza el sábado 19 de diciembre a las 20:00: «Induma + direi». Es un plan por la noche."
+    },
+    {
+      "titulo": "Diego El Cigala",
+      "fecha": "2026-12-19",
+      "hora": "20:00",
+      "sala": "Palacio de Congresos",
+      "url": "https://conciertos.club/zaragoza/conciertos/130532-diego-el-cigala",
+      "imagen": "https://conciertos.club/doc/a/2018/a_diegoelcigala.jpg",
+      "descripcion": "Flamenco/Copla",
+      "tipo": "directo",
+      "visto": "2026-12-14",
+      "titulo_limpio": "Diego El Cigala",
+      "texto": "«Diego El Cigala» llega a Palacio de Congresos el sábado 19 de diciembre a las 20:00. Música en directo por la noche."
     },
     {
       "titulo": "Delacueva",
@@ -317,6 +318,34 @@
       "texto": "«Depedro» se celebra en Teatro de las Esquinas el sábado 19 de diciembre a las 21:00. Es un plan por la noche. Entradas desde 30 €."
     },
     {
+      "titulo": "El Bis y los Preslis",
+      "fecha": "2026-12-19",
+      "hora": "21:00",
+      "sala": "Sala Creedence",
+      "url": "https://aragonenvivo.com/evento/el-bis-y-los-preslis-2/",
+      "imagen": "https://aragonenvivo.com/wp-content/uploads/e92267b191f9.webp",
+      "descripcion": "El Bis y los Preslis «BLUES CHRISTMAS». El Bis y los Preslis es una banda zaragozana dedicada a rendir homenaje al legado de Elvis Presley, combinando fidelidad musical con un estilo escénico vibrante",
+      "tipo": "directo",
+      "visto": "2026-12-14",
+      "revisado": "2026-12-14",
+      "titulo_limpio": "El Bis y los Preslis",
+      "texto": "«El Bis y los Preslis» se celebra en Sala Creedence el sábado 19 de diciembre a las 21:00. Es un plan por la noche."
+    },
+    {
+      "titulo": "Los Modos",
+      "fecha": "2026-12-19",
+      "hora": "21:00",
+      "sala": "La Lata de Bombillas",
+      "url": "https://aragonenvivo.com/evento/los-modos-3/",
+      "imagen": "https://aragonenvivo.com/wp-content/uploads/05dbe2b470c8.webp",
+      "descripcion": "El grupo zaragozano Los Modos presenta su nuevo disco en vinilo titulado Cuarenta: un EP de 12 pulgadas a 45 rpm con cuatro pildorazos muy Modos. Y el mejor modo de hacerlo es con un concierto muy",
+      "tipo": "directo",
+      "visto": "2026-12-14",
+      "revisado": "2026-12-14",
+      "titulo_limpio": "Los Modos",
+      "texto": "«Los Modos» se celebra en La Lata de Bombillas el sábado 19 de diciembre a las 21:00. Es un plan por la noche."
+    },
+    {
       "titulo": "Cristian Baquero",
       "fecha": "2026-12-19",
       "hora": "21:00",
@@ -329,34 +358,6 @@
       "revisado": "2026-12-10",
       "titulo_limpio": "Cristian Baquero",
       "texto": "«Cristian Baquero» llega a El Corazón Verde el sábado 19 de diciembre a las 21:00. Música en directo por la noche."
-    },
-    {
-      "titulo": "El Bis Y Los Preslis",
-      "fecha": "2026-12-19",
-      "hora": "21:00",
-      "sala": "Sala Creedence",
-      "url": "https://www.aragonmusical.com/agenda/el-bis-y-los-preslis/",
-      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2014/10/Elbis-y-los-Preslis.jpg",
-      "descripcion": "El Bis y los Preslis \"BLUE CHRISTMAS\". El Bis y los Preslis es una banda zaragozana dedicada a rendir homenaje al legado de Elvis Presley, combinando fidelidad musical con un estilo escénico vibrante y nostálgico. Fundado por Carlos Gargallo “El Bis”, el grupo revive los clásicos del Rey del Rock con autenticidad, humor y mucha",
-      "tipo": "directo",
-      "visto": "2026-12-14",
-      "revisado": "2026-12-14",
-      "titulo_limpio": "El Bis Y Los Preslis",
-      "texto": "«El Bis Y Los Preslis» se celebra en Sala Creedence el sábado 19 de diciembre a las 21:00. Es un plan por la noche."
-    },
-    {
-      "titulo": "Los Modos",
-      "fecha": "2026-12-19",
-      "hora": "21:00",
-      "sala": "La Lata de Bombillas",
-      "url": "https://www.aragonmusical.com/agenda/los-modos-6/",
-      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/12/Los_Modos.jpg",
-      "descripcion": "El grupo zaragozano Los Modos presenta su nuevo disco en vinilo titulado Cuarenta: un EP de 12 pulgadas a 45 rpm con cuatro pildorazos muy Modos. Y el mejor modo de hacerlo es con un concierto muy rabioso en formato clásico de powertrío con corbatas y actitud. Precio especial para la persentación: entada + EP",
-      "tipo": "directo",
-      "visto": "2026-12-14",
-      "revisado": "2026-12-14",
-      "titulo_limpio": "Los Modos",
-      "texto": "«Los Modos» se celebra en La Lata de Bombillas el sábado 19 de diciembre a las 21:00. Es un plan por la noche."
     },
     {
       "titulo": "Blue Brothers Tribute Band",
@@ -405,14 +406,29 @@
       "fecha": "2026-12-19",
       "hora": "23:59",
       "sala": "Sala López",
-      "url": "https://site.fourvenues.com/es/sala-lopez-1/events/teenage-chanel---christmas-party-19-12-2026-7LWM",
-      "imagen": "https://salalopez.com/wp-content/uploads/2026/11/TEENAGE-PARTY-LOPEZ-19-DICIEMBRE-2026-post.png",
+      "url": "https://aragonenvivo.com/evento/teenage-chanel-christmas-party/",
+      "imagen": "https://aragonenvivo.com/wp-content/uploads/2480864f4e59.webp",
       "descripcion": "",
-      "precio": 12.0,
       "tipo": "directo",
+      "precio": 12.0,
       "visto": "2026-12-14",
+      "revisado": "2026-12-14",
       "titulo_limpio": "Teenage Chanel ¡¡Christmas Party!!",
       "texto": "El sábado 19 de diciembre a las 23:59, Sala López acoge «Teenage Chanel ¡¡Christmas Party!!». Es un plan por la noche. Entradas desde 12 €."
+    },
+    {
+      "titulo": "Bateristas De Zaragoza",
+      "fecha": "2026-12-20",
+      "hora": "12:00",
+      "sala": "Sala Creedence",
+      "url": "https://aragonenvivo.com/evento/bateristas-de-zaragoza/",
+      "imagen": "https://aragonenvivo.com/wp-content/uploads/bf5839a315f7.webp",
+      "descripcion": "Bateristas Zaragoza, es una pequeña asociación que aglutina a gran parte de los músicos amantes de la batería de Zaragoza. Entre las diversas actividades que realizan a lo largo del año (Masterclass",
+      "tipo": "directo",
+      "visto": "2026-12-14",
+      "revisado": "2026-12-14",
+      "titulo_limpio": "Bateristas De Zaragoza",
+      "texto": "«Bateristas De Zaragoza» se celebra en Sala Creedence el domingo 20 de diciembre a las 12:00. Música en directo por la mañana."
     },
     {
       "titulo": "Orquesta Escuela: 10 años tocando y luchando",
@@ -429,30 +445,17 @@
       "texto": "«Orquesta Escuela: 10 años tocando y luchando» se celebra en Auditorio de Zaragoza el domingo 20 de diciembre a las 12:00. Música en directo por la mañana. Es música clásica."
     },
     {
-      "titulo": "Bateristas De Zaragoza",
-      "fecha": "2026-12-20",
-      "hora": "12:00",
-      "sala": "Sala Creedence",
-      "url": "https://www.aragonmusical.com/agenda/bateristas-de-zaragoza/",
-      "imagen": "",
-      "descripcion": "Bateristas Zaragoza, es una pequeña asociación que aglutina a gran parte de los músicos amantes de la batería de Zaragoza. Entre las diversas actividades que realizan a lo largo del año (Masterclass",
-      "tipo": "directo",
-      "visto": "2026-12-14",
-      "revisado": "2026-12-14",
-      "titulo_limpio": "Bateristas De Zaragoza",
-      "texto": "«Bateristas De Zaragoza» se celebra en Sala Creedence el domingo 20 de diciembre a las 12:00. Música en directo por la mañana."
-    },
-    {
       "titulo": "Broadway Party Zaragoza",
       "fecha": "2026-12-20",
       "hora": "17:00",
       "sala": "Sala López",
-      "url": "https://site.fourvenues.com/es/broadway-party/events/broadway-party-zaragoza-20-12-2026-E7MX",
-      "imagen": "https://salalopez.com/wp-content/uploads/2026/11/SnapInsta-Ai_4027502878641202639_49254815943.jpg",
+      "url": "https://aragonenvivo.com/evento/broadway-party-zaragoza/",
+      "imagen": "https://aragonenvivo.com/wp-content/uploads/4afc0af4a77e.webp",
       "descripcion": "",
-      "precio": 15.0,
       "tipo": "directo",
+      "precio": 15.0,
       "visto": "2026-12-14",
+      "revisado": "2026-12-14",
       "titulo_limpio": "Broadway Party Zaragoza",
       "texto": "Cita en Sala López el domingo 20 de diciembre a las 17:00: «Broadway Party Zaragoza». Es un plan por la tarde. Entradas desde 15 €."
     },
@@ -475,9 +478,9 @@
       "fecha": "2026-12-20",
       "hora": "19:00",
       "sala": "Sala Creedence",
-      "url": "https://www.aragonmusical.com/agenda/cercegada-2/",
-      "imagen": "",
-      "descripcion": "Cercegada existe desde 2023, desde entonces ha ido evolucionando hasta alcanzar su formación actual. Durante estos años hemos estado ensayando las canciones que nosotros mismos componemos y dando algún concierto por salas de Zaragoza. En 2025 publicamos el EP “Imágenes De Un Espejo Cóncavo” y en la actualidad tenemos el objetivo de grabar un álbum",
+      "url": "https://aragonenvivo.com/evento/cercegada-3/",
+      "imagen": "https://aragonenvivo.com/wp-content/uploads/fa424f8e985a.webp",
+      "descripcion": "Cercegada existe desde 2023, desde entonces ha ido evolucionando hasta alcanzar su formación actual. Durante estos años hemos estado ensayando las canciones que nosotros mismos componemos y dando",
       "tipo": "directo",
       "visto": "2026-12-14",
       "revisado": "2026-12-14",
@@ -600,11 +603,11 @@
       "fecha": "2026-12-23",
       "hora": "19:00",
       "sala": "Rock & Blues Café",
-      "url": "https://www.rockandbluescafe.com/conciertos/con-v-de-voz-zaragoza-23-12-2026/",
-      "imagen": "https://www.sweetcaroline.app/backoffice/eventos/23-12-2026-CON-V-DE-VOZ/foto.jpg",
-      "descripcion": "¡Noche de Micro Abierto con Con V de Voz en Rock and Blues! En Rock and Blues Café, nos encanta ser el escenario donde la magia del talento local cobra vida. Por eso, cada mes abrimos nuestras puertas para una noche muy especial junto a los artistas de Con V de Voz, la reconocida academia de artes escénicas de Zaragoza.",
-      "precio": 0.0,
+      "url": "https://aragonenvivo.com/evento/con-v-de-voz-5/",
+      "imagen": "https://aragonenvivo.com/wp-content/uploads/00997dbbacd9.webp",
+      "descripcion": "¡Noche de Micro Abierto con Con V de Voz en Rock and Blues! En Rock and Blues Café, nos encanta ser el escenario donde la magia del talento local cobra vida. Por eso, cada mes abrimos nuestras puertas",
       "tipo": "directo",
+      "precio": 0.0,
       "visto": "2026-12-14",
       "revisado": "2026-12-14",
       "titulo_limpio": "Con V De Voz",
@@ -628,29 +631,15 @@
       "fecha": "2026-12-24",
       "hora": "16:00",
       "sala": "Rock & Blues Café",
-      "url": "https://www.rockandbluescafe.com/conciertos/florida-hermosso-zaragoza-24-12-2026/",
-      "imagen": "https://www.sweetcaroline.app/backoffice/eventos/24-12-2026-FLORIDA-%26-HERMOSSO/foto.jpg",
-      "descripcion": "Los culpables de que nadie sepa quién es Florida y quién es Hermosso… (y tampoco importa). Hermosso, con doble s. Isabel Palacín + César Gimeno. Desde 2015, electrúñica de autor y fiesta con criterio desde Zaragoza. Etapa Ababoles (2026): directo como dúo, o con banda (mínimo dúo + batería). Después, el bonus La Virgen del Pedal: hard techno nacido de un audio de WhatsApp a las 2 de la mañana desde París.",
-      "precio": 0.0,
+      "url": "https://aragonenvivo.com/evento/florida-hermosso/",
+      "imagen": "https://aragonenvivo.com/wp-content/uploads/7dbcbd4cfb4e.webp",
+      "descripcion": "Los culpables de que nadie sepa quién es Florida y quién es Hermosso… (y tampoco importa). Hermosso, con doble s. Isabel Palacín + César Gimeno. Desde 2015, electrúñica de autor y fiesta con criterio",
       "tipo": "directo",
+      "precio": 0.0,
       "visto": "2026-12-14",
       "revisado": "2026-12-14",
       "titulo_limpio": "Florida & Hermosso",
       "texto": "Cita en Rock & Blues Café el jueves 24 de diciembre a las 16:00: «Florida & Hermosso». Es un plan por la tarde. La entrada es libre."
-    },
-    {
-      "titulo": "Giulietta Y Federico Canzione Italiane Per Tutti",
-      "fecha": "2026-12-25",
-      "hora": "19:00",
-      "sala": "El Refugio del Crápula",
-      "url": "https://www.aragonmusical.com/agenda/giulietta-y-federico-canzione-italiane-per-tutti/",
-      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/11/event_l_Giulietta__Post_de_Instagram__4_5__.png",
-      "descripcion": "\"Giuletta y Federico\" son Laura Ruiz Martínez (Los Gandules, Los Ases del Jiloca, Hillbilly Mongows) y Roberto Montañés (Los Gandules, Berzas...). Giuletta y Federico se conocieron en el restaurante Rugantino de Trastevere en la famosa fiesta de cumpleaños de la condesa Olghina di Robilant en 1958, mientras trabajaban de camareros. Los bajos salarios del restaurante",
-      "tipo": "directo",
-      "visto": "2026-12-14",
-      "revisado": "2026-12-10",
-      "titulo_limpio": "Giulietta Y Federico Canzione Italiane Per Tutti",
-      "texto": "Cita en El Refugio del Crápula el viernes 25 de diciembre a las 19:00: «Giulietta Y Federico Canzione Italiane Per Tutti». Es un plan por la tarde."
     },
     {
       "titulo": "ROBERTO GANDUL Y LAURA RUIZ – Giulietta & Federico",
@@ -665,6 +654,20 @@
       "revisado": "2026-12-12",
       "titulo_limpio": "Roberto Gandul y Laura Ruiz – Giulietta & Federico",
       "texto": "Cita en El Refugio del Crápula el viernes 25 de diciembre a las 19:00: «Roberto Gandul y Laura Ruiz – Giulietta & Federico». Es un plan por la tarde."
+    },
+    {
+      "titulo": "Giulietta Y Federico Canzione Italiane Per Tutti",
+      "fecha": "2026-12-25",
+      "hora": "19:00",
+      "sala": "El Refugio del Crápula",
+      "url": "https://www.aragonmusical.com/agenda/giulietta-y-federico-canzione-italiane-per-tutti/",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/11/event_l_Giulietta__Post_de_Instagram__4_5__.png",
+      "descripcion": "\"Giuletta y Federico\" son Laura Ruiz Martínez (Los Gandules, Los Ases del Jiloca, Hillbilly Mongows) y Roberto Montañés (Los Gandules, Berzas...). Giuletta y Federico se conocieron en el restaurante Rugantino de Trastevere en la famosa fiesta de cumpleaños de la condesa Olghina di Robilant en 1958, mientras trabajaban de camareros. Los bajos salarios del restaurante",
+      "tipo": "directo",
+      "visto": "2026-12-14",
+      "revisado": "2026-12-10",
+      "titulo_limpio": "Giulietta Y Federico Canzione Italiane Per Tutti",
+      "texto": "Cita en El Refugio del Crápula el viernes 25 de diciembre a las 19:00: «Giulietta Y Federico Canzione Italiane Per Tutti». Es un plan por la tarde."
     },
     {
       "titulo": "El Practicante",
@@ -685,9 +688,9 @@
       "fecha": "2026-12-26",
       "hora": "12:30",
       "sala": "Rock & Blues Café",
-      "url": "https://www.rockandbluescafe.com/conciertos/callese-senora-zaragoza-26-12-2026/",
-      "imagen": "https://www.sweetcaroline.app/backoffice/eventos/26-12-2026-CALLESE-SE%C3%91ORA/foto.jpg",
-      "descripcion": "CALLESE SEÑORA en Zaragoza el 26 de diciembre de 2026 a las 12:30 en Rock & Blues Café Zaragoza. VERSIONES. Información y entradas.",
+      "url": "https://aragonenvivo.com/evento/callese-senora-4/",
+      "imagen": "https://aragonenvivo.com/wp-content/uploads/842bd2681134.webp",
+      "descripcion": "Grupo tributo a los primeros discos de Siniestro Total.",
       "tipo": "directo",
       "visto": "2026-12-14",
       "revisado": "2026-12-14",
@@ -709,18 +712,17 @@
       "texto": "El sábado 26 de diciembre a las 12:30, Rock & Blues Café acoge «Cállese señora. Tributo a Siniestro Total». Es un plan por la mañana. Entradas desde 14 €. Es un tributo."
     },
     {
-      "titulo": "Vertical",
+      "titulo": "Descubriendo a Extremoduro",
       "fecha": "2026-12-26",
-      "hora": "12:30",
-      "sala": "Moliner7 Terraza",
-      "url": "https://www.aragonmusical.com/agenda/vertical-2/",
-      "imagen": "",
-      "descripcion": "",
+      "hora": "17:00",
+      "sala": "Teatro de las Esquinas",
+      "url": "https://aragonenvivo.com/evento/descubriendo-a-extremoduro/",
+      "imagen": "https://aragonenvivo.com/wp-content/uploads/17ae31ed16f3.webp",
+      "descripcion": "Rock en familia",
       "tipo": "directo",
       "visto": "2026-12-14",
-      "revisado": "2026-12-14",
-      "titulo_limpio": "Vertical",
-      "texto": "El sábado 26 de diciembre a las 12:30, Moliner7 Terraza acoge «Vertical». Es un plan por la mañana."
+      "titulo_limpio": "Descubriendo a Extremoduro",
+      "texto": "Cita en Teatro de las Esquinas el sábado 26 de diciembre a las 17:00: «Descubriendo a Extremoduro». Música en directo por la tarde."
     },
     {
       "titulo": "Funk Attack, R de Rumba y Pendejo",
@@ -806,6 +808,20 @@
       "texto": "«La Séptima Farola» se celebra en La Ley Seca el sábado 26 de diciembre a las 21:00. Es un plan por la noche."
     },
     {
+      "titulo": "Alma Animal",
+      "fecha": "2026-12-26",
+      "hora": "21:30",
+      "sala": "La Casa del Loco",
+      "url": "https://aragonenvivo.com/evento/alma-animal-2/",
+      "imagen": "https://aragonenvivo.com/wp-content/uploads/15b59cafb878.webp",
+      "descripcion": "⏰ 21:30h Apertura Puertas ⏰ 22:00h Concierto ENTRADAS LIBRE ALMA ANIMAL PRESENTA SU NUEVO DISCO «TODOLOGÍA» Alma Animal vuelve a casa. El próximo sábado 26 de diciembre de 2026, la formación",
+      "tipo": "directo",
+      "visto": "2026-12-14",
+      "revisado": "2026-12-14",
+      "titulo_limpio": "Alma Animal",
+      "texto": "Cita en La Casa del Loco el sábado 26 de diciembre a las 21:30: «Alma Animal». Música en directo por la noche."
+    },
+    {
       "titulo": "Múltipla. Segundo pase. 22h.",
       "fecha": "2026-12-26",
       "hora": "22:00",
@@ -818,47 +834,6 @@
       "revisado": "2026-12-14",
       "titulo_limpio": "Múltipla. Segundo pase. 22h",
       "texto": "«Múltipla. Segundo pase. 22h» se celebra en La Lata de Bombillas el sábado 26 de diciembre a las 22:00. Es un plan por la noche."
-    },
-    {
-      "titulo": "Alma Animal",
-      "fecha": "2026-12-26",
-      "hora": "22:00",
-      "sala": "La Casa del Loco",
-      "url": "https://www.aragonmusical.com/agenda/alma-animal-2/",
-      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2019/10/alma-animal.jpg",
-      "descripcion": "⏰ 21:30h Apertura Puertas ⏰ 22:00h Concierto ENTRADAS LIBRE ALMA ANIMAL PRESENTA SU NUEVO DISCO «TODOLOGÍA» Alma Animal vuelve a casa. El próximo sábado 26 de diciembre de 2026, la formación",
-      "tipo": "directo",
-      "visto": "2026-12-14",
-      "revisado": "2026-12-14",
-      "titulo_limpio": "Alma Animal",
-      "texto": "Cita en La Casa del Loco el sábado 26 de diciembre a las 22:00: «Alma Animal». Música en directo por la noche."
-    },
-    {
-      "titulo": "Descubriendo a Extremoduro",
-      "fecha": "2026-12-26",
-      "hora": "",
-      "sala": "Teatro de las Esquinas",
-      "url": "https://www.teatrodelasesquinas.com/es/programacion/c/937-descubriendo-a-extremoduro.html",
-      "imagen": "https://www.teatrodelasesquinas.com/img/image/fotos/descubriendoaextremoduroportadaweb.webp",
-      "descripcion": "Rock en familia",
-      "tipo": "directo",
-      "visto": "2026-12-14",
-      "titulo_limpio": "Descubriendo a Extremoduro",
-      "texto": "Cita en Teatro de las Esquinas el sábado 26 de diciembre: «Descubriendo a Extremoduro»."
-    },
-    {
-      "titulo": "Songs Shane Sang",
-      "fecha": "2026-12-27",
-      "hora": "12:30",
-      "sala": "Moliner7 Terraza",
-      "url": "https://www.aragonmusical.com/agenda/songs-shane-sang/",
-      "imagen": "",
-      "descripcion": "",
-      "tipo": "directo",
-      "visto": "2026-12-14",
-      "revisado": "2026-12-14",
-      "titulo_limpio": "Songs Shane Sang",
-      "texto": "«Songs Shane Sang» se celebra en Moliner7 Terraza el domingo 27 de diciembre a las 12:30. Es un plan por la mañana."
     },
     {
       "titulo": "Lo Mejor de Ludovico Einaudi. Candlelight",
@@ -875,20 +850,6 @@
       "texto": "«Lo Mejor de Ludovico Einaudi. Candlelight» se celebra en Acuario de Zaragoza el domingo 27 de diciembre a las 18:00. Es un plan por la tarde. Entradas desde 23 €. Es un concierto a la luz de las velas."
     },
     {
-      "titulo": "Gran Concierto de Año Nuevo 2027 de Zaragoza",
-      "fecha": "2026-12-27",
-      "hora": "19:00",
-      "sala": "Auditorio de Zaragoza",
-      "url": "https://auditoriozaragoza.com/programacion/gran-concierto-de-ano-nuevo-2027-de-zaragoza/",
-      "imagen": "https://auditoriozaragoza.com/wp-content/uploads/2026/06/Concierto-ano-nuevo-2027-scaled-wpv_400x400_center_center.jpg",
-      "descripcion": "Orquesta Sinfónica Ciudad de Zaragoza Laura Pérez Soria, directora invitada Eduardo Aladrén, tenor Estudio de Danza María de Ávila El Gran Concierto de Año Nuevo se ha consolidado como una de las tradiciones musicales y culturales más arraigadas de la Navidad aragonesa. Desde hace ya quince años, Zaragoza...",
-      "tipo": "clasica",
-      "visto": "2026-12-14",
-      "revisado": "2026-12-10",
-      "titulo_limpio": "Gran Concierto de Año Nuevo 2027 de Zaragoza",
-      "texto": "Cita en Auditorio de Zaragoza el domingo 27 de diciembre a las 19:00: «Gran Concierto de Año Nuevo 2027 de Zaragoza». Es un plan por la tarde. Es música clásica."
-    },
-    {
       "titulo": "SOMARDAS COMEDY – ESPECIAL FIN DE AÑO",
       "fecha": "2026-12-27",
       "hora": "19:00",
@@ -901,6 +862,20 @@
       "revisado": "2026-12-14",
       "titulo_limpio": "Somardas Comedy – Especial Fin de Año",
       "texto": "Cita en El Refugio del Crápula el domingo 27 de diciembre a las 19:00: «Somardas Comedy – Especial Fin de Año». Es un plan por la tarde."
+    },
+    {
+      "titulo": "Gran Concierto de Año Nuevo 2027 de Zaragoza",
+      "fecha": "2026-12-27",
+      "hora": "19:00",
+      "sala": "Auditorio de Zaragoza",
+      "url": "https://auditoriozaragoza.com/programacion/gran-concierto-de-ano-nuevo-2027-de-zaragoza/",
+      "imagen": "https://auditoriozaragoza.com/wp-content/uploads/2026/06/Concierto-ano-nuevo-2027-scaled-wpv_400x400_center_center.jpg",
+      "descripcion": "Orquesta Sinfónica Ciudad de Zaragoza Laura Pérez Soria, directora invitada Eduardo Aladrén, tenor Estudio de Danza María de Ávila El Gran Concierto de Año Nuevo se ha consolidado como una de las tradiciones musicales y culturales más arraigadas de la Navidad aragonesa. Desde hace ya quince años, Zaragoza...",
+      "tipo": "clasica",
+      "visto": "2026-12-14",
+      "revisado": "2026-12-10",
+      "titulo_limpio": "Gran Concierto de Año Nuevo 2027 de Zaragoza",
+      "texto": "Cita en Auditorio de Zaragoza el domingo 27 de diciembre a las 19:00: «Gran Concierto de Año Nuevo 2027 de Zaragoza». Es un plan por la tarde. Es música clásica."
     },
     {
       "titulo": "Carlos Núñez",
@@ -5493,10 +5468,10 @@
       "vacia_desde": ""
     },
     "Aragón en Vivo": {
-      "n": 0,
+      "n": 50,
       "error": "",
       "ultimo_ok": "2026-12-14",
-      "vacia_desde": "2026-12-14"
+      "vacia_desde": ""
     },
     "Enjoy Zaragoza": {
       "n": 11,
@@ -5505,7 +5480,7 @@
       "vacia_desde": ""
     },
     "Sala López": {
-      "n": 22,
+      "n": 23,
       "error": "",
       "ultimo_ok": "2026-12-14",
       "vacia_desde": ""
