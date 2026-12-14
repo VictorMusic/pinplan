@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-14T06:11:36.021348",
-  "total": 382,
+  "actualizado": "2026-12-14T08:51:38.997960",
+  "total": 383,
   "eventos": [
     {
       "titulo": "Camerata Virtuosi",
@@ -2729,6 +2729,20 @@
       "revisado": "2026-12-11",
       "titulo_limpio": "Con V De Voz",
       "texto": "«Con V De Voz» se celebra en Rock & Blues Café el miércoles 10 de febrero a las 19:00. Música en directo por la tarde. La entrada es libre."
+    },
+    {
+      "titulo": "C Marí",
+      "fecha": "2027-02-10",
+      "hora": "21:00",
+      "sala": "Sala Oasis",
+      "url": "https://www.laganzua.net/conciertos/c-mari-zaragoza-1019329",
+      "imagen": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/c-mari-2027.jpg",
+      "descripcion": "C Marí dará un concierto en Zaragoza el 10 de febrero de 2027 en Sala Oasis. Entradas disponibles desde 30,6 € euros para este concierto de Urbana, Trap, Reggaetón. Consulta toda la información de la gira, horarios y compra de entradas.",
+      "tipo": "directo",
+      "visto": "2026-12-14",
+      "revisado": "2026-12-14",
+      "titulo_limpio": "C Marí",
+      "texto": "«C Marí» se celebra en Sala Oasis el miércoles 10 de febrero a las 21:00. Es un plan por la noche."
     },
     {
       "titulo": "Freddies Kings",
@@ -5472,7 +5486,7 @@
       "vacia_desde": ""
     },
     "Sala Oasis": {
-      "n": 195,
+      "n": 200,
       "error": "",
       "ultimo_ok": "2026-12-14",
       "vacia_desde": ""
