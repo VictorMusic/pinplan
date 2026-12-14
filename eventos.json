@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-14T08:51:38.997960",
+  "actualizado": "2026-12-14T10:52:40.593019",
   "total": 383,
   "eventos": [
     {
@@ -7,12 +7,12 @@
       "fecha": "2026-12-14",
       "hora": "19:30",
       "sala": "Auditorio de Zaragoza",
-      "url": "https://auditoriozaragoza.com/programacion/beatriz-gimeno-2-2/",
+      "url": "https://auditoriozaragoza.com/programacion/camerata-virtuosi/",
       "imagen": "https://auditoriozaragoza.com/wp-content/uploads/2026/08/camerata-virtuosi-wpv_400x400_center_center.jpg",
       "descripcion": "Solistas: JOAQUÍN PÁLL PALOMARES, violín solista JOAQUÍN PALOMARES, violín solista REZART KAPETANI, violín ABRAHAM PARRA, violín CHRISTIAN CASANOVA, violín DAVID FONS, viola HERWIG CORYN, violonchelo SERAFÍN RUBENS, contrabajo De Venecia a Buenos Aires: tres siglos de un mismo paisaje musical En la historia de la música existen pocas...",
       "tipo": "clasica",
       "visto": "2026-12-14",
-      "revisado": "2026-12-10",
+      "revisado": "2026-12-14",
       "titulo_limpio": "Camerata Virtuosi",
       "texto": "«Camerata Virtuosi» se celebra en Auditorio de Zaragoza el lunes 14 de diciembre a las 19:30. Es un plan por la tarde. Es música clásica."
     },
@@ -5570,7 +5570,7 @@
       "vacia_desde": ""
     },
     "La Ganzua": {
-      "n": 23,
+      "n": 22,
       "error": "",
       "ultimo_ok": "2026-12-14",
       "vacia_desde": ""
