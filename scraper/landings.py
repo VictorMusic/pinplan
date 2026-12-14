@@ -459,10 +459,13 @@ def pagina_agenda(c):
     meses = {}
     for d in sorted(c.dias):
         meses.setdefault((d.year, d.month), []).extend(c.dias[d])
-    secciones = "".join(
-        f'<section><h2>{MESES[m - 1].capitalize()} {a} <small>· {len(evs)} conciertos</small></h2>'
-        f'<ul class="lista">{"".join(tarjeta(ev, c, con_fecha=True) for ev in evs)}</ul></section>'
-        for (a, m), evs in meses.items())
+    secciones = ""
+    for (a, m), evs in meses.items():
+        filas = [tarjeta(ev, c, con_fecha=True) for ev in evs]
+        # un banner por mes, tras el 3.er concierto (o al final si hay menos)
+        filas.insert(min(3, len(filas)), '<li data-patro="agenda"></li>')
+        secciones += (f'<section><h2>{MESES[m - 1].capitalize()} {a} <small>· {len(evs)} conciertos</small></h2>'
+                      f'<ul class="lista">{"".join(filas)}</ul></section>')
     intro = (f"Todos los conciertos anunciados en {c.nombre}, {len(c.eventos)} en total, por fecha. "
              "Salas, bares, teatros y auditorios en un solo sitio, actualizado cuatro veces al día.")
     cuerpo = f'<h1>Conciertos en {e(c.nombre)} {anios_txt}</h1><p class="intro">{e(intro)}</p>{secciones}'
