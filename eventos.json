@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-14T05:29:31.483336",
-  "total": 383,
+  "actualizado": "2026-12-14T06:11:36.021348",
+  "total": 382,
   "eventos": [
     {
       "titulo": "Camerata Virtuosi",
@@ -173,20 +173,6 @@
       "revisado": "2026-12-10",
       "titulo_limpio": "Relojes",
       "texto": "«Relojes» se celebra en Sala Z el viernes 18 de diciembre a las 21:00. Música en directo por la noche."
-    },
-    {
-      "titulo": "Concierto de Fernandocosta en Zaragoza",
-      "fecha": "2026-12-18",
-      "hora": "21:00",
-      "sala": "Auditorio de Zaragoza",
-      "url": "https://www.jacksonlive.es/concierto/concierto-de-fernandocosta-en-zaragoza",
-      "imagen": "https://s3.eu-central-1.amazonaws.com/images.jacksonlive.es/upload/concerts/hd/446021763393457.jpg",
-      "descripcion": "El artista de música urbana Fernandocosta ha confirmado las fechas de su esperada gira \"Amor de Barrio Tour\", que recorrerá siete ciudades españolas a partir de...",
-      "tipo": "directo",
-      "visto": "2026-12-14",
-      "revisado": "2026-12-10",
-      "titulo_limpio": "Fernandocosta",
-      "texto": "«Fernandocosta» llega a Auditorio de Zaragoza el viernes 18 de diciembre a las 21:00. Es un plan por la noche."
     },
     {
       "titulo": "Hija de la Luna. Tributo a Mecano",
