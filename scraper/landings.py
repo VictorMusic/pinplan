@@ -296,6 +296,10 @@ a.ev-t:hover{color:var(--acc);}
 .datos div{display:grid;grid-template-columns:90px 1fr;gap:.7rem;padding:.55rem 0;border-bottom:1px solid var(--border);font-size:.95rem;}
 .datos dt{font-family:var(--mono);font-stretch:75%;font-weight:800;text-transform:uppercase;font-size:.66rem;color:var(--subtext);padding-top:.2rem;}
 .btns{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.2rem 0;}
+.patro{display:block;border-top:1px solid var(--border);padding:.7rem 0;text-decoration:none;color:inherit;}
+.patro-tag{display:block;font-family:var(--mono);font-stretch:75%;font-weight:800;text-transform:uppercase;font-size:.58rem;letter-spacing:.08em;color:var(--subtext);margin-bottom:.35rem;}
+.patro img{display:block;width:100%;aspect-ratio:4/1;object-fit:cover;background:var(--panel);}
+li[data-patro]:empty,div[data-patro]:empty{display:none;}
 .btn{font-size:.72rem;text-decoration:none;padding:.65rem .8rem;border:2px solid var(--text);}
 .btn.pri{background:var(--acc);border-color:var(--acc);color:var(--on);}
 .aviso{background:var(--r);color:#fff;font-family:var(--mono);font-stretch:75%;font-weight:800;text-transform:uppercase;font-size:.78rem;padding:.6rem .8rem;margin:1rem 0;}
@@ -304,6 +308,13 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:.4rem 1.1rem;}
 footer a{color:var(--text);text-decoration:none;font-family:var(--mono);font-stretch:75%;font-weight:800;text-transform:uppercase;font-size:.66rem;}
 """
 CSS_V = hashlib.sha1(CSS.encode()).hexdigest()[:8]  # cambia la URL solo si cambia el estilo
+
+# Banner de publicidad (concierto y sala): lo pinta /patrocinio.js en el navegador con
+# el anunciante del día de /patrocinios.json, o un cartel propio si no hay ninguno.
+try:
+    JS_PATRO_V = hashlib.sha1((RAIZ / "patrocinio.js").read_bytes()).hexdigest()[:8]
+except OSError:
+    JS_PATRO_V = ""
 
 # Oculta los días que ya han pasado si la página se lee antes de la siguiente
 # actualización (el bot corre a las 8:00, 12:00, 16:00 y 21:00 de Madrid).
@@ -366,6 +377,7 @@ def pagina(ruta, titulo, descripcion, cuerpo, *, ciudad=None, jsonld=None, index
 </div></main>
 <footer><div class="wrap"><span>{pie}</span><a href="{app}">Agenda</a><a href="https://www.instagram.com/pinplan_zaragoza/" rel="noopener">Instagram</a></div></footer>
 {(JS_PASADO % zona) if ocultar_pasado else ""}
+{f'<script defer src="/patrocinio.js?v={JS_PATRO_V}"></script>' if JS_PATRO_V and "data-patro" in cuerpo else ""}
 </body>
 </html>
 """
@@ -473,7 +485,10 @@ def paginas_salas(c):
         if ig:
             btns += f'<a class="btn" href="https://www.instagram.com/{e(ig)}/" rel="noopener">Instagram</a>'
         btns += "</div>"
-        lista = "".join(tarjeta(ev, c, con_fecha=True, con_sala=False) for ev in evs)
+        filas = [tarjeta(ev, c, con_fecha=True, con_sala=False) for ev in evs]
+        if filas:  # como en la agenda: tras el 3.er concierto, o al final si hay menos
+            filas.insert(min(3, len(filas)), '<li data-patro="sala"></li>')
+        lista = "".join(filas)
         cuerpo = (f'<p class="miga"><a href="{c.url("salas")}">Salas de {e(c.nombre)}</a> / {e(nombre)}</p>'
                   f'<h1>Conciertos en {e(nombre)}</h1><p class="intro">{e(s.get("direccion"))}, {e(c.nombre)}. {e(intro)}</p>'
                   f'{btns}<ul class="lista">{lista}</ul>')
@@ -607,7 +622,8 @@ def pagina_concierto(ev, c):
     cuerpo = (f'<article class="ficha"><p class="miga"><a href="{c.url("conciertos")}">Conciertos en {e(c.nombre)}</a> / '
               f'<a href="{c.url("salas", s["id"])}">{e(sala)}</a></p>'
               f'<h1>{e(titulo)}</h1>{aviso}{imagen}<p class="intro">{e(parrafo)}</p>'
-              f'<dl class="datos">{datos_html}</dl><div class="btns">{btns}</div></article>{extra}')
+              f'<dl class="datos">{datos_html}</dl><div class="btns">{btns}</div></article>'
+              f'<div data-patro="concierto"></div>{extra}')
     cuando = f"{ev['_d'].day} de {MESES[ev['_d'].month - 1]}"
     return pagina(url, f"{titulo} en {c.nombre} · {cuando} · {sala}", resumen, cuerpo,
                   ciudad=c, jsonld=jsonld, imagen=img)
