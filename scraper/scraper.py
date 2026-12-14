@@ -1,4 +1,5 @@
 import requests
+from urllib.parse import urlparse
 from bs4 import BeautifulSoup
 import json, re, time, os, pathlib, random, html as _html
 from datetime import datetime, date, timedelta
@@ -1277,7 +1278,45 @@ def fusionar_similares(events):
             if ganador is e:
                 elegidos[elegidos.index(gemelo)] = e
         salida.extend(elegidos)
-    return salida
+    return preferir_sala_oficial(salida)
+
+# Webs propias de las salas: lo que anuncian sobre su propia sala manda sobre lo que
+# digan las agendas. Fernandocosta (18 dic 2026) estaba en Teatro de las Esquinas
+# segun su web y en el Auditorio segun JacksOnLive, y salia dos veces.
+DOMINIOS_OFICIALES = {
+    "teatrodelasesquinas.com": "Teatro de las Esquinas",
+    "auditoriozaragoza.com": "Auditorio de Zaragoza",
+    "rockandbluescafe.com": "Rock & Blues Café",
+    "salaoasis.com": "Sala Oasis",
+    "locozaragozadiscoteca.com": "La Casa del Loco",
+}
+
+def _es_oficial(e):
+    dom = re.sub(r"^www\.", "", urlparse(e.get("url") or "").netloc.lower())
+    sala = DOMINIOS_OFICIALES.get(dom)
+    return bool(sala) and _slug(sala) == _slug(e.get("sala") or "")
+
+def preferir_sala_oficial(events):
+    """Quita la ficha de un concierto que una agenda pone en otra sala cuando la web
+    de la sala lo anuncia el mismo dia. Solo con el mismo nombre (mismas palabras)
+    y la misma hora o sin hora: dos pases reales en salas distintas no se tocan."""
+    oficiales = [e for e in events if _es_oficial(e)]
+    if not oficiales: return events
+    fuera = set()
+    for o in oficiales:
+        po = _palabras(o["titulo"])
+        if not po: continue
+        for e in events:
+            if e is o or id(e) in fuera or e["fecha"] != o["fecha"] or _es_oficial(e): continue
+            if _slug(e["sala"]) == _slug(o["sala"]): continue
+            if e.get("hora") and o.get("hora") and e["hora"] != o["hora"]: continue
+            pe = _palabras(e["titulo"])
+            if not pe: continue
+            if pe == po or (min(len(pe), len(po)) >= 2 and (pe <= po or po <= pe)):
+                _heredar(o, e)
+                fuera.add(id(e))
+                print(f"  Sala corregida por la web de la sala: {e['titulo']} ({e['sala']} -> {o['sala']})")
+    return [e for e in events if id(e) not in fuera]
 
 def deduplicate(events):
     events = [e for e in events if e["fecha"]]
