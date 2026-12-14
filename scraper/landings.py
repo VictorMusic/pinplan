@@ -402,10 +402,13 @@ def tarjeta(ev, c, con_fecha=False, con_sala=True):
             f'<div>{t}<div class="ev-s">{sub}</div>{"".join(tags)}</div></li>')
 
 
-def bloque_dia(d, evs, c, titulo=None):
+def bloque_dia(d, evs, c, titulo=None, patro=None):
     n = len(evs)
     cuenta = f"{n} concierto{'s' if n != 1 else ''}" if n else "sin conciertos"
-    filas = "".join(tarjeta(ev, c) for ev in evs) or '<li class="vacio">No tenemos conciertos para este día.</li>'
+    filas = [tarjeta(ev, c) for ev in evs]
+    if patro and filas:  # banner de publicidad tras el 3.er concierto, o al final si hay menos
+        filas.insert(min(3, n), f'<li data-patro="{patro}"></li>')
+    filas = "".join(filas) or '<li class="vacio">No tenemos conciertos para este día.</li>'
     return (f'<section data-fecha="{d.isoformat()}"><h2>{e(titulo or fecha_larga(d).capitalize())} <small>· {cuenta}</small></h2>'
             f'<ul class="lista">{filas}</ul></section>')
 
@@ -413,10 +416,13 @@ def bloque_dia(d, evs, c, titulo=None):
 # ── páginas de listado ──────────────────────────────────────────────────────
 def pagina_hoy(c):
     hoy, n = c.hoy, len(c.dias.get(c.hoy, []))
-    bloques = []
+    bloques, patro = [], "hoy"
     for i, cab in enumerate(["Hoy", "Mañana", None]):
         d = hoy + dt.timedelta(days=i)
-        bloques.append(bloque_dia(d, c.dias.get(d, []), c, f"{cab} · {fecha_larga(d)}" if cab else None))
+        evs = c.dias.get(d, [])
+        bloques.append(bloque_dia(d, evs, c, f"{cab} · {fecha_larga(d)}" if cab else None, patro))
+        if evs:
+            patro = None  # un solo banner por página, en el primer día con conciertos
     intro = (f"Hoy, {fecha_larga(hoy)}, hay {n} concierto{'s' if n != 1 else ''} en {c.nombre}. " if n
              else f"Hoy, {fecha_larga(hoy)}, no tenemos conciertos en {c.nombre}. ")
     intro += "Juntamos la música en directo de toda la ciudad, de la sala pequeña al auditorio, y la actualizamos cuatro veces al día."
@@ -434,8 +440,14 @@ def pagina_finde(c):
     rango = (f"del {fechas[0].day} al {fechas[-1].day} de {MESES[fechas[-1].month - 1]}" if len(fechas) > 1
              else fecha_larga(fechas[0]))
     intro = f"Este fin de semana, {rango}, hay {total} conciertos en {c.nombre}, con hora, sala y precio."
+    bloques, patro = [], "finde"
+    for d in fechas:
+        evs = c.dias.get(d, [])
+        bloques.append(bloque_dia(d, evs, c, patro=patro))
+        if evs:
+            patro = None  # un solo banner por página, en el primer día con conciertos
     cuerpo = (f'<h1>Conciertos en {e(c.nombre)} este fin de semana</h1><p class="intro">{e(intro)}</p>'
-              + "".join(bloque_dia(d, c.dias.get(d, []), c) for d in fechas))
+              + "".join(bloques))
     return pagina(c.url("conciertos-fin-de-semana"), f"Conciertos en {c.nombre} este fin de semana · Pin:Plan",
                   f"Conciertos en {c.nombre} este fin de semana ({rango}): {total} planes de música en directo con hora, sala y precio.",
                   cuerpo, ciudad=c, ocultar_pasado=True)
