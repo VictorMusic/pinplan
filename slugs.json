@@ -1,53 +1,5 @@
 {
 "zaragoza": {
-"2026-12-13|acuario-zaragoza": [
-{
-"slug": "2026-12-13-lo-mejor-de-hans-zimmer-candlelight-acuario-zaragoza",
-"palabras": [
-"hans",
-"lo",
-"mejor",
-"zimmer"
-]
-}
-],
-"2026-12-13|auditorio": [
-{
-"slug": "2026-12-13-brenno-ambrosini-auditorio",
-"palabras": [
-"ambrosini",
-"brenno"
-]
-}
-],
-"2026-12-13|corazon-verde": [
-{
-"slug": "2026-12-13-the-soulful-trio-corazon-verde",
-"palabras": [
-"soulful",
-"trio"
-]
-}
-],
-"2026-12-13|rock-blues": [
-{
-"slug": "2026-12-13-noe-the-bobifaces-rock-blues",
-"palabras": [
-"bobifaces",
-"noe"
-]
-}
-],
-"2026-12-13|sala-lopez": [
-{
-"slug": "2026-12-13-desconcierto-con-ester-vallejo-sala-lopez",
-"palabras": [
-"desconcierto",
-"ester",
-"vallejo"
-]
-}
-],
 "2026-12-14|auditorio": [
 {
 "slug": "2026-12-14-camerata-virtuosi-auditorio",
@@ -565,6 +517,15 @@
 "pase",
 "primer"
 ]
+},
+{
+"slug": "2026-12-26-multipla-segundo-pase-22h-lata-bombillas",
+"palabras": [
+"22h",
+"multipla",
+"pase",
+"segundo"
+]
 }
 ],
 "2026-12-26|ley-seca": [
@@ -633,6 +594,18 @@
 "sang",
 "shane",
 "songs"
+]
+}
+],
+"2026-12-27|refugio-crapula": [
+{
+"slug": "2026-12-27-somardas-comedy-especial-fin-de-ano-refugio-crapula",
+"palabras": [
+"ano",
+"comedy",
+"especial",
+"fin",
+"somardas"
 ]
 }
 ],
@@ -3504,6 +3477,26 @@
 "palabras": [
 "albanese",
 "federico"
+]
+}
+],
+"2027-06-12|auditorio": [
+{
+"slug": "2027-06-12-estrella-morente-el-amor-brujo-auditorio",
+"palabras": [
+"amor",
+"brujo",
+"estrella",
+"morente"
+]
+}
+],
+"2027-06-12|pabellon-principe": [
+{
+"slug": "2027-06-12-david-bisbal-pabellon-principe",
+"palabras": [
+"bisbal",
+"david"
 ]
 }
 ]
