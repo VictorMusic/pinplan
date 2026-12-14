@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-14T02:22:01.381746",
-  "total": 382,
+  "actualizado": "2026-12-14T05:29:31.483336",
+  "total": 383,
   "eventos": [
     {
       "titulo": "Camerata Virtuosi",
@@ -2701,6 +2701,19 @@
       "revisado": "2026-12-11",
       "titulo_limpio": "La Guirlande",
       "texto": "«La Guirlande» llega a Auditorio de Zaragoza el lunes 8 de febrero a las 19:30. Música en directo por la tarde."
+    },
+    {
+      "titulo": "Filarmónica de Zaragoza",
+      "fecha": "2027-02-08",
+      "hora": "19:30",
+      "sala": "Auditorio de Zaragoza",
+      "url": "https://conciertos.club/zaragoza/conciertos/130431-filarmonica-de-zaragoza",
+      "imagen": "https://doc.conciertos.club/doc/c/2027/laguirlande_20270208.jpg",
+      "descripcion": "Clásica",
+      "tipo": "clasica",
+      "visto": "2026-12-14",
+      "titulo_limpio": "Filarmónica de Zaragoza",
+      "texto": "Cita en Auditorio de Zaragoza el lunes 8 de febrero a las 19:30: «Filarmónica de Zaragoza». Es un plan por la tarde. Es música clásica."
     },
     {
       "titulo": "Royal Concertgebouw Orchestra",
@@ -5569,7 +5582,7 @@
       "vacia_desde": ""
     },
     "Conciertos.club": {
-      "n": 110,
+      "n": 107,
       "error": "",
       "ultimo_ok": "2026-12-14",
       "vacia_desde": ""
