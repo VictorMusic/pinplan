@@ -1,0 +1,112 @@
+{
+  "_nota": "Salas de Pamplona y comarca. Coordenadas y calles de OpenStreetMap (14 dic 2026); faltan números de portal que OSM no da.",
+  "salas": [
+    {
+      "id": "zentral",
+      "nombre": "Zentral",
+      "direccion": "Burguen plaza, Pamplona",
+      "keywords": [
+        "zentral"
+      ],
+      "lat": 42.8188,
+      "lng": -1.6442,
+      "tipo": "sala"
+    },
+    {
+      "id": "sala-totem",
+      "nombre": "Sala Totem",
+      "direccion": "Polígono Landazabal, calle 2, 9, Villava",
+      "keywords": [
+        "totem",
+        "tótem"
+      ],
+      "lat": 42.8347,
+      "lng": -1.6151,
+      "tipo": "sala",
+      "localidad": "Villava"
+    },
+    {
+      "id": "navarra-arena",
+      "nombre": "Navarra Arena",
+      "direccion": "Calle Aizagerria, 1, Pamplona",
+      "keywords": [
+        "navarra arena",
+        "nafarroa arena"
+      ],
+      "lat": 42.796,
+      "lng": -1.6354,
+      "tipo": "recinto"
+    },
+    {
+      "id": "baluarte",
+      "nombre": "Baluarte",
+      "direccion": "Plaza del Baluarte, Pamplona",
+      "keywords": [
+        "baluarte"
+      ],
+      "lat": 42.8137,
+      "lng": -1.6479,
+      "tipo": "auditorio"
+    },
+    {
+      "id": "teatro-gayarre",
+      "nombre": "Teatro Gayarre",
+      "direccion": "Av. de Carlos III el Noble, Pamplona",
+      "keywords": [
+        "gayarre"
+      ],
+      "lat": 42.8156,
+      "lng": -1.6418,
+      "tipo": "teatro"
+    },
+    {
+      "id": "txintxarri",
+      "nombre": "Txintxarri",
+      "direccion": "San Frantzisko kalea, Pamplona",
+      "keywords": [
+        "txintxarri"
+      ],
+      "lat": 42.817,
+      "lng": -1.6484,
+      "tipo": "bar"
+    },
+    {
+      "id": "auditorio-baranain",
+      "nombre": "Auditorio de Barañáin",
+      "direccion": "Nafarroako komunitatea kalea, Barañáin",
+      "keywords": [
+        "auditorio de barañain",
+        "auditorio de barañáin",
+        "auditorio barañain",
+        "auditorio barañáin"
+      ],
+      "lat": 42.8049,
+      "lng": -1.6881,
+      "tipo": "auditorio",
+      "localidad": "Barañáin"
+    },
+    {
+      "id": "katakrak",
+      "nombre": "Katakrak",
+      "direccion": "Kale Nagusia, 54, Pamplona",
+      "keywords": [
+        "katakrak"
+      ],
+      "lat": 42.8175,
+      "lng": -1.6482,
+      "tipo": "bar"
+    },
+    {
+      "id": "museo-universidad-navarra",
+      "nombre": "Museo Universidad de Navarra",
+      "direccion": "Campus de la Universidad de Navarra, Pamplona",
+      "keywords": [
+        "museo universidad de navarra",
+        "museo unav"
+      ],
+      "lat": 42.8032,
+      "lng": -1.6573,
+      "tipo": "auditorio"
+    }
+  ]
+}

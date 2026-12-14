@@ -1,5 +1,5 @@
 // Banner de publicidad en las páginas para buscadores (concierto y sala).
-// Misma lógica que la agenda (index.html): el anunciante del día según la fecha de
+// Misma lógica que la agenda (app.html): el anunciante del día según la fecha de
 // Madrid y, si no hay, un cartel propio «Anúnciate aquí». Sale de /patrocinios.json,
 // que se genera solo con las imágenes de patrocinios/. Sin cookies ni terceros.
 (function(){
@@ -14,8 +14,8 @@
   function esc(s){return String(s||'').replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
   var correo=['pinplan','.','eventos','@','gmail','.','com'].join('');
   fetch('/patrocinios.json?_='+Date.now()).then(function(r){return r.ok?r.json():{};}).then(function(j){
-    var iso=hoyMadrid();
-    var act=((j&&j.patrocinios)||[]).filter(function(p){return p&&p.imagen&&p.url&&p.desde<=iso&&iso<=p.hasta;});
+    var iso=hoyMadrid(),ciudad=(document.body&&document.body.getAttribute('data-ciudad'))||'zaragoza';
+    var act=((j&&j.patrocinios)||[]).filter(function(p){return p&&p.imagen&&p.url&&p.desde<=iso&&iso<=p.hasta&&((p.ciudad||'zaragoza')===ciudad||p.ciudad==='global');});
     var gen=((j&&j.genericos)||[]).filter(function(g){return g&&g.imagen;});
     var p=act.length?rota(act,iso):(gen.length?rota(gen,iso):null);
     if(!p)return;

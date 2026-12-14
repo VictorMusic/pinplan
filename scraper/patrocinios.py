@@ -9,6 +9,10 @@ Para gestionar la publicidad basta con subir, cambiar o borrar imagenes ahi
   Cartel propio: generico-loquesea.png           sale los dias sin anunciante
   Publica tu concierto: publica-loquesea.png     sale los dias sin conciertos ni anunciante
 
+Por ciudad: los anunciantes de la raiz de patrocinios/ son de Zaragoza; los de
+patrocinios/<ciudad>/ (p. ej. patrocinios/pamplona/), de esa ciudad, y los de
+patrocinios/global/ salen en todas. Los carteles propios valen para todas.
+
 Imagenes de 1200x300 en JPG, PNG o WEBP. Si un anunciante no tiene .txt con
 enlace, no sale (y se avisa en el registro). Solo biblioteca estandar.
 """
@@ -35,10 +39,13 @@ def leer():
     patrocinios, genericos, publica, avisos = [], [], [], []
     if not CARPETA.is_dir():
         return patrocinios, genericos, publica, avisos
-    for f in sorted(CARPETA.iterdir()):
+    ficheros = [(f, "zaragoza") for f in sorted(CARPETA.iterdir()) if f.is_file()]
+    for sub in sorted(d for d in CARPETA.iterdir() if d.is_dir()):
+        ficheros += [(f, sub.name.lower()) for f in sorted(sub.iterdir()) if f.is_file()]
+    for f, ciudad in ficheros:
         if f.suffix.lower() not in EXT:
             continue
-        ruta = f"patrocinios/{f.name}?v={version(f)}"
+        ruta = f"{f.relative_to(RAIZ).as_posix()}?v={version(f)}"
         if f.stem.lower().startswith("generico"):
             genericos.append({"id": f.stem, "imagen": ruta})
             continue
@@ -62,7 +69,7 @@ def leer():
         if not lineas or not re.match(r"^https?://", lineas[0]):
             avisos.append(f"{f.name}: falta {txt.name} con el enlace (https://...) en la primera linea")
             continue
-        patrocinios.append({"id": nombre, "desde": desde, "hasta": hasta, "imagen": ruta,
+        patrocinios.append({"id": nombre, "ciudad": ciudad, "desde": desde, "hasta": hasta, "imagen": ruta,
                             "url": lineas[0], "alt": lineas[1] if len(lineas) > 1 else nombre.replace("-", " ")})
     return patrocinios, genericos, publica, avisos
 

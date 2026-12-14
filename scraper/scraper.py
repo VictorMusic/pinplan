@@ -63,6 +63,11 @@ _salas_file = pathlib.Path(__file__).parent.parent / 'salas.json'
 if _salas_file.exists():
     _SALAS = json.loads(_salas_file.read_text())['salas']
 
+# Ciudad de la pasada. Por defecto Zaragoza; otra ciudad llama a usar_ciudad() antes
+# de main() (ver pamplona.py). LOCALIDADES son los municipios que se aceptan, en _slug().
+CIUDAD_NOMBRE = "Zaragoza"
+LOCALIDADES = {"zaragoza"}
+
 def _sin_tildes(t):
     import unicodedata
     return "".join(c for c in unicodedata.normalize("NFD", t) if unicodedata.category(c) != "Mn")
@@ -180,11 +185,25 @@ def _slug(t):
 
 # Nombres y alias de salas: si el "titulo" es solo eso, es un enlace a la sala, no un concierto
 _SALA_SLUGS = set()
-for _s in _SALAS:
-    _SALA_SLUGS.add(_slug(_s.get("nombre", "")))
-    for _kw in _s.get("keywords", []):
-        _SALA_SLUGS.add(_slug(_kw))
-_SALA_SLUGS.discard("")
+
+def _calcular_sala_slugs():
+    _SALA_SLUGS.clear()
+    for _s in _SALAS:
+        _SALA_SLUGS.add(_slug(_s.get("nombre", "")))
+        for _kw in _s.get("keywords", []):
+            _SALA_SLUGS.add(_slug(_kw))
+    _SALA_SLUGS.discard("")
+
+_calcular_sala_slugs()
+
+
+def usar_ciudad(nombre, fichero_salas, localidades):
+    """Cambia la ciudad de la pasada: salas conocidas, nombre por defecto y municipios."""
+    global CIUDAD_NOMBRE, LOCALIDADES
+    CIUDAD_NOMBRE = nombre
+    LOCALIDADES = {_slug(l) for l in localidades}
+    _SALAS[:] = json.loads((pathlib.Path(__file__).parent.parent / fichero_salas).read_text(encoding="utf-8"))["salas"]
+    _calcular_sala_slugs()
 
 # Rutas de taxonomia (lugares, categorias, etiquetas): son fichas de sala o de
 # seccion, nunca un concierto concreto. aragonmusical.com/lugares/... es el caso tipico.
@@ -321,14 +340,22 @@ def scrape_jsonld(url, nombre_fuente, solo_zaragoza=True):
                 dirn = lugar.get("address")
                 if isinstance(dirn, dict): ciudad = str(dirn.get("addressLocality") or "")
                 elif isinstance(dirn, str): ciudad = dirn
-            if solo_zaragoza and not _es_zaragoza_ciudad(ciudad, sala):
+            if solo_zaragoza and not _es_de_la_ciudad(ciudad, sala):
                 fuera += 1
                 continue
             enlace = str(ev.get("url") or url)
             imagen = ev.get("image")
             if isinstance(imagen, list): imagen = imagen[0] if imagen else ""
             if isinstance(imagen, dict): imagen = imagen.get("url", "")
-            evs.append(make_event(titulo, fecha, hora, sala or "Zaragoza", enlace, str(imagen or "")))
+            precio = None
+            oferta = ev.get("offers")
+            if isinstance(oferta, list): oferta = oferta[0] if oferta else None
+            if isinstance(oferta, dict) and str(oferta.get("price") or "").strip():
+                try: precio = float(str(oferta["price"]).replace(",", "."))
+                except ValueError: precio = None
+            # Un 0 en offers suele ser «sin precio», no «gratis»: solo se toman precios reales
+            if precio is not None and precio <= 0: precio = None
+            evs.append(make_event(titulo, fecha, hora, sala or CIUDAD_NOMBRE, enlace, str(imagen or ""), precio=precio))
     con_hora = sum(1 for e in evs if e["hora"])
     print(f"  {nombre_fuente}: {len(evs)} ({con_hora} con hora, {fuera} fuera de la ciudad)")
     return evs
@@ -351,14 +378,14 @@ def _titulo_sin_gritos(t):
         else: salida.append(w)                             # siglas cortas (OBK, DJ, GBH)
     return " ".join(salida)
 
-def scrape_conciertos_club():
+def scrape_conciertos_club(ruta="zaragoza", sin_candlelight=False):
     """Agenda de Zaragoza ciudad en conciertos.club.
 
     El listado lleva cada concierto como microdatos schema.org (MusicEvent) con
     fecha y hora, sala, localidad, imagen y precio, asi que no hace falta visitar
     las fichas. La pagina pesa ~2 MB y trae unos dos meses de agenda.
     """
-    r = get("https://conciertos.club/zaragoza")
+    r = get("https://conciertos.club/" + ruta)
     if not r:
         print("  conciertos.club: sin respuesta")
         return []
@@ -388,7 +415,10 @@ def scrape_conciertos_club():
         lugar = item.find(attrs={"itemprop": "location"})
         sala = meta("name", lugar) if lugar else ""
         localidad = meta("addressLocality", lugar).split(",")[0] if lugar else ""
-        if not _es_zaragoza_ciudad(localidad, sala):
+        if not _es_de_la_ciudad(localidad, sala):
+            fuera += 1; continue
+        # En otras ciudades la lista repite Candlelight con fechas que no son las suyas
+        if sin_candlelight and _RE_CANDLE.search(titulo):
             fuera += 1; continue
         fecha = parse_date(inicio[:10]) or ""
         mh = re.search(r"T(\d{2}):(\d{2})", inicio)
@@ -410,8 +440,8 @@ def scrape_conciertos_club():
                 if mp:
                     partes.append(f"Entradas desde {mp.group(1)} €")
                     precio_num = _precio_num(mp.group(0))
-        enlace = meta("url") or "https://conciertos.club/zaragoza"
-        evs.append(make_event(titulo, fecha, hora, sala or "Zaragoza", enlace, imagen, " · ".join(partes),
+        enlace = meta("url") or "https://conciertos.club/" + ruta
+        evs.append(make_event(titulo, fecha, hora, sala or CIUDAD_NOMBRE, enlace, imagen, " · ".join(partes),
                               precio=precio_num, estado=estado))
     con_hora = sum(1 for e in evs if e["hora"])
     print(f"  conciertos.club: {len(evs)} ({con_hora} con hora, {fuera} fuera de la ciudad, {cancelados} cancelados)")
@@ -736,10 +766,10 @@ def _am_campo(desc, etiqueta):
     if not m: return ""
     return normalize(re.sub(r"<[^>]+>", " ", m.group(1)))
 
-def _es_zaragoza_ciudad(localidad, sala):
-    """PinPlan es la agenda de Zaragoza ciudad: la fuente cubre todo Aragon."""
+def _es_de_la_ciudad(localidad, sala):
+    """Solo la ciudad de la pasada (y sus municipios): las fuentes cubren toda la región."""
     loc = _slug(localidad)
-    if loc: return loc == "zaragoza"
+    if loc: return any(loc == l or loc.startswith(l + " ") for l in LOCALIDADES)
     # Sin localidad, aceptamos solo si la sala es una de las conocidas de la ciudad
     return _slug(sala) in _SALA_SLUGS
 
@@ -780,7 +810,7 @@ def scrape_aragonmusical_feed():
             hora = f"{int(mh.group(1)):02d}:{mh.group(2)}"
         sala = _am_campo(desc, "Sala/Espacio")
         localidad = _am_campo(desc, "Localidad")
-        if not _es_zaragoza_ciudad(localidad, sala):
+        if not _es_de_la_ciudad(localidad, sala):
             fuera += 1
             continue
         img = ""
@@ -1494,7 +1524,8 @@ FICHAS_SEGUNDOS = 120           # y de tiempo, para no alargar el flujo
 DIAS_REVISION = 7               # una ficha sin datos no se vuelve a pedir en una semana
 DOMINIOS_FICHA = ("aragonmusical.com", "auditoriozaragoza.com", "aragonenvivo.com", "conciertos.club",
                   "jacksonlive.es", "laganzua.net", "zgzconciertos.com", "rockandbluescafe.com",
-                  "teatrodelasesquinas.com", "salaoasis.com", "enjoyzaragoza.es", "arenarock.es")
+                  "teatrodelasesquinas.com", "salaoasis.com", "enjoyzaragoza.es", "arenarock.es",
+                  "zentralpamplona.com", "navarrarena.com", "baluarte.com")
 _TEXTO_RELLENO = re.compile(r"^(agenda de conciertos|compra (tus )?entradas|entradas para|descubre|consulta la agenda)", re.I)
 
 def _meta(soup, *nombres):
@@ -1613,10 +1644,10 @@ def unificar_salas(events):
     return events
 
 
-def main():
-    print(f"\nPinPlan scraper — {datetime.now().strftime('%Y-%m-%d %H:%M')}")
+def main(scrapers=None, salida="eventos.json"):
+    print(f"\nPinPlan scraper ({CIUDAD_NOMBRE}) — {datetime.now().strftime('%Y-%m-%d %H:%M')}")
     all_events = []
-    scrapers = [
+    scrapers = scrapers or [
         ("ZGZ Conciertos",       scrape_zgzconciertos),
         ("Aragón en Vivo",       scrape_aragonenvivo),
         ("Enjoy Zaragoza",       scrape_enjoyzaragoza),
@@ -1711,7 +1742,7 @@ def main():
         print("  y el scraping debe ejecutarse desde otra IP.")
     print("=" * 64)
 
-    out_path = pathlib.Path(__file__).parent.parent / 'eventos.json'
+    out_path = pathlib.Path(__file__).parent.parent / salida
     try:
         anterior = json.loads(out_path.read_text(encoding="utf-8"))
         if not isinstance(anterior, dict): anterior = {}

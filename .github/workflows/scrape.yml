@@ -27,6 +27,9 @@ jobs:
       - run: cd scraper && python -u scraper.py
         env:
           SETLISTFM_API_KEY: ${{ secrets.SETLISTFM_API_KEY }}
+      # Pamplona: si falla, Zaragoza se publica igual y se conserva el JSON anterior.
+      - run: cd scraper && python -u pamplona.py
+        continue-on-error: true
       # Páginas para buscadores (landings, una por concierto, sitemap).
       # Si fallan, eventos.json se publica igual.
       - run: python scraper/landings.py
@@ -35,6 +38,7 @@ jobs:
           git config user.name "PinPlanBot"
           git config user.email "bot@pinplan.app"
           git add eventos.json
+          git add eventos-pamplona.json 2>/dev/null || true
           # si landings.py falló, estas rutas pueden no existir: que no tumbe el commit de eventos
           git add -A $(python scraper/landings.py --rutas) 2>/dev/null || true
           git diff --staged --quiet || git commit -m "chore: eventos $(date -u '+%Y-%m-%d %H:%M')"

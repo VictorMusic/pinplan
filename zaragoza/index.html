@@ -17,7 +17,7 @@
 <meta name="google-site-verification" content="SLhixzwVVzwUEkNbTRHHXC4edusbeErODmnaI6t16Yw" />
 <link rel="manifest" href="/manifest.json">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<script>window.PP={"cid": "zaragoza", "nombre": "Zaragoza", "cp": "50", "centro": [41.6505, -0.889], "eventos": "/eventos.json", "salas": "/salas.json", "instagram": "https://www.instagram.com/pinplan_zaragoza/", "ciudades": [{"cid": "zaragoza", "nombre": "Zaragoza", "url": "/zaragoza/"}, {"cid": "pamplona", "nombre": "Pamplona", "url": ""}], "rutas": {"conciertos": "/conciertos-zaragoza/", "concierto": "/conciertos-zaragoza/", "conciertos-hoy": "/conciertos-hoy-zaragoza/", "conciertos-fin-de-semana": "/conciertos-fin-de-semana-zaragoza/", "salas": "/salas-conciertos-zaragoza/"}};try{localStorage.setItem("pinplan_ciudad",PP.cid);}catch(e){}</script>
+<script>window.PP={"cid": "zaragoza", "nombre": "Zaragoza", "cp": "50", "centro": [41.6505, -0.889], "eventos": "/eventos.json", "salas": "/salas.json", "instagram": "https://www.instagram.com/pinplan_zaragoza/", "ciudades": [{"cid": "zaragoza", "nombre": "Zaragoza", "url": "/zaragoza/"}, {"cid": "pamplona", "nombre": "Pamplona", "url": "/pamplona/"}], "rutas": {"conciertos": "/conciertos-zaragoza/", "concierto": "/conciertos-zaragoza/", "conciertos-hoy": "/conciertos-hoy-zaragoza/", "conciertos-fin-de-semana": "/conciertos-fin-de-semana-zaragoza/", "salas": "/salas-conciertos-zaragoza/"}};try{localStorage.setItem("pinplan_ciudad",PP.cid);}catch(e){}</script>
 <script defer src="https://cloud.umami.is/script.js" data-website-id="6166c3d4-8300-4385-b758-9d9187494425" data-tag="zaragoza"></script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "0fa967989c9c42b2afee69bf58ebf8bc"}'></script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -225,7 +225,7 @@ html[data-theme=day] #mapa .leaflet-tile-pane{filter:grayscale(1) sepia(.15) con
   <nav class="footer-seo" aria-label="Conciertos en Zaragoza"><a href="/conciertos-hoy-zaragoza/">Conciertos hoy</a><a href="/conciertos-fin-de-semana-zaragoza/">Este finde</a><a href="/conciertos-zaragoza/">Agenda completa</a><a href="/salas-conciertos-zaragoza/">Salas</a><a href="/">Ciudades</a></nav>
   <footer class="footer">
     <span class="footer-version">V 0.1 · probando probando</span>
-    <span style="display:flex;gap:1.1rem;align-items:center"><a class="footer-contact" data-umami-event="instagram" href="https://www.instagram.com/pinplan_zaragoza/" target="_blank" rel="noopener">Instagram</a><button class="footer-contact" id="contact-btn">Contacto</button></span>
+    <span style="display:flex;gap:1.1rem;align-items:center"><a class="footer-contact" data-umami-event="instagram" href="https://www.instagram.com/pinplan_zaragoza/" target="_blank" data-insta rel="noopener">Instagram</a><button class="footer-contact" id="contact-btn">Contacto</button></span>
   </footer>
 </div>
 
@@ -336,6 +336,7 @@ function dateLabel(d,off){const dow=DAYS_S[d.getDay()],day=d.getDate(),mon=MONTH
 function diaCorto(d){return`${DAYS_S[d.getDay()]} ${d.getDate()}`;}
 function validImg(u){return u&&typeof u==='string'&&u.startsWith('http')&&!u.includes('placeholder')&&!u.includes('lorem')&&!u.includes('default')&&!u.includes('no-image')&&u.length>20;}
 function fallbackFor(t,i){let h=0;for(let j=0;j<t.length;j++)h=(h*31+t.charCodeAt(j))&0xfffffff;return FALLBACK[(h+i)%FALLBACK.length];}
+function deMiCiudad(p){var c=p.ciudad||'zaragoza';return c===PP.cid||c==='global';}
 function trk(n,d){try{if(window.umami&&typeof umami.track==='function')umami.track(n,d);}catch(e){}}
 function esc(s){return String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');}
 // Título limpio y texto propio: los escribe scraper/landings.py en eventos.json (sin texto de las fuentes)
@@ -481,13 +482,13 @@ function makeCTA(){
 var patrocinios=[],genericos=[],publicaCarteles=[];
 function _rota(lista,iso,extra){var n=extra||0;for(var k=0;k<iso.length;k++)n+=iso.charCodeAt(k);return lista[n%lista.length];}
 function patrocinioDe(iso,extra){
-  var act=patrocinios.filter(function(p){return p&&p.imagen&&p.url&&p.desde<=iso&&iso<=p.hasta;});
+  var act=patrocinios.filter(function(p){return p&&p.imagen&&p.url&&p.desde<=iso&&iso<=p.hasta&&deMiCiudad(p);});
   if(act.length)return _rota(act,iso);   // si hay varios, rotan por día
   var gen=genericos.filter(function(g){return g&&g.imagen;});
   return gen.length?Object.assign({propio:1},_rota(gen,iso,extra)):null;
 }
 function publicaDe(iso){
-  var act=patrocinios.filter(function(p){return p&&p.imagen&&p.url&&p.desde<=iso&&iso<=p.hasta;});
+  var act=patrocinios.filter(function(p){return p&&p.imagen&&p.url&&p.desde<=iso&&iso<=p.hasta&&deMiCiudad(p);});
   if(act.length)return _rota(act,iso);
   var pub=publicaCarteles.filter(function(g){return g&&g.imagen;});
   return pub.length?Object.assign({publica:1},_rota(pub,iso)):null;
@@ -905,6 +906,7 @@ document.getElementById('px').addEventListener('click',closePopup);
 document.getElementById('sala-ov').addEventListener('click',function(e){if(e.target===e.currentTarget)closeSala();});
 document.getElementById('sala-close').addEventListener('click',closeSala);
 document.getElementById('tema-btn').addEventListener('click',function(){var h=document.documentElement;var d=h.dataset.theme==='day';trk('tema',{tema:d?'noche':'dia'});if(d){delete h.dataset.theme;}else{h.dataset.theme='day';}try{localStorage.setItem('pinplan_tema',d?'night':'day');}catch(e){}var m=document.querySelector('meta[name=theme-color]');if(m)m.content=d?'#0a0a0a':'#f3f1ea';});
+if(!PP.instagram)document.querySelectorAll('[data-insta]').forEach(function(x){x.remove();});
 (function(){var b=document.getElementById('ciudad-btn'),m=document.getElementById('ciudad-menu');
   m.innerHTML=PP.ciudades.map(function(c){return c.url?'<a href="'+c.url+'" data-cid="'+c.cid+'"'+(c.cid===PP.cid?' aria-current="page"':'')+'>'+c.nombre+(c.cid===PP.cid?'<small>Estás aquí</small>':'')+'</a>':'<span>'+c.nombre+'<small>Próximamente</small></span>';}).join('')+'<a class="todas" href="/?ciudades">Todas las ciudades</a>';
   function abrir(si){m.hidden=!si;b.setAttribute('aria-expanded',si?'true':'false');}

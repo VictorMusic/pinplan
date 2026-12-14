@@ -52,9 +52,15 @@ CIUDADES = {
                  "eventos": "eventos.json", "salas": "salas.json", "app": "/zaragoza/",
                  "cp": "50", "centro": [41.6505, -0.8890],
                  "instagram": "https://www.instagram.com/pinplan_zaragoza/"},
+    "pamplona": {"nombre": "Pamplona", "region": "Navarra", "zona": "Europe/Madrid",
+                 "eventos": "eventos-pamplona.json", "salas": "salas-pamplona.json", "app": "/pamplona/",
+                 "cp": "31", "centro": [42.8150, -1.6440],
+                 "instagram": ""},  # [PENDIENTE] la cuenta de Pamplona la crea Victor
 }
 # Ciudades anunciadas que aún no tienen datos: salen como «Próximamente», sin enlace.
-PROXIMAS = {"pamplona": "Pamplona"}
+PROXIMAS = {}
+# Ciudades que tuvieron URL /<ciudad>/conciertos-hoy/… antes del 14 dic 2026: llevan páginas puente.
+CON_URL_VIEJAS = {"zaragoza"}
 # Páginas de cada ciudad: nombre lógico → carpeta plana ({c} es el id de la ciudad).
 RUTAS = {"conciertos": "conciertos-{c}", "concierto": "conciertos-{c}",
          "conciertos-hoy": "conciertos-hoy-{c}", "conciertos-fin-de-semana": "conciertos-fin-de-semana-{c}",
@@ -264,7 +270,7 @@ class Ciudad:
         """Nombre de la sala para los textos; None si la fuente no la dice."""
         if ev["_sala"]:
             return ev["_sala"]["nombre"]
-        n = re.sub(rf",?\s*({re.escape(self.nombre)}|España|Spain|50\d{{3}})\b", "", limpio(ev.get("sala")), flags=re.I).strip(" ,")
+        n = re.sub(rf",?\s*({re.escape(self.nombre)}|España|Spain|{self.conf.get("cp", "50")}\d{{3}})\b", "", limpio(ev.get("sala")), flags=re.I).strip(" ,")
         return None if n.lower() in SIN_SALA or n.lower() == self.nombre.lower() else n
 
     def nombre_sala(self, ev):
@@ -394,7 +400,7 @@ def pagina(ruta, titulo, descripcion, cuerpo, *, ciudad=None, jsonld=None, index
 <link href="https://fonts.googleapis.com/css2?family=Martian+Mono:wdth,wght@75,400..800&family=Atkinson+Hyperlegible+Next:wght@400;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/landings.css?v={CSS_V}">
 </head>
-<body>
+<body{f' data-ciudad="{ciudad.id}"' if ciudad else ''}>
 <header><div class="wrap"><a class="logo" href="{app}" aria-label="Pin:Plan, abrir la agenda">Pin<i class="c">:</i>Plan</a><a class="abrir" href="{app}" data-umami-event="landing-abrir-app">Abrir la agenda</a></div></header>
 <main><div class="wrap">
 {cuerpo}
@@ -622,7 +628,7 @@ def pagina_concierto(ev, c):
             "@type": "Place",
             "name": sala,
             "address": {"@type": "PostalAddress", "streetAddress": s.get("direccion", ""),
-                        "addressLocality": c.nombre, "addressRegion": c.conf["region"], "addressCountry": "ES"},
+                        "addressLocality": s.get("localidad", c.nombre), "addressRegion": c.conf["region"], "addressCountry": "ES"},
         },
     }
     if s.get("lat"):
@@ -754,6 +760,9 @@ def generar(hoy=None):
         memoria = {}
     ficheros, puentes, nueva_memoria = {}, {}, {}
     for cid, conf in CIUDADES.items():
+        if not (RAIZ / conf["eventos"]).exists():  # ciudad nueva cuyo scraper aún no ha corrido
+            print(f"Sin {conf['eventos']}: {cid} no se genera")
+            continue
         dia = hoy or dt.datetime.now(ZoneInfo(conf["zona"])).date()
         c = Ciudad(cid, conf, dia, memoria)
         nuevas = {("conciertos-hoy",): pagina_hoy(c), ("conciertos-fin-de-semana",): pagina_finde(c),
@@ -764,7 +773,8 @@ def generar(hoy=None):
                 nuevas[("concierto", ev["_slug"])] = pagina_concierto(ev, c)
         for partes, contenido in nuevas.items():
             ficheros[c.url(*partes)] = contenido
-            puentes[c.url_vieja(*partes)] = pagina_puente(c.url(*partes))
+            if cid in CON_URL_VIEJAS:
+                puentes[c.url_vieja(*partes)] = pagina_puente(c.url(*partes))
         puentes[conf["app"]] = pagina_app(c)  # antes de borrar nada; tampoco va al sitemap
         nueva_memoria[cid] = dict(sorted(c.memoria.items()))
         anotar_eventos(c)
@@ -793,6 +803,8 @@ def generar(hoy=None):
 
 if __name__ == "__main__":
     if "--rutas" in sys.argv:
-        print(" ".join(sum((carpetas_ciudad(cid) for cid in CIUDADES), []) + COMUNES))
+        # solo lo que existe: git add -A falla entero si una ruta no está (ciudad sin generar)
+        print(" ".join(r for r in sum((carpetas_ciudad(cid) for cid in CIUDADES), []) + COMUNES
+                       if (RAIZ / r).exists() or (RAIZ / r).is_symlink()))
     else:
         generar()

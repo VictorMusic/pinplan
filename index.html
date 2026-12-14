@@ -8,7 +8,7 @@
      Quien ya usa la app (ciudad guardada, o la app instalada) va directo a su ciudad;
      los enlaces antiguos pinplan.es/#ev-… se reenvían a la ficha en la app. -->
 <script>(function(){try{
-  var CIUDADES=['zaragoza'];
+  var CIUDADES=['zaragoza','pamplona'];
   var q=location.search,h=location.hash,c=localStorage.getItem('pinplan_ciudad');
   if(CIUDADES.indexOf(c)<0)c=null;
   var usuaria=localStorage.getItem('pinplan_offset_date')!==null;
@@ -19,10 +19,10 @@
 }catch(e){}})();
 try{if(localStorage.getItem("pinplan_tema")==="day")document.documentElement.dataset.theme="day";}catch(e){}</script>
 <title>Pin:Plan · Conciertos de hoy en tu ciudad, en un vistazo</title>
-<meta name="description" content="Pin:Plan es la agenda de conciertos que abres y en dos segundos sabes quién toca hoy, a qué hora y dónde. Música en directo en Zaragoza y pronto en Pamplona. Gratis y sin registro.">
+<meta name="description" content="Pin:Plan es la agenda de conciertos que abres y en dos segundos sabes quién toca hoy, a qué hora y dónde. Música en directo en Zaragoza y Pamplona. Gratis y sin registro.">
 <link rel="canonical" href="https://pinplan.es/">
 <meta property="og:title" content="Pin:Plan · Conciertos de hoy en tu ciudad">
-<meta property="og:description" content="Abres, ves quién toca esta noche y vas. Música en directo en Zaragoza y pronto en Pamplona.">
+<meta property="og:description" content="Abres, ves quién toca esta noche y vas. Música en directo en Zaragoza y Pamplona.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://pinplan.es/">
 <meta property="og:locale" content="es_ES">
@@ -42,7 +42,7 @@ try{if(localStorage.getItem("pinplan_tema")==="day")document.documentElement.dat
 {"@type":"Question","name":"¿Pin:Plan es gratis?","acceptedAnswer":{"@type":"Answer","text":"Sí. No hay que pagar, ni crear cuenta, ni dar el correo. Abres la web y ya está."}},
 {"@type":"Question","name":"¿De dónde salen los conciertos?","acceptedAnswer":{"@type":"Answer","text":"Los recogemos de las agendas de salas, bares, teatros y auditorios de la ciudad y los actualizamos cuatro veces al día."}},
 {"@type":"Question","name":"Mi concierto no aparece, ¿qué hago?","acceptedAnswer":{"@type":"Answer","text":"Escríbenos con el artista, la sala, el día y la hora y lo añadimos."}},
-{"@type":"Question","name":"¿En qué ciudades está Pin:Plan?","acceptedAnswer":{"@type":"Answer","text":"En Zaragoza. Pamplona llega muy pronto, y después vendrán más."}}]}]}</script>
+{"@type":"Question","name":"¿En qué ciudades está Pin:Plan?","acceptedAnswer":{"@type":"Answer","text":"En Zaragoza y en Pamplona (con Villava y la comarca). Vendrán más."}}]}]}</script>
 <style>
 :root{--y:#F5FF00;--r:#E8351A;--bg:#0a0a0a;--panel:#131313;--text:#f3f3f3;--subtext:#a1a1a1;--border:#2b2b2b;--acc:var(--y);--on:#0e0e0c;
 --mono:'Martian Mono',ui-monospace,monospace;--sans:'Atkinson Hyperlegible Next',system-ui,sans-serif;}
@@ -121,7 +121,7 @@ footer .enl{display:flex;gap:1.1rem;align-items:center;}
   <p class="kicker">Agenda de conciertos · Gratis · Sin registro</p>
   <h1>Esta noche hay un concierto esperándote</h1>
   <p class="lead">Pin:Plan te dice en dos segundos <strong>quién toca hoy en tu ciudad, a qué hora y dónde</strong>. Sin cuentas, sin buscar en veinte webs, sin excusas. Abres, eliges y vas.</p>
-  <div class="btns"><a class="btn pri" href="/zaragoza/" data-umami-event="portada-ciudad" data-umami-event-ciudad="zaragoza">Ver conciertos en Zaragoza</a><a class="btn" href="#ciudades">Otras ciudades</a></div>
+  <div class="btns"><a class="btn pri" href="/zaragoza/" data-umami-event="portada-ciudad" data-umami-event-ciudad="zaragoza">Conciertos en Zaragoza</a><a class="btn" href="/pamplona/" data-umami-event="portada-ciudad" data-umami-event-ciudad="pamplona">Conciertos en Pamplona</a></div>
 </div></section>
 
 <section id="ciudades"><div class="wrap">
@@ -129,7 +129,8 @@ footer .enl{display:flex;gap:1.1rem;align-items:center;}
   <h2>¿Dónde sales hoy?</h2>
   <div class="ciudades">
     <a class="ciudad" href="/zaragoza/" data-umami-event="portada-ciudad" data-umami-event-ciudad="zaragoza"><b>Zaragoza</b><span>Salas, bares, teatros y auditorios. Toda la música en directo de la ciudad.</span><i class="ir" aria-hidden="true">→</i></a>
-    <div class="ciudad pronto"><b>Pamplona</b><span>Próximamente. Estamos afinando.</span></div>
+    <a class="ciudad" href="/pamplona/" data-umami-event="portada-ciudad" data-umami-event-ciudad="pamplona"><b>Pamplona</b><span>Zentral, Totem, Baluarte, Navarra Arena y más. Recién llegada a Pin:Plan.</span><i class="ir" aria-hidden="true">→</i></a>
+    <div class="ciudad pronto"><b>Tu ciudad</b><span>Próximamente. Dinos cuál.</span></div>
   </div>
   <p class="nota">¿Quieres Pin:Plan en tu ciudad? <a href="#" data-correo="Pin:Plan en mi ciudad">Escríbenos</a> y dinos dónde.</p>
 </div></section>
@@ -165,7 +166,7 @@ footer .enl{display:flex;gap:1.1rem;align-items:center;}
     <div class="caja"><h3>iPhone</h3><p>Ábrela en Safari, toca el botón de compartir y elige «Añadir a pantalla de inicio».</p></div>
     <div class="caja"><h3>Android</h3><p>Ábrela en Chrome, abre el menú (los tres puntos) y elige «Instalar app» o «Añadir a pantalla de inicio».</p></div>
   </div>
-  <div class="btns"><a class="btn pri" href="/zaragoza/" data-umami-event="portada-instalar">Abrir la versión web</a></div>
+  <div class="btns"><a class="btn pri" href="#ciudades" data-umami-event="portada-instalar">Abrir la versión web</a></div>
   <div class="tiendas" aria-label="Tiendas de aplicaciones">
     <span class="tienda"><small>Google Play</small>Próximamente</span>
     <span class="tienda"><small>App Store</small>Próximamente</span>
@@ -185,7 +186,7 @@ footer .enl{display:flex;gap:1.1rem;align-items:center;}
   <details><summary>¿Pin:Plan es gratis?</summary><p>Sí. No hay que pagar, ni crear cuenta, ni dar el correo. Abres la web y ya está.</p></details>
   <details><summary>¿De dónde salen los conciertos?</summary><p>Los recogemos de las agendas de salas, bares, teatros y auditorios de la ciudad y los actualizamos cuatro veces al día. Si algo cambia a última hora, lo mejor es confirmar con la sala.</p></details>
   <details><summary>Mi concierto no aparece, ¿qué hago?</summary><p>Escríbenos con el artista, la sala, el día y la hora y lo añadimos. Ser pequeño no es problema: al contrario.</p></details>
-  <details><summary>¿En qué ciudades está?</summary><p>En Zaragoza. Pamplona llega muy pronto, y después vendrán más.</p></details>
+  <details><summary>¿En qué ciudades está?</summary><p>En Zaragoza y en Pamplona (con Villava y la comarca). Vendrán más.</p></details>
 </div></section>
 </main>
 
@@ -197,7 +198,7 @@ footer .enl{display:flex;gap:1.1rem;align-items:center;}
 <script>
 (function(){var m=['pinplan','.','eventos','@','gmail','.','com'].join('');
 document.querySelectorAll('[data-correo]').forEach(function(el){el.addEventListener('click',function(e){e.preventDefault();location.href='mailto:'+m+'?subject='+encodeURIComponent('PinPlan - '+el.getAttribute('data-correo'));});});
-document.querySelectorAll('a[href="/zaragoza/"]').forEach(function(a){a.addEventListener('click',function(){try{localStorage.setItem('pinplan_ciudad','zaragoza');}catch(e){}});});})();
+document.querySelectorAll('a[data-umami-event-ciudad]').forEach(function(a){a.addEventListener('click',function(){try{localStorage.setItem('pinplan_ciudad',a.getAttribute('data-umami-event-ciudad'));}catch(e){}});});})();
 </script>
 </body>
 </html>
