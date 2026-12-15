@@ -11,9 +11,14 @@ on:
   schedule:
     - cron: '7 */2 * * *'
   workflow_dispatch:
+    inputs:
+      prueba:
+        description: 'Prueba: lanza el publicador ya, sin esperar (fuera de hora no publica nada)'
+        type: boolean
+        default: false
 
 concurrency:
-  group: despertador-instagram
+  group: despertador-instagram${{ inputs.prueba && '-prueba' || '' }}
   cancel-in-progress: false
 
 jobs:
@@ -29,7 +34,9 @@ jobs:
           sparse-checkout: .github
       - name: ¿Cuánto falta?
         id: d
-        run: python3 .github/despertador.py >> "$GITHUB_OUTPUT"
+        run: |
+          if [ "${{ inputs.prueba }}" = true ]; then printf 'accion=lanzar\nsegundos=0\n' >> "$GITHUB_OUTPUT"
+          else python3 .github/despertador.py >> "$GITHUB_OUTPUT"; fi
       - name: Esperar
         if: steps.d.outputs.segundos != '0'
         run: sleep ${{ steps.d.outputs.segundos }}
