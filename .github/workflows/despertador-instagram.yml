@@ -46,7 +46,8 @@ jobs:
           GH_TOKEN: ${{ secrets.INSTAGRAM_DISPARO }}
         run: |
           if [ -z "$GH_TOKEN" ]; then echo "::error::Falta el secreto INSTAGRAM_DISPARO"; exit 1; fi
-          gh workflow run instagram-auto.yml -R VictorMusic/pinplan-revision -f espera=75
+          # API REST directa: solo necesita el permiso «Actions» (gh workflow run pide además leer el repo)
+          gh api -X POST repos/VictorMusic/pinplan-revision/actions/workflows/instagram-auto.yml/dispatches -f ref=main -f 'inputs[espera]=75'
           echo "Publicador lanzado"
       - name: Volver a lanzarse
         if: steps.d.outputs.accion == 'repetir'
