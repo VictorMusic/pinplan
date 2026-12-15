@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-15T08:19:57.506296",
-  "total": 130,
+  "actualizado": "2026-12-15T11:54:49.910882",
+  "total": 131,
   "eventos": [
     {
       "titulo": "Fernando Costa",
@@ -655,19 +655,6 @@
       "texto": "«Queen86» se celebra en Zentral el viernes 22 de enero a las 21:00. Es un plan por la noche."
     },
     {
-      "titulo": "Mango Wood",
-      "fecha": "2027-01-23",
-      "hora": "20:00",
-      "sala": "Sala Totem",
-      "url": "https://www.salatotem.com/2027-23-de-enero-mango-wood-sala-magna/",
-      "imagen": "https://www.salatotem.com/wp-content/uploads/2026/12/MANGO_WOOD_proyector.jpg",
-      "descripcion": "Sala Magna. EUSKARA INICIO AGENDA DALI DISCOTECA GALERÍA FAQ CONTACTO RIDER Menu INICIO AGENDA DALI DISCOTECA GALERÍA FAQ CONTACTO RIDER Facebook Twitter Instagram Youtube MANGO WOOD « Mango Wood » es una de las bandas punteras en el panorama Boss Reggae y Rocksteady estatal que cuenta con una trayectoria de…",
-      "tipo": "directo",
-      "visto": "2026-12-15",
-      "titulo_limpio": "Mango Wood",
-      "texto": "«Mango Wood» se celebra en Sala Totem el sábado 23 de enero a las 20:00. Es un plan por la noche."
-    },
-    {
       "titulo": "Félis",
       "fecha": "2027-01-23",
       "hora": "20:30",
@@ -695,6 +682,19 @@
       "visto": "2026-12-15",
       "titulo_limpio": "Lori Meyers (vibra Mahou)",
       "texto": "«Lori Meyers (vibra Mahou)» llega a Sala Totem el sábado 23 de enero a las 21:00. Es un plan por la noche. Entradas desde 33 €."
+    },
+    {
+      "titulo": "Mango Wood",
+      "fecha": "2027-01-23",
+      "hora": "21:00",
+      "sala": "Sala Totem",
+      "url": "https://www.salatotem.com/2027-23-de-enero-mango-wood-sala-magna/",
+      "imagen": "https://www.salatotem.com/wp-content/uploads/2026/12/MANGO_WOOD_proyector.jpg",
+      "descripcion": "Sala Magna. EUSKARA INICIO AGENDA DALI DISCOTECA GALERÍA FAQ CONTACTO RIDER Menu INICIO AGENDA DALI DISCOTECA GALERÍA FAQ CONTACTO RIDER Facebook Twitter Instagram Youtube MANGO WOOD « Mango Wood » es una de las bandas punteras en el panorama Boss Reggae y Rocksteady estatal que cuenta con una trayectoria de…",
+      "tipo": "directo",
+      "visto": "2026-12-15",
+      "titulo_limpio": "Mango Wood",
+      "texto": "«Mango Wood» se celebra en Sala Totem el sábado 23 de enero a las 21:00. Es un plan por la noche."
     },
     {
       "titulo": "U.D.O. Triple Anniversary Tour + Striker",
@@ -1336,6 +1336,19 @@
       "texto": "Cita en Zentral el viernes 12 de marzo a las 21:00: «Sexy Zebras». Música en directo por la noche."
     },
     {
+      "titulo": "Begoña Bang-matu & Orquesta Kingston",
+      "fecha": "2027-03-12",
+      "hora": "",
+      "sala": "Sala Totem",
+      "url": "https://www.salatotem.com/2027-12-de-marzo-begona-bang-matu-orquesta-kingston-sala-magna/",
+      "imagen": "https://www.salatotem.com/wp-content/uploads/2026/12/BEGOÑA_proyector.jpg",
+      "descripcion": "Sala Magna. EUSKARA INICIO AGENDA DALI DISCOTECA GALERÍA FAQ CONTACTO RIDER Menu INICIO AGENDA DALI DISCOTECA GALERÍA FAQ CONTACTO RIDER Facebook Twitter Instagram Youtube BEGOÑA BANG-MATU & ORQUESTA KINGSTON (SALA MAGNA) Begoña Bang-Matu es conocida por su labor en un monton de grupos, epecialmente con…",
+      "tipo": "directo",
+      "visto": "2026-12-15",
+      "titulo_limpio": "Begoña Bang-matu & Orquesta Kingston",
+      "texto": "«Begoña Bang-matu & Orquesta Kingston» se celebra en Sala Totem el viernes 12 de marzo."
+    },
+    {
       "titulo": "Hamlet -35 Aniversario",
       "fecha": "2027-03-12",
       "hora": "",
@@ -1934,7 +1947,7 @@
       "vacia_desde": ""
     },
     "Sala Totem": {
-      "n": 35,
+      "n": 36,
       "error": "",
       "ultimo_ok": "2026-12-15",
       "vacia_desde": ""

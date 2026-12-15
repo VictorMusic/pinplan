@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-15T08:19:36.134392",
+  "actualizado": "2026-12-15T11:54:26.055620",
   "total": 377,
   "eventos": [
     {
@@ -277,20 +277,6 @@
       "texto": "El sábado 19 de diciembre a las 21:00, Rock & Blues Café acoge «Shake-a-round Los Torontos». Es un plan por la noche. Entradas desde 15 €."
     },
     {
-      "titulo": "Depedro",
-      "fecha": "2026-12-19",
-      "hora": "21:00",
-      "sala": "Teatro de las Esquinas",
-      "url": "https://www.teatrodelasesquinas.com/es/programacion/c/866-depedro.html",
-      "imagen": "https://www.teatrodelasesquinas.com/img/image/fotos/3592.png",
-      "descripcion": "Gira Furia y Calma",
-      "tipo": "directo",
-      "precio": 30.0,
-      "visto": "2026-12-15",
-      "titulo_limpio": "Depedro",
-      "texto": "«Depedro» se celebra en Teatro de las Esquinas el sábado 19 de diciembre a las 21:00. Es un plan por la noche. Entradas desde 30 €."
-    },
-    {
       "titulo": "El Bis y los Preslis",
       "fecha": "2026-12-19",
       "hora": "21:00",
@@ -317,6 +303,20 @@
       "revisado": "2026-12-14",
       "titulo_limpio": "Los Modos",
       "texto": "«Los Modos» se celebra en La Lata de Bombillas el sábado 19 de diciembre a las 21:00. Es un plan por la noche."
+    },
+    {
+      "titulo": "Depedro",
+      "fecha": "2026-12-19",
+      "hora": "21:00",
+      "sala": "Teatro de las Esquinas",
+      "url": "https://www.teatrodelasesquinas.com/es/programacion/c/866-depedro.html",
+      "imagen": "https://www.teatrodelasesquinas.com/img/image/fotos/3592.png",
+      "descripcion": "Gira Furia y Calma",
+      "tipo": "directo",
+      "precio": 30.0,
+      "visto": "2026-12-15",
+      "titulo_limpio": "Depedro",
+      "texto": "«Depedro» se celebra en Teatro de las Esquinas el sábado 19 de diciembre a las 21:00. Es un plan por la noche. Entradas desde 30 €."
     },
     {
       "titulo": "Sara Baras",
@@ -954,7 +954,7 @@
       "hora": "20:00",
       "sala": "Teatro de las Esquinas",
       "url": "https://www.teatrodelasesquinas.com/es/programacion/c/871-homenaje-a-pablo-milanes.html",
-      "imagen": "https://www.teatrodelasesquinas.com/img/image/fotos/3629.png",
+      "imagen": "https://www.teatrodelasesquinas.com/img/image/fotos/bannerpablo1070x713.webp",
       "descripcion": "Homenaje a Pablo Milanés",
       "tipo": "tributo",
       "precio": 25.0,
@@ -2800,10 +2800,11 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2024/12/Carlangas.webp",
       "descripcion": "",
       "tipo": "directo",
+      "precio": 20.0,
       "visto": "2026-12-15",
       "revisado": "2026-12-11",
       "titulo_limpio": "Carlangas",
-      "texto": "El viernes 12 de febrero a las 22:00, Sala Oasis acoge «Carlangas». Música en directo por la noche."
+      "texto": "El viernes 12 de febrero a las 22:00, Sala Oasis acoge «Carlangas». Música en directo por la noche. Las entradas cuestan desde 20 €."
     },
     {
       "titulo": "Los Invaders",
@@ -3447,10 +3448,11 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2024/10/Ginebras.png",
       "descripcion": "Ginebras aterriza en Oasis Zaragoza con su gira “Donde nada es para tanto”, para convertir la noche en una fiesta de principio a fin.",
       "tipo": "directo",
+      "precio": 27.5,
       "visto": "2026-12-15",
       "revisado": "2026-12-11",
       "titulo_limpio": "Ginebras",
-      "texto": "«Ginebras» se celebra en Sala Oasis el viernes 26 de febrero a las 21:00. Música en directo por la noche."
+      "texto": "«Ginebras» se celebra en Sala Oasis el viernes 26 de febrero a las 21:00. Música en directo por la noche. Las entradas cuestan desde 27,50 €."
     },
     {
       "titulo": "Bihotza",
@@ -4108,10 +4110,11 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/10/Siempre-Heroes.jpg",
       "descripcion": "SIEMPRE HÉROES recorrerá 10 ciudades de España en 2027 con un espectáculo que combina los recuerdos de Pedro Andreu, batería original del grupo, con la música en directo de The Héroes Experience, banda galardonada con el Cover de Oro de Héroes del Silencio. SIEMPRE HÉROES – GIRA 2027 Fecha Ciudad Recinto 11 de febrero Valencia",
       "tipo": "directo",
+      "precio": 38.5,
       "visto": "2026-12-15",
       "revisado": "2026-12-11",
       "titulo_limpio": "Siempre Héroes",
-      "texto": "Cita en Auditorio de Zaragoza el viernes 19 de marzo a las 21:30: «Siempre Héroes». Música en directo por la noche."
+      "texto": "Cita en Auditorio de Zaragoza el viernes 19 de marzo a las 21:30: «Siempre Héroes». Música en directo por la noche. Entradas desde 38,50 €."
     },
     {
       "titulo": "De Acero",
@@ -4896,11 +4899,10 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/10/na.avif",
       "descripcion": "Activos desde 2015, Nerve Agent ha recorrido salas y escenarios de todo el territorio nacional en varias extensas giras, consolidando una identidad propia dentro de la nueva ola que fusiona punk, rock y electrónica en España. Sus letras, atravesadas por referencias a su contexto geográfico y cultural, capturan la frustración y las inquietudes de una",
       "tipo": "directo",
-      "precio": 19.8,
       "visto": "2026-12-15",
       "revisado": "2026-12-12",
       "titulo_limpio": "Nerve Agent",
-      "texto": "«Nerve Agent» se celebra en La Casa del Loco el viernes 30 de abril a las 21:30. Es un plan por la noche. Entradas desde 19,80 €."
+      "texto": "«Nerve Agent» se celebra en La Casa del Loco el viernes 30 de abril a las 21:30. Es un plan por la noche."
     },
     {
       "titulo": "El Kanka",
@@ -5509,7 +5511,7 @@
       "vacia_desde": ""
     },
     "La Ganzua": {
-      "n": 23,
+      "n": 22,
       "error": "",
       "ultimo_ok": "2026-12-15",
       "vacia_desde": ""
