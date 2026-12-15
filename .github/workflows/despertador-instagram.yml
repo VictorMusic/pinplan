@@ -1,0 +1,48 @@
+name: Despertador de Instagram
+
+# GitHub lanza las ejecuciones programadas con horas de retraso. Este flujo vive en el repo
+# público porque aquí esperar no gasta minutos: arranque cuando arranque, duerme hasta 15 min
+# antes de la hora de publicar (11:00 entre semana, 12:00 en fin de semana, Madrid) y lanza
+# «Instagram · publicar a su hora» del repo privado, que espera a la hora y publica las piezas
+# cuya issue sigue abierta. Si falta mucho, duerme 5 h 30 y se vuelve a lanzar a sí mismo.
+# Necesita el secreto INSTAGRAM_DISPARO: token de grano fino con permiso «Actions: lectura y
+# escritura» solo sobre el repo privado de Instagram.
+on:
+  schedule:
+    - cron: '7 */2 * * *'
+  workflow_dispatch:
+
+concurrency:
+  group: despertador-instagram
+  cancel-in-progress: false
+
+jobs:
+  despertar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    permissions:
+      actions: write
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: .github
+      - name: ¿Cuánto falta?
+        id: d
+        run: python3 .github/despertador.py >> "$GITHUB_OUTPUT"
+      - name: Esperar
+        if: steps.d.outputs.segundos != '0'
+        run: sleep ${{ steps.d.outputs.segundos }}
+      - name: Lanzar el publicador
+        if: steps.d.outputs.accion == 'lanzar'
+        env:
+          GH_TOKEN: ${{ secrets.INSTAGRAM_DISPARO }}
+        run: |
+          if [ -z "$GH_TOKEN" ]; then echo "::error::Falta el secreto INSTAGRAM_DISPARO"; exit 1; fi
+          gh workflow run instagram-auto.yml -R VictorMusic/pinplan-revision -f espera=75
+          echo "Publicador lanzado"
+      - name: Volver a lanzarse
+        if: steps.d.outputs.accion == 'repetir'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run despertador-instagram.yml -R "$GITHUB_REPOSITORY"
