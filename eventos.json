@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-15T11:54:26.055620",
-  "total": 377,
+  "actualizado": "2026-12-15T14:53:45.544186",
+  "total": 378,
   "eventos": [
     {
       "titulo": "Open Piano. Trío Elián.",
@@ -2256,6 +2256,20 @@
       "texto": "«Carmen 113» se celebra en Sala López el sábado 30 de enero a las 20:00. Música en directo por la noche. Las entradas cuestan desde 15,47 €."
     },
     {
+      "titulo": "Molan los 90",
+      "fecha": "2027-01-30",
+      "hora": "20:00",
+      "sala": "Auditorio de Zaragoza",
+      "url": "https://conciertos.club/zaragoza/conciertos/130483-molan-los-90",
+      "imagen": "https://doc.conciertos.club/doc/c/2027/molanlos90_20270130.jpg",
+      "descripcion": "Pop-rock/Indie · Entradas desde 22 €",
+      "precio": 22.0,
+      "tipo": "directo",
+      "visto": "2026-12-15",
+      "titulo_limpio": "Molan los 90",
+      "texto": "El sábado 30 de enero a las 20:00, Auditorio de Zaragoza acoge «Molan los 90». Música en directo por la noche. Entradas desde 22 €."
+    },
+    {
       "titulo": "Shad Demn + Karuma",
       "fecha": "2027-01-30",
       "hora": "20:00",
@@ -2272,20 +2286,6 @@
       "revisado": "2026-12-11",
       "titulo_limpio": "Shad Demn + Karuma",
       "texto": "El sábado 30 de enero a las 20:00, La Ley Seca acoge «Shad Demn + Karuma». Es un plan por la noche."
-    },
-    {
-      "titulo": "Molan los 90",
-      "fecha": "2027-01-30",
-      "hora": "20:00",
-      "sala": "Auditorio de Zaragoza",
-      "url": "https://conciertos.club/zaragoza/conciertos/130483-molan-los-90",
-      "imagen": "https://doc.conciertos.club/doc/c/2027/molanlos90_20270130.jpg",
-      "descripcion": "Pop-rock/Indie · Entradas desde 22 €",
-      "precio": 22.0,
-      "tipo": "directo",
-      "visto": "2026-12-15",
-      "titulo_limpio": "Molan los 90",
-      "texto": "El sábado 30 de enero a las 20:00, Auditorio de Zaragoza acoge «Molan los 90». Música en directo por la noche. Entradas desde 22 €."
     },
     {
       "titulo": "Pölvora",
@@ -2800,11 +2800,10 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2024/12/Carlangas.webp",
       "descripcion": "",
       "tipo": "directo",
-      "precio": 20.0,
       "visto": "2026-12-15",
       "revisado": "2026-12-11",
       "titulo_limpio": "Carlangas",
-      "texto": "El viernes 12 de febrero a las 22:00, Sala Oasis acoge «Carlangas». Música en directo por la noche. Las entradas cuestan desde 20 €."
+      "texto": "El viernes 12 de febrero a las 22:00, Sala Oasis acoge «Carlangas». Música en directo por la noche."
     },
     {
       "titulo": "Los Invaders",
@@ -3448,11 +3447,10 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2024/10/Ginebras.png",
       "descripcion": "Ginebras aterriza en Oasis Zaragoza con su gira “Donde nada es para tanto”, para convertir la noche en una fiesta de principio a fin.",
       "tipo": "directo",
-      "precio": 27.5,
       "visto": "2026-12-15",
       "revisado": "2026-12-11",
       "titulo_limpio": "Ginebras",
-      "texto": "«Ginebras» se celebra en Sala Oasis el viernes 26 de febrero a las 21:00. Música en directo por la noche. Las entradas cuestan desde 27,50 €."
+      "texto": "«Ginebras» se celebra en Sala Oasis el viernes 26 de febrero a las 21:00. Música en directo por la noche."
     },
     {
       "titulo": "Bihotza",
@@ -3974,6 +3972,20 @@
       "texto": "«Greasy Belly» llega a Rock & Blues Café el sábado 13 de marzo a las 21:00. Es un plan por la noche. Se puede ir sin pagar entrada."
     },
     {
+      "titulo": "Gilberto Santa Rosa",
+      "fecha": "2027-03-13",
+      "hora": "21:00",
+      "sala": "Auditorio de Zaragoza",
+      "url": "https://www.laganzua.net/conciertos/gilberto-santa-rosa-zaragoza-1019419",
+      "imagen": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/gilberto-santa-rosa-2027.jpg",
+      "descripcion": "Gilberto Santa Rosa dará un concierto en Auditorio De Zaragoza - Sala Mozart de Zaragoza el sábado 13 de marzo de 2027. Entradas disponibles para este concierto de Salsa, Bolero, Canción Melódica. Consulta toda la información de la gira, horarios y compra de entradas.",
+      "tipo": "directo",
+      "visto": "2026-12-15",
+      "revisado": "2026-12-15",
+      "titulo_limpio": "Gilberto Santa Rosa",
+      "texto": "Cita en Auditorio de Zaragoza el sábado 13 de marzo a las 21:00: «Gilberto Santa Rosa». Es un plan por la noche."
+    },
+    {
       "titulo": "Sons Of Aguirre & Scila",
       "fecha": "2027-03-13",
       "hora": "22:00",
@@ -4110,11 +4122,10 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/10/Siempre-Heroes.jpg",
       "descripcion": "SIEMPRE HÉROES recorrerá 10 ciudades de España en 2027 con un espectáculo que combina los recuerdos de Pedro Andreu, batería original del grupo, con la música en directo de The Héroes Experience, banda galardonada con el Cover de Oro de Héroes del Silencio. SIEMPRE HÉROES – GIRA 2027 Fecha Ciudad Recinto 11 de febrero Valencia",
       "tipo": "directo",
-      "precio": 38.5,
       "visto": "2026-12-15",
       "revisado": "2026-12-11",
       "titulo_limpio": "Siempre Héroes",
-      "texto": "Cita en Auditorio de Zaragoza el viernes 19 de marzo a las 21:30: «Siempre Héroes». Música en directo por la noche. Entradas desde 38,50 €."
+      "texto": "Cita en Auditorio de Zaragoza el viernes 19 de marzo a las 21:30: «Siempre Héroes». Música en directo por la noche."
     },
     {
       "titulo": "De Acero",
@@ -5457,7 +5468,7 @@
       "vacia_desde": ""
     },
     "Auditorio Zaragoza": {
-      "n": 74,
+      "n": 75,
       "error": "",
       "ultimo_ok": "2026-12-15",
       "vacia_desde": ""
@@ -5511,7 +5522,7 @@
       "vacia_desde": ""
     },
     "La Ganzua": {
-      "n": 22,
+      "n": 23,
       "error": "",
       "ultimo_ok": "2026-12-15",
       "vacia_desde": ""
