@@ -1,23 +1,5 @@
 {
 "zaragoza": {
-"2026-12-14|auditorio": [
-{
-"slug": "2026-12-14-camerata-virtuosi-auditorio",
-"palabras": [
-"camerata",
-"virtuosi"
-]
-}
-],
-"2026-12-14|sala-oasis": [
-{
-"slug": "2026-12-14-cyril-kamer-sala-oasis",
-"palabras": [
-"cyril",
-"kamer"
-]
-}
-],
 "2026-12-17|cc-universidad": [
 {
 "slug": "2026-12-17-open-piano-trio-elian-cc-universidad",
@@ -158,6 +140,15 @@
 "palabras": [
 "baras",
 "sara"
+]
+},
+{
+"slug": "2026-12-19-fashion-pet-christmas-de-zaragoza-auditorio",
+"palabras": [
+"christmas",
+"fashion",
+"pet",
+"zaragoza"
 ]
 }
 ],
@@ -2369,6 +2360,15 @@
 ]
 }
 ],
+"2027-03-04|sala-oasis": [
+{
+"slug": "2027-03-04-diego-900-sala-oasis",
+"palabras": [
+"900",
+"diego"
+]
+}
+],
 "2027-03-05|lata-bombillas": [
 {
 "slug": "2027-03-05-alison-darwin-supercremalleras-lata-bombillas",
@@ -3148,6 +3148,13 @@
 "ana",
 "carla",
 "maza"
+]
+},
+{
+"slug": "2027-04-24-mala-gestion-sala-oasis",
+"palabras": [
+"gestion",
+"mala"
 ]
 }
 ],

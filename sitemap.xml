@@ -32,8 +32,6 @@
 <url><loc>https://pinplan.es/salas-conciertos-zaragoza/palacio-congresos/</loc></url>
 <url><loc>https://pinplan.es/salas-conciertos-zaragoza/teatro-principal/</loc></url>
 <url><loc>https://pinplan.es/salas-conciertos-zaragoza/</loc></url>
-<url><loc>https://pinplan.es/conciertos-zaragoza/2026-12-14-camerata-virtuosi-auditorio/</loc></url>
-<url><loc>https://pinplan.es/conciertos-zaragoza/2026-12-14-cyril-kamer-sala-oasis/</loc></url>
 <url><loc>https://pinplan.es/conciertos-zaragoza/2026-12-17-open-piano-trio-elian-cc-universidad/</loc></url>
 <url><loc>https://pinplan.es/conciertos-zaragoza/2026-12-17-jambass-rock-blues/</loc></url>
 <url><loc>https://pinplan.es/conciertos-zaragoza/2026-12-18-gracias-balsa-sala-lopez/</loc></url>
@@ -61,6 +59,7 @@
 <url><loc>https://pinplan.es/conciertos-zaragoza/2026-12-19-shake-a-round-los-torontos-rock-blues/</loc></url>
 <url><loc>https://pinplan.es/conciertos-zaragoza/2026-12-19-clasicos-navidenos-candlelight-acuario-zaragoza/</loc></url>
 <url><loc>https://pinplan.es/conciertos-zaragoza/2026-12-19-teenage-chanel-christmas-party-sala-lopez/</loc></url>
+<url><loc>https://pinplan.es/conciertos-zaragoza/2026-12-19-fashion-pet-christmas-de-zaragoza-auditorio/</loc></url>
 <url><loc>https://pinplan.es/conciertos-zaragoza/2026-12-20-bateristas-de-zaragoza-sala-creedence/</loc></url>
 <url><loc>https://pinplan.es/conciertos-zaragoza/2026-12-20-orquesta-escuela-10-anos-tocando-y-luchando-auditorio/</loc></url>
 <url><loc>https://pinplan.es/conciertos-zaragoza/2026-12-20-broadway-party-zaragoza-sala-lopez/</loc></url>
@@ -285,6 +284,7 @@
 <url><loc>https://pinplan.es/conciertos-zaragoza/2027-02-28-seven-tributo-a-sabina-rock-blues/</loc></url>
 <url><loc>https://pinplan.es/conciertos-zaragoza/2027-03-01-ese-oscuro-objeto-del-deseo-auditorio/</loc></url>
 <url><loc>https://pinplan.es/conciertos-zaragoza/2027-03-03-orquesta-sinfonica-de-amberes-auditorio/</loc></url>
+<url><loc>https://pinplan.es/conciertos-zaragoza/2027-03-04-diego-900-sala-oasis/</loc></url>
 <url><loc>https://pinplan.es/conciertos-zaragoza/2027-03-04-balkan-paradise-orchestra-sala-lopez/</loc></url>
 <url><loc>https://pinplan.es/conciertos-zaragoza/2027-03-04-leif-de-leeuw-band-rock-blues/</loc></url>
 <url><loc>https://pinplan.es/conciertos-zaragoza/2027-03-05-alison-darwin-supercremalleras-lata-bombillas/</loc></url>
@@ -333,7 +333,6 @@
 <url><loc>https://pinplan.es/conciertos-zaragoza/2027-04-02-zetazen-sala-lopez/</loc></url>
 <url><loc>https://pinplan.es/conciertos-zaragoza/2027-04-02-la-azotea-lata-bombillas/</loc></url>
 <url><loc>https://pinplan.es/conciertos-zaragoza/2027-04-02-los-brioles-rock-blues/</loc></url>
-<url><loc>https://pinplan.es/conciertos-zaragoza/2027-04-02-barry-b-sala-oasis/</loc></url>
 <url><loc>https://pinplan.es/conciertos-zaragoza/2027-04-03-foyone-sala-lopez/</loc></url>
 <url><loc>https://pinplan.es/conciertos-zaragoza/2027-04-03-iberia-sumergida-la-casa-del-loco/</loc></url>
 <url><loc>https://pinplan.es/conciertos-zaragoza/2027-04-03-inazio-teatro-esquinas/</loc></url>
@@ -341,7 +340,6 @@
 <url><loc>https://pinplan.es/conciertos-zaragoza/2027-04-03-justdiego-taival-ley-seca/</loc></url>
 <url><loc>https://pinplan.es/conciertos-zaragoza/2027-04-04-kind-of-metal-5tet-rock-blues/</loc></url>
 <url><loc>https://pinplan.es/conciertos-zaragoza/2027-04-04-mda-sala-oasis/</loc></url>
-<url><loc>https://pinplan.es/conciertos-zaragoza/2027-04-05-mda-sala-oasis/</loc></url>
 <url><loc>https://pinplan.es/conciertos-zaragoza/2027-04-06-netherlands-philharmonic-orchestra-auditorio/</loc></url>
 <url><loc>https://pinplan.es/conciertos-zaragoza/2027-04-07-arnau-tomas-auditorio/</loc></url>
 <url><loc>https://pinplan.es/conciertos-zaragoza/2027-04-08-luis-fercan-rock-blues/</loc></url>
@@ -367,10 +365,9 @@
 <url><loc>https://pinplan.es/conciertos-zaragoza/2027-04-22-marwan-sala-oasis/</loc></url>
 <url><loc>https://pinplan.es/conciertos-zaragoza/2027-04-23-felis-rock-blues/</loc></url>
 <url><loc>https://pinplan.es/conciertos-zaragoza/2027-04-23-ana-carla-maza-sala-oasis/</loc></url>
-<url><loc>https://pinplan.es/conciertos-zaragoza/2027-04-23-marwan-sala-oasis/</loc></url>
 <url><loc>https://pinplan.es/conciertos-zaragoza/2027-04-24-dj-symphonic-cinema-legends-auditorio/</loc></url>
 <url><loc>https://pinplan.es/conciertos-zaragoza/2027-04-24-mind-traveller-no-drop-for-us-pub-utopia/</loc></url>
-<url><loc>https://pinplan.es/conciertos-zaragoza/2027-04-24-ana-carla-maza-sala-oasis/</loc></url>
+<url><loc>https://pinplan.es/conciertos-zaragoza/2027-04-24-mala-gestion-sala-oasis/</loc></url>
 <url><loc>https://pinplan.es/conciertos-zaragoza/2027-04-25-thomas-kretzschmar-4tet-rock-blues/</loc></url>
 <url><loc>https://pinplan.es/conciertos-zaragoza/2027-04-28-himno-a-la-noche-auditorio/</loc></url>
 <url><loc>https://pinplan.es/conciertos-zaragoza/2027-04-28-the-cruz-the-dukes-of-harlem-rock-blues/</loc></url>
@@ -380,7 +377,6 @@
 <url><loc>https://pinplan.es/conciertos-zaragoza/2027-05-01-diego-ramos-homenaje-a-julio-iglesias-auditorio/</loc></url>
 <url><loc>https://pinplan.es/conciertos-zaragoza/2027-05-01-estados-de-animo-sala-oasis/</loc></url>
 <url><loc>https://pinplan.es/conciertos-zaragoza/2027-05-02-la-banda-sabinera-auditorio/</loc></url>
-<url><loc>https://pinplan.es/conciertos-zaragoza/2027-05-02-estados-de-animo-sala-oasis/</loc></url>
 <url><loc>https://pinplan.es/conciertos-zaragoza/2027-05-05-cuarteto-szymanowsk-auditorio/</loc></url>
 <url><loc>https://pinplan.es/conciertos-zaragoza/2027-05-07-las-dianas-lata-bombillas/</loc></url>
 <url><loc>https://pinplan.es/conciertos-zaragoza/2027-05-07-linkoln-park-la-casa-del-loco/</loc></url>
@@ -400,15 +396,12 @@
 <url><loc>https://pinplan.es/conciertos-zaragoza/2027-05-22-cecilio-g-sala-lopez/</loc></url>
 <url><loc>https://pinplan.es/conciertos-zaragoza/2027-05-22-decimo-certamen-pop-rock-90s-auditorio/</loc></url>
 <url><loc>https://pinplan.es/conciertos-zaragoza/2027-05-22-mago-de-oz-stratovarius-y-obus-auditorio/</loc></url>
-<url><loc>https://pinplan.es/conciertos-zaragoza/2027-05-22-los-punsetes-sala-oasis/</loc></url>
 <url><loc>https://pinplan.es/conciertos-zaragoza/2027-05-23-musicaeterna-auditorio/</loc></url>
 <url><loc>https://pinplan.es/conciertos-zaragoza/2027-05-23-rata-blanca-sala-oasis/</loc></url>
-<url><loc>https://pinplan.es/conciertos-zaragoza/2027-05-24-rata-blanca-sala-oasis/</loc></url>
 <url><loc>https://pinplan.es/conciertos-zaragoza/2027-05-27-lorihen-pub-utopia/</loc></url>
 <url><loc>https://pinplan.es/conciertos-zaragoza/2027-05-27-the-muggs-rock-blues/</loc></url>
 <url><loc>https://pinplan.es/conciertos-zaragoza/2027-05-29-mescalina-homenaje-grandes-bandas-de-los-80-sala-lopez/</loc></url>
 <url><loc>https://pinplan.es/conciertos-zaragoza/2027-05-29-burning-sala-oasis/</loc></url>
-<url><loc>https://pinplan.es/conciertos-zaragoza/2027-05-30-burning-sala-oasis/</loc></url>
 <url><loc>https://pinplan.es/conciertos-zaragoza/2027-06-02-ruben-lorenzo-cuarteto-de-la-orquesta-nacional-de-auditorio/</loc></url>
 <url><loc>https://pinplan.es/conciertos-zaragoza/2027-06-03-federico-albanese-auditorio/</loc></url>
 <url><loc>https://pinplan.es/conciertos-zaragoza/2027-06-12-estrella-morente-el-amor-brujo-auditorio/</loc></url>
