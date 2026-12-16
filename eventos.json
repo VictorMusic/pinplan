@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-16T17:47:14.905087",
-  "total": 385,
+  "actualizado": "2026-12-16T20:10:43.548432",
+  "total": 391,
   "eventos": [
     {
       "titulo": "Open Piano. Trío Elián.",
@@ -118,6 +118,20 @@
       "visto": "2026-12-16",
       "titulo_limpio": "Fernandocosta",
       "texto": "«Fernandocosta» se celebra en Teatro de las Esquinas el viernes 18 de diciembre a las 21:00. Es un plan por la noche. Entradas desde 38,50 €."
+    },
+    {
+      "titulo": "Chavi García & Delicious Band",
+      "fecha": "2026-12-18",
+      "hora": "21:00",
+      "sala": "La Ley Seca",
+      "url": "https://www.aragonmusical.com/agenda/chavi-garcia-delicious-band-3/",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2021/03/Chavi-Garcia-1.jpg",
+      "descripcion": "La Navidad vuelve a transformar Zaragoza. A partir del 27 de noviembre, la ciudad se envuelve en un universo luminoso y vibrante que invita a vivir la ilusión en cada calle, en cada plaza, en cada rincón. Durante más de cinco semanas, la capital aragonesa se convierte en un gran escenario navideño, donde el brillo",
+      "tipo": "directo",
+      "visto": "2026-12-16",
+      "revisado": "2026-12-16",
+      "titulo_limpio": "Chavi García & Delicious Band",
+      "texto": "«Chavi García & Delicious Band» llega a La Ley Seca el viernes 18 de diciembre a las 21:00. Música en directo por la noche."
     },
     {
       "titulo": "Entreveradas",
@@ -347,6 +361,38 @@
       "texto": "«Cristian Baquero» llega a El Corazón Verde el sábado 19 de diciembre a las 21:00. Música en directo por la noche."
     },
     {
+      "titulo": "Espejo Willowisp + El Bosque",
+      "fecha": "2026-12-19",
+      "hora": "21:00",
+      "sala": "El Túnel",
+      "url": "https://www.aragonmusical.com/agenda/espejo-willowisp-el-bosque/",
+      "imagen": "",
+      "descripcion": "El Centro de Artes para Jóvenes El Túnel acogerá el sábado 19 de diciembre un concierto especial que reunirá a Willowisp, subcampeones del Popyrock 2025, con El Bosque. La actuación se desarrollará en formato de concierto espejo, una propuesta que rompe con el modelo tradicional de telonero y artista principal para dar protagonismo compartido a",
+      "tipo": "directo",
+      "artistas": [
+        "Espejo Willowisp",
+        "El Bosque"
+      ],
+      "visto": "2026-12-16",
+      "revisado": "2026-12-16",
+      "titulo_limpio": "Espejo Willowisp + El Bosque",
+      "texto": "«Espejo Willowisp + El Bosque» llega a El Túnel el sábado 19 de diciembre a las 21:00. Música en directo por la noche."
+    },
+    {
+      "titulo": "Flamencuras",
+      "fecha": "2026-12-19",
+      "hora": "21:00",
+      "sala": "Centro de Historias",
+      "url": "https://www.aragonmusical.com/agenda/flamencuras/",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/12/gavarnie_ensemble_cartel_2_1.png",
+      "descripcion": "Con Flamencuras, Gavarnie Ensemble propone un programa de concierto que revisita los clásicos de la música española en arreglos originales para flauta travesera y fagot. Gavarnie Ensemble, es una formación de música de cámara fundada en 2017 en París por las hermanas Ana Mainer Martín (flauta y arreglos musicales) y Carmen Mainer Martín (fagot). El",
+      "tipo": "directo",
+      "visto": "2026-12-16",
+      "revisado": "2026-12-16",
+      "titulo_limpio": "Flamencuras",
+      "texto": "«Flamencuras» llega a Centro de Historias el sábado 19 de diciembre a las 21:00. Música en directo por la noche."
+    },
+    {
       "titulo": "Blue Brothers Tribute Band",
       "fecha": "2026-12-19",
       "hora": "21:00",
@@ -447,6 +493,20 @@
       "texto": "Cita en Sala López el domingo 20 de diciembre a las 17:00: «Broadway Party Zaragoza». Es un plan por la tarde. Entradas desde 15 €."
     },
     {
+      "titulo": "The Christmas Jazz Band. Viki Lafuente",
+      "fecha": "2026-12-20",
+      "hora": "18:00",
+      "sala": "Centro Cívico la Almozara",
+      "url": "https://www.aragonmusical.com/agenda/the-christmas-jazz-band-viki-lafuente/",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2016/07/viki-19.jpg",
+      "descripcion": "The Christmas Jazz Band es una propuesta especial para la temporada navideña que combina la calidez del jazz clásico con un repertorio reconocible y emocional. Liderado por Viki Lafuente, el proyecto revisita los grandes estándares que han acompañado estas fechas durante generaciones. Canciones popularizadas por artistas como Bing Crosby, Nat King Cole, Louis Armstrong o",
+      "tipo": "directo",
+      "visto": "2026-12-16",
+      "revisado": "2026-12-16",
+      "titulo_limpio": "The Christmas Jazz Band. Viki Lafuente",
+      "texto": "«The Christmas Jazz Band. Viki Lafuente» llega a Centro Cívico la Almozara el domingo 20 de diciembre a las 18:00. Es un plan por la tarde."
+    },
+    {
       "titulo": "Clásicos Navideños. Candlelight",
       "fecha": "2026-12-20",
       "hora": "18:00",
@@ -473,6 +533,20 @@
       "revisado": "2026-12-14",
       "titulo_limpio": "Cercegada",
       "texto": "El domingo 20 de diciembre a las 19:00, Sala Creedence acoge «Cercegada». Música en directo por la tarde."
+    },
+    {
+      "titulo": "Bladimir Ros",
+      "fecha": "2026-12-20",
+      "hora": "19:00",
+      "sala": "Centro Cívico Teodoro Sánchez Punter",
+      "url": "https://www.aragonmusical.com/agenda/bladimir-ros-14/",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2024/12/20241222-Bladimir-Ros-Centro-Musical-Las-Armas-Luis-Lorente-28.jpg",
+      "descripcion": "Bladimir Ros es un proyecto musical y teatral único nacido en Zaragoza, liderado por la imponente presencia y voz de Ros Beret. Su propuesta es una mezcla muy particular de rock de autor, folk pastoral y un aire de cabaret oscuro y circense, evocando un sonido donde la música de Europa del Este y el",
+      "tipo": "directo",
+      "visto": "2026-12-16",
+      "revisado": "2026-12-16",
+      "titulo_limpio": "Bladimir Ros",
+      "texto": "«Bladimir Ros» se celebra en Centro Cívico Teodoro Sánchez Punter el domingo 20 de diciembre a las 19:00. Música en directo por la tarde."
     },
     {
       "titulo": "Red Cactus",
@@ -3154,6 +3228,20 @@
       "texto": "El viernes 19 de febrero a las 21:00, La Lata de Bombillas acoge «Paco Pecado». Es un plan por la noche."
     },
     {
+      "titulo": "Punk Sailor",
+      "fecha": "2027-02-19",
+      "hora": "21:00",
+      "sala": "Sala Roze",
+      "url": "https://www.aragonmusical.com/agenda/punk-sailor/",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2025/01/Foto-promo-6-1568x969-1.jpg",
+      "descripcion": "Punk Sailor llega a Sala ROZE con Rayas & Centollos como excusa para montar un buen lío. Entre canciones nuevas y las de siempre, el concierto cambia la negociación con el algoritmo por una noche de música. El título del disco no promete marisco gratis ni grandes discursos trascendentales. Tanto si buscas Heavy, Rock o",
+      "tipo": "directo",
+      "visto": "2026-12-16",
+      "revisado": "2026-12-16",
+      "titulo_limpio": "Punk Sailor",
+      "texto": "«Punk Sailor» se celebra en Sala Roze el viernes 19 de febrero a las 21:00. Es un plan por la noche."
+    },
+    {
       "titulo": "Carlos Sadness",
       "fecha": "2027-02-19",
       "hora": "21:30",
@@ -3679,10 +3767,11 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/09/Balkan-Paradise-Orchestra-e1788975661563.avif",
       "descripcion": "🌟 ¡Balkan Paradise Orchestra llega hasta Zaragoza con nueva gira! Qué vas a disfrutar 🎤 Un directo de Balkan Paradise Orchestra en Zaragoza 👉 Un concierto lleno de energía y emoción 🎵 Una noche única en una de las mejores salas de la ciudad Información 📅 Fecha: 4 de marzo de 2027 🕐 Horario: -",
       "tipo": "directo",
+      "precio": 18.0,
       "visto": "2026-12-16",
       "revisado": "2026-12-11",
       "titulo_limpio": "Balkan Paradise Orchestra",
-      "texto": "«Balkan Paradise Orchestra» se celebra en Sala López el jueves 4 de marzo a las 20:30. Música en directo por la noche."
+      "texto": "«Balkan Paradise Orchestra» se celebra en Sala López el jueves 4 de marzo a las 20:30. Música en directo por la noche. Entradas desde 18 €."
     },
     {
       "titulo": "Leif De Leeuw Band",
@@ -5593,7 +5682,7 @@
       "vacia_desde": ""
     },
     "Aragón Musical": {
-      "n": 335,
+      "n": 342,
       "error": "",
       "ultimo_ok": "2026-12-16",
       "vacia_desde": ""
