@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-16T04:57:57.014523",
+  "actualizado": "2026-12-16T07:24:18.619133",
   "total": 131,
   "eventos": [
     {
@@ -968,7 +968,7 @@
       "texto": "«Yuja Wang, piano» se celebra en Baluarte el domingo 7 de febrero a las 18:30. Es un plan por la tarde."
     },
     {
-      "titulo": "Obscura + Pestilence + Cryptic Shift + Thus + Dvrk",
+      "titulo": "SHRED FEST: Obscura + Pestilence + Cryptic Shift + Thus + DVRK",
       "fecha": "2027-02-10",
       "hora": "17:30",
       "sala": "Sala Totem",
@@ -978,15 +978,15 @@
       "precio": 36.0,
       "tipo": "directo",
       "artistas": [
-        "Obscura",
+        "SHRED FEST: Obscura",
         "Pestilence",
         "Cryptic Shift",
         "Thus",
-        "Dvrk"
+        "DVRK"
       ],
       "visto": "2026-12-16",
-      "titulo_limpio": "Obscura + Pestilence + Cryptic Shift + Thus + Dvrk",
-      "texto": "El miércoles 10 de febrero a las 17:30, Sala Totem acoge «Obscura + Pestilence + Cryptic Shift + Thus + Dvrk». Música en directo por la tarde. Las entradas cuestan desde 36 €."
+      "titulo_limpio": "Shred Fest: Obscura + Pestilence + Cryptic Shift + Thus + DVRK",
+      "texto": "El miércoles 10 de febrero a las 17:30, Sala Totem acoge «Shred Fest: Obscura + Pestilence + Cryptic Shift + Thus + DVRK». Música en directo por la tarde. Las entradas cuestan desde 36 €."
     },
     {
       "titulo": "Orquesta Sinfónica de Navarra",
@@ -1115,20 +1115,6 @@
       "texto": "«ZEA Mays» se celebra en Sala Totem el sábado 20 de febrero a las 19:30. Música en directo por la tarde."
     },
     {
-      "titulo": "Izaro",
-      "fecha": "2027-02-20",
-      "hora": "21:00",
-      "sala": "Baluarte",
-      "url": "https://www.laganzua.net/conciertos/izaro-pamplona-1018510",
-      "imagen": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/izaro-2027.jpg",
-      "descripcion": "Izaro dará un concierto en Auditorio Baluarte de Pamplona, Navarra el sábado 20 de febrero de 2027. Entradas disponibles para este concierto de Pop Rock, Folk, Música de Autor. Consulta toda la información de la gira, horarios y compra de entradas.",
-      "tipo": "directo",
-      "visto": "2026-12-16",
-      "revisado": "2026-12-14",
-      "titulo_limpio": "Izaro",
-      "texto": "«Izaro» se celebra en Baluarte el sábado 20 de febrero a las 21:00. Música en directo por la noche."
-    },
-    {
       "titulo": "Jero Ramiro + Valkyria",
       "fecha": "2027-02-20",
       "hora": "21:00",
@@ -1145,6 +1131,20 @@
       "visto": "2026-12-16",
       "titulo_limpio": "Jero Ramiro + Valkyria",
       "texto": "«Jero Ramiro + Valkyria» llega a Sala Totem el sábado 20 de febrero a las 21:00. Es un plan por la noche. Las entradas cuestan desde 20 €."
+    },
+    {
+      "titulo": "Izaro",
+      "fecha": "2027-02-20",
+      "hora": "21:00",
+      "sala": "Baluarte",
+      "url": "https://www.laganzua.net/conciertos/izaro-pamplona-1018510",
+      "imagen": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/izaro-2027.jpg",
+      "descripcion": "Izaro dará un concierto en Auditorio Baluarte de Pamplona, Navarra el sábado 20 de febrero de 2027. Entradas disponibles para este concierto de Pop Rock, Folk, Música de Autor. Consulta toda la información de la gira, horarios y compra de entradas.",
+      "tipo": "directo",
+      "visto": "2026-12-16",
+      "revisado": "2026-12-14",
+      "titulo_limpio": "Izaro",
+      "texto": "«Izaro» se celebra en Baluarte el sábado 20 de febrero a las 21:00. Música en directo por la noche."
     },
     {
       "titulo": "Clearwater Revival",
@@ -1941,7 +1941,7 @@
       "vacia_desde": ""
     },
     "Conciertos.club Pamplona": {
-      "n": 34,
+      "n": 35,
       "error": "",
       "ultimo_ok": "2026-12-16",
       "vacia_desde": ""
@@ -1965,10 +1965,10 @@
       "vacia_desde": ""
     },
     "Baluarte": {
-      "n": 27,
+      "n": 0,
       "error": "",
       "ultimo_ok": "2026-12-16",
-      "vacia_desde": ""
+      "vacia_desde": "2026-12-16"
     }
   }
 }
