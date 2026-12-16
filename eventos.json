@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-16T09:04:28.539953",
-  "total": 382,
+  "actualizado": "2026-12-16T17:47:14.905087",
+  "total": 385,
   "eventos": [
     {
       "titulo": "Open Piano. Trío Elián.",
@@ -1285,6 +1285,24 @@
       "revisado": "2026-12-10",
       "titulo_limpio": "Tributo A Estopa Y Melendi",
       "texto": "Cita en La Casa del Loco el sábado 9 de enero a las 20:30: «Tributo A Estopa Y Melendi». Música en directo por la noche. Es un tributo."
+    },
+    {
+      "titulo": "Crowded + Perfect Blue",
+      "fecha": "2027-01-09",
+      "hora": "21:00",
+      "sala": "Sala Creedence",
+      "url": "https://www.aragonmusical.com/agenda/crowded-perfect-blue/",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2023/12/20231202-Popyrock-Perfect-Blue-Luis-Lorente-18.jpg",
+      "descripcion": "PLACEHOLDER Más información del grupo: Perfect Blue",
+      "tipo": "directo",
+      "artistas": [
+        "Crowded",
+        "Perfect Blue"
+      ],
+      "visto": "2026-12-16",
+      "revisado": "2026-12-16",
+      "titulo_limpio": "Crowded + Perfect Blue",
+      "texto": "El sábado 9 de enero a las 21:00, Sala Creedence acoge «Crowded + Perfect Blue». Música en directo por la noche."
     },
     {
       "titulo": "Moonshine Wagon",
@@ -3530,11 +3548,10 @@
       "imagen": "https://auditoriozaragoza.com/wp-content/uploads/2026/06/RODRIGO-CUEVAS-HORIZONTAL-MULTIUSOS-wpv_400x400_center_center.png",
       "descripcion": "Dicen las buenas lenguas que no hay tres sin cuatro y, así, tras La Romería, nos complace anunciar el advenimiento de La Belleza, la nueva propuesta escénica de Rodrigo Cuevas, la cual apunta hacia donde los sueños y lo bello se funden con lo terrenal. Junto a las...",
       "tipo": "directo",
-      "precio": 44.0,
       "visto": "2026-12-16",
       "revisado": "2026-12-11",
       "titulo_limpio": "Rodrigo Cuevas",
-      "texto": "«Rodrigo Cuevas» se celebra en Auditorio de Zaragoza el sábado 27 de febrero a las 21:00. Música en directo por la noche. Las entradas cuestan desde 44 €."
+      "texto": "«Rodrigo Cuevas» se celebra en Auditorio de Zaragoza el sábado 27 de febrero a las 21:00. Música en directo por la noche."
     },
     {
       "titulo": "Patronato",
@@ -3782,6 +3799,20 @@
       "visto": "2026-12-16",
       "titulo_limpio": "Iñigo Quintero",
       "texto": "«Iñigo Quintero» se celebra en Sala López el sábado 6 de marzo a las 20:00. Es un plan por la noche. Las entradas cuestan desde 22 €."
+    },
+    {
+      "titulo": "Jose Carlos Escobar",
+      "fecha": "2027-03-06",
+      "hora": "20:00",
+      "sala": "El Refugio del Crápula",
+      "url": "https://www.aragonmusical.com/agenda/jose-carlos-escobar/",
+      "imagen": "",
+      "descripcion": "Jose Carlos Escobar vuelve a la carretera en esta GIRA DE PRELANZAMIENTO de su nuevo disco \"UN GOLPE DE SUERTE\". En este concierto habrá música nueva, música de su último disco \"TRECE\", y por supuesto las de siempre también. No se pierdan el concierto de este cantautor-flamenco, porque de seguro que se emocionarán, bailarán y",
+      "tipo": "directo",
+      "visto": "2026-12-16",
+      "revisado": "2026-12-16",
+      "titulo_limpio": "Jose Carlos Escobar",
+      "texto": "«Jose Carlos Escobar» llega a El Refugio del Crápula el sábado 6 de marzo a las 20:00. Es un plan por la noche."
     },
     {
       "titulo": "Anabel Lee",
@@ -5397,6 +5428,20 @@
       "texto": "«Los Delinqüentes» se celebra en Zaragoza el sábado 29 de mayo a las 20:00. La sala está por confirmar. Es un plan por la noche."
     },
     {
+      "titulo": "Jp Harris & The Tough Choices",
+      "fecha": "2027-05-29",
+      "hora": "21:00",
+      "sala": "Rock & Blues Café",
+      "url": "https://www.aragonmusical.com/agenda/jp-harris-3/",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/12/foto-6.jpg",
+      "descripcion": "A JP Harris se le conoce en Nashville como uno de los mejores carpinteros de la ciudad, y como uno de sus mejores cantantes country de la vieja escuela. “Squash”, el apodo de su infancia con el que se le sigue conociendo, es una figura barbuda casi mítica, que aparece en concursos de bandas de",
+      "tipo": "directo",
+      "visto": "2026-12-16",
+      "revisado": "2026-12-16",
+      "titulo_limpio": "Jp Harris & The Tough Choices",
+      "texto": "«Jp Harris & The Tough Choices» se celebra en Rock & Blues Café el sábado 29 de mayo a las 21:00. Música en directo por la noche."
+    },
+    {
       "titulo": "Burning",
       "fecha": "2027-05-29",
       "hora": "22:00",
@@ -5461,11 +5506,10 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2023/10/20231011-David-Bisbal-Luis-Lorente-20.jpg",
       "descripcion": "David Bisbal anuncia su gira 'Eternos' con parada confirmada en Zaragoza David Bisbal ya tiene todo listo para salir a la carretera con su nueva gira, Tour Eternos, que recorrerá los principales escenarios del país. Entre las primeras fechas confirmadas destaca la de Zaragoza, donde actuará el próximo 12 de junio de 2027 en el",
       "tipo": "directo",
-      "precio": 55.0,
       "visto": "2026-12-16",
       "revisado": "2026-12-14",
       "titulo_limpio": "David Bisbal",
-      "texto": "«David Bisbal» llega a Pabellón Príncipe Felipe el sábado 12 de junio a las 21:30. Es un plan por la noche. Entradas desde 55 €."
+      "texto": "«David Bisbal» llega a Pabellón Príncipe Felipe el sábado 12 de junio a las 21:30. Es un plan por la noche."
     }
   ],
   "cancelados": [],
@@ -5513,7 +5557,7 @@
       "vacia_desde": ""
     },
     "Rock & Blues Café": {
-      "n": 73,
+      "n": 74,
       "error": "",
       "ultimo_ok": "2026-12-16",
       "vacia_desde": ""
@@ -5549,7 +5593,7 @@
       "vacia_desde": ""
     },
     "Aragón Musical": {
-      "n": 332,
+      "n": 335,
       "error": "",
       "ultimo_ok": "2026-12-16",
       "vacia_desde": ""

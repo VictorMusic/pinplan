@@ -1,9 +1,9 @@
 {
-  "actualizado": "2026-12-16T09:05:12.150014",
-  "total": 131,
+  "actualizado": "2026-12-16T17:47:43.610392",
+  "total": 132,
   "eventos": [
     {
-      "titulo": "Fernandocosta",
+      "titulo": "Fernando Costa",
       "fecha": "2026-12-17",
       "hora": "20:00",
       "sala": "Zentral",
@@ -13,8 +13,8 @@
       "precio": 25.0,
       "tipo": "directo",
       "visto": "2026-12-16",
-      "titulo_limpio": "Fernandocosta",
-      "texto": "Cita en Zentral el jueves 17 de diciembre a las 20:00: «Fernandocosta». Música en directo por la noche. Las entradas cuestan desde 25 €."
+      "titulo_limpio": "Fernando Costa",
+      "texto": "Cita en Zentral el jueves 17 de diciembre a las 20:00: «Fernando Costa». Música en directo por la noche. Las entradas cuestan desde 25 €."
     },
     {
       "titulo": "Orquesta Sinfónica de Navarra",
@@ -166,9 +166,10 @@
       "fecha": "2026-12-22",
       "hora": "20:00",
       "sala": "Zentral",
-      "url": "https://conciertos.club/navarra-pamplona-iruna/conciertos/121051-peiremans/1797966000",
-      "imagen": "https://doc.conciertos.club/doc/c/2026/peiremans_20261222.jpg",
-      "descripcion": "Peiremans+ es un proyecto de power pop intermitente surgido en 2005, \"desaparecido\" en 2016, y que ha vuelto a la actividad en 2026.Gorka Urbizu (Berri Txarrak, Katamalo) e Imanol Ubeda (Don Inorrez, Bide Ertzean, Deabruak Teilatuetan) fundaron la banda y se encargan de la composición de temas; más tarde reclutaron a Haritz Beristain \"Txiki\" (Kashbad, Lau Itzal) y Marino Goñi (Balerdi Balerdi) para la base…",
+      "url": "https://www.zentralpamplona.com/es/agenda/peiremans-0",
+      "imagen": "https://www.zentralpamplona.com/sites/default/files/styles/events_home_list/public/2026-06/ChatGPT%20Image%2010%20jun%202026%2C%2011_47_18.png?itok=S-S5ha1k",
+      "descripcion": "Peiremans+ es un proyecto de power pop intermitente surgido en 2005.Gorka Urbizu (Berri Txarrak, Katamalo) e Imanol Ubeda (Don Inorrez, Bide Ertzean, Deabruak Teilatuetan) fundaron la banda y se encargan de la composición de temas; más tarde reclutaron a Haritz Beristain \"Txiki\" (Kashbad, Lau Itzal) y Marino Goñi (Balerdi Balerdi) para la base rítmica.El nombre del grupo hace referencia al futbolista retirado…",
+      "estado": "agotado",
       "tipo": "directo",
       "visto": "2026-12-16",
       "revisado": "2026-12-16",
@@ -178,20 +179,21 @@
     {
       "titulo": "Peiremans + IRUÑEA",
       "fecha": "2026-12-23",
-      "hora": "21:00",
+      "hora": "20:00",
       "sala": "Zentral",
-      "url": "https://conciertos.club/navarra-pamplona-iruna/conciertos/124382-peiremans-irunea",
-      "imagen": "",
-      "descripcion": "Peiremans + IRUÑEA. Concierto en Zentral Pamplona, Pamplona-Iruña (Navarra - Pamplona-Iruña) el Miércoles 23 de Diciembre de 2026.",
+      "url": "https://www.zentralpamplona.com/es/agenda/peiremans",
+      "imagen": "https://www.zentralpamplona.com/sites/default/files/styles/events_home_list/public/2026-06/ChatGPT%20Image%2010%20jun%202026%2C%2011_47_18.png?itok=S-S5ha1k",
+      "descripcion": "Peiremans+ es un proyecto de power pop intermitente surgido en 2005.Gorka Urbizu (Berri Txarrak, Katamalo) e Imanol Ubeda (Don Inorrez, Bide Ertzean, Deabruak Teilatuetan) fundaron la banda y se encargan de la composición de temas; más tarde reclutaron a Haritz Beristain \"Txiki\" (Kashbad, Lau Itzal) y Marino Goñi (Balerdi Balerdi) para la base rítmica.El nombre del grupo hace referencia al futbolista retirado…",
+      "estado": "agotado",
       "tipo": "directo",
+      "visto": "2026-12-16",
+      "revisado": "2026-12-16",
       "artistas": [
         "Peiremans",
         "IRUÑEA"
       ],
-      "visto": "2026-12-16",
-      "revisado": "2026-12-16",
       "titulo_limpio": "Peiremans + IRUÑEA",
-      "texto": "«Peiremans + IRUÑEA» llega a Zentral el miércoles 23 de diciembre a las 21:00. Música en directo por la noche."
+      "texto": "«Peiremans + IRUÑEA» llega a Zentral el miércoles 23 de diciembre a las 20:00. Música en directo por la noche."
     },
     {
       "titulo": "Kiliki + Ezezez",
@@ -240,7 +242,21 @@
       "texto": "«Luz Casal» llega a Baluarte el sábado 26 de diciembre a las 20:00. Es un plan por la noche. Las entradas cuestan desde 75 €."
     },
     {
-      "titulo": "BLCK",
+      "titulo": "Pantxoa ETA Peio",
+      "fecha": "2026-12-27",
+      "hora": "17:30",
+      "sala": "Sala Totem",
+      "url": "https://www.salatotem.com/2026-26-de-diciembre-pantxoa-eta-peio/",
+      "imagen": "https://www.salatotem.com/wp-content/uploads/2026/12/PANTXOAPEIO_proyector.jpg",
+      "descripcion": "EUSKARA INICIO AGENDA DALI DISCOTECA GALERÍA FAQ CONTACTO RIDER Menu INICIO AGENDA DALI DISCOTECA GALERÍA FAQ CONTACTO RIDER Facebook Twitter Instagram Youtube PANTXOA ETA PEIO Martin es una de las voces más singulares de la nueva escena alternativa española.",
+      "precio": 30.0,
+      "tipo": "directo",
+      "visto": "2026-12-16",
+      "titulo_limpio": "Pantxoa ETA Peio",
+      "texto": "El domingo 27 de diciembre a las 17:30, Sala Totem acoge «Pantxoa ETA Peio». Es un plan por la tarde. Las entradas cuestan desde 30 €."
+    },
+    {
+      "titulo": "BLCK.",
       "fecha": "2026-12-27",
       "hora": "19:30",
       "sala": "Zentral",
@@ -1113,6 +1129,20 @@
       "texto": "«ZEA Mays» se celebra en Sala Totem el sábado 20 de febrero a las 19:30. Música en directo por la tarde."
     },
     {
+      "titulo": "Izaro",
+      "fecha": "2027-02-20",
+      "hora": "21:00",
+      "sala": "Baluarte",
+      "url": "https://www.laganzua.net/conciertos/izaro-pamplona-1018510",
+      "imagen": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/izaro-2027.jpg",
+      "descripcion": "Izaro dará un concierto en Auditorio Baluarte de Pamplona, Navarra el sábado 20 de febrero de 2027. Entradas disponibles para este concierto de Pop Rock, Folk, Música de Autor. Consulta toda la información de la gira, horarios y compra de entradas.",
+      "tipo": "directo",
+      "visto": "2026-12-16",
+      "revisado": "2026-12-14",
+      "titulo_limpio": "Izaro",
+      "texto": "«Izaro» se celebra en Baluarte el sábado 20 de febrero a las 21:00. Música en directo por la noche."
+    },
+    {
       "titulo": "Jero Ramiro + Valkyria",
       "fecha": "2027-02-20",
       "hora": "21:00",
@@ -1129,20 +1159,6 @@
       "visto": "2026-12-16",
       "titulo_limpio": "Jero Ramiro + Valkyria",
       "texto": "«Jero Ramiro + Valkyria» llega a Sala Totem el sábado 20 de febrero a las 21:00. Es un plan por la noche. Las entradas cuestan desde 20 €."
-    },
-    {
-      "titulo": "Izaro",
-      "fecha": "2027-02-20",
-      "hora": "21:00",
-      "sala": "Baluarte",
-      "url": "https://www.laganzua.net/conciertos/izaro-pamplona-1018510",
-      "imagen": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/izaro-2027.jpg",
-      "descripcion": "Izaro dará un concierto en Auditorio Baluarte de Pamplona, Navarra el sábado 20 de febrero de 2027. Entradas disponibles para este concierto de Pop Rock, Folk, Música de Autor. Consulta toda la información de la gira, horarios y compra de entradas.",
-      "tipo": "directo",
-      "visto": "2026-12-16",
-      "revisado": "2026-12-14",
-      "titulo_limpio": "Izaro",
-      "texto": "«Izaro» se celebra en Baluarte el sábado 20 de febrero a las 21:00. Música en directo por la noche."
     },
     {
       "titulo": "Clearwater Revival",
@@ -1538,6 +1554,7 @@
       "imagen": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/nil-moliner-2027.jpg",
       "descripcion": "Nil Moliner dará un concierto en Sala Zentral de Pamplona, Navarra el viernes 16 de abril de 2027. Entradas disponibles para este concierto de Pop Rock. Consulta toda la información de la gira, horarios y compra de entradas.",
       "tipo": "directo",
+      "estado": "agotado",
       "visto": "2026-12-16",
       "revisado": "2026-12-14",
       "titulo_limpio": "Nil Moliner",
@@ -1612,6 +1629,20 @@
       "texto": "«Euskadiko Orkestra» se celebra en Baluarte el viernes 23 de abril a las 19:30. Música en directo por la tarde."
     },
     {
+      "titulo": "La 126",
+      "fecha": "2027-04-23",
+      "hora": "20:30",
+      "sala": "Zentral",
+      "url": "https://www.zentralpamplona.com/es/agenda/la-126",
+      "imagen": "https://www.zentralpamplona.com/sites/default/files/styles/events_home_list/public/2026-12/BANNERS%20%281920%20X%201080px%29%20%2814%29.jpg?itok=lu7NZyaQ",
+      "descripcion": "AIE DeNuevo",
+      "tipo": "directo",
+      "precio": 12.0,
+      "visto": "2026-12-16",
+      "titulo_limpio": "La 126",
+      "texto": "El viernes 23 de abril a las 20:30, Zentral acoge «La 126». Música en directo por la noche. Entradas desde 12 €."
+    },
+    {
       "titulo": "Dani Martín",
       "fecha": "2027-04-23",
       "hora": "21:00",
@@ -1624,21 +1655,6 @@
       "visto": "2026-12-16",
       "titulo_limpio": "Dani Martín",
       "texto": "Cita en Navarra Arena el viernes 23 de abril a las 21:00: «Dani Martín». Es un plan por la noche. Las entradas cuestan desde 49 €."
-    },
-    {
-      "titulo": "La 126",
-      "fecha": "2027-04-23",
-      "hora": "21:00",
-      "sala": "Zentral",
-      "url": "https://www.laganzua.net/conciertos/la-126-pamplona-1018623",
-      "imagen": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/la-126-2027.jpg",
-      "descripcion": "La 126 dará un concierto en Pamplona, Navarra el 23 de abril de 2027 en Sala Zentral. Entradas disponibles desde 12 € euros para este concierto de Pop Rock, Punk Pop. Consulta toda la información de la gira, horarios y compra de entradas.",
-      "precio": 12.0,
-      "tipo": "directo",
-      "visto": "2026-12-16",
-      "revisado": "2026-12-16",
-      "titulo_limpio": "La 126",
-      "texto": "El viernes 23 de abril a las 21:00, Zentral acoge «La 126». Música en directo por la noche. Entradas desde 12 €."
     },
     {
       "titulo": "Talco + Fito Skins + Skaregekasko",
@@ -1945,19 +1961,19 @@
       "vacia_desde": ""
     },
     "Sala Totem": {
-      "n": 36,
+      "n": 37,
       "error": "",
       "ultimo_ok": "2026-12-16",
       "vacia_desde": ""
     },
     "Zentral": {
-      "n": 0,
+      "n": 57,
       "error": "",
       "ultimo_ok": "2026-12-16",
-      "vacia_desde": "2026-12-16"
+      "vacia_desde": ""
     },
     "Navarra Arena": {
-      "n": 17,
+      "n": 19,
       "error": "",
       "ultimo_ok": "2026-12-16",
       "vacia_desde": ""

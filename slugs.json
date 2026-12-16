@@ -894,6 +894,14 @@
 "groove",
 "monkey"
 ]
+},
+{
+"slug": "2027-01-09-crowded-perfect-blue-sala-creedence",
+"palabras": [
+"blue",
+"crowded",
+"perfect"
+]
 }
 ],
 "2027-01-09|sala-lopez": [
@@ -2469,6 +2477,16 @@
 ]
 }
 ],
+"2027-03-06|refugio-crapula": [
+{
+"slug": "2027-03-06-jose-carlos-escobar-refugio-crapula",
+"palabras": [
+"carlos",
+"escobar",
+"jose"
+]
+}
+],
 "2027-03-06|rock-blues": [
 {
 "slug": "2027-03-06-jodie-cash-rock-blues",
@@ -3514,6 +3532,17 @@
 ]
 }
 ],
+"2027-05-29|rock-blues": [
+{
+"slug": "2027-05-29-jp-harris-the-tough-choices-rock-blues",
+"palabras": [
+"choices",
+"harris",
+"jp",
+"tough"
+]
+}
+],
 "2027-05-29|sala-lopez": [
 {
 "slug": "2027-05-29-mescalina-homenaje-grandes-bandas-de-los-80-sala-lopez",
@@ -3743,6 +3772,16 @@
 "jota",
 "nuestra",
 "zarzuela"
+]
+}
+],
+"2026-12-27|sala-totem": [
+{
+"slug": "2026-12-27-pantxoa-eta-peio-sala-totem",
+"palabras": [
+"eta",
+"pantxoa",
+"peio"
 ]
 }
 ],
