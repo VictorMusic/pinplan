@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-16T20:10:43.548432",
+  "actualizado": "2026-12-16T22:31:57.088445",
   "total": 391,
   "eventos": [
     {
@@ -2891,10 +2891,11 @@
       "imagen": "https://auditoriozaragoza.com/wp-content/uploads/2026/09/KIKO-VENENO-HORIZONTAL-MOZART-wpv_400x400_center_center.png",
       "descripcion": "Vengan a disfrutarlo, como ellos lo disfrutan. Y si es con amigos mejor, que la cosa viene rumbera y luminosa, y estrenarse en el Inverfest empieza a ser tradición.",
       "tipo": "directo",
+      "precio": 28.0,
       "visto": "2026-12-16",
       "revisado": "2026-12-11",
       "titulo_limpio": "Kiko Veneno",
-      "texto": "El viernes 12 de febrero a las 20:00, Auditorio de Zaragoza acoge «Kiko Veneno». Es un plan por la noche."
+      "texto": "El viernes 12 de febrero a las 20:00, Auditorio de Zaragoza acoge «Kiko Veneno». Es un plan por la noche. Las entradas cuestan desde 28 €."
     },
     {
       "titulo": "True Strays",
@@ -3682,10 +3683,11 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/09/SaveClip.App_799601895_18036331604833164_1508183846929361225_n_896.jpg",
       "descripcion": "Metrika se ha convertido en una de las voces más personales y provocadoras de la nueva escena urbana española. Con un universo propio donde conviven el trap, el reguetón, la estética oscura y una actitud abiertamente punk, la artista castellonense llega con La Orden, su nueva etapa musical. Un directo intenso, irreverente y sin filtros",
       "tipo": "directo",
+      "precio": 24.0,
       "visto": "2026-12-16",
       "revisado": "2026-12-11",
       "titulo_limpio": "Metrika",
-      "texto": "«Metrika» llega a Sala Oasis el sábado 27 de febrero a las 22:00. Música en directo por la noche."
+      "texto": "«Metrika» llega a Sala Oasis el sábado 27 de febrero a las 22:00. Música en directo por la noche. Entradas desde 24 €."
     },
     {
       "titulo": "Grupo Enigma",
@@ -3767,11 +3769,10 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/09/Balkan-Paradise-Orchestra-e1788975661563.avif",
       "descripcion": "🌟 ¡Balkan Paradise Orchestra llega hasta Zaragoza con nueva gira! Qué vas a disfrutar 🎤 Un directo de Balkan Paradise Orchestra en Zaragoza 👉 Un concierto lleno de energía y emoción 🎵 Una noche única en una de las mejores salas de la ciudad Información 📅 Fecha: 4 de marzo de 2027 🕐 Horario: -",
       "tipo": "directo",
-      "precio": 18.0,
       "visto": "2026-12-16",
       "revisado": "2026-12-11",
       "titulo_limpio": "Balkan Paradise Orchestra",
-      "texto": "«Balkan Paradise Orchestra» se celebra en Sala López el jueves 4 de marzo a las 20:30. Música en directo por la noche. Entradas desde 18 €."
+      "texto": "«Balkan Paradise Orchestra» se celebra en Sala López el jueves 4 de marzo a las 20:30. Música en directo por la noche."
     },
     {
       "titulo": "Leif De Leeuw Band",
@@ -4454,14 +4455,15 @@
       "fecha": "2027-04-02",
       "hora": "20:30",
       "sala": "Sala López",
-      "url": "https://www.aragonmusical.com/agenda/zetazen-4/",
-      "imagen": "",
-      "descripcion": "Zetazen destaca por su estilo personal dentro de la escena urbana, fusionando rap melódico, sensibilidad y letras introspectivas en una trayectoria marcada por la autenticidad y la evolución artística",
+      "url": "https://www.laganzua.net/conciertos/zetazen-zaragoza-1018248",
+      "imagen": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/zetazen-2027.jpg",
+      "descripcion": "Zetazen dará un concierto en Zaragoza el 2 de abril de 2027 en Sala López. Entradas disponibles desde 19,8 € euros para este concierto de Urbana, HipHop Rap. Consulta toda la información de la gira, horarios y compra de entradas.",
+      "precio": 19.8,
       "tipo": "directo",
       "visto": "2026-12-16",
       "revisado": "2026-12-16",
       "titulo_limpio": "Zetazen",
-      "texto": "Cita en Sala López el viernes 2 de abril a las 20:30: «Zetazen». Música en directo por la noche."
+      "texto": "Cita en Sala López el viernes 2 de abril a las 20:30: «Zetazen». Música en directo por la noche. Entradas desde 19,80 €."
     },
     {
       "titulo": "Los Brioles",
