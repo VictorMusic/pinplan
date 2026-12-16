@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-16T02:48:54.947842",
+  "actualizado": "2026-12-16T04:57:33.511955",
   "total": 382,
   "eventos": [
     {
@@ -2842,10 +2842,11 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2024/12/Carlangas.webp",
       "descripcion": "",
       "tipo": "directo",
+      "precio": 20.0,
       "visto": "2026-12-16",
       "revisado": "2026-12-11",
       "titulo_limpio": "Carlangas",
-      "texto": "El viernes 12 de febrero a las 22:00, Sala Oasis acoge «Carlangas». Música en directo por la noche."
+      "texto": "El viernes 12 de febrero a las 22:00, Sala Oasis acoge «Carlangas». Música en directo por la noche. Las entradas cuestan desde 20 €."
     },
     {
       "titulo": "Los Invaders",
@@ -4952,11 +4953,10 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/10/na.avif",
       "descripcion": "Activos desde 2015, Nerve Agent ha recorrido salas y escenarios de todo el territorio nacional en varias extensas giras, consolidando una identidad propia dentro de la nueva ola que fusiona punk, rock y electrónica en España. Sus letras, atravesadas por referencias a su contexto geográfico y cultural, capturan la frustración y las inquietudes de una",
       "tipo": "directo",
-      "precio": 19.8,
       "visto": "2026-12-16",
       "revisado": "2026-12-12",
       "titulo_limpio": "Nerve Agent",
-      "texto": "«Nerve Agent» se celebra en La Casa del Loco el viernes 30 de abril a las 21:30. Es un plan por la noche. Entradas desde 19,80 €."
+      "texto": "«Nerve Agent» se celebra en La Casa del Loco el viernes 30 de abril a las 21:30. Es un plan por la noche."
     },
     {
       "titulo": "El Kanka",
@@ -4967,10 +4967,11 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2024/06/20240608-EBS-04-El-Kanka-Luis-Lorente-79.jpg",
       "descripcion": "El Kanka regresa a los escenarios con La Calma, una propuesta que mantiene intacta su particular forma de entender la música. El cantautor malagueño combina poesía, humor y sensibilidad con melodías que fusionan diferentes estilos. Un directo cercano y vitalista, repleto de canciones que invitan a sonreír, emocionarse y disfrutar de las pequeñas cosas de",
       "tipo": "directo",
+      "precio": 38.5,
       "visto": "2026-12-16",
       "revisado": "2026-12-12",
       "titulo_limpio": "El Kanka",
-      "texto": "«El Kanka» llega a Sala Oasis el viernes 30 de abril a las 22:00. Es un plan por la noche."
+      "texto": "«El Kanka» llega a Sala Oasis el viernes 30 de abril a las 22:00. Es un plan por la noche. Las entradas cuestan desde 38,50 €."
     },
     {
       "titulo": "DIEGO RAMOS. HOMENAJE A JULIO IGLESIAS.",
@@ -5471,7 +5472,7 @@
   "cancelados": [],
   "fuentes": {
     "ZGZ Conciertos": {
-      "n": 40,
+      "n": 34,
       "error": "",
       "ultimo_ok": "2026-12-16",
       "vacia_desde": ""
