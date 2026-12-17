@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-17T01:15:20.618556",
-  "total": 391,
+  "actualizado": "2026-12-17T13:59:47.660984",
+  "total": 393,
   "eventos": [
     {
       "titulo": "Open Piano. Trío Elián.",
@@ -2869,18 +2869,33 @@
       "texto": "«C Marí» se celebra en Sala Oasis el miércoles 10 de febrero a las 21:00. Es un plan por la noche."
     },
     {
+      "titulo": "Susana Azuara",
+      "fecha": "2027-02-11",
+      "hora": "21:00",
+      "sala": "Rock & Blues Café",
+      "url": "https://www.rockandbluescafe.com/conciertos/susana-azuara-zaragoza-11-02-2027/",
+      "imagen": "https://www.sweetcaroline.app/backoffice/eventos/11-02-2027-SUSANA-AZUARA/foto.jpg",
+      "descripcion": "SUSANA AZUARA BAND EN CONCIERTO es un espectáculo en el que la cantante y compositora zaragozana interpreta sus canciones y algunas conocidas versiones acompañada por algunos de los mejores músicos del panorama nacional: José Luis Arrazola, Richi Martinez, Quique Casanova y David Casanova.",
+      "precio": 0.0,
+      "tipo": "directo",
+      "visto": "2026-12-17",
+      "revisado": "2026-12-17",
+      "titulo_limpio": "Susana Azuara",
+      "texto": "«Susana Azuara» llega a Rock & Blues Café el jueves 11 de febrero a las 21:00. Es un plan por la noche. La entrada es libre."
+    },
+    {
       "titulo": "Freddies Kings",
       "fecha": "2027-02-11",
       "hora": "21:00",
       "sala": "Rock & Blues Café",
-      "url": "https://www.aragonmusical.com/agenda/freddies-kings/",
-      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/10/foto-30.jpg",
-      "descripcion": "",
+      "url": "https://conciertos.club/zaragoza/conciertos/130317-freddies-kings",
+      "imagen": "https://doc.conciertos.club/doc/c/2027/freddiesking_20270211.jpg",
+      "descripcion": "Entrada libre",
+      "precio": 0.0,
       "tipo": "directo",
       "visto": "2026-12-17",
-      "revisado": "2026-12-11",
       "titulo_limpio": "Freddies Kings",
-      "texto": "«Freddies Kings» llega a Rock & Blues Café el jueves 11 de febrero a las 21:00. Música en directo por la noche."
+      "texto": "«Freddies Kings» llega a Rock & Blues Café el jueves 11 de febrero a las 21:00. Música en directo por la noche. La entrada es libre."
     },
     {
       "titulo": "Kiko Veneno",
@@ -2920,10 +2935,9 @@
       "imagen": "https://www.teatrodelasesquinas.com/img/image/fotos/3866.png",
       "descripcion": "Inverfest",
       "tipo": "directo",
-      "precio": 22.0,
       "visto": "2026-12-17",
       "titulo_limpio": "Laaza",
-      "texto": "«Laaza» llega a Teatro de las Esquinas el viernes 12 de febrero a las 21:00. Música en directo por la noche. Las entradas cuestan desde 22 €."
+      "texto": "«Laaza» llega a Teatro de las Esquinas el viernes 12 de febrero a las 21:00. Música en directo por la noche."
     },
     {
       "titulo": "Carlangas",
@@ -3114,6 +3128,20 @@
       "texto": "El lunes 15 de febrero a las 19:30, Auditorio de Zaragoza acoge «Total eclipse». Música en directo por la tarde."
     },
     {
+      "titulo": "ACORDES POR LA EII",
+      "fecha": "2027-02-18",
+      "hora": "19:00",
+      "sala": "Auditorio de Zaragoza",
+      "url": "https://auditoriozaragoza.com/programacion/acordes-por-la-eii/",
+      "imagen": "https://auditoriozaragoza.com/wp-content/uploads/2026/12/Vestir-y-dirigir-los-pilares-de-una-pelicula-2-wpv_400x400_center_center.png",
+      "descripcion": "",
+      "tipo": "directo",
+      "visto": "2026-12-17",
+      "revisado": "2026-12-17",
+      "titulo_limpio": "Acordes por la Eii",
+      "texto": "El jueves 18 de febrero a las 19:00, Auditorio de Zaragoza acoge «Acordes por la Eii». Es un plan por la tarde."
+    },
+    {
       "titulo": "Cretino & The Cretiners",
       "fecha": "2027-02-18",
       "hora": "21:00",
@@ -3251,10 +3279,11 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2023/04/24PMA-web-3.jpg",
       "descripcion": "",
       "tipo": "directo",
+      "precio": 27.5,
       "visto": "2026-12-17",
       "revisado": "2026-12-11",
       "titulo_limpio": "Carlos Sadness",
-      "texto": "Cita en Sala Oasis el viernes 19 de febrero a las 21:30: «Carlos Sadness». Música en directo por la noche."
+      "texto": "Cita en Sala Oasis el viernes 19 de febrero a las 21:30: «Carlos Sadness». Música en directo por la noche. Entradas desde 27,50 €."
     },
     {
       "titulo": "Los Estanques",
@@ -3265,10 +3294,11 @@
       "imagen": "https://www.sweetcaroline.app/backoffice/eventos/20-02-2027-LOS-ESTANQUES/foto.jpg",
       "descripcion": "Hay bandas que siguen su propio camino. Como esos barcos que van rompiendo el hielo en el Ártico, avanzando sin freno y mirando siempre hacia adelante. Los Estanques es una de ellas, quizá la que más. Ajeno a cualquier elemento que no sea habitar su propio universo, el cuarteto ha suscrito un compromiso irrenunciable con la creatividad, el tesón y el amor a la música.",
       "tipo": "directo",
+      "precio": 18.0,
       "visto": "2026-12-17",
       "revisado": "2026-12-11",
       "titulo_limpio": "Los Estanques",
-      "texto": "«Los Estanques» se celebra en Rock & Blues Café el sábado 20 de febrero a las 21:00. Música en directo por la noche."
+      "texto": "«Los Estanques» se celebra en Rock & Blues Café el sábado 20 de febrero a las 21:00. Música en directo por la noche. Entradas desde 18 €."
     },
     {
       "titulo": "Lendakaris Muertos",
@@ -3637,10 +3667,11 @@
       "imagen": "https://auditoriozaragoza.com/wp-content/uploads/2026/06/RODRIGO-CUEVAS-HORIZONTAL-MULTIUSOS-wpv_400x400_center_center.png",
       "descripcion": "Dicen las buenas lenguas que no hay tres sin cuatro y, así, tras La Romería, nos complace anunciar el advenimiento de La Belleza, la nueva propuesta escénica de Rodrigo Cuevas, la cual apunta hacia donde los sueños y lo bello se funden con lo terrenal. Junto a las...",
       "tipo": "directo",
+      "precio": 44.0,
       "visto": "2026-12-17",
       "revisado": "2026-12-11",
       "titulo_limpio": "Rodrigo Cuevas",
-      "texto": "«Rodrigo Cuevas» se celebra en Auditorio de Zaragoza el sábado 27 de febrero a las 21:00. Música en directo por la noche."
+      "texto": "«Rodrigo Cuevas» se celebra en Auditorio de Zaragoza el sábado 27 de febrero a las 21:00. Música en directo por la noche. Las entradas cuestan desde 44 €."
     },
     {
       "titulo": "Patronato",
@@ -5646,7 +5677,7 @@
       "vacia_desde": ""
     },
     "Rock & Blues Café": {
-      "n": 74,
+      "n": 75,
       "error": "",
       "ultimo_ok": "2026-12-17",
       "vacia_desde": ""
@@ -5658,7 +5689,7 @@
       "vacia_desde": ""
     },
     "Auditorio Zaragoza": {
-      "n": 75,
+      "n": 77,
       "error": "",
       "ultimo_ok": "2026-12-17",
       "vacia_desde": ""
@@ -5712,7 +5743,7 @@
       "vacia_desde": ""
     },
     "La Ganzua": {
-      "n": 22,
+      "n": 23,
       "error": "",
       "ultimo_ok": "2026-12-17",
       "vacia_desde": ""
@@ -5724,7 +5755,7 @@
       "vacia_desde": ""
     },
     "Conciertos.club": {
-      "n": 106,
+      "n": 107,
       "error": "",
       "ultimo_ok": "2026-12-17",
       "vacia_desde": ""

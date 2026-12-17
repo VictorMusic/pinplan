@@ -1871,6 +1871,13 @@
 "freddies",
 "kings"
 ]
+},
+{
+"slug": "2027-02-11-susana-azuara-rock-blues",
+"palabras": [
+"azuara",
+"susana"
+]
 }
 ],
 "2027-02-12|auditorio": [
@@ -2007,6 +2014,15 @@
 "palabras": [
 "eclipse",
 "total"
+]
+}
+],
+"2027-02-18|auditorio": [
+{
+"slug": "2027-02-18-acordes-por-la-eii-auditorio",
+"palabras": [
+"acordes",
+"eii"
 ]
 }
 ],
@@ -4120,6 +4136,15 @@
 ]
 }
 ],
+"2027-01-29|sala-totem": [
+{
+"slug": "2027-01-29-buhos-mirari-sala-totem",
+"palabras": [
+"buhos",
+"mirari"
+]
+}
+],
 "2027-01-29|zentral": [
 {
 "slug": "2027-01-29-depedro-zentral",
@@ -4849,6 +4874,15 @@
 "slug": "2027-06-04-burning-zentral",
 "palabras": [
 "burning"
+]
+}
+],
+"2027-06-06|navarra-arena": [
+{
+"slug": "2027-06-06-erramun-martikorena-navarra-arena",
+"palabras": [
+"erramun",
+"martikorena"
 ]
 }
 ],

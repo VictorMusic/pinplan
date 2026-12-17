@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-17T01:15:43.452017",
-  "total": 132,
+  "actualizado": "2026-12-17T14:00:10.104824",
+  "total": 134,
   "eventos": [
     {
       "titulo": "Fernando Costa",
@@ -772,6 +772,24 @@
       "revisado": "2026-12-14",
       "titulo_limpio": "Hazas",
       "texto": "«Hazas» llega a Zentral el jueves 28 de enero a las 21:00. Es un plan por la noche."
+    },
+    {
+      "titulo": "Buhos + Mirari",
+      "fecha": "2027-01-29",
+      "hora": "20:15",
+      "sala": "Sala Totem",
+      "url": "https://www.salatotem.com/2027-29-de-enero-buhos-mirari/",
+      "imagen": "https://www.salatotem.com/wp-content/uploads/2026/12/BUHOS_proyector.jpg",
+      "descripcion": "EUSKARA INICIO AGENDA DALI DISCOTECA GALERÍA FAQ CONTACTO RIDER Menu INICIO AGENDA DALI DISCOTECA GALERÍA FAQ CONTACTO RIDER Facebook Twitter Instagram Youtube BUHOS + MIRARI Entradas MUSIKAZE Hora PUERTAS: 19:30 h CONCIERTO: 20:15 Precio 12€ + GG",
+      "precio": 12.0,
+      "tipo": "directo",
+      "artistas": [
+        "Buhos",
+        "Mirari"
+      ],
+      "visto": "2026-12-17",
+      "titulo_limpio": "Buhos + Mirari",
+      "texto": "El viernes 29 de enero a las 20:15, Sala Totem acoge «Buhos + Mirari». Música en directo por la noche. Las entradas cuestan desde 12 €."
     },
     {
       "titulo": "Depedro",
@@ -1582,6 +1600,7 @@
       "url": "https://www.zentralpamplona.com/es/agenda/nil-moliner-17-abril",
       "imagen": "https://www.zentralpamplona.com/sites/default/files/styles/events_home_list/public/2026-11/Banner%2017%20nil%20moliner.jpg?itok=HiPgP7uR",
       "descripcion": "Nil Moliner presenta el NEXO World Tour, la gira de su nuevo álbum NEXO. Una nueva etapa en la que la conexión con su público es el centro de todo: canciones nuevas, los temas que le han acompañado hasta aquí y un directo pensado para compartirlo. Tras llenar recintos por toda España, Nil vuelve con su gira más ambiciosa, que le llevará por España, Europa y Latinoamérica. Siente el NEXO. 🔗",
+      "estado": "agotado",
       "tipo": "directo",
       "visto": "2026-12-17",
       "revisado": "2026-12-14",
@@ -1657,6 +1676,19 @@
       "texto": "Cita en Navarra Arena el viernes 23 de abril a las 21:00: «Dani Martín». Es un plan por la noche. Las entradas cuestan desde 49 €."
     },
     {
+      "titulo": "Aaron Sevilla",
+      "fecha": "2027-04-24",
+      "hora": "20:00",
+      "sala": "Navarra Arena",
+      "url": "https://www.navarrarena.com/es/agenda/2027-04-24/aaron-sevilla",
+      "imagen": "https://www.navarrarena.com/sites/default/files/styles/listados_agenda/public/2026-12/POST%20PAMPLONA%2024%20ABRIL%202027_0.jpg.webp?itok=GImsBOQx",
+      "descripcion": "Afrodise 2027",
+      "tipo": "directo",
+      "visto": "2026-12-17",
+      "titulo_limpio": "Aaron Sevilla",
+      "texto": "«Aaron Sevilla» se celebra en Navarra Arena el sábado 24 de abril a las 20:00. Música en directo por la noche."
+    },
+    {
       "titulo": "Talco + Fito Skins + Skaregekasko",
       "fecha": "2027-04-24",
       "hora": "21:00",
@@ -1701,19 +1733,6 @@
       "revisado": "2026-12-14",
       "titulo_limpio": "Álvaro De Luna",
       "texto": "«Álvaro De Luna» se celebra en Zentral el sábado 24 de abril a las 21:00. Música en directo por la noche."
-    },
-    {
-      "titulo": "Aaron Sevilla",
-      "fecha": "2027-04-24",
-      "hora": "",
-      "sala": "Navarra Arena",
-      "url": "https://www.navarrarena.com/es/agenda/2027-04-24/aaron-sevilla",
-      "imagen": "https://www.navarrarena.com/sites/default/files/styles/listados_agenda/public/2026-12/POST%20PAMPLONA%2024%20ABRIL%202027_0.jpg.webp?itok=GImsBOQx",
-      "descripcion": "Afrodise 2027",
-      "tipo": "directo",
-      "visto": "2026-12-17",
-      "titulo_limpio": "Aaron Sevilla",
-      "texto": "«Aaron Sevilla» se celebra en Navarra Arena el sábado 24 de abril."
     },
     {
       "titulo": "Orquesta Sinfónica de Navarra",
@@ -1911,6 +1930,19 @@
       "texto": "«Burning» llega a Zentral el viernes 4 de junio a las 21:00. Es un plan por la noche."
     },
     {
+      "titulo": "Erramun Martikorena",
+      "fecha": "2027-06-06",
+      "hora": "",
+      "sala": "Navarra Arena",
+      "url": "https://www.navarrarena.com/es/agenda/2027-06-06/erramun-martikorena",
+      "imagen": "https://www.navarrarena.com/sites/default/files/styles/listados_agenda/public/2026-12/erramun%20800%20x%201075.jpg.webp?itok=Vshigq7b",
+      "descripcion": "Agur Erramun",
+      "tipo": "directo",
+      "visto": "2026-12-17",
+      "titulo_limpio": "Erramun Martikorena",
+      "texto": "«Erramun Martikorena» llega a Navarra Arena el domingo 6 de junio."
+    },
+    {
       "titulo": "Orquesta Sinfónica de Navarra",
       "fecha": "2027-06-10",
       "hora": "19:30",
@@ -1961,7 +1993,7 @@
       "vacia_desde": ""
     },
     "Sala Totem": {
-      "n": 37,
+      "n": 38,
       "error": "",
       "ultimo_ok": "2026-12-17",
       "vacia_desde": ""
@@ -1973,7 +2005,7 @@
       "vacia_desde": ""
     },
     "Navarra Arena": {
-      "n": 19,
+      "n": 20,
       "error": "",
       "ultimo_ok": "2026-12-17",
       "vacia_desde": ""
