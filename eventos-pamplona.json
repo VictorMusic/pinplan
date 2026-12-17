@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17T17:06:11.047609",
+  "actualizado": "2026-12-17T19:36:28.204630",
   "total": 134,
   "eventos": [
     {
@@ -1147,20 +1147,6 @@
       "texto": "«ZEA Mays» se celebra en Sala Totem el sábado 20 de febrero a las 19:30. Música en directo por la tarde."
     },
     {
-      "titulo": "Izaro",
-      "fecha": "2027-02-20",
-      "hora": "21:00",
-      "sala": "Baluarte",
-      "url": "https://www.laganzua.net/conciertos/izaro-pamplona-1018510",
-      "imagen": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/izaro-2027.jpg",
-      "descripcion": "Izaro dará un concierto en Auditorio Baluarte de Pamplona, Navarra el sábado 20 de febrero de 2027. Entradas disponibles para este concierto de Pop Rock, Folk, Música de Autor. Consulta toda la información de la gira, horarios y compra de entradas.",
-      "tipo": "directo",
-      "visto": "2026-12-17",
-      "revisado": "2026-12-14",
-      "titulo_limpio": "Izaro",
-      "texto": "«Izaro» se celebra en Baluarte el sábado 20 de febrero a las 21:00. Música en directo por la noche."
-    },
-    {
       "titulo": "Jero Ramiro + Valkyria",
       "fecha": "2027-02-20",
       "hora": "21:00",
@@ -1177,6 +1163,20 @@
       "visto": "2026-12-17",
       "titulo_limpio": "Jero Ramiro + Valkyria",
       "texto": "«Jero Ramiro + Valkyria» llega a Sala Totem el sábado 20 de febrero a las 21:00. Es un plan por la noche. Las entradas cuestan desde 20 €."
+    },
+    {
+      "titulo": "Izaro",
+      "fecha": "2027-02-20",
+      "hora": "21:00",
+      "sala": "Baluarte",
+      "url": "https://www.laganzua.net/conciertos/izaro-pamplona-1018510",
+      "imagen": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/izaro-2027.jpg",
+      "descripcion": "Izaro dará un concierto en Auditorio Baluarte de Pamplona, Navarra el sábado 20 de febrero de 2027. Entradas disponibles para este concierto de Pop Rock, Folk, Música de Autor. Consulta toda la información de la gira, horarios y compra de entradas.",
+      "tipo": "directo",
+      "visto": "2026-12-17",
+      "revisado": "2026-12-14",
+      "titulo_limpio": "Izaro",
+      "texto": "«Izaro» se celebra en Baluarte el sábado 20 de febrero a las 21:00. Música en directo por la noche."
     },
     {
       "titulo": "Clearwater Revival",
@@ -2011,7 +2011,7 @@
       "vacia_desde": ""
     },
     "Baluarte": {
-      "n": 27,
+      "n": 26,
       "error": "",
       "ultimo_ok": "2026-12-17",
       "vacia_desde": ""

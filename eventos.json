@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17T17:05:48.406371",
+  "actualizado": "2026-12-17T19:36:06.464625",
   "total": 395,
   "eventos": [
     {
@@ -2873,14 +2873,14 @@
       "fecha": "2027-02-10",
       "hora": "21:00",
       "sala": "Sala Oasis",
-      "url": "https://www.laganzua.net/conciertos/c-mari-zaragoza-1019329",
-      "imagen": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/c-mari-2027.jpg",
-      "descripcion": "C Marí dará un concierto en Zaragoza el 10 de febrero de 2027 en Sala Oasis. Entradas disponibles desde 30,6 € euros para este concierto de Urbana, Trap, Reggaetón. Consulta toda la información de la gira, horarios y compra de entradas.",
+      "url": "https://conciertos.club/zaragoza/conciertos/133790-c-mari",
+      "imagen": "https://conciertos.club/doc/a/2025/a_cmari.jpg",
+      "descripcion": "Urbana/Reggaeton/Trap · Entradas desde 30,60 €",
+      "precio": 30.6,
       "tipo": "directo",
-      "visto": "2026-12-14",
-      "revisado": "2026-12-14",
+      "visto": "2026-12-17",
       "titulo_limpio": "C Marí",
-      "texto": "«C Marí» se celebra en Sala Oasis el miércoles 10 de febrero a las 21:00. Es un plan por la noche."
+      "texto": "«C Marí» se celebra en Sala Oasis el miércoles 10 de febrero a las 21:00. Es un plan por la noche. Las entradas cuestan desde 30,60 €."
     },
     {
       "titulo": "Susana Azuara",
@@ -3051,9 +3051,10 @@
       "imagen": "https://www.teatrodelasesquinas.com/img/image/fotos/3735.png",
       "descripcion": "Inverfest",
       "tipo": "directo",
+      "precio": 26.5,
       "visto": "2026-12-17",
       "titulo_limpio": "Standstill",
-      "texto": "Cita en Teatro de las Esquinas el sábado 13 de febrero a las 21:00: «Standstill». Es un plan por la noche."
+      "texto": "Cita en Teatro de las Esquinas el sábado 13 de febrero a las 21:00: «Standstill». Es un plan por la noche. Las entradas cuestan desde 26,50 €."
     },
     {
       "titulo": "O´funk´illo",
@@ -3637,11 +3638,10 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2024/10/Ginebras.png",
       "descripcion": "Ginebras aterriza en Oasis Zaragoza con su gira “Donde nada es para tanto”, para convertir la noche en una fiesta de principio a fin.",
       "tipo": "directo",
-      "precio": 27.5,
       "visto": "2026-12-17",
       "revisado": "2026-12-11",
       "titulo_limpio": "Ginebras",
-      "texto": "«Ginebras» se celebra en Sala Oasis el viernes 26 de febrero a las 21:00. Música en directo por la noche. Las entradas cuestan desde 27,50 €."
+      "texto": "«Ginebras» se celebra en Sala Oasis el viernes 26 de febrero a las 21:00. Música en directo por la noche."
     },
     {
       "titulo": "Bihotza",
@@ -3798,10 +3798,11 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/12/SALA_ZARAGOZA_IG_POST-e1797269837691.png",
       "descripcion": "Diego 900 es una de las propuestas más personales e innovadoras de la escena urbana española. Con un sonido que fusiona R&B, rap, trap y soul, el artista madrileño construye un universo musical marcado por la sensibilidad, la experimentación y la autenticidad. Con Ángel Mercado, inicia una nueva etapa artística en la que demuestra su",
       "tipo": "directo",
+      "precio": 28.4,
       "visto": "2026-12-17",
       "revisado": "2026-12-15",
       "titulo_limpio": "Diego 900",
-      "texto": "«Diego 900» llega a Sala Oasis el jueves 4 de marzo a las 08:16. Es un plan por la mañana."
+      "texto": "«Diego 900» llega a Sala Oasis el jueves 4 de marzo a las 08:16. Es un plan por la mañana. Las entradas cuestan desde 28,40 €."
     },
     {
       "titulo": "Balkan Paradise Orchestra",
@@ -4498,14 +4499,15 @@
       "fecha": "2027-04-02",
       "hora": "20:30",
       "sala": "Sala López",
-      "url": "https://www.aragonmusical.com/agenda/zetazen-4/",
-      "imagen": "",
-      "descripcion": "Zetazen destaca por su estilo personal dentro de la escena urbana, fusionando rap melódico, sensibilidad y letras introspectivas en una trayectoria marcada por la autenticidad y la evolución artística",
+      "url": "https://www.laganzua.net/conciertos/zetazen-zaragoza-1018248",
+      "imagen": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/zetazen-2027.jpg",
+      "descripcion": "Zetazen dará un concierto en Zaragoza el 2 de abril de 2027 en Sala López. Entradas disponibles desde 19,8 € euros para este concierto de Urbana, HipHop Rap. Consulta toda la información de la gira, horarios y compra de entradas.",
+      "precio": 19.8,
       "tipo": "directo",
       "visto": "2026-12-17",
       "revisado": "2026-12-17",
       "titulo_limpio": "Zetazen",
-      "texto": "Cita en Sala López el viernes 2 de abril a las 20:30: «Zetazen». Música en directo por la noche."
+      "texto": "Cita en Sala López el viernes 2 de abril a las 20:30: «Zetazen». Música en directo por la noche. Entradas desde 19,80 €."
     },
     {
       "titulo": "Los Brioles",
@@ -5782,7 +5784,7 @@
       "vacia_desde": ""
     },
     "Conciertos.club": {
-      "n": 107,
+      "n": 108,
       "error": "",
       "ultimo_ok": "2026-12-17",
       "vacia_desde": ""
