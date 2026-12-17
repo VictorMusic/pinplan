@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-17T13:59:47.660984",
-  "total": 393,
+  "actualizado": "2026-12-17T17:05:48.406371",
+  "total": 395,
   "eventos": [
     {
       "titulo": "Open Piano. Trío Elián.",
@@ -2065,6 +2065,20 @@
       "texto": "Cita en Sala Z el sábado 23 de enero a las 20:00: «Ainda Nao + Kale Borraja». Música en directo por la noche."
     },
     {
+      "titulo": "Deltonia Brew",
+      "fecha": "2027-01-23",
+      "hora": "20:30",
+      "sala": "La Campana Underground",
+      "url": "https://www.aragonmusical.com/agenda/deltonia-brew/",
+      "imagen": "",
+      "descripcion": "La Campana Underground se transforma en un auténtico juke joint de los años 30 del siglo pasado con la llegada de DELTONIA BREW. Es un viaje sonoro a las raíces del Blues. Jorge Pereyó (voz y guitarra), Pepe Vázquez (guitarra) y Gran Bob (armónica) Proponen un sonido crudo y sin artificios de las plantaciones y",
+      "tipo": "directo",
+      "visto": "2026-12-17",
+      "revisado": "2026-12-17",
+      "titulo_limpio": "Deltonia Brew",
+      "texto": "«Deltonia Brew» se celebra en La Campana Underground el sábado 23 de enero a las 20:30. Música en directo por la noche."
+    },
+    {
       "titulo": "Reality",
       "fecha": "2027-01-23",
       "hora": "21:00",
@@ -3128,7 +3142,7 @@
       "texto": "El lunes 15 de febrero a las 19:30, Auditorio de Zaragoza acoge «Total eclipse». Música en directo por la tarde."
     },
     {
-      "titulo": "ACORDES POR LA EII",
+      "titulo": "Acordes Por La Eii",
       "fecha": "2027-02-18",
       "hora": "19:00",
       "sala": "Auditorio de Zaragoza",
@@ -3138,8 +3152,8 @@
       "tipo": "directo",
       "visto": "2026-12-17",
       "revisado": "2026-12-17",
-      "titulo_limpio": "Acordes por la Eii",
-      "texto": "El jueves 18 de febrero a las 19:00, Auditorio de Zaragoza acoge «Acordes por la Eii». Es un plan por la tarde."
+      "titulo_limpio": "Acordes Por La Eii",
+      "texto": "El jueves 18 de febrero a las 19:00, Auditorio de Zaragoza acoge «Acordes Por La Eii». Es un plan por la tarde."
     },
     {
       "titulo": "Cretino & The Cretiners",
@@ -3279,11 +3293,10 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2023/04/24PMA-web-3.jpg",
       "descripcion": "",
       "tipo": "directo",
-      "precio": 27.5,
       "visto": "2026-12-17",
       "revisado": "2026-12-11",
       "titulo_limpio": "Carlos Sadness",
-      "texto": "Cita en Sala Oasis el viernes 19 de febrero a las 21:30: «Carlos Sadness». Música en directo por la noche. Entradas desde 27,50 €."
+      "texto": "Cita en Sala Oasis el viernes 19 de febrero a las 21:30: «Carlos Sadness». Música en directo por la noche."
     },
     {
       "titulo": "Los Estanques",
@@ -3294,11 +3307,10 @@
       "imagen": "https://www.sweetcaroline.app/backoffice/eventos/20-02-2027-LOS-ESTANQUES/foto.jpg",
       "descripcion": "Hay bandas que siguen su propio camino. Como esos barcos que van rompiendo el hielo en el Ártico, avanzando sin freno y mirando siempre hacia adelante. Los Estanques es una de ellas, quizá la que más. Ajeno a cualquier elemento que no sea habitar su propio universo, el cuarteto ha suscrito un compromiso irrenunciable con la creatividad, el tesón y el amor a la música.",
       "tipo": "directo",
-      "precio": 18.0,
       "visto": "2026-12-17",
       "revisado": "2026-12-11",
       "titulo_limpio": "Los Estanques",
-      "texto": "«Los Estanques» se celebra en Rock & Blues Café el sábado 20 de febrero a las 21:00. Música en directo por la noche. Entradas desde 18 €."
+      "texto": "«Los Estanques» se celebra en Rock & Blues Café el sábado 20 de febrero a las 21:00. Música en directo por la noche."
     },
     {
       "titulo": "Lendakaris Muertos",
@@ -3625,10 +3637,11 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2024/10/Ginebras.png",
       "descripcion": "Ginebras aterriza en Oasis Zaragoza con su gira “Donde nada es para tanto”, para convertir la noche en una fiesta de principio a fin.",
       "tipo": "directo",
+      "precio": 27.5,
       "visto": "2026-12-17",
       "revisado": "2026-12-11",
       "titulo_limpio": "Ginebras",
-      "texto": "«Ginebras» se celebra en Sala Oasis el viernes 26 de febrero a las 21:00. Música en directo por la noche."
+      "texto": "«Ginebras» se celebra en Sala Oasis el viernes 26 de febrero a las 21:00. Música en directo por la noche. Las entradas cuestan desde 27,50 €."
     },
     {
       "titulo": "Bihotza",
@@ -4173,7 +4186,7 @@
       "imagen": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/gilberto-santa-rosa-2027.jpg",
       "descripcion": "Gilberto Santa Rosa dará un concierto en Auditorio De Zaragoza - Sala Mozart de Zaragoza el sábado 13 de marzo de 2027. Entradas disponibles para este concierto de Salsa, Bolero, Canción Melódica. Consulta toda la información de la gira, horarios y compra de entradas.",
       "tipo": "directo",
-      "visto": "2026-12-15",
+      "visto": "2026-12-17",
       "revisado": "2026-12-15",
       "titulo_limpio": "Gilberto Santa Rosa",
       "texto": "Cita en Auditorio de Zaragoza el sábado 13 de marzo a las 21:00: «Gilberto Santa Rosa». Es un plan por la noche."
@@ -5005,6 +5018,20 @@
       "texto": "El sábado 24 de abril a las 19:30, Auditorio de Zaragoza acoge «DJ Symphonic: Cinema Legends». Es un plan por la tarde. Es una sesión de DJ."
     },
     {
+      "titulo": "La 126",
+      "fecha": "2027-04-24",
+      "hora": "21:00",
+      "sala": "La Lata de Bombillas",
+      "url": "https://www.aragonmusical.com/agenda/la-126/",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/12/la126abrilcab.jpg",
+      "descripcion": "",
+      "tipo": "directo",
+      "visto": "2026-12-17",
+      "revisado": "2026-12-17",
+      "titulo_limpio": "La 126",
+      "texto": "«La 126» llega a La Lata de Bombillas el sábado 24 de abril a las 21:00. Música en directo por la noche."
+    },
+    {
       "titulo": "Mind Traveller + No Drop For Us",
       "fecha": "2027-04-24",
       "hora": "21:00",
@@ -5713,7 +5740,7 @@
       "vacia_desde": ""
     },
     "Aragón Musical": {
-      "n": 342,
+      "n": 346,
       "error": "",
       "ultimo_ok": "2026-12-17",
       "vacia_desde": ""

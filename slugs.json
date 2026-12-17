@@ -1346,6 +1346,15 @@
 ]
 }
 ],
+"2027-01-23|campana-underground": [
+{
+"slug": "2027-01-23-deltonia-brew-campana-underground",
+"palabras": [
+"brew",
+"deltonia"
+]
+}
+],
 "2027-01-23|la-casa-del-loco": [
 {
 "slug": "2027-01-23-recuerdos-locos-la-casa-del-loco",
@@ -3219,6 +3228,14 @@
 "dj",
 "legends",
 "symphonic"
+]
+}
+],
+"2027-04-24|lata-bombillas": [
+{
+"slug": "2027-04-24-la-126-lata-bombillas",
+"palabras": [
+"126"
 ]
 }
 ],
