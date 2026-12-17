@@ -1,24 +1,5 @@
 {
 "zaragoza": {
-"2026-12-17|cc-universidad": [
-{
-"slug": "2026-12-17-open-piano-trio-elian-cc-universidad",
-"palabras": [
-"elian",
-"open",
-"piano",
-"trio"
-]
-}
-],
-"2026-12-17|rock-blues": [
-{
-"slug": "2026-12-17-jambass-rock-blues",
-"palabras": [
-"jambass"
-]
-}
-],
 "2026-12-18|auditorio": [
 {
 "slug": "2026-12-18-fernandocosta-auditorio",
@@ -3671,31 +3652,6 @@
 ]
 },
 "pamplona": {
-"2026-12-17|baluarte": [
-{
-"slug": "2026-12-17-orquesta-sinfonica-de-navarra-baluarte",
-"palabras": [
-"navarra",
-"orquesta",
-"sinfonica"
-]
-}
-],
-"2026-12-17|zentral": [
-{
-"slug": "2026-12-17-fernando-costa-zentral",
-"palabras": [
-"costa",
-"fernando"
-]
-},
-{
-"slug": "2026-12-17-fernandocosta-zentral",
-"palabras": [
-"fernandocosta"
-]
-}
-],
 "2026-12-18|baluarte": [
 {
 "slug": "2026-12-18-fito-fitipaldis-aullidos-tour-baluarte",
