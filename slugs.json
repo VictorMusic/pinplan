@@ -1,114 +1,5 @@
 {
 "zaragoza": {
-"2026-12-18|auditorio": [
-{
-"slug": "2026-12-18-fernandocosta-auditorio",
-"palabras": [
-"fernandocosta"
-]
-},
-{
-"slug": "2026-12-18-hija-de-la-luna-tributo-a-mecano-auditorio",
-"palabras": [
-"hija",
-"luna",
-"mecano"
-]
-}
-],
-"2026-12-18|corazon-verde": [
-{
-"slug": "2026-12-18-entreveradas-corazon-verde",
-"palabras": [
-"entreveradas"
-]
-}
-],
-"2026-12-18|la-casa-del-loco": [
-{
-"slug": "2026-12-18-lagrimas-de-mermelada-y-los-furtivos-la-casa-del-loco",
-"palabras": [
-"furtivos",
-"lagrimas",
-"mermelada"
-]
-}
-],
-"2026-12-18|ley-seca": [
-{
-"slug": "2026-12-18-chavi-garcia-delicious-band-ley-seca",
-"palabras": [
-"band",
-"chavi",
-"delicious",
-"garcia"
-]
-}
-],
-"2026-12-18|pub-utopia": [
-{
-"slug": "2026-12-18-the-fall-of-atlantis-bank-pub-utopia",
-"palabras": [
-"atlantis",
-"bank",
-"fall",
-"of"
-]
-}
-],
-"2026-12-18|refugio-crapula": [
-{
-"slug": "2026-12-18-gorka-hipolito-somos-cenutrios-refugio-crapula",
-"palabras": [
-"cenutrios",
-"gorka",
-"hipolito",
-"somos"
-]
-}
-],
-"2026-12-18|rock-blues": [
-{
-"slug": "2026-12-18-sex-museum-rock-blues",
-"palabras": [
-"museum",
-"sex"
-]
-}
-],
-"2026-12-18|sala-lopez": [
-{
-"slug": "2026-12-18-gracias-balsa-sala-lopez",
-"palabras": [
-"balsa",
-"gracias"
-]
-}
-],
-"2026-12-18|sala-oasis": [
-{
-"slug": "2026-12-18-copacabana-sala-oasis",
-"palabras": [
-"copacabana"
-]
-}
-],
-"2026-12-18|sala-z": [
-{
-"slug": "2026-12-18-relojes-sala-z",
-"palabras": [
-"relojes"
-]
-}
-],
-"2026-12-18|teatro-esquinas": [
-{
-"slug": "2026-12-18-fernandocosta-teatro-esquinas",
-"palabras": [
-"fernandocosta"
-]
-}
-],
 "2026-12-19|acuario-zaragoza": [
 {
 "slug": "2026-12-19-ed-sheeran-y-coldplay-candlelight-acuario-zaragoza",
@@ -2643,6 +2534,16 @@
 "500",
 "noches"
 ]
+},
+{
+"slug": "2027-03-12-el-homenaje-que-sabina-se-merece-teatro-esquinas",
+"palabras": [
+"homenaje",
+"merece",
+"que",
+"sabina",
+"se"
+]
 }
 ],
 "2027-03-13|auditorio": [
@@ -3693,35 +3594,6 @@
 ]
 },
 "pamplona": {
-"2026-12-18|baluarte": [
-{
-"slug": "2026-12-18-fito-fitipaldis-aullidos-tour-baluarte",
-"palabras": [
-"aullidos",
-"fitipaldis",
-"fito"
-]
-}
-],
-"2026-12-18|sala-totem": [
-{
-"slug": "2026-12-18-non-servium-askazi-sala-totem",
-"palabras": [
-"askazi",
-"non",
-"servium"
-]
-},
-{
-"slug": "2026-12-18-void-frequency-2o-aniversario-sala-totem",
-"palabras": [
-"2o",
-"aniversario",
-"frequency",
-"void"
-]
-}
-],
 "2026-12-19|baluarte": [
 {
 "slug": "2026-12-19-fito-fitipaldis-baluarte",

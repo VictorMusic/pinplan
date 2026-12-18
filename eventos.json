@@ -1,9 +1,9 @@
 {
-  "actualizado": "2026-12-18T19:36:11.882679",
-  "total": 397,
+  "actualizado": "2026-12-18T23:17:06.696157",
+  "total": 399,
   "eventos": [
     {
-      "titulo": "Gracias, Balsa",
+      "titulo": "GRACIAS, BALSA",
       "fecha": "2026-12-18",
       "hora": "19:00",
       "sala": "Sala López",
@@ -13,9 +13,7 @@
       "tipo": "directo",
       "precio": 10.95,
       "visto": "2026-12-18",
-      "revisado": "2026-12-14",
-      "titulo_limpio": "Gracias, Balsa",
-      "texto": "«Gracias, Balsa» llega a Sala López el viernes 18 de diciembre a las 19:00. Es un plan por la tarde. Entradas desde 10,95 €."
+      "revisado": "2026-12-14"
     },
     {
       "titulo": "LÁGRIMAS de MERMELADA y LOS FURTIVOS",
@@ -27,9 +25,7 @@
       "descripcion": "Tendremos la oportunidad de escuchar las canciones del disco de LAGRIMAS de MERMELADA en directo 38 años después en un contundente directo y disfrutaremos también del sonido garagero de una de las bandas locales más difundidas en el mundo entero, LOS FURTIVOS. Todo ello en una fiesta amenizada por el DJ Javi Gayoso del Pub INTERFERENCIAS.",
       "tipo": "directo",
       "visto": "2026-12-18",
-      "revisado": "2026-12-14",
-      "titulo_limpio": "Lágrimas de Mermelada y los Furtivos",
-      "texto": "El viernes 18 de diciembre a las 20:00, La Casa del Loco acoge «Lágrimas de Mermelada y los Furtivos». Es un plan por la noche."
+      "revisado": "2026-12-14"
     },
     {
       "titulo": "The Fall Of Atlantis + Bank",
@@ -45,9 +41,7 @@
       "artistas": [
         "The Fall Of Atlantis",
         "Bank"
-      ],
-      "titulo_limpio": "The Fall Of Atlantis + Bank",
-      "texto": "«The Fall Of Atlantis + Bank» se celebra en Pub Utopia el viernes 18 de diciembre a las 20:30. Es un plan por la noche."
+      ]
     },
     {
       "titulo": "GORKA HIPOLITO – SOMOS CENUTRIOS",
@@ -59,9 +53,7 @@
       "descripcion": "GORKA HIPOLITO \"Somos Cenutrios\" es un espectáculo de stand up (un monólogo de comedia de toda la vida) construido sobre una filosofía muy clara: somos cenutrios, y la mayoría de las veces ni siquiera",
       "tipo": "directo",
       "visto": "2026-12-18",
-      "revisado": "2026-12-10",
-      "titulo_limpio": "Gorka Hipolito – Somos Cenutrios",
-      "texto": "«Gorka Hipolito – Somos Cenutrios» llega a El Refugio del Crápula el viernes 18 de diciembre a las 21:00. Es un plan por la noche."
+      "revisado": "2026-12-10"
     },
     {
       "titulo": "Sex Museum",
@@ -70,26 +62,54 @@
       "sala": "Rock & Blues Café",
       "url": "https://conciertos.club/zaragoza/conciertos/130308-sex-museum",
       "imagen": "https://conciertos.club/doc/a/2026/a_sexmuseum40.jpg",
-      "descripcion": "Rock and roll/Garage · Entradas desde 25 €",
-      "precio": 25.0,
+      "descripcion": "Rock and roll/Garage",
       "tipo": "directo",
-      "visto": "2026-12-18",
-      "titulo_limpio": "Sex Museum",
-      "texto": "«Sex Museum» se celebra en Rock & Blues Café el viernes 18 de diciembre a las 21:00. Música en directo por la noche. Entradas desde 25 €."
+      "visto": "2026-12-18"
     },
     {
       "titulo": "Fernandocosta",
       "fecha": "2026-12-18",
       "hora": "21:00",
       "sala": "Teatro de las Esquinas",
-      "url": "https://www.teatrodelasesquinas.com/es/programacion/c/865-fernandocosta-amor-y-dolor.html",
-      "imagen": "https://www.teatrodelasesquinas.com/img/image/fotos/3591.png",
-      "descripcion": "Gira \"Amor y Dolor\" - Inverfest -",
+      "url": "https://conciertos.club/zaragoza/conciertos/123992-fernandocosta",
+      "imagen": "https://doc.conciertos.club/doc/c/2026/fernandoco_20261218.jpg",
+      "descripcion": "Hip-Hop",
       "tipo": "directo",
-      "precio": 38.5,
+      "visto": "2026-12-18"
+    },
+    {
+      "titulo": "Concierto de Fernandocosta en Zaragoza",
+      "fecha": "2026-12-18",
+      "hora": "21:00",
+      "sala": "Auditorio de Zaragoza",
+      "url": "https://www.jacksonlive.es/concierto/concierto-de-fernandocosta-en-zaragoza",
+      "imagen": "https://s3.eu-central-1.amazonaws.com/images.jacksonlive.es/upload/concerts/hd/446021763393457.jpg",
+      "descripcion": "El artista de música urbana Fernandocosta ha confirmado las fechas de su esperada gira \"Amor de Barrio Tour\", que recorrerá siete ciudades españolas a partir de...",
+      "tipo": "directo",
       "visto": "2026-12-18",
-      "titulo_limpio": "Fernandocosta",
-      "texto": "«Fernandocosta» se celebra en Teatro de las Esquinas el viernes 18 de diciembre a las 21:00. Es un plan por la noche. Entradas desde 38,50 €."
+      "revisado": "2026-12-18"
+    },
+    {
+      "titulo": "Hija de la Luna. Tributo a Mecano",
+      "fecha": "2026-12-18",
+      "hora": "21:00",
+      "sala": "Auditorio de Zaragoza",
+      "url": "https://conciertos.club/zaragoza/conciertos/130448-hija-de-la-luna-tributo-a-mecano",
+      "imagen": "https://doc.conciertos.club/doc/c/2026/hijadelaluna_20261218.jpg",
+      "descripcion": "Versiones/Tributos",
+      "tipo": "tributo",
+      "visto": "2026-12-18"
+    },
+    {
+      "titulo": "Entreveradas",
+      "fecha": "2026-12-18",
+      "hora": "21:00",
+      "sala": "El Corazón Verde",
+      "url": "https://conciertos.club/zaragoza/conciertos/130413-entreveradas",
+      "imagen": "https://doc.conciertos.club/doc/c/2026/entreveradas_20261218.jpg",
+      "descripcion": "Folk",
+      "tipo": "directo",
+      "visto": "2026-12-18"
     },
     {
       "titulo": "Chavi García & Delicious Band",
@@ -101,23 +121,7 @@
       "descripcion": "La Navidad vuelve a transformar Zaragoza. A partir del 27 de noviembre, la ciudad se envuelve en un universo luminoso y vibrante que invita a vivir la ilusión en cada calle, en cada plaza, en cada rincón. Durante más de cinco semanas, la capital aragonesa se convierte en un gran escenario navideño, donde el brillo",
       "tipo": "directo",
       "visto": "2026-12-18",
-      "revisado": "2026-12-16",
-      "titulo_limpio": "Chavi García & Delicious Band",
-      "texto": "«Chavi García & Delicious Band» llega a La Ley Seca el viernes 18 de diciembre a las 21:00. Música en directo por la noche."
-    },
-    {
-      "titulo": "Entreveradas",
-      "fecha": "2026-12-18",
-      "hora": "21:00",
-      "sala": "El Corazón Verde",
-      "url": "https://conciertos.club/zaragoza/conciertos/130413-entreveradas",
-      "imagen": "https://doc.conciertos.club/doc/c/2026/entreveradas_20261218.jpg",
-      "descripcion": "Folk · Entradas desde 12 €",
-      "precio": 12.0,
-      "tipo": "directo",
-      "visto": "2026-12-18",
-      "titulo_limpio": "Entreveradas",
-      "texto": "«Entreveradas» se celebra en El Corazón Verde el viernes 18 de diciembre a las 21:00. Es un plan por la noche. Entradas desde 12 €."
+      "revisado": "2026-12-16"
     },
     {
       "titulo": "Relojes",
@@ -129,23 +133,7 @@
       "descripcion": "RELOJES Una movida de Rosin de Palo, Mejor Sordo, Maiky Maik, Alberto Monreal y Alba Calva. Una instalación/ performance acción sonora donde cada segundo cuenta. Formación anterior mente conocida como MUELLES, ahora llegan con todos los RELOJES.",
       "tipo": "directo",
       "visto": "2026-12-18",
-      "revisado": "2026-12-10",
-      "titulo_limpio": "Relojes",
-      "texto": "«Relojes» se celebra en Sala Z el viernes 18 de diciembre a las 21:00. Música en directo por la noche."
-    },
-    {
-      "titulo": "Hija de la Luna. Tributo a Mecano",
-      "fecha": "2026-12-18",
-      "hora": "21:00",
-      "sala": "Auditorio de Zaragoza",
-      "url": "https://conciertos.club/zaragoza/conciertos/130448-hija-de-la-luna-tributo-a-mecano",
-      "imagen": "https://doc.conciertos.club/doc/c/2026/hijadelaluna_20261218.jpg",
-      "descripcion": "Versiones/Tributos · Entradas desde 45 €",
-      "precio": 45.0,
-      "tipo": "tributo",
-      "visto": "2026-12-18",
-      "titulo_limpio": "Hija de la Luna. Tributo a Mecano",
-      "texto": "El viernes 18 de diciembre a las 21:00, Auditorio de Zaragoza acoge «Hija de la Luna. Tributo a Mecano». Es un plan por la noche. Entradas desde 45 €. Es un tributo."
+      "revisado": "2026-12-10"
     },
     {
       "titulo": "Copacabana",
@@ -157,9 +145,7 @@
       "descripcion": "Versiones/Tributos · Entradas desde 25 €",
       "precio": 25.0,
       "tipo": "tributo",
-      "visto": "2026-12-18",
-      "titulo_limpio": "Copacabana",
-      "texto": "«Copacabana» llega a Sala Oasis el viernes 18 de diciembre a las 22:00. Música en directo por la noche. Entradas desde 25 €. Es un tributo."
+      "visto": "2026-12-18"
     },
     {
       "titulo": "Ed Sheeran y Coldplay. Candlelight",
@@ -2632,10 +2618,10 @@
       "imagen": "https://www.teatrodelasesquinas.com/img/image/fotos/tanxuteatroesquinas.webp",
       "descripcion": "O Cuarto Tour -Inverfest-",
       "tipo": "directo",
-      "precio": 24.0,
+      "precio": 26.5,
       "visto": "2026-12-18",
       "titulo_limpio": "Tanxugueiras",
-      "texto": "El viernes 5 de febrero a las 21:00, Teatro de las Esquinas acoge «Tanxugueiras». Es un plan por la noche. Las entradas cuestan desde 24 €."
+      "texto": "El viernes 5 de febrero a las 21:00, Teatro de las Esquinas acoge «Tanxugueiras». Es un plan por la noche. Las entradas cuestan desde 26,50 €."
     },
     {
       "titulo": "Ester Vallejo",
@@ -3293,11 +3279,10 @@
       "imagen": "https://www.sweetcaroline.app/backoffice/eventos/20-02-2027-LOS-ESTANQUES/foto.jpg",
       "descripcion": "Hay bandas que siguen su propio camino. Como esos barcos que van rompiendo el hielo en el Ártico, avanzando sin freno y mirando siempre hacia adelante. Los Estanques es una de ellas, quizá la que más. Ajeno a cualquier elemento que no sea habitar su propio universo, el cuarteto ha suscrito un compromiso irrenunciable con la creatividad, el tesón y el amor a la música.",
       "tipo": "directo",
-      "precio": 18.0,
       "visto": "2026-12-18",
       "revisado": "2026-12-11",
       "titulo_limpio": "Los Estanques",
-      "texto": "«Los Estanques» se celebra en Rock & Blues Café el sábado 20 de febrero a las 21:00. Música en directo por la noche. Entradas desde 18 €."
+      "texto": "«Los Estanques» se celebra en Rock & Blues Café el sábado 20 de febrero a las 21:00. Música en directo por la noche."
     },
     {
       "titulo": "Lendakaris Muertos",
@@ -3666,11 +3651,10 @@
       "imagen": "https://auditoriozaragoza.com/wp-content/uploads/2026/06/RODRIGO-CUEVAS-HORIZONTAL-MULTIUSOS-wpv_400x400_center_center.png",
       "descripcion": "Dicen las buenas lenguas que no hay tres sin cuatro y, así, tras La Romería, nos complace anunciar el advenimiento de La Belleza, la nueva propuesta escénica de Rodrigo Cuevas, la cual apunta hacia donde los sueños y lo bello se funden con lo terrenal. Junto a las...",
       "tipo": "directo",
-      "precio": 44.0,
       "visto": "2026-12-18",
       "revisado": "2026-12-11",
       "titulo_limpio": "Rodrigo Cuevas",
-      "texto": "«Rodrigo Cuevas» se celebra en Auditorio de Zaragoza el sábado 27 de febrero a las 21:00. Música en directo por la noche. Las entradas cuestan desde 44 €."
+      "texto": "«Rodrigo Cuevas» se celebra en Auditorio de Zaragoza el sábado 27 de febrero a las 21:00. Música en directo por la noche."
     },
     {
       "titulo": "Patronato",
@@ -4105,6 +4089,19 @@
       "revisado": "2026-12-11",
       "titulo_limpio": "J Teixi Band",
       "texto": "Cita en Rock & Blues Café el viernes 12 de marzo a las 21:00: «J Teixi Band». Música en directo por la noche. Se puede ir sin pagar entrada."
+    },
+    {
+      "titulo": "El Homenaje QUE Sabina SE Merece",
+      "fecha": "2027-03-12",
+      "hora": "21:00",
+      "sala": "Teatro de las Esquinas",
+      "url": "https://www.teatrodelasesquinas.com/es/programacion/c/922-el-homenaje-que-sabina-se-merece.html",
+      "imagen": "https://www.teatrodelasesquinas.com/img/image/fotos/3797.png",
+      "descripcion": "500 Noches. Sabina en las venas",
+      "tipo": "directo",
+      "visto": "2026-12-18",
+      "titulo_limpio": "El Homenaje QUE Sabina SE Merece",
+      "texto": "Cita en Teatro de las Esquinas el viernes 12 de marzo a las 21:00: «El Homenaje QUE Sabina SE Merece». Es un plan por la noche."
     },
     {
       "titulo": "500 noches",
@@ -5072,10 +5069,11 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/10/malagestion_800.webp",
       "descripcion": "Mala Gestión llega con una propuesta musical que combina punk, rock y una actitud descarada e inconformista. Con letras directas, ritmos contundentes y una personalidad arrolladora, la banda convierte cada concierto en una auténtica descarga de energía, donde la intensidad y la conexión con el público son las grandes protagonistas.",
       "tipo": "directo",
+      "precio": 17.6,
       "visto": "2026-12-18",
       "revisado": "2026-12-15",
       "titulo_limpio": "Mala Gestión",
-      "texto": "Cita en Sala Oasis el sábado 24 de abril a las 22:00: «Mala Gestión». Música en directo por la noche."
+      "texto": "Cita en Sala Oasis el sábado 24 de abril a las 22:00: «Mala Gestión». Música en directo por la noche. Entradas desde 17,60 €."
     },
     {
       "titulo": "Thomas Kretzschmar 4tet",
@@ -5714,7 +5712,7 @@
       "vacia_desde": ""
     },
     "Sala Oasis": {
-      "n": 205,
+      "n": 200,
       "error": "",
       "ultimo_ok": "2026-12-18",
       "vacia_desde": ""
@@ -5732,7 +5730,7 @@
       "vacia_desde": ""
     },
     "Rock & Blues Café": {
-      "n": 74,
+      "n": 73,
       "error": "",
       "ultimo_ok": "2026-12-18",
       "vacia_desde": ""
@@ -5768,7 +5766,7 @@
       "vacia_desde": ""
     },
     "Aragón Musical": {
-      "n": 344,
+      "n": 335,
       "error": "",
       "ultimo_ok": "2026-12-18",
       "vacia_desde": ""
@@ -5780,7 +5778,7 @@
       "vacia_desde": ""
     },
     "Green Heart": {
-      "n": 4,
+      "n": 3,
       "error": "",
       "ultimo_ok": "2026-12-18",
       "vacia_desde": ""
@@ -5804,10 +5802,10 @@
       "vacia_desde": ""
     },
     "JacksOnLive": {
-      "n": 0,
+      "n": 10,
       "error": "",
       "ultimo_ok": "2026-12-18",
-      "vacia_desde": "2026-12-18"
+      "vacia_desde": ""
     },
     "Conciertos.club": {
       "n": 111,

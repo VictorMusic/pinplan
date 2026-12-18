@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-18T19:36:34.921371",
+  "actualizado": "2026-12-18T23:17:27.968758",
   "total": 133,
   "eventos": [
     {
@@ -11,9 +11,7 @@
       "imagen": "https://conciertos.club/doc/c/2026/c_fito2026.jpg",
       "descripcion": "Rock and roll/Garage",
       "tipo": "directo",
-      "visto": "2026-12-18",
-      "titulo_limpio": "Fito & Fitipaldis - Aullidos Tour",
-      "texto": "El viernes 18 de diciembre a las 21:00, Baluarte acoge «Fito & Fitipaldis - Aullidos Tour». Música en directo por la noche."
+      "visto": "2026-12-18"
     },
     {
       "titulo": "NON Servium + Askazi",
@@ -30,9 +28,7 @@
       "artistas": [
         "NON Servium",
         "Askazi"
-      ],
-      "titulo_limpio": "NON Servium + Askazi",
-      "texto": "«NON Servium + Askazi» se celebra en Sala Totem el viernes 18 de diciembre a las 21:00. Es un plan por la noche. Entradas desde 23 €."
+      ]
     },
     {
       "titulo": "VOID FREQUENCY -2º ANIVERSARIO",
@@ -44,9 +40,7 @@
       "descripcion": "EUSKARA INICIO AGENDA DALI DISCOTECA GALERÍA FAQ CONTACTO RIDER Menu INICIO AGENDA DALI DISCOTECA GALERÍA FAQ CONTACTO RIDER Facebook Twitter Instagram Youtube VOID FREQUENCY -2º ANIVERSARIO- Entradas MUSIKAZE Hora PUERTAS: 23:59 CONCIERTO: 23:59 Precio 12€ + G.g",
       "precio": 12.0,
       "tipo": "directo",
-      "visto": "2026-12-18",
-      "titulo_limpio": "Void Frequency -2º ANIVERSARIO",
-      "texto": "«Void Frequency -2º ANIVERSARIO» se celebra en Sala Totem el viernes 18 de diciembre a las 23:59. Música en directo por la noche. Entradas desde 12 €."
+      "visto": "2026-12-18"
     },
     {
       "titulo": "KABRöNES!!! + LÉPOKA",
@@ -1966,7 +1960,7 @@
   ],
   "fuentes": {
     "La Ganzua Navarra": {
-      "n": 39,
+      "n": 38,
       "error": "",
       "ultimo_ok": "2026-12-18",
       "vacia_desde": ""
