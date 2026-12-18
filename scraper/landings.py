@@ -10,6 +10,7 @@ sumar ciudades. Desde el 14 dic 2026 las URL son planas, con la ciudad en el nom
   /conciertos-hoy-<ciudad>/                       hoy y los dos días siguientes
   /conciertos-fin-de-semana-<ciudad>/             el próximo viernes a domingo
   /salas-conciertos-<ciudad>/  y  /salas-conciertos-<ciudad>/<id>/
+  /conciertos-<ciudad>/anteriores/[<aaaa-mm>/]  histórico de conciertos ya celebrados
   /<ciudad>/                                      la app (PWA) de la ciudad, sale de app.html
   /sitemap.xml  /robots.txt  /landings.css  /404.html   (comunes)
 
@@ -17,6 +18,13 @@ Las URL anteriores (/<ciudad>/conciertos-hoy/, /<ciudad>/concierto/<slug>/…) s
 existiendo como páginas puente que redirigen a la nueva (GitHub Pages no hace 301).
 
 Para sumar una ciudad: una entrada en CIUDADES con sus ficheros de datos y su mapa.
+
+Histórico (desde el 18 dic 2026, decidido por Victor): cada concierto con página se
+guarda en historico.json con su URL. Cuando pasa, su página sigue publicada como
+«ya celebrado» (sin MusicEvent y fuera del sitemap), en vez de dar 404, y se enlaza
+desde su sala y desde /conciertos-<ciudad>/anteriores/. Si las fuentes lo quitan
+antes de su fecha (se cayó o cambió), su URL pasa a ser una página puente a la sala. historico.json lo commitea
+el bot; si se pierde, se pierden las páginas de los conciertos pasados.
 
 Google solo muestra eventos en sus resultados desde páginas de un único evento,
 así que el marcado MusicEvent va solo en las páginas de concierto.
@@ -70,7 +78,7 @@ RUTAS = {"conciertos": "conciertos-{c}", "concierto": "conciertos-{c}",
 def carpetas_ciudad(cid):
     """Carpetas de la raíz que genera cada ciudad (se borran y rehacen en cada ejecución)."""
     return sorted({v.format(c=cid) for v in RUTAS.values()} | {cid})
-COMUNES = ["sitemap.xml", "robots.txt", "landings.css", "404.html", "slugs.json"]
+COMUNES = ["sitemap.xml", "robots.txt", "landings.css", "404.html", "slugs.json", "historico.json"]
 
 DIAS = ["lunes", "martes", "miércoles", "jueves", "viernes", "sábado", "domingo"]
 MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio",
@@ -81,6 +89,12 @@ SIN_SALA = {"", "por determinar", "por confirmar"}
 ESTADO_SCHEMA = {"cancelado": "https://schema.org/EventCancelled", "aplazado": "https://schema.org/EventPostponed"}
 ESTADO_TXT = {"cancelado": "Concierto cancelado", "aplazado": "Concierto aplazado: pendiente de nueva fecha"}
 MEMORIA = "slugs.json"
+HISTORICO = "historico.json"
+# Un concierto que desaparece de las fuentes antes de la víspera de su fecha no se da
+# por celebrado (pudo caerse): su página deja de existir, como hasta ahora.
+MARGEN_VISTO = 1
+# Conciertos anteriores que se enseñan en la página de cada sala.
+ANTERIORES_SALA = 12
 
 
 # ── utilidades ──────────────────────────────────────────────────────────────
@@ -173,7 +187,7 @@ def palabras(t):
 
 # ── datos de una ciudad ─────────────────────────────────────────────────────
 class Ciudad:
-    def __init__(self, cid, conf, hoy, memoria):
+    def __init__(self, cid, conf, hoy, memoria, historico=None):
         self.id, self.conf, self.hoy = cid, conf, hoy
         self.nombre = conf["nombre"]
         self.zona = ZoneInfo(conf["zona"])
@@ -218,6 +232,56 @@ class Ciudad:
             self.dias.setdefault(ev["_d"], []).append(ev)
             if ev["_sala"]:
                 self.por_sala.setdefault(ev["_sala"]["id"], []).append(ev)
+
+        # Histórico: se apunta (o refresca) cada concierto con página; los pasados salen de aquí.
+        self.archivo = dict((historico or {}).get(cid, {}))
+        vivos = set()
+        for ev in self.eventos + self.caidos:
+            if ev["_pagina"]:
+                self.archivo[ev["_slug"]] = self.registro(ev)
+                vivos.add(ev["_slug"])
+        self.pasados, self.retirados = [], []
+        for s_, r in self.archivo.items():
+            ev = self.desde_registro(s_, r)
+            if not ev or s_ in vivos:
+                continue
+            if ev["_d"] < hoy and r.get("visto", "") >= (ev["_d"] - dt.timedelta(days=MARGEN_VISTO)).isoformat():
+                self.pasados.append(ev)
+            else:  # quitado de las fuentes antes de su fecha: su URL manda a otra página
+                self.retirados.append(ev)
+        self.pasados.sort(key=lambda x: (x["fecha"], x.get("hora") or "99:99", x["_t"].lower()))
+        self.pasados_dia, self.pasados_sala = {}, {}
+        for ev in self.pasados:
+            self.pasados_dia.setdefault(ev["_d"], []).append(ev)
+            self.pasados_sala.setdefault(ev["_sala"]["id"], []).append(ev)
+
+    def registro(self, ev):
+        """Lo que hace falta para pintar la página cuando el concierto ya haya pasado."""
+        s = ev["_sala"]
+        r = {"titulo": ev["_t"], "fecha": ev["fecha"], "hora": ev.get("hora") or "",
+             "sala": s["id"], "sala_nombre": s["nombre"], "direccion": s.get("direccion", ""),
+             "precio": ev.get("precio") if isinstance(ev.get("precio"), (int, float)) else None,
+             "tipo": ev.get("tipo") or "", "estado": ev.get("estado") or "",
+             "imagen": ev.get("imagen") if str(ev.get("imagen", "")).startswith("http") else "",
+             "artistas": [limpio(a) for a in ev.get("artistas") or []],
+             "visto": self.hoy.isoformat()}
+        return {k: v for k, v in r.items() if v not in ("", None, [])}
+
+    def desde_registro(self, slug_, r):
+        try:
+            d = dt.date.fromisoformat(r["fecha"])
+        except (KeyError, TypeError, ValueError):
+            return None
+        sala = next((s for s in self.salas if s["id"] == r.get("sala")), None)
+        if not sala:  # sala dada de baja: se conservan sus datos, sin enlace a su página
+            sala = {"id": r.get("sala", ""), "nombre": r.get("sala_nombre", ""), "direccion": r.get("direccion", ""), "_baja": True}
+        return {"titulo": r.get("titulo", ""), "_t": r.get("titulo", ""), "fecha": r["fecha"], "_d": d,
+                "hora": r.get("hora", ""), "precio": r.get("precio"), "tipo": r.get("tipo", ""),
+                "estado": r.get("estado", ""), "imagen": r.get("imagen", ""), "artistas": r.get("artistas", []),
+                "_sala": sala, "_slug": slug_, "_pagina": True, "_pasado": True}
+
+    def enlace_sala(self, s):
+        return f'<a href="{self.url("salas", s["id"])}">{e(s["nombre"])}</a>' if not s.get("_baja") else e(s["nombre"])
 
     def preparar(self, ev):
         try:
@@ -332,6 +396,8 @@ li[data-patro]:empty,div[data-patro]:empty{display:none;}
 .btn{font-size:.72rem;text-decoration:none;padding:.65rem .8rem;border:2px solid var(--text);}
 .btn.pri{background:var(--acc);border-color:var(--acc);color:var(--on);}
 .aviso{background:var(--r);color:#fff;font-family:var(--mono);font-stretch:75%;font-weight:800;text-transform:uppercase;font-size:.78rem;padding:.6rem .8rem;margin:1rem 0;}
+.aviso.pas{background:none;color:var(--subtext);border:1.5px solid var(--border);}
+.mas{font-size:.82rem;margin-top:.6rem;}
 footer{border-top:3px solid var(--text);padding:1rem 0 2.5rem;font-size:.75rem;color:var(--subtext);}
 footer .wrap{display:flex;flex-wrap:wrap;gap:.4rem 1.1rem;}
 footer a{color:var(--text);text-decoration:none;font-family:var(--mono);font-stretch:75%;font-weight:800;text-transform:uppercase;font-size:.66rem;}
@@ -419,8 +485,7 @@ def tarjeta(ev, c, con_fecha=False, con_sala=True):
     titulo = e(ev["_t"])
     t = (f'<a class="ev-t" href="{c.url("concierto", ev["_slug"])}">{titulo}</a>' if ev["_pagina"]
          else f'<span class="ev-t">{titulo}</span>')
-    sala_html = (f'<a href="{c.url("salas", ev["_sala"]["id"])}">{e(ev["_sala"]["nombre"])}</a>'
-                 if ev["_sala"] else e(c.nombre_sala(ev)))
+    sala_html = c.enlace_sala(ev["_sala"]) if ev["_sala"] else e(c.nombre_sala(ev))
     sub = fecha_larga(ev["_d"]).capitalize() if con_fecha else ""
     if con_sala:
         sub = f"{sub} · {sala_html}" if sub else sala_html
@@ -499,6 +564,8 @@ def pagina_agenda(c):
                       f'<ul class="lista">{"".join(filas)}</ul></section>')
     intro = (f"Todos los conciertos anunciados en {c.nombre}, {len(c.eventos)} en total, por fecha. "
              "Salas, bares, teatros y auditorios en un solo sitio, actualizado cuatro veces al día.")
+    if c.pasados:
+        secciones += f'<p class="mas"><a href="{c.url("concierto", "anteriores")}">Conciertos anteriores en {e(c.nombre)}</a></p>'
     cuerpo = f'<h1>Conciertos en {e(c.nombre)} {anios_txt}</h1><p class="intro">{e(intro)}</p>{secciones}'
     return pagina(c.url("conciertos"), f"Conciertos en {c.nombre} {anios_txt}: agenda completa · Pin:Plan",
                   f"Agenda de conciertos en {c.nombre} {anios_txt}: {len(c.eventos)} conciertos anunciados en salas, bares y auditorios, con fecha, hora y precio.",
@@ -536,13 +603,18 @@ def paginas_salas(c):
         if conc:  # como en la agenda: tras el 3.er concierto, o al final si hay menos
             conc.insert(min(3, len(conc)), '<li data-patro="sala"></li>')
         lista = "".join(conc)
+        previos = c.pasados_sala.get(s["id"], [])[::-1][:ANTERIORES_SALA]
+        if previos:
+            lista += (f'</ul><h2>Conciertos anteriores en {e(nombre)}</h2><ul class="lista">'
+                      + "".join(tarjeta(ev, c, con_fecha=True, con_sala=False) for ev in previos)
+                      + f'</ul><p class="mas"><a href="{c.url("concierto", "anteriores")}">Todos los conciertos anteriores en {e(c.nombre)}</a></p><ul class="lista">')
         cuerpo = (f'<p class="miga"><a href="{c.url("salas")}">Salas de {e(c.nombre)}</a> / {e(nombre)}</p>'
                   f'<h1>Conciertos en {e(nombre)}</h1><p class="intro">{e(s.get("direccion"))}, {e(c.nombre)}. {e(intro)}</p>'
                   f'{btns}<ul class="lista">{lista}</ul>')
         out[("salas", s["id"])] = pagina(
             c.url("salas", s["id"]), f"Conciertos en {nombre} ({c.nombre}) · Pin:Plan",
             f"Próximos conciertos en {nombre}, {s.get('direccion')}, {c.nombre}: fechas, horas y precios actualizados.",
-            cuerpo, ciudad=c, indexar=bool(evs))
+            cuerpo, ciudad=c, indexar=bool(evs or previos))
     filas.insert(min(3, len(filas)), '<li data-patro="salas"></li>')  # banner tras la 3.a sala
     cuerpo = (f'<h1>Salas de conciertos en {e(c.nombre)}</h1><p class="intro">Las salas, bares y auditorios con '
               f'música en directo que seguimos en {e(c.nombre)}, con sus próximos conciertos.</p><ul class="lista">{"".join(filas)}</ul>')
@@ -677,6 +749,110 @@ def pagina_concierto(ev, c):
                   ciudad=c, jsonld=jsonld, imagen=img)
 
 
+def textos_pasado(ev, c):
+    """Texto en pasado para un concierto ya celebrado. Devuelve (resumen corto, párrafo)."""
+    t, s = ev["_t"], ev["_sala"]["nombre"]
+    sem = ev["_slug"]
+    dia = fecha_larga(ev["_d"], True)
+    hora = ev.get("hora") or ""
+    a_las = f" a las {hora}" if hora else ""
+    estado = ev.get("estado")
+    if estado == "cancelado":
+        frases = [f"«{t}» estaba anunciado en {s} el {dia}{a_las}, pero se canceló."]
+    elif estado == "aplazado":
+        frases = [f"«{t}» estaba anunciado en {s} el {dia}{a_las}, pero se aplazó."]
+    else:
+        frases = [elegir([
+            f"«{t}» se celebró en {s} el {dia}{a_las}.",
+            f"El {dia}{a_las}, {s} acogió «{t}».",
+            f"«{t}» pasó por {s} el {dia}{a_las}.",
+        ], sem)]
+        p = ev.get("precio")
+        if p == 0:
+            frases.append("La entrada era libre.")
+        elif isinstance(p, (int, float)):
+            frases.append(f"Las entradas costaban {precio_txt(p).lower()}.")
+        tipo = {"tributo": "un tributo", "candlelight": "un concierto a la luz de las velas",
+                "clasica": "un concierto de música clásica", "jam": "una jam session abierta",
+                "dj": "una sesión de DJ"}.get(ev.get("tipo"))
+        if tipo:
+            frases.append(f"Fue {tipo}.")
+    resumen = " ".join(frases)
+    sigue = (f"Mira los próximos conciertos en {s} o qué hay hoy en {c.nombre}." if not ev["_sala"].get("_baja")
+             else f"Mira qué conciertos hay hoy en {c.nombre}.")
+    return resumen, resumen + " " + sigue
+
+
+AVISO_PASADO = {"cancelado": "Este concierto se canceló", "aplazado": "Este concierto se aplazó"}
+
+
+def pagina_pasado(ev, c):
+    """Concierto ya celebrado: la página sigue en su URL (no 404), sin MusicEvent y fuera del sitemap."""
+    s = ev["_sala"]
+    sala, titulo = s["nombre"], ev["_t"]
+    url = c.url("concierto", ev["_slug"])
+    resumen, parrafo = textos_pasado(ev, c)
+    donde = c.enlace_sala(s) + (f'<br>{e(s.get("direccion"))}, {e(c.nombre)}' if s.get("direccion") else f", {e(c.nombre)}")
+    filas = [("Cuándo", e(fecha_larga(ev["_d"], True).capitalize() + (f" · {ev['hora']}" if ev.get("hora") else ""))),
+             ("Dónde", donde)]
+    if precio_txt(ev.get("precio")):
+        filas.append(("Entrada", e(precio_txt(ev.get("precio")))))
+    if TIPO_TXT.get(ev.get("tipo")):
+        filas.append(("Tipo", e(TIPO_TXT[ev["tipo"]])))
+    datos_html = "".join(f"<div><dt>{k}</dt><dd>{v}</dd></div>" for k, v in filas)
+    btns = ""
+    if not s.get("_baja"):
+        btns += f'<a class="btn pri" href="{c.url("salas", s["id"])}" data-umami-event="landing-pasado-sala">Próximos conciertos en {e(sala)}</a>'
+    btns += f'<a class="btn{"" if btns else " pri"}" href="{c.url("conciertos-hoy")}" data-umami-event="landing-pasado-hoy">Conciertos hoy</a>'
+    otros = [x for x in c.pasados_dia.get(ev["_d"], []) if x is not ev][:8]
+    extra = (f'<h2>Más conciertos el {fecha_larga(ev["_d"])}</h2><ul class="lista">{"".join(tarjeta(x, c) for x in otros)}</ul>'
+             if otros else "")
+    aviso = f'<p class="aviso pas">{AVISO_PASADO.get(ev.get("estado"), "Este concierto ya se celebró")}</p>'
+    img = ev.get("imagen")
+    imagen = f'<img src="{e(img)}" alt="{e(titulo)}" referrerpolicy="no-referrer" loading="lazy">' if img else ""
+    cuerpo = (f'<article class="ficha"><p class="miga"><a href="{c.url("concierto", "anteriores")}">Conciertos anteriores en {e(c.nombre)}</a> / '
+              f'<a href="{c.url("concierto", "anteriores", ev["fecha"][:7])}">{MESES[ev["_d"].month - 1].capitalize()} {ev["_d"].year}</a></p>'
+              f'<h1>{e(titulo)}</h1>{aviso}{imagen}<p class="intro">{e(parrafo)}</p>'
+              f'<dl class="datos">{datos_html}</dl><div class="btns">{btns}</div></article>'
+              f'<div data-patro="concierto"></div>{extra}')
+    cuando = f"{ev['_d'].day} de {MESES[ev['_d'].month - 1]} de {ev['_d'].year}"
+    return pagina(url, f"{titulo} en {c.nombre} · {cuando} · {sala}", resumen, cuerpo, ciudad=c, imagen=img or None)
+
+
+def paginas_anteriores(c):
+    """Histórico: un índice por meses y una página por mes, del más reciente al más antiguo."""
+    out, meses = {}, {}
+    for ev in c.pasados:
+        meses.setdefault(ev["fecha"][:7], []).append(ev)
+    if not meses:
+        return out
+    filas = ""
+    for am in sorted(meses, reverse=True):
+        a, m = int(am[:4]), int(am[5:])
+        evs = meses[am]
+        n = len(evs)
+        filas += (f'<li class="ev"><div class="hora">{n}</div><div><a class="ev-t" href="{c.url("concierto", "anteriores", am)}">'
+                  f'{MESES[m - 1].capitalize()} {a}</a><div class="ev-s">{n} concierto{"s" if n != 1 else ""}</div></div></li>')
+        dias = {}
+        for ev in evs:
+            dias.setdefault(ev["_d"], []).append(ev)
+        bloques = "".join(bloque_dia(d, dias[d], c) for d in sorted(dias, reverse=True))
+        cuerpo = (f'<p class="miga"><a href="{c.url("concierto", "anteriores")}">Conciertos anteriores en {e(c.nombre)}</a> / {MESES[m - 1].capitalize()} {a}</p>'
+                  f'<h1>Conciertos en {e(c.nombre)} en {MESES[m - 1]} de {a}</h1>'
+                  f'<p class="intro">Los {n} conciertos que se celebraron en {e(c.nombre)} en {MESES[m - 1]} de {a}, día a día. '
+                  f'Para lo que viene, mira la <a href="{c.url("conciertos")}">agenda completa</a>.</p>{bloques}')
+        out[("concierto", "anteriores", am)] = pagina(
+            c.url("concierto", "anteriores", am), f"Conciertos en {c.nombre} en {MESES[m - 1]} de {a} · Pin:Plan",
+            f"Los {n} conciertos que hubo en {c.nombre} en {MESES[m - 1]} de {a}: salas, fechas y artistas.", cuerpo, ciudad=c)
+    cuerpo = (f'<h1>Conciertos anteriores en {e(c.nombre)}</h1>'
+              f'<p class="intro">Los conciertos que ya se celebraron en {e(c.nombre)}, mes a mes. '
+              f'Para lo que viene, mira la <a href="{c.url("conciertos")}">agenda completa</a>.</p><ul class="lista">{filas}</ul>')
+    out[("concierto", "anteriores")] = pagina(
+        c.url("concierto", "anteriores"), f"Conciertos anteriores en {c.nombre} · Pin:Plan",
+        f"Histórico de conciertos en {c.nombre}, mes a mes: los que ya se celebraron en sus salas, bares y auditorios.", cuerpo, ciudad=c)
+    return out
+
+
 def event_id(ev):
     """Mismo id que eventId() de index.html (sobre el título original), para abrir
     la ficha en la app. JS trabaja en unidades UTF-16: se replica con utf-16-le."""
@@ -758,23 +934,43 @@ def generar(hoy=None):
         memoria = json.loads((RAIZ / MEMORIA).read_text(encoding="utf-8"))
     except (OSError, ValueError):
         memoria = {}
-    ficheros, puentes, nueva_memoria = {}, {}, {}
+    try:
+        historico = json.loads((RAIZ / HISTORICO).read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        historico = {}
+    ficheros, puentes, nueva_memoria, nuevo_historico, fuera_sitemap = {}, {}, {}, dict(historico), set()
     for cid, conf in CIUDADES.items():
         if not (RAIZ / conf["eventos"]).exists():  # ciudad nueva cuyo scraper aún no ha corrido
             print(f"Sin {conf['eventos']}: {cid} no se genera")
             continue
         dia = hoy or dt.datetime.now(ZoneInfo(conf["zona"])).date()
-        c = Ciudad(cid, conf, dia, memoria)
+        c = Ciudad(cid, conf, dia, memoria, historico)
         nuevas = {("conciertos-hoy",): pagina_hoy(c), ("conciertos-fin-de-semana",): pagina_finde(c),
                   ("conciertos",): pagina_agenda(c)}
         nuevas.update(paginas_salas(c))
-        for ev in c.eventos + c.caidos:
+        for ev in c.pasados:
+            nuevas[("concierto", ev["_slug"])] = pagina_pasado(ev, c)
+            fuera_sitemap.add(c.url("concierto", ev["_slug"]))
+        for ev in c.eventos + c.caidos:  # si un slug está vivo y archivado, gana el vivo
             if ev["_pagina"]:
                 nuevas[("concierto", ev["_slug"])] = pagina_concierto(ev, c)
         for partes, contenido in nuevas.items():
             ficheros[c.url(*partes)] = contenido
             if cid in CON_URL_VIEJAS:
                 puentes[c.url_vieja(*partes)] = pagina_puente(c.url(*partes))
+        # Conciertos que las fuentes quitaron antes de su fecha: su URL manda a la sala (o a la
+        # agenda), para que no dé 404. Puentes: fuera del sitemap.
+        for ev in c.retirados:
+            # si sigue anunciado ese día con otra URL (cambió de sala o de título), a esa ficha
+            mismo = next((x for x in c.dias.get(ev["_d"], []) if x["_pagina"] and palabras(x["_t"]) & palabras(ev["_t"])), None)
+            destino = (c.url("concierto", mismo["_slug"]) if mismo
+                       else c.url("salas", ev["_sala"]["id"]) if not ev["_sala"].get("_baja") else c.url("conciertos"))
+            puentes[c.url("concierto", ev["_slug"])] = pagina_puente(destino)
+            if cid in CON_URL_VIEJAS:
+                puentes[c.url_vieja("concierto", ev["_slug"])] = pagina_puente(destino)
+        for partes, contenido in paginas_anteriores(c).items():  # páginas nuevas: sin puente
+            ficheros[c.url(*partes)] = contenido
+        nuevo_historico[cid] = dict(sorted(c.archivo.items(), key=lambda kv: (kv[1].get("fecha", ""), kv[0])))
         puentes[conf["app"]] = pagina_app(c)  # antes de borrar nada; tampoco va al sitemap
         nueva_memoria[cid] = dict(sorted(c.memoria.items()))
         anotar_eventos(c)
@@ -787,7 +983,7 @@ def generar(hoy=None):
         p.write_text(contenido, encoding="utf-8")
 
     urls = ([f"{SITIO}/"] + [SITIO + conf["app"] for conf in CIUDADES.values()]
-            + [SITIO + r for r, cont in ficheros.items() if 'content="noindex' not in cont])
+            + [SITIO + r for r, cont in ficheros.items() if 'content="noindex' not in cont and r not in fuera_sitemap])
     sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     sm += [f"<url><loc>{html.escape(u)}</loc></url>" for u in urls] + ["</urlset>"]
     (RAIZ / "sitemap.xml").write_text("\n".join(sm) + "\n", encoding="utf-8")
@@ -796,9 +992,14 @@ def generar(hoy=None):
     # GitHub Pages sirve 404.html en cualquier ruta que no existe, p. ej. un concierto ya pasado
     (RAIZ / "404.html").write_text(pagina_404(), encoding="utf-8")
     (RAIZ / MEMORIA).write_text(json.dumps(nueva_memoria, ensure_ascii=False, indent=0) + "\n", encoding="utf-8")
+    tmp = RAIZ / (HISTORICO + ".tmp")  # escritura atómica: si se corta a medias, se pierde el histórico
+    tmp.write_text(json.dumps(nuevo_historico, ensure_ascii=False, indent=0) + "\n", encoding="utf-8")
+    os.replace(tmp, RAIZ / HISTORICO)
 
     n_conc = sum(1 for r in ficheros if r.count("/") == 3 and r.startswith("/conciertos-") and not r.startswith(("/conciertos-hoy-", "/conciertos-fin-de-semana-")))
-    print(f"Landings: {len(ficheros)} páginas ({n_conc} conciertos) en {len(CIUDADES)} ciudad(es), {len(urls)} URL en sitemap.xml")
+    n_pas = len(fuera_sitemap)
+    n_conc -= n_pas + sum(1 for r in ficheros if r.endswith("/anteriores/"))
+    print(f"Landings: {len(ficheros)} páginas ({n_conc} conciertos, {n_pas} ya celebrados) en {len(CIUDADES)} ciudad(es), {len(urls)} URL en sitemap.xml")
 
 
 if __name__ == "__main__":

@@ -1,0 +1,243 @@
+{
+"pamplona": {
+"2026-12-17-fernando-costa-zentral": {
+"titulo": "Fernando Costa",
+"fecha": "2026-12-17",
+"hora": "20:00",
+"sala": "zentral",
+"sala_nombre": "Zentral",
+"direccion": "Burguen plaza, Pamplona",
+"precio": 25.0,
+"imagen": "https://doc.conciertos.club/doc/c/2026/fernandoco_20261217.jpg",
+"visto": "2026-12-17"
+},
+"2026-12-17-fernandocosta-zentral": {
+"titulo": "Fernandocosta",
+"fecha": "2026-12-17",
+"hora": "20:00",
+"sala": "zentral",
+"sala_nombre": "Zentral",
+"direccion": "Burguen plaza, Pamplona",
+"precio": 25.0,
+"imagen": "https://doc.conciertos.club/doc/c/2026/fernandoco_20261217.jpg",
+"visto": "2026-12-15"
+},
+"2026-12-17-orquesta-sinfonica-de-navarra-baluarte": {
+"titulo": "Orquesta Sinfónica de Navarra",
+"fecha": "2026-12-17",
+"hora": "19:30",
+"sala": "baluarte",
+"sala_nombre": "Baluarte",
+"direccion": "Plaza del Baluarte, Pamplona",
+"imagen": "https://www.baluarte.com/medios/788cf46ef6b3612e352e83d03693b43c.jpg",
+"visto": "2026-12-17"
+}
+},
+"zaragoza": {
+"2026-12-13-brenno-ambrosini-auditorio": {
+"titulo": "Brenno Ambrosini",
+"fecha": "2026-12-13",
+"hora": "19:30",
+"sala": "auditorio",
+"sala_nombre": "Auditorio de Zaragoza",
+"direccion": "C. de Eduardo Ibarra, 3",
+"imagen": "https://auditoriozaragoza.com/wp-content/uploads/2026/01/BRENNO-AMBROSINI-scaled-e1769776901755-wpv_400x400_center_center.jpg",
+"visto": "2026-12-13"
+},
+"2026-12-13-desconcierto-con-ester-vallejo-sala-lopez": {
+"titulo": "Desconcierto con Ester Vallejo",
+"fecha": "2026-12-13",
+"hora": "18:00",
+"sala": "sala-lopez",
+"sala_nombre": "Sala López",
+"direccion": "C. de Sixto Celorrio, 2",
+"precio": 10.5,
+"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/11/event_l_images-6.jpeg",
+"visto": "2026-12-13"
+},
+"2026-12-13-lo-mejor-de-hans-zimmer-candlelight-acuario-zaragoza": {
+"titulo": "Lo Mejor de Hans Zimmer. Candlelight",
+"fecha": "2026-12-13",
+"hora": "18:30",
+"sala": "acuario-zaragoza",
+"sala_nombre": "Acuario de Zaragoza",
+"direccion": "Expo Zaragoza 2008",
+"precio": 29.0,
+"tipo": "candlelight",
+"imagen": "https://applications-media.feverup.com/image/upload/f_auto,w_550,h_550/fever2/plan/photo/5c755a1c-0b29-11f0-827c-a2cfe8261701.jpg",
+"visto": "2026-12-13"
+},
+"2026-12-13-noe-the-bobifaces-rock-blues": {
+"titulo": "NOE & the Bobifaces",
+"fecha": "2026-12-13",
+"hora": "20:00",
+"sala": "rock-blues",
+"sala_nombre": "Rock & Blues Café",
+"direccion": "C. del Cuatro de Agosto, 5",
+"precio": 0.0,
+"imagen": "https://doc.conciertos.club/doc/c/2026/noethebobi_20261213.jpg",
+"visto": "2026-12-13"
+},
+"2026-12-13-the-soulful-trio-corazon-verde": {
+"titulo": "The Soulful Trio",
+"fecha": "2026-12-13",
+"hora": "19:30",
+"sala": "corazon-verde",
+"sala_nombre": "El Corazón Verde",
+"direccion": "C. de África, 8",
+"precio": 12.0,
+"imagen": "https://doc.conciertos.club/doc/c/2026/thesoulfultr_20261213.jpg",
+"visto": "2026-12-13"
+},
+"2026-12-14-camerata-virtuosi-auditorio": {
+"titulo": "Camerata Virtuosi",
+"fecha": "2026-12-14",
+"hora": "19:30",
+"sala": "auditorio",
+"sala_nombre": "Auditorio de Zaragoza",
+"direccion": "C. de Eduardo Ibarra, 3",
+"tipo": "clasica",
+"imagen": "https://auditoriozaragoza.com/wp-content/uploads/2026/08/camerata-virtuosi-wpv_400x400_center_center.jpg",
+"visto": "2026-12-14"
+},
+"2026-12-14-cyril-kamer-sala-oasis": {
+"titulo": "Cyril Kamer",
+"fecha": "2026-12-14",
+"hora": "22:00",
+"sala": "sala-oasis",
+"sala_nombre": "Sala Oasis",
+"direccion": "C. de Basilio Boggiero, 28",
+"imagen": "https://doc.conciertos.club/doc/c/2026/cyrilkamer_20261214.jpg",
+"visto": "2026-12-14"
+},
+"2026-12-17-jambass-rock-blues": {
+"titulo": "Jambass",
+"fecha": "2026-12-17",
+"hora": "21:00",
+"sala": "rock-blues",
+"sala_nombre": "Rock & Blues Café",
+"direccion": "C. del Cuatro de Agosto, 5",
+"precio": 0.0,
+"tipo": "tributo",
+"imagen": "https://doc.conciertos.club/doc/c/2026/jambass_20261217.jpg",
+"visto": "2026-12-17"
+},
+"2026-12-17-open-piano-trio-elian-cc-universidad": {
+"titulo": "Open Piano. Trío Elián",
+"fecha": "2026-12-17",
+"hora": "19:00",
+"sala": "cc-universidad",
+"sala_nombre": "Centro Cívico Universidad",
+"direccion": "C. Violante de Hungría",
+"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/11/event_l_Open_piano._EliC3A1n.jpg",
+"visto": "2026-12-17"
+},
+"2026-12-18-fernandocosta-auditorio": {
+"titulo": "Fernandocosta",
+"fecha": "2026-12-18",
+"hora": "21:00",
+"sala": "auditorio",
+"sala_nombre": "Auditorio de Zaragoza",
+"direccion": "C. de Eduardo Ibarra, 3",
+"imagen": "https://s3.eu-central-1.amazonaws.com/images.jacksonlive.es/upload/concerts/hd/446021763393457.jpg",
+"visto": "2026-12-13"
+},
+"2026-12-26-vertical-moliner7-terraza": {
+"titulo": "Vertical",
+"fecha": "2026-12-26",
+"hora": "12:30",
+"sala": "moliner7-terraza",
+"sala_nombre": "Moliner7 Terraza",
+"direccion": "Parque Castillo Palomar",
+"visto": "2026-12-13"
+},
+"2026-12-27-songs-shane-sang-moliner7-terraza": {
+"titulo": "Songs Shane Sang",
+"fecha": "2026-12-27",
+"hora": "12:30",
+"sala": "moliner7-terraza",
+"sala_nombre": "Moliner7 Terraza",
+"direccion": "Parque Castillo Palomar",
+"visto": "2026-12-13"
+},
+"2027-04-02-barry-b-sala-oasis": {
+"titulo": "Barry B",
+"fecha": "2027-04-02",
+"hora": "22:00",
+"sala": "sala-oasis",
+"sala_nombre": "Sala Oasis",
+"direccion": "C. de Basilio Boggiero, 28",
+"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/02/Barry-B.-Sala-Lopez-de-Zaragoza-20226.-Foto-de-Alejandro-Meavilla-para-Aragon-Musical-100.jpg",
+"visto": "2026-12-14"
+},
+"2027-04-05-mda-sala-oasis": {
+"titulo": "Mda",
+"fecha": "2027-04-05",
+"hora": "22:00",
+"sala": "sala-oasis",
+"sala_nombre": "Sala Oasis",
+"direccion": "C. de Basilio Boggiero, 28",
+"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/11/MDA-scaled-1-e1793991289240.jpg",
+"visto": "2026-12-14"
+},
+"2027-04-23-marwan-sala-oasis": {
+"titulo": "Marwán",
+"fecha": "2027-04-23",
+"hora": "22:00",
+"sala": "sala-oasis",
+"sala_nombre": "Sala Oasis",
+"direccion": "C. de Basilio Boggiero, 28",
+"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2018/09/343401_description_Marwan_foto1_169_JPG_baja.jpg",
+"visto": "2026-12-14"
+},
+"2027-04-24-ana-carla-maza-sala-oasis": {
+"titulo": "Ana Carla Maza",
+"fecha": "2027-04-24",
+"hora": "22:00",
+"sala": "sala-oasis",
+"sala_nombre": "Sala Oasis",
+"direccion": "C. de Basilio Boggiero, 28",
+"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/11/ANA-CARLA-MAZA-e1793991240730.jpg",
+"visto": "2026-12-14"
+},
+"2027-05-02-estados-de-animo-sala-oasis": {
+"titulo": "Estados De Ánimo",
+"fecha": "2027-05-02",
+"hora": "22:00",
+"sala": "sala-oasis",
+"sala_nombre": "Sala Oasis",
+"direccion": "C. de Basilio Boggiero, 28",
+"visto": "2026-12-14"
+},
+"2027-05-22-los-punsetes-sala-oasis": {
+"titulo": "Los Punsetes",
+"fecha": "2027-05-22",
+"hora": "22:00",
+"sala": "sala-oasis",
+"sala_nombre": "Sala Oasis",
+"direccion": "C. de Basilio Boggiero, 28",
+"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2017/12/Los-Punsetes.jpg",
+"visto": "2026-12-14"
+},
+"2027-05-24-rata-blanca-sala-oasis": {
+"titulo": "Rata Blanca",
+"fecha": "2027-05-24",
+"hora": "22:00",
+"sala": "sala-oasis",
+"sala_nombre": "Sala Oasis",
+"direccion": "C. de Basilio Boggiero, 28",
+"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/11/Rata-Blanca.jpg",
+"visto": "2026-12-14"
+},
+"2027-05-30-burning-sala-oasis": {
+"titulo": "Burning",
+"fecha": "2027-05-30",
+"hora": "22:00",
+"sala": "sala-oasis",
+"sala_nombre": "Sala Oasis",
+"direccion": "C. de Basilio Boggiero, 28",
+"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/10/burning-e1792148427693.jpg",
+"visto": "2026-12-14"
+}
+}
+}
