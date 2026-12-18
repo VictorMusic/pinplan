@@ -533,7 +533,7 @@
 "sala_nombre": "Zentral",
 "direccion": "Burguen plaza, Pamplona",
 "tipo": "directo",
-"imagen": "https://www.zentralpamplona.com/sites/default/files/styles/events_home_list/public/2026-11/banner%20lndc.jpg?itok=N6whJBOI",
+"imagen": "https://doc.conciertos.club/doc/c/2026/poster-1797600384.jpg",
 "visto": "2026-12-18"
 },
 "2027-01-17-johann-strauss-gran-concierto-de-ano-nuevo-baluarte": {
@@ -1599,6 +1599,7 @@
 "2027-06-06-erramun-martikorena-navarra-arena": {
 "titulo": "Erramun Martikorena",
 "fecha": "2027-06-06",
+"hora": "19:00",
 "sala": "navarra-arena",
 "sala_nombre": "Navarra Arena",
 "direccion": "Calle Aizagerria, 1, Pamplona",
@@ -4770,6 +4771,7 @@
 "sala": "sala-lopez",
 "sala_nombre": "Sala López",
 "direccion": "C. de Sixto Celorrio, 2",
+"precio": 18.0,
 "tipo": "directo",
 "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/09/Balkan-Paradise-Orchestra-e1788975661563.avif",
 "visto": "2026-12-18"
@@ -5649,6 +5651,18 @@
 "direccion": "C. Mayor, 10",
 "tipo": "directo",
 "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/12/b00d21b40026.webp",
+"visto": "2026-12-18"
+},
+"2027-04-17-morodo-okoume-lions-sala-lopez": {
+"titulo": "Morodo & Okoumé Lions",
+"fecha": "2027-04-17",
+"hora": "20:00",
+"sala": "sala-lopez",
+"sala_nombre": "Sala López",
+"direccion": "C. de Sixto Celorrio, 2",
+"precio": 15.0,
+"tipo": "directo",
+"imagen": "https://salalopez.com/wp-content/uploads/2026/12/Morodo_ZGZ_HZ_Nueva_Fecha.jpg",
 "visto": "2026-12-18"
 },
 "2027-04-18-andreu-domenech-4tet-rock-blues": {

@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-18T10:40:45.923278",
+  "actualizado": "2026-12-18T13:39:53.178755",
   "total": 133,
   "eventos": [
     {
@@ -585,12 +585,11 @@
       "fecha": "2027-01-16",
       "hora": "21:00",
       "sala": "Zentral",
-      "url": "https://www.zentralpamplona.com/es/agenda/los-ninos-del-caminito",
-      "imagen": "https://www.zentralpamplona.com/sites/default/files/styles/events_home_list/public/2026-11/banner%20lndc.jpg?itok=N6whJBOI",
-      "descripcion": "Sin duda uno de los grupos con mas proyección del momento dentro del rap español, traen su inconfundible sonido maquetero propio de la sierra de Madrid, en un show cargado de energía y autenticidad.Una cita que no puedes perderte.",
+      "url": "https://conciertos.club/navarra-pamplona-iruna/conciertos/133891-los-ninos-del-caminito",
+      "imagen": "https://doc.conciertos.club/doc/c/2026/poster-1797600384.jpg",
+      "descripcion": "Hip-Hop",
       "tipo": "directo",
       "visto": "2026-12-18",
-      "revisado": "2026-12-14",
       "titulo_limpio": "Los Niños del Caminito",
       "texto": "El sábado 16 de enero a las 21:00, Zentral acoge «Los Niños del Caminito». Música en directo por la noche."
     },
@@ -1918,7 +1917,7 @@
     {
       "titulo": "Erramun Martikorena",
       "fecha": "2027-06-06",
-      "hora": "",
+      "hora": "19:00",
       "sala": "Navarra Arena",
       "url": "https://www.navarrarena.com/es/agenda/2027-06-06/erramun-martikorena",
       "imagen": "https://www.navarrarena.com/sites/default/files/styles/listados_agenda/public/2026-12/erramun%20800%20x%201075.jpg.webp?itok=Vshigq7b",
@@ -1926,7 +1925,7 @@
       "tipo": "directo",
       "visto": "2026-12-18",
       "titulo_limpio": "Erramun Martikorena",
-      "texto": "«Erramun Martikorena» llega a Navarra Arena el domingo 6 de junio."
+      "texto": "«Erramun Martikorena» llega a Navarra Arena el domingo 6 de junio a las 19:00. Música en directo por la tarde."
     },
     {
       "titulo": "Orquesta Sinfónica de Navarra",
@@ -1973,7 +1972,7 @@
       "vacia_desde": ""
     },
     "Conciertos.club Pamplona": {
-      "n": 36,
+      "n": 37,
       "error": "",
       "ultimo_ok": "2026-12-18",
       "vacia_desde": ""

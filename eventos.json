@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-18T10:40:19.273230",
-  "total": 393,
+  "actualizado": "2026-12-18T13:39:30.727174",
+  "total": 394,
   "eventos": [
     {
       "titulo": "Gracias, Balsa",
@@ -3782,10 +3782,11 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/09/Balkan-Paradise-Orchestra-e1788975661563.avif",
       "descripcion": "🌟 ¡Balkan Paradise Orchestra llega hasta Zaragoza con nueva gira! Qué vas a disfrutar 🎤 Un directo de Balkan Paradise Orchestra en Zaragoza 👉 Un concierto lleno de energía y emoción 🎵 Una noche única en una de las mejores salas de la ciudad Información 📅 Fecha: 4 de marzo de 2027 🕐 Horario: -",
       "tipo": "directo",
+      "precio": 18.0,
       "visto": "2026-12-18",
       "revisado": "2026-12-11",
       "titulo_limpio": "Balkan Paradise Orchestra",
-      "texto": "«Balkan Paradise Orchestra» se celebra en Sala López el jueves 4 de marzo a las 20:30. Música en directo por la noche."
+      "texto": "«Balkan Paradise Orchestra» se celebra en Sala López el jueves 4 de marzo a las 20:30. Música en directo por la noche. Entradas desde 18 €."
     },
     {
       "titulo": "Leif De Leeuw Band",
@@ -4827,6 +4828,20 @@
       "texto": "«Rulo Y La Contrabanda» llega a Sala Oasis el viernes 16 de abril a las 22:00. Es un plan por la noche."
     },
     {
+      "titulo": "Morodo & Okoumé Lions",
+      "fecha": "2027-04-17",
+      "hora": "20:00",
+      "sala": "Sala López",
+      "url": "https://entradas.vitaminproducciones.com/web/?menu=1162&pagina=entradas&item=62711&siteID=vitamin&&lang=gl&siteID=vitamin&textoLegal=",
+      "imagen": "https://salalopez.com/wp-content/uploads/2026/12/Morodo_ZGZ_HZ_Nueva_Fecha.jpg",
+      "descripcion": "",
+      "precio": 15.0,
+      "tipo": "directo",
+      "visto": "2026-12-18",
+      "titulo_limpio": "Morodo & Okoumé Lions",
+      "texto": "«Morodo & Okoumé Lions» se celebra en Sala López el sábado 17 de abril a las 20:00. Es un plan por la noche. Las entradas cuestan desde 15 €."
+    },
+    {
       "titulo": "Ashley Sherlock",
       "fecha": "2027-04-17",
       "hora": "21:00",
@@ -5650,7 +5665,7 @@
       "vacia_desde": ""
     },
     "Sala López": {
-      "n": 24,
+      "n": 26,
       "error": "",
       "ultimo_ok": "2026-12-18",
       "vacia_desde": ""
@@ -5722,7 +5737,7 @@
       "vacia_desde": ""
     },
     "Green Heart": {
-      "n": 3,
+      "n": 4,
       "error": "",
       "ultimo_ok": "2026-12-18",
       "vacia_desde": ""
