@@ -4427,6 +4427,7 @@
 "sala": "rock-blues",
 "sala_nombre": "Rock & Blues Café",
 "direccion": "C. del Cuatro de Agosto, 5",
+"precio": 18.0,
 "tipo": "directo",
 "imagen": "https://www.sweetcaroline.app/backoffice/eventos/20-02-2027-LOS-ESTANQUES/foto.jpg",
 "visto": "2026-12-18"
@@ -4712,6 +4713,7 @@
 "sala": "auditorio",
 "sala_nombre": "Auditorio de Zaragoza",
 "direccion": "C. de Eduardo Ibarra, 3",
+"precio": 44.0,
 "tipo": "directo",
 "imagen": "https://auditoriozaragoza.com/wp-content/uploads/2026/06/RODRIGO-CUEVAS-HORIZONTAL-MULTIUSOS-wpv_400x400_center_center.png",
 "visto": "2026-12-18"

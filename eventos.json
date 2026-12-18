@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-18T16:38:35.999336",
+  "actualizado": "2026-12-18T19:36:11.882679",
   "total": 397,
   "eventos": [
     {
@@ -3293,10 +3293,11 @@
       "imagen": "https://www.sweetcaroline.app/backoffice/eventos/20-02-2027-LOS-ESTANQUES/foto.jpg",
       "descripcion": "Hay bandas que siguen su propio camino. Como esos barcos que van rompiendo el hielo en el Ártico, avanzando sin freno y mirando siempre hacia adelante. Los Estanques es una de ellas, quizá la que más. Ajeno a cualquier elemento que no sea habitar su propio universo, el cuarteto ha suscrito un compromiso irrenunciable con la creatividad, el tesón y el amor a la música.",
       "tipo": "directo",
+      "precio": 18.0,
       "visto": "2026-12-18",
       "revisado": "2026-12-11",
       "titulo_limpio": "Los Estanques",
-      "texto": "«Los Estanques» se celebra en Rock & Blues Café el sábado 20 de febrero a las 21:00. Música en directo por la noche."
+      "texto": "«Los Estanques» se celebra en Rock & Blues Café el sábado 20 de febrero a las 21:00. Música en directo por la noche. Entradas desde 18 €."
     },
     {
       "titulo": "Lendakaris Muertos",
@@ -3665,10 +3666,11 @@
       "imagen": "https://auditoriozaragoza.com/wp-content/uploads/2026/06/RODRIGO-CUEVAS-HORIZONTAL-MULTIUSOS-wpv_400x400_center_center.png",
       "descripcion": "Dicen las buenas lenguas que no hay tres sin cuatro y, así, tras La Romería, nos complace anunciar el advenimiento de La Belleza, la nueva propuesta escénica de Rodrigo Cuevas, la cual apunta hacia donde los sueños y lo bello se funden con lo terrenal. Junto a las...",
       "tipo": "directo",
+      "precio": 44.0,
       "visto": "2026-12-18",
       "revisado": "2026-12-11",
       "titulo_limpio": "Rodrigo Cuevas",
-      "texto": "«Rodrigo Cuevas» se celebra en Auditorio de Zaragoza el sábado 27 de febrero a las 21:00. Música en directo por la noche."
+      "texto": "«Rodrigo Cuevas» se celebra en Auditorio de Zaragoza el sábado 27 de febrero a las 21:00. Música en directo por la noche. Las entradas cuestan desde 44 €."
     },
     {
       "titulo": "Patronato",
@@ -5802,10 +5804,10 @@
       "vacia_desde": ""
     },
     "JacksOnLive": {
-      "n": 10,
+      "n": 0,
       "error": "",
       "ultimo_ok": "2026-12-18",
-      "vacia_desde": ""
+      "vacia_desde": "2026-12-18"
     },
     "Conciertos.club": {
       "n": 111,
