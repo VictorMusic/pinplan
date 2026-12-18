@@ -1644,6 +1644,15 @@
 "molan",
 "zaragoza"
 ]
+},
+{
+"slug": "2027-01-31-odisea-film-symphony-orchestra-auditorio",
+"palabras": [
+"film",
+"odisea",
+"orchestra",
+"symphony"
+]
 }
 ],
 "2027-01-31|rock-blues": [
@@ -2888,6 +2897,18 @@
 ]
 }
 ],
+"2027-04-03|auditorio": [
+{
+"slug": "2027-04-03-la-musica-de-las-galaxias-film-symphony-orchestra-auditorio",
+"palabras": [
+"film",
+"galaxias",
+"musica",
+"orchestra",
+"symphony"
+]
+}
+],
 "2027-04-03|la-casa-del-loco": [
 {
 "slug": "2027-04-03-iberia-sumergida-la-casa-del-loco",
@@ -3576,6 +3597,16 @@
 "palabras": [
 "june",
 "sunday"
+]
+}
+],
+"2027-05-29|auditorio": [
+{
+"slug": "2027-05-29-una-noche-con-los-tres-tenores-auditorio",
+"palabras": [
+"noche",
+"tenores",
+"tres"
 ]
 }
 ],

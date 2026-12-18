@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-18T13:39:30.727174",
-  "total": 394,
+  "actualizado": "2026-12-18T16:38:35.999336",
+  "total": 397,
   "eventos": [
     {
       "titulo": "Gracias, Balsa",
@@ -2510,6 +2510,20 @@
       "texto": "Cita en Acuario de Zaragoza el domingo 31 de enero a las 16:30: «Disney Journeys. Candlelight». Música en directo por la tarde. Entradas desde 23 €. Es un concierto a la luz de las velas."
     },
     {
+      "titulo": "Odisea. Film Symphony Orchestra",
+      "fecha": "2027-01-31",
+      "hora": "18:30",
+      "sala": "Auditorio de Zaragoza",
+      "url": "https://auditoriozaragoza.com/programacion/odisea-film-symphony-orchestra/",
+      "imagen": "https://auditoriozaragoza.com/wp-content/uploads/2026/12/768X600_odisea-wpv_400x400_center_center.jpg",
+      "descripcion": "Prepárate para vivir una aventura inolvidable. Film Symphony Orchestra presenta ODISEA, su nueva gran gira de conciertos bajo la dirección de Constantino Martínez-Orts: un viaje emocionante a través de las bandas sonoras que nos hicieron soñar, viajar, emocionarnos y creer en lo imposible. Revive la magia de El...",
+      "tipo": "clasica",
+      "visto": "2026-12-18",
+      "revisado": "2026-12-18",
+      "titulo_limpio": "Odisea. Film Symphony Orchestra",
+      "texto": "«Odisea. Film Symphony Orchestra» se celebra en Auditorio de Zaragoza el domingo 31 de enero a las 18:30. Es un plan por la tarde. Es música clásica."
+    },
+    {
       "titulo": "Molan Los 90 Festival Zaragoza",
       "fecha": "2027-01-31",
       "hora": "20:00",
@@ -3782,11 +3796,10 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/09/Balkan-Paradise-Orchestra-e1788975661563.avif",
       "descripcion": "🌟 ¡Balkan Paradise Orchestra llega hasta Zaragoza con nueva gira! Qué vas a disfrutar 🎤 Un directo de Balkan Paradise Orchestra en Zaragoza 👉 Un concierto lleno de energía y emoción 🎵 Una noche única en una de las mejores salas de la ciudad Información 📅 Fecha: 4 de marzo de 2027 🕐 Horario: -",
       "tipo": "directo",
-      "precio": 18.0,
       "visto": "2026-12-18",
       "revisado": "2026-12-11",
       "titulo_limpio": "Balkan Paradise Orchestra",
-      "texto": "«Balkan Paradise Orchestra» se celebra en Sala López el jueves 4 de marzo a las 20:30. Música en directo por la noche. Entradas desde 18 €."
+      "texto": "«Balkan Paradise Orchestra» se celebra en Sala López el jueves 4 de marzo a las 20:30. Música en directo por la noche."
     },
     {
       "titulo": "Leif De Leeuw Band",
@@ -4506,6 +4519,20 @@
       "revisado": "2026-12-11",
       "titulo_limpio": "La Azotea",
       "texto": "El viernes 2 de abril a las 21:00, La Lata de Bombillas acoge «La Azotea». Música en directo por la noche."
+    },
+    {
+      "titulo": "La Música de las Galaxias. FILM SYMPHONY ORCHESTRA",
+      "fecha": "2027-04-03",
+      "hora": "19:00",
+      "sala": "Auditorio de Zaragoza",
+      "url": "https://auditoriozaragoza.com/programacion/la-musica-de-las-galaxias-film-symphony-orchestra/",
+      "imagen": "https://auditoriozaragoza.com/wp-content/uploads/2026/12/768X600_galaxias-wpv_400x400_center_center.jpg",
+      "descripcion": "LA MÚSICA DE LAS GALAXIAS Celebrando 50 años de Star Wars Cierra los ojos. Escucha esa primera nota… y de pronto estás en otra galaxia. Film Symphony Orchestra celebra el 50 aniversario de Star Wars con una propuesta única que recorrerá los principales auditorios de España. Un viaje...",
+      "tipo": "clasica",
+      "visto": "2026-12-18",
+      "revisado": "2026-12-18",
+      "titulo_limpio": "La Música de las Galaxias. Film Symphony Orchestra",
+      "texto": "«La Música de las Galaxias. Film Symphony Orchestra» llega a Auditorio de Zaragoza el sábado 3 de abril a las 19:00. Es un plan por la tarde. Es música clásica."
     },
     {
       "titulo": "Foyone",
@@ -5546,6 +5573,20 @@
       "texto": "El sábado 29 de mayo a las 19:00, Sala López acoge «Mescalina Homenaje Grandes Bandas de los 80». Música en directo por la tarde. Entradas desde 19,25 €."
     },
     {
+      "titulo": "Una noche con los tres tenores",
+      "fecha": "2027-05-29",
+      "hora": "19:00",
+      "sala": "Auditorio de Zaragoza",
+      "url": "https://auditoriozaragoza.com/programacion/una-noche-con-los-tres-tenores/",
+      "imagen": "https://auditoriozaragoza.com/wp-content/uploads/2026/12/768X600_3-tenores-wpv_400x400_center_center.jpg",
+      "descripcion": "Tres voces extraordinarias. Una gran orquesta. Las melodías que han emocionado al mundo. Una noche con LOS 3 TENORES recupera el espíritu de los legendarios conciertos de Pavarotti, Domingo y Carreras en una espectacular gala protagonizada por tres grandes tenores y la Gran Orquesta Sinfónica del Bel Canto....",
+      "tipo": "directo",
+      "visto": "2026-12-18",
+      "revisado": "2026-12-18",
+      "titulo_limpio": "Una noche con los tres tenores",
+      "texto": "«Una noche con los tres tenores» llega a Auditorio de Zaragoza el sábado 29 de mayo a las 19:00. Música en directo por la tarde."
+    },
+    {
       "titulo": "Los Delinqüentes",
       "fecha": "2027-05-29",
       "hora": "20:00",
@@ -5701,7 +5742,7 @@
       "vacia_desde": ""
     },
     "Auditorio Zaragoza": {
-      "n": 77,
+      "n": 80,
       "error": "",
       "ultimo_ok": "2026-12-18",
       "vacia_desde": ""

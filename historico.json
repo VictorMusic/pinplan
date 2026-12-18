@@ -3770,6 +3770,17 @@
 "imagen": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/molan-los-90-zaragoza-2027.jpg",
 "visto": "2026-12-18"
 },
+"2027-01-31-odisea-film-symphony-orchestra-auditorio": {
+"titulo": "Odisea. Film Symphony Orchestra",
+"fecha": "2027-01-31",
+"hora": "18:30",
+"sala": "auditorio",
+"sala_nombre": "Auditorio de Zaragoza",
+"direccion": "C. de Eduardo Ibarra, 3",
+"tipo": "clasica",
+"imagen": "https://auditoriozaragoza.com/wp-content/uploads/2026/12/768X600_odisea-wpv_400x400_center_center.jpg",
+"visto": "2026-12-18"
+},
 "2027-01-31-orquesta-sinfonica-csma-auditorio": {
 "titulo": "Orquesta Sinfónica Csma",
 "fecha": "2027-01-31",
@@ -4771,7 +4782,6 @@
 "sala": "sala-lopez",
 "sala_nombre": "Sala López",
 "direccion": "C. de Sixto Celorrio, 2",
-"precio": 18.0,
 "tipo": "directo",
 "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/09/Balkan-Paradise-Orchestra-e1788975661563.avif",
 "visto": "2026-12-18"
@@ -5407,6 +5417,17 @@
 "direccion": "C. de Sevilla, 2",
 "tipo": "directo",
 "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/12/event_l_IMG_7413.png",
+"visto": "2026-12-18"
+},
+"2027-04-03-la-musica-de-las-galaxias-film-symphony-orchestra-auditorio": {
+"titulo": "La Música de las Galaxias. Film Symphony Orchestra",
+"fecha": "2027-04-03",
+"hora": "19:00",
+"sala": "auditorio",
+"sala_nombre": "Auditorio de Zaragoza",
+"direccion": "C. de Eduardo Ibarra, 3",
+"tipo": "clasica",
+"imagen": "https://auditoriozaragoza.com/wp-content/uploads/2026/12/768X600_galaxias-wpv_400x400_center_center.jpg",
 "visto": "2026-12-18"
 },
 "2027-04-04-kind-of-metal-5tet-rock-blues": {
@@ -6241,6 +6262,17 @@
 "precio": 19.25,
 "tipo": "directo",
 "imagen": "https://salalopez.com/wp-content/uploads/2026/05/Zaragoza-Lopez-1080x1350-1.png",
+"visto": "2026-12-18"
+},
+"2027-05-29-una-noche-con-los-tres-tenores-auditorio": {
+"titulo": "Una noche con los tres tenores",
+"fecha": "2027-05-29",
+"hora": "19:00",
+"sala": "auditorio",
+"sala_nombre": "Auditorio de Zaragoza",
+"direccion": "C. de Eduardo Ibarra, 3",
+"tipo": "directo",
+"imagen": "https://auditoriozaragoza.com/wp-content/uploads/2026/12/768X600_3-tenores-wpv_400x400_center_center.jpg",
 "visto": "2026-12-18"
 },
 "2027-05-30-burning-sala-oasis": {
