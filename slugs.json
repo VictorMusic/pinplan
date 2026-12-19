@@ -40,7 +40,9 @@
 "slug": "2026-12-19-cristian-baquero-corazon-verde",
 "palabras": [
 "baquero",
-"cristian"
+"cristian",
+"noche",
+"reina"
 ]
 }
 ],
@@ -50,7 +52,17 @@
 "palabras": [
 "angulo",
 "david",
+"directo",
 "ines"
+]
+}
+],
+"2026-12-19|exterior": [
+{
+"slug": "2026-12-19-maracaibo-villancicos-exterior",
+"palabras": [
+"maracaibo",
+"villancicos"
 ]
 }
 ],
@@ -59,6 +71,17 @@
 "slug": "2026-12-19-los-modos-lata-bombillas",
 "palabras": [
 "modos"
+]
+}
+],
+"2026-12-19|ley-seca": [
+{
+"slug": "2026-12-19-contra-el-viento-cuarta-pulgada-ley-seca",
+"palabras": [
+"contra",
+"cuarta",
+"pulgada",
+"viento"
 ]
 }
 ],
@@ -75,8 +98,19 @@
 {
 "slug": "2026-12-19-diego-el-cigala-palacio-congresos",
 "palabras": [
+"aurora",
 "cigala",
 "diego"
+]
+}
+],
+"2026-12-19|pub-utopia": [
+{
+"slug": "2026-12-19-tyrants-tributo-a-judas-priest-pub-utopia",
+"palabras": [
+"judas",
+"priest",
+"tyrants"
 ]
 }
 ],
@@ -109,6 +143,13 @@
 "palabras": [
 "bis",
 "preslis"
+]
+},
+{
+"slug": "2026-12-19-shake-a-round-sala-creedence",
+"palabras": [
+"round",
+"shake"
 ]
 }
 ],
@@ -213,6 +254,13 @@
 "palabras": [
 "cercegada"
 ]
+},
+{
+"slug": "2026-12-20-vermu-solidario-sala-creedence",
+"palabras": [
+"solidario",
+"vermu"
+]
 }
 ],
 "2026-12-20|sala-lopez": [
@@ -256,6 +304,35 @@
 ]
 }
 ],
+"2026-12-21|estacion-norte": [
+{
+"slug": "2026-12-21-xixefon-navidad-26-estacion-norte",
+"palabras": [
+"26",
+"navidad",
+"xixefon"
+]
+}
+],
+"2026-12-21|exterior": [
+{
+"slug": "2026-12-21-yuri-ramos-musica-irresistible-exterior",
+"palabras": [
+"irresistible",
+"musica",
+"ramos",
+"yuri"
+]
+},
+{
+"slug": "2026-12-21-selezz-frecuencia-unica-exterior",
+"palabras": [
+"frecuencia",
+"selezz",
+"unica"
+]
+}
+],
 "2026-12-22|auditorio": [
 {
 "slug": "2026-12-22-el-lago-de-los-cisnes-auditorio",
@@ -271,8 +348,40 @@
 "palabras": [
 "16o",
 "cucumbers",
+"festival",
 "kids",
 "pequepop"
+]
+},
+{
+"slug": "2026-12-22-16o-pequepop-the-cucumbers-kids-cc-delicias-2",
+"palabras": [
+"16o",
+"cucumbers",
+"kids",
+"pequepop"
+]
+}
+],
+"2026-12-22|estacion-norte": [
+{
+"slug": "2026-12-22-xixefon-navidad-26-estacion-norte",
+"palabras": [
+"26",
+"navidad",
+"xixefon"
+]
+}
+],
+"2026-12-22|exterior": [
+{
+"slug": "2026-12-22-voy-a-pasarmelo-bien-elisa-caro-exterior",
+"palabras": [
+"bien",
+"caro",
+"elisa",
+"pasarmelo",
+"voy"
 ]
 }
 ],
@@ -281,6 +390,31 @@
 "slug": "2026-12-22-seven-rock-blues",
 "palabras": [
 "seven"
+]
+},
+{
+"slug": "2026-12-22-con-v-de-voz-rock-blues",
+"palabras": [
+"voz"
+]
+}
+],
+"2026-12-23|estacion-norte": [
+{
+"slug": "2026-12-23-coral-picarral-estacion-norte",
+"palabras": [
+"coral",
+"picarral"
+]
+}
+],
+"2026-12-23|exterior": [
+{
+"slug": "2026-12-23-a-la-una-y-a-la-do-beatbox-juano-exterior",
+"palabras": [
+"beatbox",
+"do",
+"juano"
 ]
 }
 ],
@@ -299,6 +433,12 @@
 "band",
 "xmas",
 "zaragoza"
+]
+},
+{
+"slug": "2026-12-23-concierto-de-navidad-teatro-esquinas",
+"palabras": [
+"navidad"
 ]
 }
 ],
@@ -343,6 +483,15 @@
 ]
 }
 ],
+"2026-12-25|sala-z": [
+{
+"slug": "2026-12-25-jam-del-zorro-sala-z",
+"palabras": [
+"jam",
+"zorro"
+]
+}
+],
 "2026-12-26|acuario-zaragoza": [
 {
 "slug": "2026-12-26-clasicos-navidenos-candlelight-acuario-zaragoza",
@@ -382,6 +531,18 @@
 "funk",
 "pendejo",
 "rumba"
+]
+}
+],
+"2026-12-26|exterior": [
+{
+"slug": "2026-12-26-pop-del-2000-hasta-hoy-diego-molina-exterior",
+"palabras": [
+"diego",
+"hasta",
+"hoy",
+"molina",
+"pop"
 ]
 }
 ],
@@ -450,6 +611,27 @@
 ]
 }
 ],
+"2026-12-26|sala-creedence": [
+{
+"slug": "2026-12-26-32-aniversario-nico-x-santi-almusic-sala-creedence",
+"palabras": [
+"32",
+"almusic",
+"aniversario",
+"nico",
+"santi"
+]
+}
+],
+"2026-12-26|sala-z": [
+{
+"slug": "2026-12-26-edu-mecanismo-sala-z",
+"palabras": [
+"edu",
+"mecanismo"
+]
+}
+],
 "2026-12-26|teatro-esquinas": [
 {
 "slug": "2026-12-26-descubriendo-a-extremoduro-teatro-esquinas",
@@ -478,6 +660,15 @@
 "gran",
 "nuevo",
 "zaragoza"
+]
+}
+],
+"2026-12-27|exterior": [
+{
+"slug": "2026-12-27-tote-el-entreverao-exterior",
+"palabras": [
+"entreverao",
+"tote"
 ]
 }
 ],
@@ -542,6 +733,16 @@
 ]
 }
 ],
+"2026-12-28|exterior": [
+{
+"slug": "2026-12-28-vexilla-regis-fedarcor-exterior",
+"palabras": [
+"fedarcor",
+"regis",
+"vexilla"
+]
+}
+],
 "2026-12-28|sala-z": [
 {
 "slug": "2026-12-28-yo-diablo-sala-z",
@@ -569,6 +770,33 @@
 ]
 }
 ],
+"2026-12-30|exterior": [
+{
+"slug": "2026-12-30-yuri-ramos-musica-irresistible-exterior",
+"palabras": [
+"irresistible",
+"musica",
+"ramos",
+"yuri"
+]
+},
+{
+"slug": "2026-12-30-zambomba-flamenca-exterior",
+"palabras": [
+"flamenca",
+"zambomba"
+]
+},
+{
+"slug": "2026-12-30-coral-boayen-boquineni-fedarcor-exterior",
+"palabras": [
+"boayen",
+"boquineni",
+"coral",
+"fedarcor"
+]
+}
+],
 "2026-12-30|rock-blues": [
 {
 "slug": "2026-12-30-nice-fellas-rock-blues",
@@ -582,8 +810,12 @@
 {
 "slug": "2026-12-30-el-capitan-elefante-sala-creedence",
 "palabras": [
+"amaalvuelo",
 "capitan",
-"elefante"
+"dj",
+"elefante",
+"invitados",
+"manolon"
 ]
 }
 ],
@@ -604,6 +836,18 @@
 ]
 }
 ],
+"2026-12-31|sala-creedence": [
+{
+"slug": "2026-12-31-tardeo-vi-edicion-campanadas-clandestinas-sala-creedence",
+"palabras": [
+"campanadas",
+"clandestinas",
+"edicion",
+"tardeo",
+"vi"
+]
+}
+],
 "2026-12-31|sala-lopez": [
 {
 "slug": "2026-12-31-kroma-ultima-fiesta-del-ano-nochevieja-2026-sala-lopez",
@@ -613,6 +857,71 @@
 "kroma",
 "nochevieja",
 "ultima"
+]
+}
+],
+"2026-12-31|sala-z": [
+{
+"slug": "2026-12-31-happy-new-year-fest-sala-z",
+"palabras": [
+"fest",
+"happy",
+"new",
+"year"
+]
+}
+],
+"2027-01-01|exterior": [
+{
+"slug": "2027-01-01-ruben-lapesa-rap-terapeutico-exterior",
+"palabras": [
+"lapesa",
+"rap",
+"ruben",
+"terapeutico"
+]
+}
+],
+"2027-01-01|sala-creedence": [
+{
+"slug": "2027-01-01-new-year-eve-party-sala-creedence",
+"palabras": [
+"eve",
+"new",
+"party",
+"year"
+]
+},
+{
+"slug": "2027-01-01-anita-shaker-bram-stomper-garagerika-psychopomodor-sala-creedence",
+"palabras": [
+"anita",
+"bram",
+"garagerika",
+"psychopomodoro",
+"shaker",
+"stomper"
+]
+}
+],
+"2027-01-01|sala-lopez": [
+{
+"slug": "2027-01-01-kroma-ultima-fiesta-del-ano-nochevieja-2026-sala-lopez",
+"palabras": [
+"ano",
+"fiesta",
+"kroma",
+"nochevieja",
+"ultima"
+]
+}
+],
+"2027-01-02|estacion-norte": [
+{
+"slug": "2027-01-02-concierto-de-ano-nuevo-estacion-norte",
+"palabras": [
+"ano",
+"nuevo"
 ]
 }
 ],
@@ -630,9 +939,21 @@
 "slug": "2027-01-02-la-doloritas-the-hermetics-start-apart-lata-bombillas",
 "palabras": [
 "apart",
+"blas",
 "doloritas",
+"favor",
+"fundacion",
 "hermetics",
+"san",
 "start"
+]
+}
+],
+"2027-01-02|pub-utopia": [
+{
+"slug": "2027-01-02-toifelthal-pub-utopia",
+"palabras": [
+"toifelthal"
 ]
 }
 ],
@@ -641,6 +962,17 @@
 "slug": "2027-01-02-the-roadhouse-rock-blues",
 "palabras": [
 "roadhouse"
+]
+}
+],
+"2027-01-02|sala-creedence": [
+{
+"slug": "2027-01-02-vermutico-swing-de-ano-nuevo-sala-creedence",
+"palabras": [
+"ano",
+"nuevo",
+"swing",
+"vermutico"
 ]
 }
 ],
@@ -681,12 +1013,33 @@
 ]
 }
 ],
+"2027-01-03|refugio-crapula": [
+{
+"slug": "2027-01-03-somardas-comedy-especial-fin-de-ano-refugio-crapula",
+"palabras": [
+"ano",
+"comedy",
+"especial",
+"fin",
+"somardas"
+]
+}
+],
 "2027-01-03|rock-blues": [
 {
 "slug": "2027-01-03-ariadna-redondo-rock-blues",
 "palabras": [
 "ariadna",
 "redondo"
+]
+}
+],
+"2027-01-05|sala-z": [
+{
+"slug": "2027-01-05-jam-del-zorro-sala-z",
+"palabras": [
+"jam",
+"zorro"
 ]
 }
 ],
@@ -725,6 +1078,13 @@
 "palabras": [
 "damn",
 "nazion"
+]
+},
+{
+"slug": "2027-01-08-party-goodfhader-sala-creedence",
+"palabras": [
+"goodfhader",
+"party"
 ]
 }
 ],
@@ -893,6 +1253,7 @@
 {
 "slug": "2027-01-15-pancho-varona-auditorio",
 "palabras": [
+"inverfest",
 "pancho",
 "varona"
 ]
@@ -950,7 +1311,8 @@
 {
 "slug": "2027-01-15-carino-sala-oasis",
 "palabras": [
-"carino"
+"carino",
+"inverfest"
 ]
 }
 ],
@@ -977,6 +1339,7 @@
 "slug": "2027-01-16-sho-hai-auditorio",
 "palabras": [
 "hai",
+"inverfest",
 "sho"
 ]
 }
@@ -986,6 +1349,20 @@
 "slug": "2027-01-16-3-tres-campana-underground",
 "palabras": [
 "tres"
+]
+}
+],
+"2027-01-16|cc-almozara": [
+{
+"slug": "2027-01-16-ciclo-50003-yard-reggae-en-la-almozara-quiet-horns-cc-almozara",
+"palabras": [
+"50003",
+"almozara",
+"ciclo",
+"horns",
+"quiet",
+"reggae",
+"yard"
 ]
 }
 ],
@@ -1066,7 +1443,8 @@
 {
 "slug": "2027-01-16-los-enemigos-sala-oasis",
 "palabras": [
-"enemigos"
+"enemigos",
+"inverfest"
 ]
 }
 ],
@@ -1151,6 +1529,7 @@
 {
 "slug": "2027-01-22-maitequiero-lata-bombillas",
 "palabras": [
+"inverfest",
 "maitequiero"
 ]
 }
@@ -1197,6 +1576,7 @@
 "slug": "2027-01-22-la-bien-querida-sala-oasis",
 "palabras": [
 "bien",
+"inverfest",
 "querida"
 ]
 }
@@ -1205,7 +1585,8 @@
 {
 "slug": "2027-01-22-funambulista-teatro-esquinas",
 "palabras": [
-"funambulista"
+"funambulista",
+"inverfest"
 ]
 }
 ],
@@ -1214,6 +1595,7 @@
 "slug": "2027-01-23-yerai-cortes-auditorio",
 "palabras": [
 "cortes",
+"inverfest",
 "yerai"
 ]
 }
@@ -1240,6 +1622,7 @@
 {
 "slug": "2027-01-23-ruben-pozo-lata-bombillas",
 "palabras": [
+"inverfest",
 "pozo",
 "ruben"
 ]
@@ -1279,6 +1662,7 @@
 {
 "slug": "2027-01-23-la-milagrosa-sala-oasis",
 "palabras": [
+"inverfest",
 "milagrosa"
 ]
 }
@@ -1298,6 +1682,7 @@
 {
 "slug": "2027-01-23-xoel-lopez-teatro-esquinas",
 "palabras": [
+"inverfest",
 "lopez",
 "xoel"
 ]
@@ -1556,12 +1941,42 @@
 ]
 }
 ],
+"2027-02-02|teatro-principal": [
+{
+"slug": "2027-02-02-wim-mertens-inverfest-teatro-principal",
+"palabras": [
+"inverfest",
+"mertens",
+"wim"
+]
+}
+],
+"2027-02-03|teatro-principal": [
+{
+"slug": "2027-02-03-carmen-linares-inverfest-teatro-principal",
+"palabras": [
+"carmen",
+"inverfest",
+"linares"
+]
+}
+],
 "2027-02-04|lata-bombillas": [
 {
 "slug": "2027-02-04-marina-dominguez-lata-bombillas",
 "palabras": [
 "dominguez",
 "marina"
+]
+}
+],
+"2027-02-04|teatro-principal": [
+{
+"slug": "2027-02-04-maria-pelae-inverfest-teatro-principal",
+"palabras": [
+"inverfest",
+"maria",
+"pelae"
 ]
 }
 ],
@@ -1590,6 +2005,7 @@
 "slug": "2027-02-05-ester-vallejo-lata-bombillas",
 "palabras": [
 "ester",
+"inverfest",
 "vallejo"
 ]
 }
@@ -1615,6 +2031,7 @@
 "slug": "2027-02-05-tu-otra-bonita-sala-oasis",
 "palabras": [
 "bonita",
+"inverfest",
 "otra",
 "tu"
 ]
@@ -1624,7 +2041,18 @@
 {
 "slug": "2027-02-05-tanxugueiras-teatro-esquinas",
 "palabras": [
+"inverfest",
 "tanxugueiras"
+]
+}
+],
+"2027-02-05|teatro-principal": [
+{
+"slug": "2027-02-05-salvador-sobral-inverfest-teatro-principal",
+"palabras": [
+"inverfest",
+"salvador",
+"sobral"
 ]
 }
 ],
@@ -1641,6 +2069,7 @@
 {
 "slug": "2027-02-06-ninos-lata-bombillas",
 "palabras": [
+"inverfest",
 "ninos"
 ]
 }
@@ -1678,6 +2107,7 @@
 "slug": "2027-02-06-la-cabra-mecanica-sala-oasis",
 "palabras": [
 "cabra",
+"inverfest",
 "mecanica"
 ]
 }
@@ -1687,7 +2117,18 @@
 "slug": "2027-02-06-puno-dragon-teatro-esquinas",
 "palabras": [
 "dragon",
+"inverfest",
 "puno"
+]
+}
+],
+"2027-02-06|teatro-principal": [
+{
+"slug": "2027-02-06-sole-gimenez-inverfest-teatro-principal",
+"palabras": [
+"gimenez",
+"inverfest",
+"sole"
 ]
 }
 ],
@@ -1710,6 +2151,16 @@
 "comanche",
 "nadia",
 "sheikh"
+]
+}
+],
+"2027-02-07|teatro-principal": [
+{
+"slug": "2027-02-07-amancio-prada-inverfest-teatro-principal",
+"palabras": [
+"amancio",
+"inverfest",
+"prada"
 ]
 }
 ],
@@ -1774,6 +2225,7 @@
 {
 "slug": "2027-02-12-kiko-veneno-auditorio",
 "palabras": [
+"inverfest",
 "kiko",
 "veneno"
 ]
@@ -1792,7 +2244,8 @@
 {
 "slug": "2027-02-12-carlangas-sala-oasis",
 "palabras": [
-"carlangas"
+"carlangas",
+"inverfest"
 ]
 }
 ],
@@ -1800,6 +2253,7 @@
 {
 "slug": "2027-02-12-laaza-teatro-esquinas",
 "palabras": [
+"inverfest",
 "laaza"
 ]
 }
@@ -1809,6 +2263,7 @@
 "slug": "2027-02-13-antonito-molina-auditorio",
 "palabras": [
 "antonito",
+"inverfest",
 "molina"
 ]
 }
@@ -1859,6 +2314,7 @@
 {
 "slug": "2027-02-13-standstill-teatro-esquinas",
 "palabras": [
+"inverfest",
 "standstill"
 ]
 }
@@ -1968,6 +2424,7 @@
 {
 "slug": "2027-02-19-paco-pecado-lata-bombillas",
 "palabras": [
+"inverfest",
 "paco",
 "pecado"
 ]
@@ -1995,6 +2452,7 @@
 "slug": "2027-02-19-carlos-sadness-sala-oasis",
 "palabras": [
 "carlos",
+"inverfest",
 "sadness"
 ]
 }
@@ -2011,6 +2469,7 @@
 {
 "slug": "2027-02-20-nepal-nepal-lata-bombillas",
 "palabras": [
+"inverfest",
 "nepal"
 ]
 }
@@ -2019,6 +2478,8 @@
 {
 "slug": "2027-02-20-kase-o-pabellon-principe",
 "palabras": [
+"camisa",
+"fuerza",
 "kase"
 ]
 }
@@ -2163,6 +2624,7 @@
 {
 "slug": "2027-02-26-d-valentino-auditorio",
 "palabras": [
+"inverfest",
 "valentino"
 ]
 }
@@ -2226,6 +2688,7 @@
 "slug": "2027-02-27-rodrigo-cuevas-auditorio",
 "palabras": [
 "cuevas",
+"inverfest",
 "rodrigo"
 ]
 }
@@ -3319,6 +3782,17 @@
 ]
 }
 ],
+"2027-05-07|pabellon-principe": [
+{
+"slug": "2027-05-07-siloe-gira-terrorismo-emocional-deluxe-tour-pabellon-principe",
+"palabras": [
+"deluxe",
+"emocional",
+"siloe",
+"terrorismo"
+]
+}
+],
 "2027-05-08|sala-oasis": [
 {
 "slug": "2027-05-08-mala-reputacion-albertucho-sala-oasis",
@@ -3568,7 +4042,9 @@
 "slug": "2027-06-03-federico-albanese-auditorio",
 "palabras": [
 "albanese",
-"federico"
+"blue",
+"federico",
+"hour"
 ]
 }
 ],
@@ -3588,7 +4064,8 @@
 "slug": "2027-06-12-david-bisbal-pabellon-principe",
 "palabras": [
 "bisbal",
-"david"
+"david",
+"eternos"
 ]
 }
 ]

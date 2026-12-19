@@ -903,12 +903,12 @@
 "2027-02-13-los-rebeldes-zentral": {
 "titulo": "Los Rebeldes",
 "fecha": "2027-02-13",
-"hora": "19:00",
+"hora": "19:30",
 "sala": "zentral",
 "sala_nombre": "Zentral",
 "direccion": "Burguen plaza, Pamplona",
 "tipo": "directo",
-"imagen": "https://www.zentralpamplona.com/sites/default/files/styles/events_home_list/public/2026-10/Banner%20los%20REBELDES.jpg?itok=rmEQ39-P",
+"imagen": "https://doc.conciertos.club/doc/c/2027/losrebelde_20270213.jpg",
 "visto": "2026-12-19"
 },
 "2027-02-13-we-rock-tributo-a-dio-sala-totem": {
@@ -1876,7 +1876,6 @@
 "sala_nombre": "Sala Z",
 "direccion": "C. de Félix Latassa, 14",
 "tipo": "tributo",
-"imagen": "https://doc.conciertos.club/doc/c/2026/poster-1785666329.jpg",
 "visto": "2026-12-19"
 },
 "2026-12-19-clasicos-navidenos-candlelight-acuario-zaragoza": {
@@ -1891,14 +1890,29 @@
 "imagen": "https://applications-media.feverup.com/image/upload/f_auto,w_550,h_550/fever2/plan/photo/52a3d270-3f95-11f0-8e93-ca060e10daed.jpg",
 "visto": "2026-12-19"
 },
+"2026-12-19-contra-el-viento-cuarta-pulgada-ley-seca": {
+"titulo": "Contra el Viento + Cuarta Pulgada",
+"fecha": "2026-12-19",
+"hora": "21:00",
+"sala": "ley-seca",
+"sala_nombre": "La Ley Seca",
+"direccion": "C. de Sevilla, 2",
+"tipo": "directo",
+"artistas": [
+"Contra el Viento",
+"Cuarta Pulgada"
+],
+"visto": "2026-12-19"
+},
 "2026-12-19-cristian-baquero-corazon-verde": {
-"titulo": "Cristian Baquero",
+"titulo": "Cristian Baquero: Una Noche Con La Reina",
 "fecha": "2026-12-19",
 "hora": "21:00",
 "sala": "corazon-verde",
 "sala_nombre": "El Corazón Verde",
 "direccion": "C. de África, 8",
-"tipo": "directo",
+"precio": 10.0,
+"tipo": "clasica",
 "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/12/event_l_1000038165.jpg",
 "visto": "2026-12-19"
 },
@@ -1927,7 +1941,7 @@
 "visto": "2026-12-19"
 },
 "2026-12-19-diego-el-cigala-palacio-congresos": {
-"titulo": "Diego El Cigala",
+"titulo": "Diego el Cigala - Aurora 2026",
 "fecha": "2026-12-19",
 "hora": "20:00",
 "sala": "palacio-congresos",
@@ -1986,12 +2000,13 @@
 "visto": "2026-12-19"
 },
 "2026-12-19-ines-y-david-angulo-estacion-norte": {
-"titulo": "Inés Y David Angulo",
+"titulo": "Concierto Inés y David Angulo En directo",
 "fecha": "2026-12-19",
 "hora": "19:00",
 "sala": "estacion-norte",
 "sala_nombre": "Estación del Norte",
 "direccion": "C. de Perdiguera, 7",
+"precio": 10.24,
 "tipo": "directo",
 "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/12/event_l_INECC81SyDAVIDcartelNewCCNORTE26_A4_B.jpg",
 "visto": "2026-12-19"
@@ -2005,6 +2020,16 @@
 "direccion": "C. de Espoz y Mina, 19",
 "tipo": "directo",
 "imagen": "https://aragonenvivo.com/wp-content/uploads/05dbe2b470c8.webp",
+"visto": "2026-12-19"
+},
+"2026-12-19-maracaibo-villancicos-exterior": {
+"titulo": "Maracaibo. Villancicos",
+"fecha": "2026-12-19",
+"hora": "19:00",
+"sala": "exterior",
+"sala_nombre": "Espacio Exterior",
+"direccion": "Zaragoza",
+"tipo": "directo",
 "visto": "2026-12-19"
 },
 "2026-12-19-pablo-p-fernando-p-y-mariano-b-doctor-bailongo-y-l-refugio-crapula": {
@@ -2042,6 +2067,16 @@
 "imagen": "https://conciertos.club/doc/a/2020/a_lostorontos.jpg",
 "visto": "2026-12-19"
 },
+"2026-12-19-shake-a-round-sala-creedence": {
+"titulo": "Shake-A-Round",
+"fecha": "2026-12-19",
+"hora": "23:00",
+"sala": "sala-creedence",
+"sala_nombre": "Sala Creedence",
+"direccion": "Pl. de San Lamberto, 3",
+"tipo": "directo",
+"visto": "2026-12-19"
+},
 "2026-12-19-teenage-chanel-christmas-party-sala-lopez": {
 "titulo": "Teenage Chanel ¡¡Christmas Party!!",
 "fecha": "2026-12-19",
@@ -2052,6 +2087,16 @@
 "precio": 12.0,
 "tipo": "directo",
 "imagen": "https://aragonenvivo.com/wp-content/uploads/2480864f4e59.webp",
+"visto": "2026-12-19"
+},
+"2026-12-19-tyrants-tributo-a-judas-priest-pub-utopia": {
+"titulo": "Tyrants tributo a Judas Priest",
+"fecha": "2026-12-19",
+"hora": "21:00",
+"sala": "pub-utopia",
+"sala_nombre": "Pub Utopia",
+"direccion": "C. de Luis del Valle, 19",
+"tipo": "tributo",
 "visto": "2026-12-19"
 },
 "2026-12-20-bateristas-de-zaragoza-sala-creedence": {
@@ -2143,7 +2188,17 @@
 "sala_nombre": "Centro Cívico la Almozara",
 "direccion": "Av. de Puerta Sancho",
 "tipo": "directo",
-"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2016/07/viki-19.jpg",
+"imagen": "https://www.zaragoza.es/cont/paginas/actividades/imagen/viki.png",
+"visto": "2026-12-19"
+},
+"2026-12-20-vermu-solidario-sala-creedence": {
+"titulo": "Vermú Solidario",
+"fecha": "2026-12-20",
+"hora": "12:00",
+"sala": "sala-creedence",
+"sala_nombre": "Sala Creedence",
+"direccion": "Pl. de San Lamberto, 3",
+"tipo": "directo",
 "visto": "2026-12-19"
 },
 "2026-12-21-16o-pequepop-the-cucumbers-kids-cc-delicias": {
@@ -2169,17 +2224,59 @@
 "visto": "2026-12-19"
 },
 "2026-12-21-orquesta-laudistica-harmonia-concierto-de-navidad-auditorio": {
-"titulo": "Orquesta Laudistica Harmonia: Concierto de Navidad",
+"titulo": "Concierto de Navidad",
 "fecha": "2026-12-21",
 "hora": "19:00",
 "sala": "auditorio",
 "sala_nombre": "Auditorio de Zaragoza",
 "direccion": "C. de Eduardo Ibarra, 3",
 "tipo": "clasica",
-"imagen": "https://auditoriozaragoza.com/wp-content/uploads/2026/11/CONCIERTO-NAVIDAD-HARMONIA-2026-wpv_400x400_center_center.jpeg",
+"visto": "2026-12-19"
+},
+"2026-12-21-selezz-frecuencia-unica-exterior": {
+"titulo": "Selezz. Frecuencia Única",
+"fecha": "2026-12-21",
+"hora": "19:00",
+"sala": "exterior",
+"sala_nombre": "Espacio Exterior",
+"direccion": "Zaragoza",
+"tipo": "directo",
+"visto": "2026-12-19"
+},
+"2026-12-21-xixefon-navidad-26-estacion-norte": {
+"titulo": "Xixefón Navidad 26",
+"fecha": "2026-12-21",
+"hora": "19:00",
+"sala": "estacion-norte",
+"sala_nombre": "Estación del Norte",
+"direccion": "C. de Perdiguera, 7",
+"precio": 0.0,
+"tipo": "directo",
+"imagen": "https://www.zaragoza.es/cont/paginas/actividades/imagen/4113b5c5-7ab4-4ff8-bb2d-25ff01c8e34b.png",
+"visto": "2026-12-19"
+},
+"2026-12-21-yuri-ramos-musica-irresistible-exterior": {
+"titulo": "Yuri Ramos. Música Irresistible",
+"fecha": "2026-12-21",
+"hora": "17:30",
+"sala": "exterior",
+"sala_nombre": "Espacio Exterior",
+"direccion": "Zaragoza",
+"tipo": "directo",
 "visto": "2026-12-19"
 },
 "2026-12-22-16o-pequepop-the-cucumbers-kids-cc-delicias": {
+"titulo": "16º Festival Pequepop",
+"fecha": "2026-12-22",
+"hora": "18:00",
+"sala": "cc-delicias",
+"sala_nombre": "Centro Cívico Delicias",
+"direccion": "C. Alfamén",
+"tipo": "directo",
+"imagen": "https://www.zaragoza.es/cont/paginas/actividades/imagen/pequepop_2026_logos_ok_copia_2.png",
+"visto": "2026-12-19"
+},
+"2026-12-22-16o-pequepop-the-cucumbers-kids-cc-delicias-2": {
 "titulo": "16º Pequepop: The Cucumbers Kids",
 "fecha": "2026-12-22",
 "hora": "18:00",
@@ -2190,14 +2287,25 @@
 "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/12/event_l_pequepop_2027_DEFI_copia.jpg",
 "visto": "2026-12-19"
 },
+"2026-12-22-con-v-de-voz-rock-blues": {
+"titulo": "Con V De Voz",
+"fecha": "2026-12-22",
+"hora": "20:00",
+"sala": "rock-blues",
+"sala_nombre": "Rock & Blues Café",
+"direccion": "C. del Cuatro de Agosto, 5",
+"tipo": "directo",
+"visto": "2026-12-19"
+},
 "2026-12-22-el-lago-de-los-cisnes-auditorio": {
 "titulo": "El Lago de los Cisnes",
 "fecha": "2026-12-22",
+"hora": "20:00",
 "sala": "auditorio",
 "sala_nombre": "Auditorio de Zaragoza",
 "direccion": "C. de Eduardo Ibarra, 3",
 "tipo": "directo",
-"imagen": "https://auditoriozaragoza.com/wp-content/uploads/2026/04/banners-ballet-internacional-cisnes-ads-Google-display-1080x1080-169.jpg",
+"imagen": "https://www.zaragoza.es/cont/paginas/actividades/imagen/el_lago_de_los_cisnesh.png",
 "visto": "2026-12-19"
 },
 "2026-12-22-seven-rock-blues": {
@@ -2212,6 +2320,38 @@
 "imagen": "https://doc.conciertos.club/doc/c/2026/seven_20261222.jpg",
 "visto": "2026-12-19"
 },
+"2026-12-22-voy-a-pasarmelo-bien-elisa-caro-exterior": {
+"titulo": "Voy a pasármelo bien. Elisa Caro",
+"fecha": "2026-12-22",
+"hora": "19:00",
+"sala": "exterior",
+"sala_nombre": "Espacio Exterior",
+"direccion": "Zaragoza",
+"tipo": "directo",
+"visto": "2026-12-19"
+},
+"2026-12-22-xixefon-navidad-26-estacion-norte": {
+"titulo": "Xixefón Navidad 26",
+"fecha": "2026-12-22",
+"hora": "20:00",
+"sala": "estacion-norte",
+"sala_nombre": "Estación del Norte",
+"direccion": "C. de Perdiguera, 7",
+"precio": 0.0,
+"tipo": "directo",
+"imagen": "https://www.zaragoza.es/cont/paginas/actividades/imagen/4113b5c5-7ab4-4ff8-bb2d-25ff01c8e34b.png",
+"visto": "2026-12-19"
+},
+"2026-12-23-a-la-una-y-a-la-do-beatbox-juano-exterior": {
+"titulo": "A la una y a la dó, beatbox. Juano",
+"fecha": "2026-12-23",
+"hora": "19:00",
+"sala": "exterior",
+"sala_nombre": "Espacio Exterior",
+"direccion": "Zaragoza",
+"tipo": "directo",
+"visto": "2026-12-19"
+},
 "2026-12-23-con-v-de-voz-rock-blues": {
 "titulo": "Con V De Voz",
 "fecha": "2026-12-23",
@@ -2222,6 +2362,27 @@
 "precio": 0.0,
 "tipo": "directo",
 "imagen": "https://aragonenvivo.com/wp-content/uploads/00997dbbacd9.webp",
+"visto": "2026-12-19"
+},
+"2026-12-23-concierto-de-navidad-teatro-esquinas": {
+"titulo": "Concierto de Navidad",
+"fecha": "2026-12-23",
+"hora": "20:00",
+"sala": "teatro-esquinas",
+"sala_nombre": "Teatro de las Esquinas",
+"direccion": "Vía Univérsitas, 30-32",
+"tipo": "clasica",
+"visto": "2026-12-19"
+},
+"2026-12-23-coral-picarral-estacion-norte": {
+"titulo": "Coral Picarral",
+"fecha": "2026-12-23",
+"hora": "18:00",
+"sala": "estacion-norte",
+"sala_nombre": "Estación del Norte",
+"direccion": "C. de Perdiguera, 7",
+"tipo": "directo",
+"imagen": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027v-40.png",
 "visto": "2026-12-19"
 },
 "2026-12-23-zaragoza-xmas-band-teatro-esquinas": {
@@ -2270,6 +2431,16 @@
 "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/11/event_l_Giulietta__Post_de_Instagram__4_5__.png",
 "visto": "2026-12-19"
 },
+"2026-12-25-jam-del-zorro-sala-z": {
+"titulo": "Jam del Zorro",
+"fecha": "2026-12-25",
+"hora": "21:00",
+"sala": "sala-z",
+"sala_nombre": "Sala Z",
+"direccion": "C. de Félix Latassa, 14",
+"tipo": "jam",
+"visto": "2026-12-19"
+},
 "2026-12-25-roberto-gandul-y-laura-ruiz-giulietta-federico-refugio-crapula": {
 "titulo": "Roberto Gandul y Laura Ruiz – Giulietta & Federico",
 "fecha": "2026-12-25",
@@ -2279,6 +2450,20 @@
 "direccion": "C. de Méndez Núñez, 39",
 "tipo": "directo",
 "imagen": "https://aragonenvivo.com/wp-content/uploads/ec337e2c11ed.webp",
+"visto": "2026-12-19"
+},
+"2026-12-26-32-aniversario-nico-x-santi-almusic-sala-creedence": {
+"titulo": "32 Aniversario. Nico X + Santi Almusic",
+"fecha": "2026-12-26",
+"hora": "18:00",
+"sala": "sala-creedence",
+"sala_nombre": "Sala Creedence",
+"direccion": "Pl. de San Lamberto, 3",
+"tipo": "directo",
+"artistas": [
+"32 Aniversario. Nico X",
+"Santi Almusic"
+],
 "visto": "2026-12-19"
 },
 "2026-12-26-alma-animal-la-casa-del-loco": {
@@ -2338,6 +2523,16 @@
 "imagen": "https://aragonenvivo.com/wp-content/uploads/17ae31ed16f3.webp",
 "visto": "2026-12-19"
 },
+"2026-12-26-edu-mecanismo-sala-z": {
+"titulo": "Edu Mecanismo",
+"fecha": "2026-12-26",
+"hora": "23:00",
+"sala": "sala-z",
+"sala_nombre": "Sala Z",
+"direccion": "C. de Félix Latassa, 14",
+"tipo": "directo",
+"visto": "2026-12-19"
+},
 "2026-12-26-funk-attack-r-de-rumba-y-pendejo-cc-almozara": {
 "titulo": "Funk Attack, R de Rumba y Pendejo",
 "fecha": "2026-12-26",
@@ -2393,6 +2588,16 @@
 "imagen": "https://aragonenvivo.com/wp-content/uploads/f4c1af47f94a.webp",
 "visto": "2026-12-19"
 },
+"2026-12-26-pop-del-2000-hasta-hoy-diego-molina-exterior": {
+"titulo": "Pop del 2000 hasta hoy. Diego Molina",
+"fecha": "2026-12-26",
+"hora": "19:00",
+"sala": "exterior",
+"sala_nombre": "Espacio Exterior",
+"direccion": "Zaragoza",
+"tipo": "directo",
+"visto": "2026-12-19"
+},
 "2026-12-26-tributo-a-michael-jackson-candlelight-acuario-zaragoza": {
 "titulo": "Tributo a Michael Jackson. Candlelight",
 "fecha": "2026-12-26",
@@ -2422,7 +2627,7 @@
 "sala_nombre": "Teatro de las Esquinas",
 "direccion": "Vía Univérsitas, 30-32",
 "precio": 25.0,
-"tipo": "directo",
+"tipo": "clasica",
 "imagen": "https://www.teatrodelasesquinas.com/img/image/fotos/261227carlosnunez.webp",
 "visto": "2026-12-19"
 },
@@ -2434,7 +2639,7 @@
 "sala_nombre": "Auditorio de Zaragoza",
 "direccion": "C. de Eduardo Ibarra, 3",
 "tipo": "clasica",
-"imagen": "https://auditoriozaragoza.com/wp-content/uploads/2026/06/Concierto-ano-nuevo-2027-scaled-wpv_400x400_center_center.jpg",
+"imagen": "https://www.zaragoza.es/cont/paginas/actividades/imagen/concierto_ano_nuevo_2027_2048x1152.png",
 "visto": "2026-12-19"
 },
 "2026-12-27-jazz-jam-vol-vii-rock-blues": {
@@ -2462,14 +2667,14 @@
 "visto": "2026-12-19"
 },
 "2026-12-27-somardas-comedy-especial-fin-de-ano-refugio-crapula": {
-"titulo": "Somardas Comedy – Especial Fin de Año",
+"titulo": "Somardas Comedy. Especial Fin de Año",
 "fecha": "2026-12-27",
 "hora": "19:00",
 "sala": "refugio-crapula",
 "sala_nombre": "El Refugio del Crápula",
 "direccion": "C. de Méndez Núñez, 39",
 "tipo": "directo",
-"imagen": "https://aragonenvivo.com/wp-content/uploads/35309e2eda29.webp",
+"imagen": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027v-30.png",
 "visto": "2026-12-19"
 },
 "2026-12-27-songs-shane-sang-moliner7-terraza": {
@@ -2480,6 +2685,16 @@
 "sala_nombre": "Moliner7 Terraza",
 "direccion": "Parque Castillo Palomar",
 "visto": "2026-12-13"
+},
+"2026-12-27-tote-el-entreverao-exterior": {
+"titulo": "Tote. El Entreverao",
+"fecha": "2026-12-27",
+"hora": "19:00",
+"sala": "exterior",
+"sala_nombre": "Espacio Exterior",
+"direccion": "Zaragoza",
+"tipo": "directo",
+"visto": "2026-12-19"
 },
 "2026-12-28-esenzia-10-anos-de-historia-auditorio": {
 "titulo": "ESENZIA: 10 Años de Historia",
@@ -2502,6 +2717,16 @@
 "tipo": "directo",
 "visto": "2026-12-19"
 },
+"2026-12-28-vexilla-regis-fedarcor-exterior": {
+"titulo": "Vexilla Regis. FEDARCOR",
+"fecha": "2026-12-28",
+"hora": "19:00",
+"sala": "exterior",
+"sala_nombre": "Espacio Exterior",
+"direccion": "Zaragoza",
+"tipo": "directo",
+"visto": "2026-12-19"
+},
 "2026-12-28-yo-diablo-sala-z": {
 "titulo": "Yo Diablo",
 "fecha": "2026-12-28",
@@ -2510,11 +2735,10 @@
 "sala_nombre": "Sala Z",
 "direccion": "C. de Félix Latassa, 14",
 "tipo": "directo",
-"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/12/event_l_7ee39d68-561e-4a3a-92f2-ee285df20750l.png",
 "visto": "2026-12-19"
 },
 "2026-12-29-el-mesias-concierto-de-navidad-auditorio": {
-"titulo": "El Mesías: Concierto de Navidad",
+"titulo": "Concierto de Navidad.El Mesías. Concierto de Navidad",
 "fecha": "2026-12-29",
 "hora": "19:30",
 "sala": "auditorio",
@@ -2535,8 +2759,18 @@
 "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/11/utt_clasica_immersiva_zaragoza_30_12_1080x1350-e1795513256404.jpg",
 "visto": "2026-12-19"
 },
+"2026-12-30-coral-boayen-boquineni-fedarcor-exterior": {
+"titulo": "Coral Boayen (Boquiñeni). FEDARCOR",
+"fecha": "2026-12-30",
+"hora": "19:00",
+"sala": "exterior",
+"sala_nombre": "Espacio Exterior",
+"direccion": "Zaragoza",
+"tipo": "directo",
+"visto": "2026-12-19"
+},
 "2026-12-30-el-capitan-elefante-sala-creedence": {
-"titulo": "El Capitan Elefante",
+"titulo": "Capitán Elefante + Amaalvuelo + manolOn DJ + invitados",
 "fecha": "2026-12-30",
 "hora": "21:00",
 "sala": "sala-creedence",
@@ -2544,6 +2778,11 @@
 "direccion": "Pl. de San Lamberto, 3",
 "tipo": "directo",
 "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/12/event_l_EL_CAPITAN_ELEFANTE_3.jpeg",
+"artistas": [
+"Capitán Elefante",
+"Amaalvuelo",
+"manolOn DJ"
+],
 "visto": "2026-12-19"
 },
 "2026-12-30-eternamente-pablo-tributo-a-pablo-milanes-teatro-esquinas": {
@@ -2581,6 +2820,36 @@
 "imagen": "https://doc.conciertos.club/doc/c/2026/nicefellas_20261230.jpg",
 "visto": "2026-12-19"
 },
+"2026-12-30-yuri-ramos-musica-irresistible-exterior": {
+"titulo": "Yuri Ramos. Música Irresistible",
+"fecha": "2026-12-30",
+"hora": "12:00",
+"sala": "exterior",
+"sala_nombre": "Espacio Exterior",
+"direccion": "Zaragoza",
+"tipo": "directo",
+"visto": "2026-12-19"
+},
+"2026-12-30-zambomba-flamenca-exterior": {
+"titulo": "Zambomba flamenca",
+"fecha": "2026-12-30",
+"hora": "17:30",
+"sala": "exterior",
+"sala_nombre": "Espacio Exterior",
+"direccion": "Zaragoza",
+"tipo": "directo",
+"visto": "2026-12-19"
+},
+"2026-12-31-happy-new-year-fest-sala-z": {
+"titulo": "Happy New Year Fest",
+"fecha": "2026-12-31",
+"hora": "01:00",
+"sala": "sala-z",
+"sala_nombre": "Sala Z",
+"direccion": "C. de Félix Latassa, 14",
+"tipo": "directo",
+"visto": "2026-12-19"
+},
 "2026-12-31-kroma-ultima-fiesta-del-ano-nochevieja-2026-sala-lopez": {
 "titulo": "Kroma ultima fiesta del año - Nochevieja 2026",
 "fecha": "2026-12-31",
@@ -2593,8 +2862,70 @@
 "imagen": "https://salalopez.com/wp-content/uploads/2026/11/kroma-ultima-fiesta-del-ano-nochevieja.png",
 "visto": "2026-12-19"
 },
+"2026-12-31-tardeo-vi-edicion-campanadas-clandestinas-sala-creedence": {
+"titulo": "Tardeo VI Edición Campanadas Clandestinas",
+"fecha": "2026-12-31",
+"hora": "16:00",
+"sala": "sala-creedence",
+"sala_nombre": "Sala Creedence",
+"direccion": "Pl. de San Lamberto, 3",
+"tipo": "directo",
+"visto": "2026-12-19"
+},
+"2027-01-01-anita-shaker-bram-stomper-garagerika-psychopomodor-sala-creedence": {
+"titulo": "Anita Shaker – Bram Stomper – GARAGERIKA – PSYCHOPOMODORO",
+"fecha": "2027-01-01",
+"hora": "01:00",
+"sala": "sala-creedence",
+"sala_nombre": "Sala Creedence",
+"direccion": "Pl. de San Lamberto, 3",
+"tipo": "directo",
+"imagen": "https://aragonenvivo.com/wp-content/uploads/b04eeaa164b1.webp",
+"visto": "2026-12-19"
+},
+"2027-01-01-kroma-ultima-fiesta-del-ano-nochevieja-2026-sala-lopez": {
+"titulo": "Kroma ultima fiesta del año – Nochevieja 2026",
+"fecha": "2027-01-01",
+"hora": "02:00",
+"sala": "sala-lopez",
+"sala_nombre": "Sala López",
+"direccion": "C. de Sixto Celorrio, 2",
+"tipo": "directo",
+"imagen": "https://aragonenvivo.com/wp-content/uploads/82b2b154e1ad.webp",
+"visto": "2026-12-19"
+},
+"2027-01-01-new-year-eve-party-sala-creedence": {
+"titulo": "New Year Eve Party",
+"fecha": "2027-01-01",
+"hora": "00:30",
+"sala": "sala-creedence",
+"sala_nombre": "Sala Creedence",
+"direccion": "Pl. de San Lamberto, 3",
+"tipo": "directo",
+"visto": "2026-12-19"
+},
+"2027-01-01-ruben-lapesa-rap-terapeutico-exterior": {
+"titulo": "Rubén Lapesa. Rap terapéutico",
+"fecha": "2027-01-01",
+"hora": "19:00",
+"sala": "exterior",
+"sala_nombre": "Espacio Exterior",
+"direccion": "Zaragoza",
+"tipo": "directo",
+"visto": "2026-12-19"
+},
+"2027-01-02-concierto-de-ano-nuevo-estacion-norte": {
+"titulo": "Concierto de Año Nuevo",
+"fecha": "2027-01-02",
+"sala": "estacion-norte",
+"sala_nombre": "Estación del Norte",
+"direccion": "C. de Perdiguera, 7",
+"tipo": "clasica",
+"imagen": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027v-34.png",
+"visto": "2026-12-19"
+},
 "2027-01-02-la-doloritas-the-hermetics-start-apart-lata-bombillas": {
-"titulo": "La Doloritas, The Hermetics & Start Apart",
+"titulo": "La Doloritas, The Hermetics & Start Apart a favor de la Fundación San Blas",
 "fecha": "2027-01-02",
 "hora": "20:30",
 "sala": "lata-bombillas",
@@ -2612,6 +2943,7 @@
 "sala_nombre": "La Casa del Loco",
 "direccion": "C. Mayor, 10",
 "tipo": "directo",
+"imagen": "https://aragonenvivo.com/wp-content/uploads/fa043c2740ba.webp",
 "visto": "2026-12-19"
 },
 "2027-01-02-the-eric-clapton-experience-teatro-esquinas": {
@@ -2622,7 +2954,7 @@
 "sala_nombre": "Teatro de las Esquinas",
 "direccion": "Vía Univérsitas, 30-32",
 "tipo": "directo",
-"imagen": "https://www.teatrodelasesquinas.com/img/image/fotos/clapton2.webp",
+"imagen": "https://aragonenvivo.com/wp-content/uploads/33b07a27707a.webp",
 "visto": "2026-12-19"
 },
 "2027-01-02-the-roadhouse-rock-blues": {
@@ -2635,6 +2967,26 @@
 "precio": 0.0,
 "tipo": "tributo",
 "imagen": "https://doc.conciertos.club/doc/c/2027/theroadhouse_20270102.jpg",
+"visto": "2026-12-19"
+},
+"2027-01-02-toifelthal-pub-utopia": {
+"titulo": "Toifelthal",
+"fecha": "2027-01-02",
+"hora": "21:00",
+"sala": "pub-utopia",
+"sala_nombre": "Pub Utopia",
+"direccion": "C. de Luis del Valle, 19",
+"tipo": "directo",
+"visto": "2026-12-19"
+},
+"2027-01-02-vermutico-swing-de-ano-nuevo-sala-creedence": {
+"titulo": "Vermuticº Swing de Año Nuevo",
+"fecha": "2027-01-02",
+"hora": "12:00",
+"sala": "sala-creedence",
+"sala_nombre": "Sala Creedence",
+"direccion": "Pl. de San Lamberto, 3",
+"tipo": "directo",
 "visto": "2026-12-19"
 },
 "2027-01-02-wim-mertens-teatro-principal": {
@@ -2657,29 +3009,51 @@
 "direccion": "C. del Cuatro de Agosto, 5",
 "precio": 0.0,
 "tipo": "directo",
-"imagen": "https://www.sweetcaroline.app/backoffice/eventos/03-01-2027-ARIADNA-REDONDO/foto.jpg",
+"imagen": "https://aragonenvivo.com/wp-content/uploads/8d9cd4dcdd8f.webp",
 "visto": "2026-12-19"
 },
 "2027-01-03-el-mantel-de-noa-corazon-verde": {
-"titulo": "El Mantel De Noa",
+"titulo": "El mantel de Noa",
 "fecha": "2027-01-03",
-"hora": "21:00",
+"hora": "19:30",
 "sala": "corazon-verde",
 "sala_nombre": "El Corazón Verde",
 "direccion": "C. de África, 8",
+"precio": 12.0,
 "tipo": "directo",
-"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/12/event_l_1000038226.jpg",
+"imagen": "https://www.zaragoza.es/cont/paginas/actividades/imagen/7176e600-61f9-4faf-87ac-1eddb66c2209.jpg",
 "visto": "2026-12-19"
 },
 "2027-01-03-el-primer-concierto-del-ano-auditorio": {
-"titulo": "El Primer Concierto Del Año",
+"titulo": "El primer concierto del año",
 "fecha": "2027-01-03",
 "hora": "11:30",
 "sala": "auditorio",
 "sala_nombre": "Auditorio de Zaragoza",
 "direccion": "C. de Eduardo Ibarra, 3",
 "tipo": "directo",
-"imagen": "https://auditoriozaragoza.com/wp-content/uploads/2026/11/1_FC_2027_01_03-wpv_400x400_center_center.jpg",
+"imagen": "https://www.zaragoza.es/cont/paginas/actividades/imagen/1_fc_2027_01_03.png",
+"visto": "2026-12-19"
+},
+"2027-01-03-somardas-comedy-especial-fin-de-ano-refugio-crapula": {
+"titulo": "Somardas Comedy. Especial Fin de Año",
+"fecha": "2027-01-03",
+"hora": "19:00",
+"sala": "refugio-crapula",
+"sala_nombre": "El Refugio del Crápula",
+"direccion": "C. de Méndez Núñez, 39",
+"tipo": "directo",
+"imagen": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027v-30.png",
+"visto": "2026-12-19"
+},
+"2027-01-05-jam-del-zorro-sala-z": {
+"titulo": "Jam del Zorro",
+"fecha": "2027-01-05",
+"hora": "21:00",
+"sala": "sala-z",
+"sala_nombre": "Sala Z",
+"direccion": "C. de Félix Latassa, 14",
+"tipo": "jam",
 "visto": "2026-12-19"
 },
 "2027-01-08-amar-es-combatir-show-20-aniversario-teatro-esquinas": {
@@ -2747,6 +3121,16 @@
 "precio": 0.0,
 "tipo": "directo",
 "imagen": "https://www.sweetcaroline.app/backoffice/eventos/08-01-2027-LOBO-ANDRADE/foto.jpg",
+"visto": "2026-12-19"
+},
+"2027-01-08-party-goodfhader-sala-creedence": {
+"titulo": "Party Goodfhader",
+"fecha": "2027-01-08",
+"hora": "21:00",
+"sala": "sala-creedence",
+"sala_nombre": "Sala Creedence",
+"direccion": "Pl. de San Lamberto, 3",
+"tipo": "directo",
 "visto": "2026-12-19"
 },
 "2027-01-08-the-rapants-sala-lopez": {
@@ -2902,12 +3286,13 @@
 "visto": "2026-12-19"
 },
 "2027-01-10-viena-en-ano-nuevo-auditorio": {
-"titulo": "Viena en Año Nuevo",
+"titulo": "Concierto: Viena en Año Nuevo",
 "fecha": "2027-01-10",
 "hora": "19:00",
 "sala": "auditorio",
 "sala_nombre": "Auditorio de Zaragoza",
 "direccion": "C. de Eduardo Ibarra, 3",
+"precio": 16.5,
 "tipo": "directo",
 "imagen": "https://auditoriozaragoza.com/wp-content/uploads/2026/11/Viena-ficha-16x9-lamparas-v2-wpv_400x400_center_center.jpg",
 "visto": "2026-12-19"
@@ -2959,7 +3344,7 @@
 "visto": "2026-12-19"
 },
 "2027-01-15-carino-sala-oasis": {
-"titulo": "Cariño",
+"titulo": "CARIÑO. Inverfest",
 "fecha": "2027-01-15",
 "hora": "22:00",
 "sala": "sala-oasis",
@@ -3006,7 +3391,7 @@
 "visto": "2026-12-19"
 },
 "2027-01-15-pancho-varona-auditorio": {
-"titulo": "Pancho Varona",
+"titulo": "Pancho Varona. Inverfest",
 "fecha": "2027-01-15",
 "hora": "20:00",
 "sala": "auditorio",
@@ -3052,6 +3437,17 @@
 "Bloodhunter",
 "Death Legacy"
 ],
+"visto": "2026-12-19"
+},
+"2027-01-16-ciclo-50003-yard-reggae-en-la-almozara-quiet-horns-cc-almozara": {
+"titulo": "Ciclo 50003 YARD - Reggae en La Almozara: Quiet Horns",
+"fecha": "2027-01-16",
+"hora": "16:00",
+"sala": "cc-almozara",
+"sala_nombre": "Centro Cívico la Almozara",
+"direccion": "Av. de Puerta Sancho",
+"tipo": "directo",
+"imagen": "https://www.zaragoza.es/cont/paginas/actividades/imagen/img_0160.png",
 "visto": "2026-12-19"
 },
 "2027-01-16-claudio-the-roosters-rock-blues": {
@@ -3112,7 +3508,7 @@
 "visto": "2026-12-19"
 },
 "2027-01-16-los-enemigos-sala-oasis": {
-"titulo": "Los Enemigos",
+"titulo": "LOS ENEMIGOS. Inverfest",
 "fecha": "2027-01-16",
 "hora": "22:00",
 "sala": "sala-oasis",
@@ -3148,7 +3544,7 @@
 "visto": "2026-12-19"
 },
 "2027-01-16-sho-hai-auditorio": {
-"titulo": "Sho-Hai",
+"titulo": "SHO-HAI. Inverfest",
 "fecha": "2027-01-16",
 "hora": "21:00",
 "sala": "auditorio",
@@ -3295,7 +3691,7 @@
 "visto": "2026-12-19"
 },
 "2027-01-22-funambulista-teatro-esquinas": {
-"titulo": "Funambulista",
+"titulo": "FUNAMBULISTA. Inverfest",
 "fecha": "2027-01-22",
 "hora": "21:00",
 "sala": "teatro-esquinas",
@@ -3307,7 +3703,7 @@
 "visto": "2026-12-19"
 },
 "2027-01-22-la-bien-querida-sala-oasis": {
-"titulo": "La Bien Querida",
+"titulo": "La Bien Querida. Inverfest",
 "fecha": "2027-01-22",
 "hora": "22:00",
 "sala": "sala-oasis",
@@ -3319,7 +3715,7 @@
 "visto": "2026-12-19"
 },
 "2027-01-22-maitequiero-lata-bombillas": {
-"titulo": "MaiteQuiero",
+"titulo": "MAITEQUIERO. Inverfest",
 "fecha": "2027-01-22",
 "hora": "21:00",
 "sala": "lata-bombillas",
@@ -3327,6 +3723,7 @@
 "direccion": "C. de Espoz y Mina, 19",
 "precio": 16.5,
 "tipo": "directo",
+"imagen": "https://www.zaragoza.es/cont/paginas/actividades/imagen/zg27maitequiero1lata_web.png",
 "visto": "2026-12-19"
 },
 "2027-01-22-ron-vudu-rock-blues": {
@@ -3390,7 +3787,7 @@
 "visto": "2026-12-19"
 },
 "2027-01-23-la-milagrosa-sala-oasis": {
-"titulo": "La Milagrosa",
+"titulo": "LA MILAGROSA. Inverfest",
 "fecha": "2027-01-23",
 "hora": "22:00",
 "sala": "sala-oasis",
@@ -3438,7 +3835,7 @@
 "visto": "2026-12-19"
 },
 "2027-01-23-ruben-pozo-lata-bombillas": {
-"titulo": "Rubén Pozo",
+"titulo": "Rubén Pozo. Inverfest",
 "fecha": "2027-01-23",
 "hora": "22:00",
 "sala": "lata-bombillas",
@@ -3450,7 +3847,7 @@
 "visto": "2026-12-19"
 },
 "2027-01-23-xoel-lopez-teatro-esquinas": {
-"titulo": "Xoel López",
+"titulo": "Xoel López. Inverfest",
 "fecha": "2027-01-23",
 "hora": "21:00",
 "sala": "teatro-esquinas",
@@ -3462,7 +3859,7 @@
 "visto": "2026-12-19"
 },
 "2027-01-23-yerai-cortes-auditorio": {
-"titulo": "Yerai Cortés",
+"titulo": "Yerai Cortés. Inverfest",
 "fecha": "2027-01-23",
 "hora": "20:00",
 "sala": "auditorio",
@@ -3804,6 +4201,39 @@
 "imagen": "https://www.sweetcaroline.app/backoffice/eventos/31-01-2027-YOUNG-FRESH-FELLOWS/foto.jpg",
 "visto": "2026-12-19"
 },
+"2027-02-02-wim-mertens-inverfest-teatro-principal": {
+"titulo": "Wim Mertens. Inverfest",
+"fecha": "2027-02-02",
+"hora": "20:00",
+"sala": "teatro-principal",
+"sala_nombre": "Teatro Principal de Zaragoza",
+"direccion": "C. del Coso, 57",
+"tipo": "directo",
+"imagen": "https://www.zaragoza.es/cont/paginas/actividades/imagen/ng27mertens1musikebarri_web_1.png",
+"visto": "2026-12-19"
+},
+"2027-02-03-carmen-linares-inverfest-teatro-principal": {
+"titulo": "Carmen Linares. Inverfest",
+"fecha": "2027-02-03",
+"hora": "20:00",
+"sala": "teatro-principal",
+"sala_nombre": "Teatro Principal de Zaragoza",
+"direccion": "C. del Coso, 57",
+"tipo": "directo",
+"imagen": "https://www.zaragoza.es/cont/paginas/actividades/imagen/zg27linares1principal_web.png",
+"visto": "2026-12-19"
+},
+"2027-02-04-maria-pelae-inverfest-teatro-principal": {
+"titulo": "María Peláe. Inverfest",
+"fecha": "2027-02-04",
+"hora": "20:00",
+"sala": "teatro-principal",
+"sala_nombre": "Teatro Principal de Zaragoza",
+"direccion": "C. del Coso, 57",
+"tipo": "directo",
+"imagen": "https://www.zaragoza.es/cont/paginas/actividades/imagen/zg27pelae1principal_web.png",
+"visto": "2026-12-19"
+},
 "2027-02-04-marina-dominguez-lata-bombillas": {
 "titulo": "Marina Domínguez",
 "fecha": "2027-02-04",
@@ -3817,14 +4247,14 @@
 "visto": "2026-12-19"
 },
 "2027-02-05-ester-vallejo-lata-bombillas": {
-"titulo": "Ester Vallejo",
+"titulo": "Ester Vallejo. Inverfest",
 "fecha": "2027-02-05",
-"hora": "21:00",
+"hora": "22:00",
 "sala": "lata-bombillas",
 "sala_nombre": "La Lata de Bombillas",
 "direccion": "C. de Espoz y Mina, 19",
 "tipo": "directo",
-"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/10/20261016-Ester-Vallejo-Plaza-de-Salamero-Luis-Lorente-19.jpg",
+"imagen": "https://www.zaragoza.es/cont/paginas/actividades/imagen/ester_vallejo_web.png",
 "visto": "2026-12-19"
 },
 "2027-02-05-festival-de-tributos-american-rock-stars-la-casa-del-loco": {
@@ -3872,8 +4302,19 @@
 "imagen": "https://www.sweetcaroline.app/backoffice/eventos/05-02-2027-NUEI/foto.jpg",
 "visto": "2026-12-19"
 },
+"2027-02-05-salvador-sobral-inverfest-teatro-principal": {
+"titulo": "Salvador Sobral. Inverfest",
+"fecha": "2027-02-05",
+"hora": "20:00",
+"sala": "teatro-principal",
+"sala_nombre": "Teatro Principal de Zaragoza",
+"direccion": "C. del Coso, 57",
+"tipo": "directo",
+"imagen": "https://www.zaragoza.es/cont/paginas/actividades/imagen/iv27sobral1principal_web.png",
+"visto": "2026-12-19"
+},
 "2027-02-05-tanxugueiras-teatro-esquinas": {
-"titulo": "Tanxugueiras",
+"titulo": "TANXUGUEIRAS. Inverfest",
 "fecha": "2027-02-05",
 "hora": "21:00",
 "sala": "teatro-esquinas",
@@ -3885,7 +4326,7 @@
 "visto": "2026-12-19"
 },
 "2027-02-05-tu-otra-bonita-sala-oasis": {
-"titulo": "Tu otra bonita",
+"titulo": "Tu Otra Bonita. Inverfest",
 "fecha": "2027-02-05",
 "hora": "22:00",
 "sala": "sala-oasis",
@@ -3908,7 +4349,7 @@
 "visto": "2026-12-19"
 },
 "2027-02-06-la-cabra-mecanica-sala-oasis": {
-"titulo": "La Cabra Mecánica",
+"titulo": "La Cabra Mecánica. Inverfest",
 "fecha": "2027-02-06",
 "hora": "22:00",
 "sala": "sala-oasis",
@@ -3920,7 +4361,7 @@
 "visto": "2026-12-19"
 },
 "2027-02-06-ninos-lata-bombillas": {
-"titulo": "Niños",
+"titulo": "NIÑOS. Inverfest",
 "fecha": "2027-02-06",
 "hora": "21:00",
 "sala": "lata-bombillas",
@@ -3932,7 +4373,7 @@
 "visto": "2026-12-19"
 },
 "2027-02-06-puno-dragon-teatro-esquinas": {
-"titulo": "Puño Dragón",
+"titulo": "Puño Dragón. Inverfest",
 "fecha": "2027-02-06",
 "hora": "21:00",
 "sala": "teatro-esquinas",
@@ -3953,6 +4394,17 @@
 "precio": 19.8,
 "tipo": "directo",
 "imagen": "https://conciertos.club/doc/a/2019/a_sienna.jpg",
+"visto": "2026-12-19"
+},
+"2027-02-06-sole-gimenez-inverfest-teatro-principal": {
+"titulo": "Sole Giménez. Inverfest",
+"fecha": "2027-02-06",
+"hora": "20:00",
+"sala": "teatro-principal",
+"sala_nombre": "Teatro Principal de Zaragoza",
+"direccion": "C. del Coso, 57",
+"tipo": "directo",
+"imagen": "https://www.zaragoza.es/cont/paginas/actividades/imagen/iviv27sole1principal_web.png",
 "visto": "2026-12-19"
 },
 "2027-02-06-sylvania-la-dama-negra-pub-utopia": {
@@ -3980,6 +4432,17 @@
 "precio": 15.0,
 "tipo": "directo",
 "imagen": "https://conciertos.club/doc/a/2023/a_thesteepwaterband.jpg",
+"visto": "2026-12-19"
+},
+"2027-02-07-amancio-prada-inverfest-teatro-principal": {
+"titulo": "Amancio Prada. Inverfest",
+"fecha": "2027-02-07",
+"hora": "19:00",
+"sala": "teatro-principal",
+"sala_nombre": "Teatro Principal de Zaragoza",
+"direccion": "C. del Coso, 57",
+"tipo": "directo",
+"imagen": "https://www.zaragoza.es/cont/paginas/actividades/imagen/iv27amancio1principal_web.png",
 "visto": "2026-12-19"
 },
 "2027-02-07-nadia-sheikh-comanche-rock-blues": {
@@ -4091,7 +4554,7 @@
 "visto": "2026-12-19"
 },
 "2027-02-12-carlangas-sala-oasis": {
-"titulo": "Carlangas",
+"titulo": "CARLANGAS. Inverfest",
 "fecha": "2027-02-12",
 "hora": "22:00",
 "sala": "sala-oasis",
@@ -4103,7 +4566,7 @@
 "visto": "2026-12-19"
 },
 "2027-02-12-kiko-veneno-auditorio": {
-"titulo": "Kiko Veneno",
+"titulo": "Kiko Veneno. Inverfest",
 "fecha": "2027-02-12",
 "hora": "20:00",
 "sala": "auditorio",
@@ -4115,7 +4578,7 @@
 "visto": "2026-12-19"
 },
 "2027-02-12-laaza-teatro-esquinas": {
-"titulo": "Laaza",
+"titulo": "LAAZA. Inverfest",
 "fecha": "2027-02-12",
 "hora": "21:00",
 "sala": "teatro-esquinas",
@@ -4139,7 +4602,7 @@
 "visto": "2026-12-19"
 },
 "2027-02-13-antonito-molina-auditorio": {
-"titulo": "Antoñito Molina",
+"titulo": "Antoñito Molina. Inverfest",
 "fecha": "2027-02-13",
 "hora": "20:00",
 "sala": "auditorio",
@@ -4150,14 +4613,15 @@
 "visto": "2026-12-19"
 },
 "2027-02-13-el-ultimo-vecino-lata-bombillas": {
-"titulo": "El Último Vecino",
+"titulo": "El último vecino",
 "fecha": "2027-02-13",
-"hora": "20:00",
+"hora": "20:30",
 "sala": "lata-bombillas",
 "sala_nombre": "La Lata de Bombillas",
 "direccion": "C. de Espoz y Mina, 19",
+"precio": 18.92,
 "tipo": "directo",
-"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/09/1a101e32-2658-46bd-bb2b-6777d1e8dce7.jpg",
+"imagen": "https://conciertos.club/doc/a/2026/a_elultimovecino.jpg",
 "visto": "2026-12-19"
 },
 "2027-02-13-los-invaders-lata-bombillas": {
@@ -4183,12 +4647,13 @@
 "visto": "2026-12-19"
 },
 "2027-02-13-standstill-teatro-esquinas": {
-"titulo": "Standstill",
+"titulo": "STANDSTILL. Inverfest",
 "fecha": "2027-02-13",
 "hora": "21:00",
 "sala": "teatro-esquinas",
 "sala_nombre": "Teatro de las Esquinas",
 "direccion": "Vía Univérsitas, 30-32",
+"precio": 26.5,
 "tipo": "directo",
 "imagen": "https://www.teatrodelasesquinas.com/img/image/fotos/3735.png",
 "visto": "2026-12-19"
@@ -4216,7 +4681,7 @@
 "direccion": "C. del Cuatro de Agosto, 5",
 "precio": 0.0,
 "tipo": "directo",
-"imagen": "https://www.sweetcaroline.app/backoffice/eventos/13-02-2027-UNCLE-SAL/foto.jpg",
+"imagen": "https://doc.conciertos.club/doc/c/2027/unclesal_20270213.jpg",
 "visto": "2026-12-19"
 },
 "2027-02-14-james-oliver-band-rock-blues": {
@@ -4344,14 +4809,14 @@
 "visto": "2026-12-19"
 },
 "2027-02-19-carlos-sadness-sala-oasis": {
-"titulo": "Carlos Sadness",
+"titulo": "Carlos Sadness. Inverfest",
 "fecha": "2027-02-19",
-"hora": "21:30",
+"hora": "22:00",
 "sala": "sala-oasis",
 "sala_nombre": "Sala Oasis",
 "direccion": "C. de Basilio Boggiero, 28",
 "tipo": "directo",
-"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2023/04/24PMA-web-3.jpg",
+"imagen": "https://www.zaragoza.es/cont/paginas/actividades/imagen/zg27sadness1oasis_web.png",
 "visto": "2026-12-19"
 },
 "2027-02-19-corazones-electricos-rock-blues": {
@@ -4377,25 +4842,25 @@
 "visto": "2026-12-19"
 },
 "2027-02-19-paco-pecado-lata-bombillas": {
-"titulo": "Paco Pecado",
+"titulo": "Paco Pecado. Inverfest",
 "fecha": "2027-02-19",
-"hora": "21:00",
+"hora": "22:00",
 "sala": "lata-bombillas",
 "sala_nombre": "La Lata de Bombillas",
 "direccion": "C. de Espoz y Mina, 19",
 "tipo": "directo",
-"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/04/Paco-Pecado.jpg",
+"imagen": "https://www.zaragoza.es/cont/paginas/actividades/imagen/paco_pecado_web.png",
 "visto": "2026-12-19"
 },
 "2027-02-20-kase-o-pabellon-principe": {
-"titulo": "Kase.O",
+"titulo": "Kase.O. Gira Camisa de Fuerza 2027",
 "fecha": "2027-02-20",
-"hora": "21:30",
+"hora": "21:00",
 "sala": "pabellon-principe",
 "sala_nombre": "Pabellón Príncipe Felipe",
 "direccion": "Av. de Cesáreo Alierta, 120",
 "tipo": "directo",
-"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2025/12/20251220-KaseO-Pabellon-Principe-Felipe-Luis-Lorente-17.jpg",
+"imagen": "https://www.zaragoza.es/cont/paginas/actividades/imagen/kaseoh-1.png",
 "visto": "2026-12-19"
 },
 "2027-02-20-la-frontera-sala-oasis": {
@@ -4432,13 +4897,14 @@
 "visto": "2026-12-19"
 },
 "2027-02-20-nepal-nepal-lata-bombillas": {
-"titulo": "Nepal Nepal",
+"titulo": "Nepal Nepal. Inverfest",
 "fecha": "2027-02-20",
 "hora": "21:00",
 "sala": "lata-bombillas",
 "sala_nombre": "La Lata de Bombillas",
 "direccion": "C. de Espoz y Mina, 19",
 "tipo": "directo",
+"imagen": "https://www.zaragoza.es/cont/paginas/actividades/imagen/ng27nepal1lata_web.png",
 "visto": "2026-12-19"
 },
 "2027-02-20-pignoise-auditorio": {
@@ -4600,7 +5066,7 @@
 "visto": "2026-12-19"
 },
 "2027-02-26-d-valentino-auditorio": {
-"titulo": "D.Valentino",
+"titulo": "D. VALENTINO. Inverfest",
 "fecha": "2027-02-26",
 "hora": "21:00",
 "sala": "auditorio",
@@ -4706,7 +5172,7 @@
 "visto": "2026-12-19"
 },
 "2027-02-27-rodrigo-cuevas-auditorio": {
-"titulo": "Rodrigo Cuevas",
+"titulo": "Rodrigo Cuevas. Inverfest",
 "fecha": "2027-02-27",
 "hora": "21:00",
 "sala": "auditorio",
@@ -4874,6 +5340,7 @@
 "sala": "lata-bombillas",
 "sala_nombre": "La Lata de Bombillas",
 "direccion": "C. de Espoz y Mina, 19",
+"precio": 17.61,
 "tipo": "directo",
 "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2022/08/Anabel-Lee-Luis-Lorente-15.jpg",
 "visto": "2026-12-19"
@@ -5244,8 +5711,9 @@
 "sala": "auditorio",
 "sala_nombre": "Auditorio de Zaragoza",
 "direccion": "C. de Eduardo Ibarra, 3",
+"precio": 38.5,
 "tipo": "directo",
-"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2024/09/20240927-Vive-Latino-Sabado-Luis-Lorente-072.jpg",
+"imagen": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/certamen-pop-rock-2027-zaragoza.jpg",
 "artistas": [
 "Hermanos Martínez",
 "Niños Del Brasil",
@@ -5825,7 +6293,6 @@
 "sala": "sala-oasis",
 "sala_nombre": "Sala Oasis",
 "direccion": "C. de Basilio Boggiero, 28",
-"precio": 17.6,
 "tipo": "directo",
 "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/10/malagestion_800.webp",
 "visto": "2026-12-19"
@@ -6006,6 +6473,17 @@
 "direccion": "C. de Eduardo Ibarra, 3",
 "tipo": "directo",
 "imagen": "https://auditoriozaragoza.com/wp-content/uploads/2026/10/sfdk-salto-de-fe-foto-warm-films-DSC09554-scaled-wpv_400x400_center_center.jpg",
+"visto": "2026-12-19"
+},
+"2027-05-07-siloe-gira-terrorismo-emocional-deluxe-tour-pabellon-principe": {
+"titulo": "Siloé Gira Terrorismo Emocional: Deluxe Tour",
+"fecha": "2027-05-07",
+"hora": "21:30",
+"sala": "pabellon-principe",
+"sala_nombre": "Pabellón Príncipe Felipe",
+"direccion": "Av. de Cesáreo Alierta, 120",
+"tipo": "directo",
+"imagen": "https://www.zaragoza.es/cont/paginas/actividades/imagen/siloeh.png",
 "visto": "2026-12-19"
 },
 "2027-05-08-mala-reputacion-albertucho-sala-oasis": {
@@ -6309,7 +6787,7 @@
 "visto": "2026-12-19"
 },
 "2027-06-03-federico-albanese-auditorio": {
-"titulo": "Federico Albanese",
+"titulo": "Federico Albanese. The Blue Hour",
 "fecha": "2027-06-03",
 "hora": "20:00",
 "sala": "auditorio",
@@ -6320,12 +6798,13 @@
 "visto": "2026-12-19"
 },
 "2027-06-12-david-bisbal-pabellon-principe": {
-"titulo": "David Bisbal",
+"titulo": "Concierto de David Bisbal. Tour Eternos 2027",
 "fecha": "2027-06-12",
 "hora": "21:30",
 "sala": "pabellon-principe",
 "sala_nombre": "Pabellón Príncipe Felipe",
 "direccion": "Av. de Cesáreo Alierta, 120",
+"precio": 55.0,
 "tipo": "directo",
 "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2023/10/20231011-David-Bisbal-Luis-Lorente-20.jpg",
 "visto": "2026-12-19"
