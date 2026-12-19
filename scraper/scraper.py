@@ -1114,43 +1114,86 @@ def scrape_taquilla_zgz():
     return unique
 
 
+_AYTO_DIAS = {"Lunes": 0, "Martes": 1, "Miércoles": 2, "Jueves": 3, "Viernes": 4, "Sábado": 5, "Domingo": 6}
+# Lo que el Ayuntamiento mete en «Música» pero no es un concierto
+_AYTO_FUERA = re.compile(r"\b(curso|cursos|taller|talleres|clases?|monitor|comedia|mon[oó]logo|cuentacuentos|"
+                         r"cine|pel[ií]cula|charla|conferencia|exposici[oó]n|visita|campus|campamento|humor|bailes?)\b", re.I)
+_AYTO_SIN_SALA = re.compile(r"^(ver descripci[oó]n|varios lugares|lugar por determinar|espacio exterior)$", re.I)
+
+
 def scrape_ayuntamiento_zgz():
-    """API de datos abiertos del Ayuntamiento de Zaragoza."""
-    import json as _j
-    events = []
-    try:
-        from datetime import date, timedelta
-        today = date.today().isoformat()
-        cutoff = (date.today() + timedelta(days=180)).isoformat()
-        url = (f"https://www.zaragoza.es/sede/servicio/cultura/evento.json"
-               f"?fl=id,title,startDate,endDate,location,category,description,image"
-               f"&start=0&rows=100&sort=startDate+asc"
-               f"&fq=startDate:[{today}T00:00:00Z+TO+{cutoff}T23:59:59Z]")
-        r = get(url)
-        if not r: print("  ayto_zgz: 0"); return events
-        data = _j.loads(r.text)
-        items = (data.get("result") or data.get("results") or
-                 data.get("response", {}).get("docs", []) or [])
-        if isinstance(items, dict): items = items.get("docs", [])
-        for item in items:
-            title = item.get("title","").strip()
-            if not title: continue
-            sd = item.get("startDate","")
-            fecha = parse_date(sd) or ""
-            hora = parse_time(sd) or ""
-            loc = item.get("location","")
-            sala = ""
-            if isinstance(loc, dict):
-                sala = loc.get("title","") or loc.get("name","")
-            elif isinstance(loc, str):
-                sala = loc
-            img = item.get("image","")
-            if isinstance(img, list): img = img[0] if img else ""
-            url2 = f"https://www.zaragoza.es/sede/servicio/cultura/evento/{item.get('id','')}"
-            events.append(make_event(title, fecha, hora, sala or "Zaragoza", url2, img))
-    except Exception as e:
-        print(f"  ayto_zgz error: {e}")
-    print(f"  ayto_zgz: {len(events)}")
+    """Agenda de actividades del Ayuntamiento de Zaragoza (datos abiertos): categoría
+    «Música» y actos con «concierto» en el título. Trae lo que no anuncian las salas:
+    conciertos de Navidad de escuelas y conservatorios, coros, órgano, bandas, jotas...
+    (recuperada el 18 dic 2026 a petición de Victor; el 15 y 16 dic no hubo nada en la
+    agenda y sí en la ciudad).
+
+    Cada acto trae sesiones (subEvent). Una sesión de un día es un concierto; una de
+    varios días se reparte por los días de la semana de su horario si dura una semana
+    como mucho (más, son cursos o programaciones enteras de sala)."""
+    hoy = date.today()
+    limite = hoy + timedelta(days=180)
+    q = f"(category.id==16,title==*oncierto*);endDate=ge={hoy.isoformat()}T00:00:00Z"
+    base = "https://www.zaragoza.es/sede/servicio/cultura/evento/list.json"
+    actos, start = [], 0
+    while True:
+        # la API tarda ~20 s en responder: más margen de lectura que el resto de fuentes
+        # sin «fl»: con él, la API devuelve los horarios de las sesiones vacíos
+        r = get(f"{base}?srsname=wgs84&rows=500&start={start}&q={requests.utils.quote(q, safe='=();,*')}",
+                timeout=(20, 75))
+        if not r:
+            break
+        try:
+            datos = r.json()
+        except ValueError:
+            print("  ayto_zgz: la API no devolvió JSON")
+            break
+        lote = datos.get("result") or []
+        actos += lote
+        start += len(lote)
+        if not lote or start >= int(datos.get("totalCount") or 0):
+            break
+    events, fuera = [], 0
+    for a in actos:
+        titulo = _html.unescape(a.get("title") or "").strip()
+        if not titulo:
+            continue
+        if a.get("type") == "Cursos y talleres" or _AYTO_FUERA.search(titulo):
+            fuera += 1
+            continue
+        img = a.get("image") or ""
+        img = ("https:" + img) if img.startswith("//") else img
+        precios = [p.get("hasCurrencyValue") for p in a.get("price") or [] if isinstance(p, dict)]
+        precios = [float(x) for x in precios if isinstance(x, (int, float))]
+        precio = min(precios) if precios else None
+        desc = BeautifulSoup(a.get("description") or "", "lxml").get_text(" ", strip=True)[:500]
+        url = a.get("alt") or f"https://www.zaragoza.es/sede/servicio/cultura/evento/{a.get('id', '')}"
+        for s in a.get("subEvent") or []:
+            sala = (s.get("location") or {}).get("title") or a.get("location") or "Zaragoza"
+            sala = re.sub(r"^Sala de Música\.\s*", "", sala).strip()   # «Sala de Música. Sala Oasis» -> «Sala Oasis»
+            if _AYTO_SIN_SALA.match(sala):
+                sala = "Zaragoza"     # la app lo enseña como «sala por confirmar»
+            try:
+                d1 = date.fromisoformat((s.get("startDate") or "")[:10])
+                d2 = date.fromisoformat((s.get("endDate") or "")[:10])
+            except ValueError:
+                continue
+            horas = s.get("openingHours") or []
+            if d1 == d2:
+                sesiones = [(d1, h.get("startTime") or "") for h in horas] or [(d1, "")]
+            elif (d2 - d1).days <= 7 and horas:
+                sesiones = []
+                d = d1
+                while d <= d2:
+                    sesiones += [(d, h.get("startTime") or "") for h in horas if _AYTO_DIAS.get(h.get("dayOfWeek")) == d.weekday()]
+                    d += timedelta(days=1)
+            else:
+                fuera += 1
+                continue
+            for d, hora in sorted(set(sesiones)):
+                if hoy <= d <= limite:
+                    events.append(make_event(titulo, d.isoformat(), hora[:5], sala, url, img, desc, precio))
+    print(f"  ayto_zgz: {len(events)} ({len(actos)} actos, {fuera} descartados por no ser conciertos)")
     return events
 
 def scrape_enterat():
@@ -1669,6 +1712,7 @@ def main(scrapers=None, salida="eventos.json"):
         ("La Ganzua",           scrape_laganzua),
         ("JacksOnLive",         scrape_jacksonlive),
         ("Conciertos.club",     scrape_conciertos_club),
+        ("Ayuntamiento ZGZ",    scrape_ayuntamiento_zgz),
     ]
     por_fuente = []
     for name, fn in scrapers:
