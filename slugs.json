@@ -1267,6 +1267,15 @@
 ]
 }
 ],
+"2027-01-15|corazon-verde": [
+{
+"slug": "2027-01-15-hot-hands-corazon-verde",
+"palabras": [
+"hands",
+"hot"
+]
+}
+],
 "2027-01-15|la-casa-del-loco": [
 {
 "slug": "2027-01-15-david-reece-s-bangalore-choir-la-casa-del-loco",
@@ -1828,6 +1837,14 @@
 "palabras": [
 "90",
 "molan"
+]
+}
+],
+"2027-01-30|cc-delicias": [
+{
+"slug": "2027-01-30-saratoga-cc-delicias",
+"palabras": [
+"saratoga"
 ]
 }
 ],
@@ -3301,6 +3318,15 @@
 ]
 }
 ],
+"2027-04-03|sala-creedence": [
+{
+"slug": "2027-04-03-joaquin-hernandez-sala-creedence",
+"palabras": [
+"hernandez",
+"joaquin"
+]
+}
+],
 "2027-04-03|sala-lopez": [
 {
 "slug": "2027-04-03-foyone-sala-lopez",
@@ -3845,6 +3871,25 @@
 "palabras": [
 "brains",
 "sick"
+]
+}
+],
+"2027-05-14|sala-lopez": [
+{
+"slug": "2027-05-14-miguelichi-lopez-sala-lopez",
+"palabras": [
+"lopez",
+"miguelichi"
+]
+}
+],
+"2027-05-14|sala-oasis": [
+{
+"slug": "2027-05-14-muchachito-bombo-infierno-sala-oasis",
+"palabras": [
+"bombo",
+"infierno",
+"muchachito"
 ]
 }
 ],
