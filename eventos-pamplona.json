@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-20T15:59:05.510798",
-  "total": 130,
+  "actualizado": "2026-12-20T16:49:28.606008",
+  "total": 129,
   "eventos": [
     {
       "titulo": "Jazzy Leap - The Beatles",
@@ -28,20 +28,6 @@
       "visto": "2026-12-20",
       "titulo_limpio": "Sara Baras",
       "texto": "«Sara Baras» se celebra en Baluarte el domingo 20 de diciembre a las 20:00. Es un plan por la noche. Entradas desde 68 €."
-    },
-    {
-      "titulo": "El lago de los cisnes",
-      "fecha": "2026-12-21",
-      "hora": "19:00",
-      "sala": "Baluarte",
-      "url": "https://conciertos.club/navarra-pamplona-iruna/conciertos/128455-el-lago-de-los-cisnes",
-      "imagen": "https://doc.conciertos.club/doc/c/2026/ellagodelo_20261221.jpg",
-      "descripcion": "Danza/Ballet · Entradas desde 39 €",
-      "precio": 39.0,
-      "tipo": "directo",
-      "visto": "2026-12-20",
-      "titulo_limpio": "El lago de los cisnes",
-      "texto": "«El lago de los cisnes» llega a Baluarte el lunes 21 de diciembre a las 19:00. Es un plan por la tarde. Las entradas cuestan desde 39 €."
     },
     {
       "titulo": "Concierto de Navidad",
