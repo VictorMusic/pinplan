@@ -1,89 +1,5 @@
 {
 "zaragoza": {
-"2026-12-20|acuario-zaragoza": [
-{
-"slug": "2026-12-20-clasicos-navidenos-candlelight-acuario-zaragoza",
-"palabras": [
-"clasicos",
-"navidenos"
-]
-},
-{
-"slug": "2026-12-20-lo-mejor-de-hans-zimmer-candlelight-acuario-zaragoza",
-"palabras": [
-"hans",
-"lo",
-"mejor",
-"zimmer"
-]
-}
-],
-"2026-12-20|auditorio": [
-{
-"slug": "2026-12-20-orquesta-escuela-10-anos-tocando-y-luchando-auditorio",
-"palabras": [
-"10",
-"anos",
-"escuela",
-"luchando",
-"orquesta",
-"tocando"
-]
-}
-],
-"2026-12-20|cc-almozara": [
-{
-"slug": "2026-12-20-the-christmas-jazz-band-viki-lafuente-cc-almozara",
-"palabras": [
-"band",
-"christmas",
-"jazz",
-"lafuente",
-"viki"
-]
-}
-],
-"2026-12-20|rock-blues": [
-{
-"slug": "2026-12-20-red-cactus-rock-blues",
-"palabras": [
-"cactus",
-"red"
-]
-}
-],
-"2026-12-20|sala-creedence": [
-{
-"slug": "2026-12-20-bateristas-de-zaragoza-sala-creedence",
-"palabras": [
-"bateristas",
-"zaragoza"
-]
-},
-{
-"slug": "2026-12-20-cercegada-sala-creedence",
-"palabras": [
-"cercegada"
-]
-},
-{
-"slug": "2026-12-20-vermu-solidario-sala-creedence",
-"palabras": [
-"solidario",
-"vermu"
-]
-}
-],
-"2026-12-20|sala-lopez": [
-{
-"slug": "2026-12-20-broadway-party-zaragoza-sala-lopez",
-"palabras": [
-"broadway",
-"party",
-"zaragoza"
-]
-}
-],
 "2026-12-21|auditorio": [
 {
 "slug": "2026-12-21-orquesta-laudistica-harmonia-concierto-de-navidad-auditorio",
@@ -3977,23 +3893,6 @@
 ]
 },
 "pamplona": {
-"2026-12-20|baluarte": [
-{
-"slug": "2026-12-20-jazzy-leap-the-beatles-baluarte",
-"palabras": [
-"beatles",
-"jazzy",
-"leap"
-]
-},
-{
-"slug": "2026-12-20-sara-baras-baluarte",
-"palabras": [
-"baras",
-"sara"
-]
-}
-],
 "2026-12-21|baluarte": [
 {
 "slug": "2026-12-21-el-lago-de-los-cisnes-baluarte",

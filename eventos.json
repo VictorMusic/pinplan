@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-20T19:10:09.448071",
+  "actualizado": "2026-12-20T23:00:56.507586",
   "total": 449,
   "eventos": [
     {
@@ -12,9 +12,7 @@
       "descripcion": "Open Mic ZGZ Junior nace con el objetivo de ofrecer un espacio mensual de expresión musical para jóvenes entre 14 y 21 años , proporcionándoles un escenario profesional, equipamiento técnico y acompañamiento especializado. Todos los estilos musicales son bienvenidos. Puedes participar como solista o como grupo, (aunque cada participante debe inscribirse individualmente). Open Mic Zgz Junior se realizará un domingo por la mañana al mes en horario de 10:30 a 14:30 horas , exceptuando los meses de",
       "precio": 0.0,
       "tipo": "jam",
-      "visto": "2026-12-20",
-      "titulo_limpio": "Open Mic ZGZ Junior Diciembre",
-      "texto": "«Open Mic ZGZ Junior Diciembre» se celebra en El Túnel. Centro de Artes Para Jóvenes el domingo 20 de diciembre a las 11:30. Música en directo por la mañana. La entrada es libre. Es una jam session abierta."
+      "visto": "2026-12-20"
     },
     {
       "titulo": "BATERISTAS DE ZARAGOZA",
@@ -26,9 +24,7 @@
       "descripcion": "Bateristas Zaragoza, es una pequeña asociación que aglutina a gran parte de los músicos amantes de la batería de Zaragoza. Entre las diversas actividades que realizan a lo largo del año (Masterclass",
       "tipo": "directo",
       "visto": "2026-12-20",
-      "revisado": "2026-12-14",
-      "titulo_limpio": "Bateristas de Zaragoza",
-      "texto": "«Bateristas de Zaragoza» se celebra en Sala Creedence el domingo 20 de diciembre a las 12:00. Música en directo por la mañana."
+      "revisado": "2026-12-14"
     },
     {
       "titulo": "Vermú Solidario",
@@ -39,9 +35,7 @@
       "imagen": "",
       "descripcion": "Bateristas Zaragoza.",
       "tipo": "directo",
-      "visto": "2026-12-20",
-      "titulo_limpio": "Vermú Solidario",
-      "texto": "«Vermú Solidario» se celebra en Sala Creedence el domingo 20 de diciembre a las 12:00. Música en directo por la mañana."
+      "visto": "2026-12-20"
     },
     {
       "titulo": "Orquesta Escuela: 10 años tocando y luchando",
@@ -53,9 +47,7 @@
       "descripcion": "Organiza Asociación Orquesta Escuela Zaragoza La Orquesta Escuela Zaragoza celebra su décimo aniversario con un concierto muy especial en el Auditorio de Zaragoza. Bajo el título «Orquesta Escuela: 10 años tocando y luchando», la Orquesta Escuela Solidaria nos invita a recorrer algunos de los momentos más representativos de...",
       "tipo": "clasica",
       "visto": "2026-12-20",
-      "revisado": "2026-12-10",
-      "titulo_limpio": "Orquesta Escuela: 10 años tocando y luchando",
-      "texto": "«Orquesta Escuela: 10 años tocando y luchando» se celebra en Auditorio de Zaragoza el domingo 20 de diciembre a las 12:00. Música en directo por la mañana. Es música clásica."
+      "revisado": "2026-12-10"
     },
     {
       "titulo": "Rondalla de Jotas Otero del Cid.",
@@ -66,9 +58,7 @@
       "imagen": "",
       "descripcion": "Dos recorridos, desde Puerta del Carmen y Plaza Albert Schweitzer hasta Plaza de España.",
       "tipo": "directo",
-      "visto": "2026-12-20",
-      "titulo_limpio": "Rondalla de Jotas Otero del Cid",
-      "texto": "«Rondalla de Jotas Otero del Cid» se celebra en Zaragoza el domingo 20 de diciembre a las 12:00. La sala está por confirmar. Música en directo por la mañana."
+      "visto": "2026-12-20"
     },
     {
       "titulo": "Vaqueros Rotos",
@@ -79,9 +69,7 @@
       "imagen": "",
       "descripcion": "",
       "tipo": "directo",
-      "visto": "2026-12-20",
-      "titulo_limpio": "Vaqueros Rotos",
-      "texto": "«Vaqueros Rotos» se celebra en Zaragoza el domingo 20 de diciembre a las 13:00. La sala está por confirmar. Es un plan por la mañana."
+      "visto": "2026-12-20"
     },
     {
       "titulo": "Broadway Party Zaragoza",
@@ -94,9 +82,7 @@
       "tipo": "directo",
       "precio": 15.0,
       "visto": "2026-12-20",
-      "revisado": "2026-12-14",
-      "titulo_limpio": "Broadway Party Zaragoza",
-      "texto": "Cita en Sala López el domingo 20 de diciembre a las 17:00: «Broadway Party Zaragoza». Es un plan por la tarde. Entradas desde 15 €."
+      "revisado": "2026-12-14"
     },
     {
       "titulo": "Festival de Navidad de Sevillanas, Jotas y Canción Ligera",
@@ -107,22 +93,19 @@
       "imagen": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027v-38.png",
       "descripcion": "Asociación Cultural Esencias del Sur.",
       "tipo": "directo",
-      "visto": "2026-12-20",
-      "titulo_limpio": "Festival de Navidad de Sevillanas, Jotas y Canción Ligera",
-      "texto": "«Festival de Navidad de Sevillanas, Jotas y Canción Ligera» llega a Centro Cívico Tío Jorge el domingo 20 de diciembre a las 17:30. Música en directo por la tarde."
+      "visto": "2026-12-20"
     },
     {
       "titulo": "The Christmas Jazz Band. Viki Lafuente",
       "fecha": "2026-12-20",
       "hora": "18:00",
       "sala": "Centro Cívico la Almozara",
-      "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/316634",
-      "imagen": "https://www.zaragoza.es/cont/paginas/actividades/imagen/viki.png",
-      "descripcion": "Un concierto navideño con alma de jazz The Christmas Jazz Band es una propuesta especial para la temporada navideña que combina la calidez del jazz clásico con un repertorio reconocible y emocional. Liderado por Viki Lafuente, el proyecto revisita los grandes estándares que han acompañado estas fechas durante generaciones. Canciones popularizadas por artistas como Bing Crosby, Nat King Cole, Louis Armstrong o Ella Fitzgerald vuelven al escenario desde una interpretación cuidada, cercana y llena",
+      "url": "https://www.aragonmusical.com/agenda/the-christmas-jazz-band-viki-lafuente/",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2016/07/viki-19.jpg",
+      "descripcion": "The Christmas Jazz Band es una propuesta especial para la temporada navideña que combina la calidez del jazz clásico con un repertorio reconocible y emocional. Liderado por Viki Lafuente, el proyecto revisita los grandes estándares que han acompañado estas fechas durante generaciones. Canciones popularizadas por artistas como Bing Crosby, Nat King Cole, Louis Armstrong o",
       "tipo": "directo",
       "visto": "2026-12-20",
-      "titulo_limpio": "The Christmas Jazz Band. Viki Lafuente",
-      "texto": "«The Christmas Jazz Band. Viki Lafuente» llega a Centro Cívico la Almozara el domingo 20 de diciembre a las 18:00. Es un plan por la tarde."
+      "revisado": "2026-12-20"
     },
     {
       "titulo": "Clásicos Navideños. Candlelight",
@@ -131,12 +114,9 @@
       "sala": "Acuario de Zaragoza",
       "url": "https://conciertos.club/zaragoza/conciertos/132370-clasicos-navidenos-candlelight",
       "imagen": "https://applications-media.feverup.com/image/upload/f_auto,w_550,h_550/fever2/plan/photo/52a3d270-3f95-11f0-8e93-ca060e10daed.jpg",
-      "descripcion": "Clásica · Entradas desde 23 €",
-      "precio": 23.0,
+      "descripcion": "Clásica",
       "tipo": "candlelight",
-      "visto": "2026-12-20",
-      "titulo_limpio": "Clásicos Navideños. Candlelight",
-      "texto": "«Clásicos Navideños. Candlelight» se celebra en Acuario de Zaragoza el domingo 20 de diciembre a las 18:00. Música en directo por la tarde. Entradas desde 23 €. Es un concierto a la luz de las velas."
+      "visto": "2026-12-20"
     },
     {
       "titulo": "SARA MONTERO",
@@ -147,9 +127,7 @@
       "imagen": "https://www.zaragoza.es/cont/paginas/actividades/imagen/sara_montero_1__foto_seleccionada_-4.png",
       "descripcion": "Andaluza nacida en Linares (Jaén) pero afincada desde hace años en Zaragoza, es una artista de una larga trayectoria en canción española. Especialista en copla, tanto antigua como actual, su bagaje es amplio y aborda otros géneros musicales como pasodobles, rumbas, mejicanas...canciones muy conocidas por todos y con las que seguro acompañaréis animando y cantando. Comparte escenario con el bailarín Raúl Comín, pura pasión por el baile. Sentimiento y arte están asegurados. Animaros a venir, no os",
       "tipo": "directo",
-      "visto": "2026-12-20",
-      "titulo_limpio": "Sara Montero",
-      "texto": "El domingo 20 de diciembre a las 18:00, Centro de Convivencia para Mayores Rey Fernando - (Actur) acoge «Sara Montero». Es un plan por la tarde."
+      "visto": "2026-12-20"
     },
     {
       "titulo": "CONCIERTO NAVIDEÑO. COMBO BARRIO LA JOTA",
@@ -161,9 +139,7 @@
       "descripcion": "Concierto navideño de versiones ofrecido por el grupo Combo la Jota.",
       "precio": 0.0,
       "tipo": "directo",
-      "visto": "2026-12-20",
-      "titulo_limpio": "Concierto Navideño. Combo Barrio la Jota",
-      "texto": "El domingo 20 de diciembre a las 18:00, Centro Cívico Distrito 14 (La Jota) acoge «Concierto Navideño. Combo Barrio la Jota». Música en directo por la tarde. La entrada es libre."
+      "visto": "2026-12-20"
     },
     {
       "titulo": "Concierto presentación disco \"Canciones de invierno\"",
@@ -174,9 +150,7 @@
       "imagen": "",
       "descripcion": "",
       "tipo": "directo",
-      "visto": "2026-12-20",
-      "titulo_limpio": "Concierto presentación disco \"Canciones de invierno\"",
-      "texto": "«Concierto presentación disco \"Canciones de invierno\"» llega a Centro Cívico Teodoro Sánchez Punter (San José) el domingo 20 de diciembre a las 18:30. Música en directo por la tarde."
+      "visto": "2026-12-20"
     },
     {
       "titulo": "Cercegada",
@@ -188,9 +162,7 @@
       "descripcion": "Cercegada existe desde 2023, desde entonces ha ido evolucionando hasta alcanzar su formación actual. Durante estos años hemos estado ensayando las canciones que nosotros mismos componemos y dando",
       "tipo": "directo",
       "visto": "2026-12-20",
-      "revisado": "2026-12-14",
-      "titulo_limpio": "Cercegada",
-      "texto": "El domingo 20 de diciembre a las 19:00, Sala Creedence acoge «Cercegada». Música en directo por la tarde."
+      "revisado": "2026-12-14"
     },
     {
       "titulo": "Bladimir Ros . Presentación disco Canciones de Invierno",
@@ -202,9 +174,7 @@
       "descripcion": "Bladimir Ros es un proyecto musical y teatral único nacido en Zaragoza, liderado por la imponente presencia y voz de Ros Beret. Su propuesta es una mezcla muy particular de rock de autor, folk pastoral y un aire de cabaret oscuro y circense, evocando un sonido donde la música de Europa del Este y el klezmer parecen haber nacido bajo la carpa de un circo decadente en pleno suelo aragonés.",
       "precio": 15.0,
       "tipo": "directo",
-      "visto": "2026-12-20",
-      "titulo_limpio": "Bladimir Ros . Presentación disco Canciones de Invierno",
-      "texto": "El domingo 20 de diciembre a las 19:00, Centro Cívico Teodoro Sánchez Punter (San José) acoge «Bladimir Ros . Presentación disco Canciones de Invierno». Música en directo por la tarde. Las entradas cuestan desde 15 €."
+      "visto": "2026-12-20"
     },
     {
       "titulo": "Bladimir Ros",
@@ -216,9 +186,7 @@
       "descripcion": "Bladimir Ros es un proyecto musical y teatral único nacido en Zaragoza, liderado por la imponente presencia y voz de Ros Beret. Su propuesta es una mezcla muy particular de rock de autor, folk pastoral y un aire de cabaret oscuro y circense, evocando un sonido donde la música de Europa del Este y el",
       "tipo": "directo",
       "visto": "2026-12-20",
-      "revisado": "2026-12-16",
-      "titulo_limpio": "Bladimir Ros",
-      "texto": "«Bladimir Ros» se celebra en Centro Cívico Teodoro Sánchez Punter el domingo 20 de diciembre a las 19:00. Música en directo por la tarde."
+      "revisado": "2026-12-16"
     },
     {
       "titulo": "Red Cactus",
@@ -227,12 +195,10 @@
       "sala": "Rock & Blues Café",
       "url": "https://conciertos.club/zaragoza/conciertos/130307-red-cactus",
       "imagen": "https://doc.conciertos.club/doc/c/2026/redcactus_20261220.jpg",
-      "descripcion": "Americana/Folk Rock/Country · Entrada libre",
-      "precio": 0.0,
+      "descripcion": "Americana/Folk Rock/Country",
       "tipo": "directo",
-      "visto": "2026-12-20",
-      "titulo_limpio": "Red Cactus",
-      "texto": "«Red Cactus» llega a Rock & Blues Café el domingo 20 de diciembre a las 20:00. Música en directo por la noche. Se puede ir sin pagar entrada."
+      "precio": 0.0,
+      "visto": "2026-12-20"
     },
     {
       "titulo": "Lo Mejor de Hans Zimmer. Candlelight",
@@ -244,9 +210,7 @@
       "descripcion": "Versiones/Tributos · Entradas desde 29 €",
       "precio": 29.0,
       "tipo": "candlelight",
-      "visto": "2026-12-20",
-      "titulo_limpio": "Lo Mejor de Hans Zimmer. Candlelight",
-      "texto": "«Lo Mejor de Hans Zimmer. Candlelight» se celebra en Acuario de Zaragoza el domingo 20 de diciembre a las 22:00. Música en directo por la noche. Entradas desde 29 €. Es un concierto a la luz de las velas."
+      "visto": "2026-12-20"
     },
     {
       "titulo": "Yuri Ramos. Música Irresistible.",
@@ -640,6 +604,19 @@
       "texto": "El viernes 25 de diciembre a las 21:00, Sala Z acoge «Jam del Zorro». Música en directo por la noche. Es una jam session abierta."
     },
     {
+      "titulo": "Ramiro Vergaz. White Bottom",
+      "fecha": "2026-12-26",
+      "hora": "12:00",
+      "sala": "Andador Ignacio Menaya Reinoso. Almozara",
+      "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317930",
+      "imagen": "",
+      "descripcion": "",
+      "tipo": "directo",
+      "visto": "2026-12-20",
+      "titulo_limpio": "Ramiro Vergaz. White Bottom",
+      "texto": "Cita en Andador Ignacio Menaya Reinoso. Almozara el sábado 26 de diciembre a las 12:00: «Ramiro Vergaz. White Bottom». Es un plan por la mañana."
+    },
+    {
       "titulo": "Yuri Ramos. Música Irresistible.",
       "fecha": "2026-12-26",
       "hora": "12:00",
@@ -719,19 +696,6 @@
       "visto": "2026-12-20",
       "titulo_limpio": "Viki And The Christmas Jazz Band",
       "texto": "«Viki And The Christmas Jazz Band» se celebra en Apa Ildefonso Manuel Gil del Colegio Pub el sábado 26 de diciembre a las 17:30. Música en directo por la tarde."
-    },
-    {
-      "titulo": "Ramiro Vergaz. White Bottom",
-      "fecha": "2026-12-26",
-      "hora": "17:30",
-      "sala": "Espacio Exterior",
-      "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317930",
-      "imagen": "",
-      "descripcion": "",
-      "tipo": "directo",
-      "visto": "2026-12-20",
-      "titulo_limpio": "Ramiro Vergaz. White Bottom",
-      "texto": "Cita en Espacio Exterior el sábado 26 de diciembre a las 17:30: «Ramiro Vergaz. White Bottom». Música en directo por la tarde."
     },
     {
       "titulo": "Clásicos Navideños. Candlelight",
@@ -6299,10 +6263,9 @@
       "imagen": "https://www.zaragoza.es/cont/paginas/actividades/imagen/davis_bisbalh.png",
       "descripcion": "Como no podía ser de otra manera, el espectáculo combinará sus grandes éxitos, como Ave María, Bulería o Dígale, con temas de su nuevo álbum \"ETERNOS\", como Vivir Así Es Morir De Amor, Quijote, Frente A Frente o Amor Eterno entre otros. Un concierto que une canciones profundamente arraigadas en la memoria colectiva con la inconfundible personalidad artística de uno de los intérpretes españoles más reconocidos de las últimas décadas.",
       "tipo": "directo",
-      "precio": 55.0,
       "visto": "2026-12-20",
       "titulo_limpio": "Concierto de David Bisbal. Tour Eternos 2027",
-      "texto": "«Concierto de David Bisbal. Tour Eternos 2027» llega a Pabellón Príncipe Felipe el sábado 12 de junio a las 21:30. Es un plan por la noche. Entradas desde 55 €."
+      "texto": "«Concierto de David Bisbal. Tour Eternos 2027» llega a Pabellón Príncipe Felipe el sábado 12 de junio a las 21:30. Es un plan por la noche."
     },
     {
       "titulo": "Open Mic ZGZ Junior 13 Junio",
@@ -6414,7 +6377,7 @@
       "vacia_desde": ""
     },
     "Aragón Musical": {
-      "n": 331,
+      "n": 330,
       "error": "",
       "ultimo_ok": "2026-12-20",
       "vacia_desde": ""
@@ -6462,7 +6425,7 @@
       "vacia_desde": ""
     },
     "Ayuntamiento ZGZ": {
-      "n": 132,
+      "n": 121,
       "error": "",
       "ultimo_ok": "2026-12-20",
       "vacia_desde": ""
