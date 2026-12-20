@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-20T13:03:24.894770",
+  "actualizado": "2026-12-20T15:58:42.378643",
   "total": 474,
   "eventos": [
     {
@@ -4714,10 +4714,11 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2022/08/Anabel-Lee-Luis-Lorente-15.jpg",
       "descripcion": "El cuarteto formado por Víctor, Perdi, Jordi y Vio vuelve a subirse a los escenarios para presentar su tercer álbum, \"Todas las vidas\", un nuevo disco en el que el grupo se ha acercado más a un pop luminoso, sin perder su esencia punk rock. Así lo demuestran canciones como \"Ven a jugar\", \"Harto de",
       "tipo": "directo",
+      "precio": 17.61,
       "visto": "2026-12-20",
       "revisado": "2026-12-11",
       "titulo_limpio": "Anabel Lee",
-      "texto": "«Anabel Lee» llega a La Lata de Bombillas el sábado 6 de marzo a las 20:30. Música en directo por la noche."
+      "texto": "«Anabel Lee» llega a La Lata de Bombillas el sábado 6 de marzo a las 20:30. Música en directo por la noche. Las entradas cuestan desde 17,61 €."
     },
     {
       "titulo": "Jodie Cash",
@@ -6324,10 +6325,11 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2017/12/Los-Punsetes.jpg",
       "descripcion": "Los Punsetes llegan a Zaragoza con su inconfundible mezcla de indie rock, ironía y letras afiladas. Una de las bandas más singulares de la escena independiente española, reconocida por su sonido directo, sus guitarras contundentes y unas canciones que combinan humor ácido, crítica social y actitud desenfadada. Con su particular personalidad sobre el escenario y",
       "tipo": "directo",
+      "precio": 20.0,
       "visto": "2026-12-20",
       "revisado": "2026-12-15",
       "titulo_limpio": "Los Punsetes",
-      "texto": "Cita en Sala Oasis el viernes 21 de mayo a las 22:00: «Los Punsetes». Es un plan por la noche."
+      "texto": "Cita en Sala Oasis el viernes 21 de mayo a las 22:00: «Los Punsetes». Es un plan por la noche. Las entradas cuestan desde 20 €."
     },
     {
       "titulo": "Ópera: «La Traviata» de Verdi",
@@ -6739,10 +6741,10 @@
       "vacia_desde": ""
     },
     "Taquilla ZGZ": {
-      "n": 0,
+      "n": 1,
       "error": "",
-      "ultimo_ok": "2026-12-19",
-      "vacia_desde": "2026-12-20"
+      "ultimo_ok": "2026-12-20",
+      "vacia_desde": ""
     },
     "Aragón Musical": {
       "n": 332,
@@ -6751,10 +6753,10 @@
       "vacia_desde": ""
     },
     "Taquilla.com": {
-      "n": 0,
+      "n": 1,
       "error": "",
-      "ultimo_ok": "2026-12-19",
-      "vacia_desde": "2026-12-20"
+      "ultimo_ok": "2026-12-20",
+      "vacia_desde": ""
     },
     "Green Heart": {
       "n": 4,
@@ -6775,7 +6777,7 @@
       "vacia_desde": ""
     },
     "La Ganzua": {
-      "n": 22,
+      "n": 23,
       "error": "",
       "ultimo_ok": "2026-12-20",
       "vacia_desde": ""
