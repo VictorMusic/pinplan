@@ -1,38 +1,7 @@
 {
-  "actualizado": "2026-12-19T22:44:04.488102",
+  "actualizado": "2026-12-20T13:03:47.273139",
   "total": 130,
   "eventos": [
-    {
-      "titulo": "KABRöNES!!! + LÉPOKA",
-      "fecha": "2026-12-19",
-      "hora": "21:00",
-      "sala": "Sala Totem",
-      "url": "https://conciertos.club/navarra-pamplona-iruna/conciertos/124363-kabrones",
-      "imagen": "https://doc.conciertos.club/doc/c/2026/kabrones_20261219.jpg",
-      "descripcion": "Rock/Rock Alternativo",
-      "tipo": "directo",
-      "precio": 37.0,
-      "visto": "2026-12-19",
-      "artistas": [
-        "KABRöNES!!!",
-        "LÉPOKA"
-      ],
-      "titulo_limpio": "KABRöNES!!! + LÉPOKA",
-      "texto": "Cita en Sala Totem el sábado 19 de diciembre a las 21:00: «KABRöNES!!! + LÉPOKA». Es un plan por la noche. Entradas desde 37 €."
-    },
-    {
-      "titulo": "Fito & Fitipaldis",
-      "fecha": "2026-12-19",
-      "hora": "21:00",
-      "sala": "Baluarte",
-      "url": "https://conciertos.club/navarra-pamplona-iruna/conciertos/121826-fito-fitipaldis",
-      "imagen": "https://conciertos.club/doc/c/2026/c_fito2026.jpg",
-      "descripcion": "Rock and roll/Garage",
-      "tipo": "directo",
-      "visto": "2026-12-19",
-      "titulo_limpio": "Fito & Fitipaldis",
-      "texto": "«Fito & Fitipaldis» se celebra en Baluarte el sábado 19 de diciembre a las 21:00. Música en directo por la noche."
-    },
     {
       "titulo": "Jazzy Leap - The Beatles",
       "fecha": "2026-12-20",
@@ -42,7 +11,7 @@
       "imagen": "https://www.baluarte.com/medios/84d2c8eb8a67d1eec79b4fac43a4ff96.jpg",
       "descripcion": "Sala de Cámara",
       "tipo": "directo",
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "titulo_limpio": "Jazzy Leap - The Beatles",
       "texto": "El domingo 20 de diciembre a las 19:00, Baluarte acoge «Jazzy Leap - The Beatles». Es un plan por la tarde."
     },
@@ -56,7 +25,7 @@
       "descripcion": "Flamenco/Copla · Entradas desde 68 €",
       "precio": 68.0,
       "tipo": "directo",
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "titulo_limpio": "Sara Baras",
       "texto": "«Sara Baras» se celebra en Baluarte el domingo 20 de diciembre a las 20:00. Es un plan por la noche. Entradas desde 68 €."
     },
@@ -70,7 +39,7 @@
       "descripcion": "Danza/Ballet · Entradas desde 39 €",
       "precio": 39.0,
       "tipo": "directo",
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "titulo_limpio": "El lago de los cisnes",
       "texto": "«El lago de los cisnes» llega a Baluarte el lunes 21 de diciembre a las 19:00. Es un plan por la tarde. Las entradas cuestan desde 39 €."
     },
@@ -83,7 +52,7 @@
       "imagen": "https://www.baluarte.com/medios/2b13331d86608fb5a016b55d2fc0de7c.jpg",
       "descripcion": "Sala Principal",
       "tipo": "clasica",
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "titulo_limpio": "Concierto de Navidad",
       "texto": "Cita en Baluarte el martes 22 de diciembre a las 19:30: «Concierto de Navidad». Música en directo por la tarde. Es música clásica."
     },
@@ -97,7 +66,7 @@
       "descripcion": "Peiremans+ es un proyecto de power pop intermitente surgido en 2005.Gorka Urbizu (Berri Txarrak, Katamalo) e Imanol Ubeda (Don Inorrez, Bide Ertzean, Deabruak Teilatuetan) fundaron la banda y se encargan de la composición de temas; más tarde reclutaron a Haritz Beristain \"Txiki\" (Kashbad, Lau Itzal) y Marino Goñi (Balerdi Balerdi) para la base rítmica.El nombre del grupo hace referencia al futbolista retirado…",
       "estado": "agotado",
       "tipo": "directo",
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "revisado": "2026-12-16",
       "titulo_limpio": "Peiremans +",
       "texto": "El martes 22 de diciembre a las 20:00, Zentral acoge «Peiremans +». Es un plan por la noche."
@@ -112,7 +81,7 @@
       "descripcion": "Peiremans+ es un proyecto de power pop intermitente surgido en 2005.Gorka Urbizu (Berri Txarrak, Katamalo) e Imanol Ubeda (Don Inorrez, Bide Ertzean, Deabruak Teilatuetan) fundaron la banda y se encargan de la composición de temas; más tarde reclutaron a Haritz Beristain \"Txiki\" (Kashbad, Lau Itzal) y Marino Goñi (Balerdi Balerdi) para la base rítmica.El nombre del grupo hace referencia al futbolista retirado…",
       "estado": "agotado",
       "tipo": "directo",
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "revisado": "2026-12-16",
       "artistas": [
         "Peiremans",
@@ -135,7 +104,7 @@
         "Kiliki",
         "Ezezez"
       ],
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "titulo_limpio": "Kiliki + Ezezez",
       "texto": "«Kiliki + Ezezez» llega a Zentral el viernes 25 de diciembre a las 19:00. Música en directo por la tarde. Las entradas cuestan desde 20 €."
     },
@@ -149,7 +118,7 @@
       "descripcion": "Pop-rock/Indie · Entradas desde 26 €",
       "precio": 26.0,
       "tipo": "directo",
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "titulo_limpio": "Martín",
       "texto": "Cita en Sala Totem el sábado 26 de diciembre a las 20:00: «Martín». Es un plan por la noche. Las entradas cuestan desde 26 €."
     },
@@ -163,7 +132,7 @@
       "descripcion": "Pop-rock/Indie · Entradas desde 75 €",
       "precio": 75.0,
       "tipo": "directo",
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "titulo_limpio": "Luz Casal",
       "texto": "«Luz Casal» llega a Baluarte el sábado 26 de diciembre a las 20:00. Es un plan por la noche. Las entradas cuestan desde 75 €."
     },
@@ -177,7 +146,7 @@
       "descripcion": "EUSKARA INICIO AGENDA DALI DISCOTECA GALERÍA FAQ CONTACTO RIDER Menu INICIO AGENDA DALI DISCOTECA GALERÍA FAQ CONTACTO RIDER Facebook Twitter Instagram Youtube PANTXOA ETA PEIO Martin es una de las voces más singulares de la nueva escena alternativa española.",
       "precio": 30.0,
       "tipo": "directo",
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "titulo_limpio": "Pantxoa ETA Peio",
       "texto": "El domingo 27 de diciembre a las 17:30, Sala Totem acoge «Pantxoa ETA Peio». Es un plan por la tarde. Las entradas cuestan desde 30 €."
     },
@@ -190,7 +159,7 @@
       "imagen": "https://doc.conciertos.club/doc/c/2026/blck_20261227.jpg",
       "descripcion": "Pop-rock/Indie",
       "tipo": "directo",
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "titulo_limpio": "BLCK",
       "texto": "Cita en Zentral el domingo 27 de diciembre a las 19:30: «BLCK». Música en directo por la tarde."
     },
@@ -204,7 +173,7 @@
       "descripcion": "Musicales/Teatro musical · Entradas desde 22 €",
       "precio": 22.0,
       "tipo": "directo",
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "titulo_limpio": "Pica-Pica",
       "texto": "«Pica-Pica» llega a Baluarte el lunes 28 de diciembre a las 17:00. Música en directo por la tarde. Las entradas cuestan desde 22 €."
     },
@@ -218,7 +187,7 @@
       "descripcion": "Folk · Entradas desde 28 €",
       "precio": 28.0,
       "tipo": "directo",
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "artistas": [
         "Eñaut Elorrieta",
         "Baobabs Will Destroy Your Planet"
@@ -240,7 +209,7 @@
         "Repion",
         "Puño Dragón"
       ],
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "titulo_limpio": "Repion + Puño Dragón",
       "texto": "Cita en Zentral el martes 29 de diciembre a las 20:00: «Repion + Puño Dragón». Música en directo por la noche. Las entradas cuestan desde 29,50 €."
     },
@@ -253,7 +222,7 @@
       "imagen": "https://www.baluarte.com/medios/1c7c75cda3b4449ffee5c8a39661a303.jpg",
       "descripcion": "Sala Principal",
       "tipo": "directo",
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "titulo_limpio": "Alabama Gospel Choir",
       "texto": "«Alabama Gospel Choir» llega a Baluarte el martes 29 de diciembre a las 20:00. Música en directo por la noche."
     },
@@ -270,7 +239,7 @@
         "Sedientos de Cumbia",
         "Jumelage"
       ],
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "titulo_limpio": "Sedientos de Cumbia + Jumelage",
       "texto": "«Sedientos de Cumbia + Jumelage» llega a Zentral el miércoles 30 de diciembre a las 19:00. Música en directo por la tarde."
     },
@@ -284,7 +253,7 @@
       "descripcion": "Folk · Entradas desde 15 €",
       "precio": 15.0,
       "tipo": "directo",
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "titulo_limpio": "Suakai y La Comparsa",
       "texto": "Cita en Navarra Arena el miércoles 30 de diciembre a las 20:30: «Suakai y La Comparsa». Música en directo por la noche. Entradas desde 15 €."
     },
@@ -303,7 +272,7 @@
         "Blackmoon",
         "Quasar"
       ],
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "titulo_limpio": "Aarón Romero + Blackmoon + Quasar",
       "texto": "Cita en Sala Totem el sábado 2 de enero a las 18:45: «Aarón Romero + Blackmoon + Quasar». Música en directo por la tarde. Las entradas cuestan desde 14 €."
     },
@@ -320,7 +289,7 @@
         "Sparto",
         "Motobomba"
       ],
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "revisado": "2026-12-14",
       "titulo_limpio": "Sparto + Motobomba",
       "texto": "«Sparto + Motobomba» llega a Zentral el sábado 2 de enero a las 19:30. Es un plan por la tarde."
@@ -335,7 +304,7 @@
       "descripcion": "Folk · Entradas desde 55 €",
       "precio": 55.0,
       "tipo": "directo",
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "titulo_limpio": "Rodrigo Cuevas",
       "texto": "Cita en Baluarte el lunes 4 de enero a las 20:00: «Rodrigo Cuevas». Música en directo por la noche. Las entradas cuestan desde 55 €."
     },
@@ -352,7 +321,7 @@
         "Hofe",
         "Brava"
       ],
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "titulo_limpio": "Hofe + Brava",
       "texto": "«Hofe + Brava» llega a Zentral el martes 5 de enero a las 19:00. Música en directo por la tarde."
     },
@@ -365,7 +334,7 @@
       "imagen": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/hofe-2027.jpg",
       "descripcion": "Hofe dará un concierto en Sala Santaspascuas de Pamplona, Navarra el martes 5 de enero de 2027. Entradas disponibles para este concierto de Electrónica, New Wave, Synth Pop. Consulta toda la información de la gira, horarios y compra de entradas.",
       "tipo": "directo",
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "revisado": "2026-12-14",
       "titulo_limpio": "Hofe",
       "texto": "«Hofe» llega a Sala Santaspascuas el martes 5 de enero a las 21:00. Es un plan por la noche."
@@ -379,7 +348,7 @@
       "imagen": "https://www.baluarte.com/medios/ef9199995c9820ab7f38e9a28cf52e54.jpg",
       "descripcion": "Sala Principal",
       "tipo": "clasica",
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "titulo_limpio": "Año Nuevo de Viena",
       "texto": "El jueves 7 de enero a las 19:30, Baluarte acoge «Año Nuevo de Viena». Música en directo por la tarde. Es música clásica."
     },
@@ -397,7 +366,7 @@
         "Saratoga",
         "Leo Jiménez"
       ],
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "titulo_limpio": "Saratoga + Leo Jiménez",
       "texto": "El viernes 8 de enero a las 20:30, Zentral acoge «Saratoga + Leo Jiménez». Es un plan por la noche. Entradas desde 35 €."
     },
@@ -411,7 +380,7 @@
       "descripcion": "EUSKARA INICIO AGENDA DALI DISCOTECA GALERÍA FAQ CONTACTO RIDER Menu INICIO AGENDA DALI DISCOTECA GALERÍA FAQ CONTACTO RIDER Facebook Twitter Instagram Youtube LOS ZIGARROS -GIRA 2027- CARNE CON PATATAS Carne con patatas es un disco afilado, rápido y lúcido en sus planteamientos.",
       "precio": 29.0,
       "tipo": "directo",
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "titulo_limpio": "Los Zigarros",
       "texto": "«Los Zigarros» llega a Sala Totem el viernes 8 de enero a las 21:00. Música en directo por la noche. Las entradas cuestan desde 29 €."
     },
@@ -429,7 +398,7 @@
         "Sembrando Kaos",
         "Ostikoka"
       ],
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "revisado": "2026-12-14",
       "titulo_limpio": "Nafarroa 1512 + Sembrando Kaos + Ostikoka",
       "texto": "«Nafarroa 1512 + Sembrando Kaos + Ostikoka» llega a Zentral el sábado 9 de enero a las 19:30. Música en directo por la tarde."
@@ -443,7 +412,7 @@
       "imagen": "https://www.baluarte.com/medios/ad6de9648ab5e0f035d1293854df07de.jpg",
       "descripcion": "Euskadiko Orkestra - Temporada 26/27 · Sala Principal",
       "tipo": "directo",
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "titulo_limpio": "Euskadiko Orkestra",
       "texto": "Cita en Baluarte el miércoles 13 de enero a las 19:30: «Euskadiko Orkestra». Es un plan por la tarde."
     },
@@ -457,7 +426,7 @@
       "descripcion": "Urbana/Reggaeton/Trap · Entradas desde 28 €",
       "precio": 28.0,
       "tipo": "directo",
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "titulo_limpio": "Funzo",
       "texto": "«Funzo» se celebra en Zentral el jueves 14 de enero a las 21:30. Música en directo por la noche. Las entradas cuestan desde 28 €."
     },
@@ -471,7 +440,7 @@
       "descripcion": "OSN - Temporada 26/27 · Sala Principal",
       "tipo": "directo",
       "recurrente": true,
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "titulo_limpio": "Orquesta Sinfónica de Navarra",
       "texto": "Cita en Baluarte el jueves 14 de enero a las 19:30: «Orquesta Sinfónica de Navarra». Música en directo por la tarde."
     },
@@ -485,7 +454,7 @@
       "descripcion": "Flamenco/Copla · Entradas desde 45 €",
       "precio": 45.0,
       "tipo": "directo",
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "titulo_limpio": "Laura Gallego",
       "texto": "«Laura Gallego» se celebra en Teatro Gayarre el viernes 15 de enero a las 20:00. Es un plan por la noche. Entradas desde 45 €."
     },
@@ -498,7 +467,7 @@
       "imagen": "https://www.zentralpamplona.com/sites/default/files/styles/events_home_list/public/2026-09/BANNERS%20%281920%20X%201080px%29%20%281%29_0.jpg?itok=HmXYININ",
       "descripcion": "KUXKUXEAN",
       "tipo": "directo",
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "titulo_limpio": "Neskatasuna",
       "texto": "Cita en Zentral el viernes 15 de enero a las 20:00: «Neskatasuna». Música en directo por la noche."
     },
@@ -511,7 +480,7 @@
       "imagen": "https://www.zentralpamplona.com/sites/default/files/styles/events_home_list/public/2026-10/Banner_Estadosdea%CC%81nimo.jpg?itok=4O4obQpd",
       "descripcion": "¡Una gira única que no sólo celebrará estos 10 años de historia, sino que además llegará cargada de novedades!Estados de Ánimo no sólo quiere celebrar su décimos aniversario y rendir homenaje a El Canto del Loco, sino que prepara un especial homenaje a la etapa en solitario de Dani Martín.",
       "tipo": "directo",
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "revisado": "2026-12-14",
       "titulo_limpio": "Estados de Ánimo",
       "texto": "Cita en Zentral el viernes 15 de enero a las 21:00: «Estados de Ánimo». Es un plan por la noche."
@@ -530,7 +499,7 @@
         "J Martina",
         "Silitia"
       ],
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "titulo_limpio": "J Martina + Silitia",
       "texto": "Cita en Sala Totem el sábado 16 de enero a las 20:00: «J Martina + Silitia». Música en directo por la noche. Las entradas cuestan desde 14 €."
     },
@@ -543,7 +512,7 @@
       "imagen": "https://doc.conciertos.club/doc/c/2026/poster-1797600384.jpg",
       "descripcion": "Hip-Hop",
       "tipo": "directo",
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "titulo_limpio": "Los Niños del Caminito",
       "texto": "El sábado 16 de enero a las 21:00, Zentral acoge «Los Niños del Caminito». Música en directo por la noche."
     },
@@ -556,7 +525,7 @@
       "imagen": "https://www.baluarte.com/medios/c745534c40ae41f1b015a2c9416f9f77.jpg",
       "descripcion": "Sala Principal",
       "tipo": "clasica",
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "titulo_limpio": "Johann Strauss. Gran Concierto de Año Nuevo",
       "texto": "El domingo 17 de enero a las 18:00, Baluarte acoge «Johann Strauss. Gran Concierto de Año Nuevo». Música en directo por la tarde. Es música clásica."
     },
@@ -575,7 +544,7 @@
         "Ensiferum",
         "Angus Mcsix"
       ],
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "titulo_limpio": "Orden Ogan + Ensiferum + Angus Mcsix",
       "texto": "Cita en Sala Totem el jueves 21 de enero a las 19:00: «Orden Ogan + Ensiferum + Angus Mcsix». Música en directo por la tarde. Entradas desde 35 €."
     },
@@ -588,7 +557,7 @@
       "imagen": "https://www.zentralpamplona.com/sites/default/files/styles/events_home_list/public/2026-11/BANNER_QUEEN.jpg?itok=j89pATO7",
       "descripcion": "BULSARA es un espectáculo tributo a Queen con más de 6 años de trayectoria y cientos de actuaciones por toda España. Su propuesta tiene como objetivo recrear la experiencia de ver a Queen en directo, poniendo especial atención en la fidelidad sonora, la interpretación vocal y la puesta en escena.",
       "tipo": "directo",
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "revisado": "2026-12-14",
       "titulo_limpio": "Queen86",
       "texto": "«Queen86» se celebra en Zentral el viernes 22 de enero a las 21:00. Es un plan por la noche."
@@ -603,7 +572,7 @@
       "descripcion": "Cantautores · Entradas desde 18 €",
       "precio": 18.0,
       "tipo": "directo",
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "titulo_limpio": "Félis",
       "texto": "Cita en Canalla el sábado 23 de enero a las 20:30: «Félis». Es un plan por la noche. Entradas desde 18 €."
     },
@@ -618,7 +587,7 @@
       "precio": 33.0,
       "tipo": "directo",
       "estado": "agotado",
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "titulo_limpio": "Lori Meyers (vibra Mahou)",
       "texto": "«Lori Meyers (vibra Mahou)» llega a Sala Totem el sábado 23 de enero a las 21:00. Es un plan por la noche. Entradas desde 33 €."
     },
@@ -631,7 +600,7 @@
       "imagen": "https://www.salatotem.com/wp-content/uploads/2026/12/MANGO_WOOD_proyector.jpg",
       "descripcion": "Sala Magna. EUSKARA INICIO AGENDA DALI DISCOTECA GALERÍA FAQ CONTACTO RIDER Menu INICIO AGENDA DALI DISCOTECA GALERÍA FAQ CONTACTO RIDER Facebook Twitter Instagram Youtube MANGO WOOD « Mango Wood » es una de las bandas punteras en el panorama Boss Reggae y Rocksteady estatal que cuenta con una trayectoria de…",
       "tipo": "directo",
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "titulo_limpio": "Mango Wood",
       "texto": "«Mango Wood» se celebra en Sala Totem el sábado 23 de enero a las 21:00. Es un plan por la noche."
     },
@@ -645,7 +614,7 @@
       "descripcion": "Metal/Rock duro · Entradas desde 40 €",
       "precio": 40.0,
       "tipo": "directo",
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "artistas": [
         "U.D.O. Triple Anniversary Tour",
         "Striker"
@@ -667,7 +636,7 @@
         "Orden Ogan",
         "Ensiferum"
       ],
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "titulo_limpio": "Orden Ogan + Ensiferum",
       "texto": "«Orden Ogan + Ensiferum» se celebra en Sala Totem el miércoles 27 de enero a las 19:00. Música en directo por la tarde. Las entradas cuestan desde 35 €."
     },
@@ -680,7 +649,7 @@
       "imagen": "https://www.baluarte.com/medios/ff82b898e3f961310a137fee6bfda345.jpg",
       "descripcion": "Temporada Principal 26/27 · Sala Principal",
       "tipo": "clasica",
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "titulo_limpio": "Ensayo general de la ópera 'Lucia di Lammermoor' en exclusiva para jóvenes de 16 a 30 años",
       "texto": "«Ensayo general de la ópera 'Lucia di Lammermoor' en exclusiva para jóvenes de 16 a 30 años» se celebra en Baluarte el miércoles 27 de enero a las 19:30. Es un plan por la tarde. Es música clásica."
     },
@@ -693,7 +662,7 @@
       "imagen": "https://www.zentralpamplona.com/sites/default/files/styles/events_home_list/public/2026-10/BANNER%20HAZAS.jpg?itok=HYiYSLSA",
       "descripcion": "Hazas es un cantante y compositor nacido en Lasarte-Oria, muy cerca de Donostia. Su historia con la música comenzó en 2020, cuando un amigo le animó a escribir por primera vez, aunque no fue hasta 2024 cuando decidió dar el paso firma y lanzar sus primeras canciones.",
       "tipo": "directo",
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "revisado": "2026-12-14",
       "titulo_limpio": "Hazas",
       "texto": "«Hazas» llega a Zentral el jueves 28 de enero a las 21:00. Es un plan por la noche."
@@ -712,7 +681,7 @@
         "Buhos",
         "Mirari"
       ],
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "titulo_limpio": "Buhos + Mirari",
       "texto": "El viernes 29 de enero a las 20:15, Sala Totem acoge «Buhos + Mirari». Música en directo por la noche. Las entradas cuestan desde 12 €."
     },
@@ -726,7 +695,7 @@
       "descripcion": "Pop-rock/Indie · Entradas desde 30 €",
       "precio": 30.0,
       "tipo": "directo",
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "titulo_limpio": "Depedro",
       "texto": "Cita en Zentral el viernes 29 de enero a las 20:30: «Depedro». Es un plan por la noche. Las entradas cuestan desde 30 €."
     },
@@ -739,7 +708,7 @@
       "imagen": "https://www.zentralpamplona.com/sites/default/files/styles/events_home_list/public/2026-08/BANNER%201920%20X%201080%20px%20%286%29.jpg?itok=YhLCBQQ1",
       "descripcion": "El Festival Grunge Is Not Dead XXL llega por primera vez a Pamplona después de varios años recorriendo diferentes ciudades de España y consolidándose como uno de los festivales tributo al grunge con mayor aceptación entre el público.El festival reúne a músicos profesionales, algunos de ellos integrantes de bandas con proyección nacional, para rendir homenaje a Nirvana, Pearl Jam, Foo Fighters, Soundgarden y Alice in…",
       "tipo": "directo",
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "revisado": "2026-12-14",
       "titulo_limpio": "Festival Grunge Is Not Dead",
       "texto": "«Festival Grunge Is Not Dead» llega a Zentral el sábado 30 de enero a las 19:00. Música en directo por la tarde."
@@ -754,7 +723,7 @@
       "descripcion": "Versiones/Tributos",
       "tipo": "tributo",
       "precio": 15.4,
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "titulo_limpio": "Radiobleach. Tributo a Nirvana + Black Hole Jam. Tributo a Pearl Jam y Soundgarden + Foo Fakers. Tributo a Foo Fighters + The Rooster Project. Tributo a Alice in Chains",
       "texto": "Cita en Zentral el sábado 30 de enero a las 19:45: «Radiobleach. Tributo a Nirvana + Black Hole Jam. Tributo a Pearl Jam y Soundgarden + Foo Fakers. Tributo a Foo Fighters + The Rooster Project. Tributo a Alice in Chains». Música en directo por la tarde. Las entradas cuestan desde 15,40 €. Es un tributo."
     },
@@ -772,7 +741,7 @@
         "Monsieur Lecrêpe",
         "Ødei"
       ],
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "titulo_limpio": "Monsieur Lecrêpe + Ødei",
       "texto": "El sábado 30 de enero a las 20:00, Sala Totem acoge «Monsieur Lecrêpe + Ødei». Música en directo por la noche. Las entradas cuestan desde 15 €."
     },
@@ -789,7 +758,7 @@
         "Teksuo",
         "Henkore"
       ],
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "titulo_limpio": "Teksuo + Henkore",
       "texto": "El sábado 30 de enero a las 20:00, Sala Totem acoge «Teksuo + Henkore». Es un plan por la noche."
     },
@@ -807,7 +776,7 @@
         "Enfermedad Progresiva",
         "Pingo Potens"
       ],
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "revisado": "2026-12-14",
       "titulo_limpio": "Exuvia + Enfermedad Progresiva + Pingo Potens",
       "texto": "El viernes 5 de febrero a las 19:00, Zentral acoge «Exuvia + Enfermedad Progresiva + Pingo Potens». Música en directo por la tarde."
@@ -821,7 +790,7 @@
       "imagen": "https://www.baluarte.com/medios/6e82c5b41bc118210bf656e860ec11d4.jpg",
       "descripcion": "Euskadiko Orkestra - Temporada 26/27 · Sala Principal",
       "tipo": "directo",
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "titulo_limpio": "Euskadiko Orkestra",
       "texto": "Cita en Baluarte el viernes 5 de febrero a las 19:30: «Euskadiko Orkestra». Música en directo por la tarde."
     },
@@ -835,7 +804,7 @@
       "descripcion": "Hip-Hop · Entradas desde 23 €",
       "precio": 23.0,
       "tipo": "directo",
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "titulo_limpio": "Ill Pekeño & Ergo Pro",
       "texto": "«Ill Pekeño & Ergo Pro» llega a Zentral el viernes 5 de febrero a las 20:00. Música en directo por la noche. Entradas desde 23 €."
     },
@@ -852,7 +821,7 @@
         "Ashleys",
         "Grumpys"
       ],
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "titulo_limpio": "Ashleys + Grumpys",
       "texto": "El viernes 5 de febrero a las 21:00, Txintxarri acoge «Ashleys + Grumpys». Música en directo por la noche."
     },
@@ -866,7 +835,7 @@
       "descripcion": "Versiones/Tributos · Entradas desde 10 €",
       "precio": 10.0,
       "tipo": "tributo",
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "titulo_limpio": "Aizu! (tributo a Kortatu) + Berriz Tijuana (tributo a Tijuana IN Blue)",
       "texto": "El sábado 6 de febrero a las 19:00, Sala Totem acoge «Aizu! (tributo a Kortatu) + Berriz Tijuana (tributo a Tijuana IN Blue)». Música en directo por la tarde. Las entradas cuestan desde 10 €. Es un tributo."
     },
@@ -879,7 +848,7 @@
       "imagen": "https://www.zentralpamplona.com/sites/default/files/styles/events_home_list/public/2026-12/BANNER%20imagen.jpg?itok=fVUNdi-y",
       "descripcion": "Hechizo es una banda madrileña con actividad desde 2006. Hechizo celebra su 20 aniversario sobre los escenarios este 2026. Dos décadas en las que llevan recorriendo gran parte de la península ibérica, Islas Baleares, Islas Canarias, Inglaterra, Italia, Portugal y México en todo tipo de espacios y festivales.",
       "tipo": "tributo",
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "revisado": "2026-12-14",
       "titulo_limpio": "Hechizo (homenaje a Héroes del Silencio)",
       "texto": "«Hechizo (homenaje a Héroes del Silencio)» se celebra en Zentral el sábado 6 de febrero a las 19:00. Es un plan por la tarde. Es un tributo."
@@ -894,7 +863,7 @@
       "descripcion": "Hip-Hop · Entradas desde 20 €",
       "precio": 20.0,
       "tipo": "directo",
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "titulo_limpio": "Jaloner & Dabe",
       "texto": "«Jaloner & Dabe» llega a Sala Totem el sábado 6 de febrero a las 21:30. Es un plan por la noche. Entradas desde 20 €."
     },
@@ -907,7 +876,7 @@
       "imagen": "https://www.zentralpamplona.com/sites/default/files/styles/events_home_list/public/2026-11/kk.jpg?itok=Zjp8qtLM",
       "descripcion": "KUXKUXEAN",
       "tipo": "directo",
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "titulo_limpio": "Rüdiger",
       "texto": "Cita en Zentral el sábado 6 de febrero a las 21:30: «Rüdiger». Música en directo por la noche."
     },
@@ -920,7 +889,7 @@
       "imagen": "https://www.baluarte.com/medios/445678a30a3b6d5f144fe283e3696e5f.jpg",
       "descripcion": "Temporada Principal 26/27 · Sala Principal",
       "tipo": "directo",
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "titulo_limpio": "Yuja Wang, piano",
       "texto": "«Yuja Wang, piano» se celebra en Baluarte el domingo 7 de febrero a las 18:30. Es un plan por la tarde."
     },
@@ -941,7 +910,7 @@
         "Thus",
         "DVRK"
       ],
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "titulo_limpio": "Shred Fest: Obscura + Pestilence + Cryptic Shift + Thus + DVRK",
       "texto": "El miércoles 10 de febrero a las 17:30, Sala Totem acoge «Shred Fest: Obscura + Pestilence + Cryptic Shift + Thus + DVRK». Música en directo por la tarde. Las entradas cuestan desde 36 €."
     },
@@ -955,7 +924,7 @@
       "descripcion": "OSN - Temporada 26/27 · Sala Principal",
       "tipo": "directo",
       "recurrente": true,
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "titulo_limpio": "Orquesta Sinfónica de Navarra",
       "texto": "Cita en Baluarte el jueves 11 de febrero a las 19:30: «Orquesta Sinfónica de Navarra». Es un plan por la tarde."
     },
@@ -969,7 +938,7 @@
       "descripcion": "Los Invaders dará un concierto en Pamplona, Navarra el 12 de febrero de 2027 en Sala Txintxarri. Entradas disponibles desde 19,8 € euros para este concierto de Indie Rock, Electro Rock. Consulta toda la información de la gira, horarios y compra de entradas.",
       "precio": 19.8,
       "tipo": "directo",
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "revisado": "2026-12-14",
       "titulo_limpio": "Los Invaders",
       "texto": "«Los Invaders» se celebra en Txintxarri el viernes 12 de febrero a las 20:30. Música en directo por la noche. Entradas desde 19,80 €."
@@ -984,7 +953,7 @@
       "descripcion": "Entradas desde 22 €",
       "precio": 22.0,
       "tipo": "directo",
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "titulo_limpio": "Mbongo",
       "texto": "«Mbongo» se celebra en Canalla el viernes 12 de febrero a las 21:00. Es un plan por la noche. Entradas desde 22 €."
     },
@@ -998,7 +967,7 @@
       "descripcion": "Rock/Rock Alternativo · Entradas desde 20 €",
       "precio": 20.0,
       "tipo": "directo",
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "titulo_limpio": "Benito Kamelas",
       "texto": "Cita en Zentral el viernes 12 de febrero a las 21:30: «Benito Kamelas». Música en directo por la noche. Entradas desde 20 €."
     },
@@ -1011,7 +980,7 @@
       "imagen": "https://doc.conciertos.club/doc/c/2027/losrebelde_20270213.jpg",
       "descripcion": "Rock and roll/Garage",
       "tipo": "directo",
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "titulo_limpio": "Los Rebeldes",
       "texto": "«Los Rebeldes» se celebra en Zentral el sábado 13 de febrero a las 19:30. Es un plan por la tarde."
     },
@@ -1025,9 +994,23 @@
       "descripcion": "Sala Magna. EUSKARA INICIO AGENDA DALI DISCOTECA GALERÍA FAQ CONTACTO RIDER Menu INICIO AGENDA DALI DISCOTECA GALERÍA FAQ CONTACTO RIDER Facebook Twitter Instagram Youtube WE ROCK -TRIBUTO A DIO- We Rock es una banda de Barcelona que rinde tributo al legendario vocalista Ronnie James Dio .",
       "precio": 9.77,
       "tipo": "tributo",
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "titulo_limpio": "WE Rock -tributo a DIO",
       "texto": "El sábado 13 de febrero, Sala Totem acoge «WE Rock -tributo a DIO». Entradas desde 9,77 €. Es un tributo."
+    },
+    {
+      "titulo": "Janus Lester",
+      "fecha": "2027-02-14",
+      "hora": "19:00",
+      "sala": "Baluarte",
+      "url": "https://conciertos.club/navarra-pamplona-iruna/conciertos/124393-janus-lester",
+      "imagen": "https://doc.conciertos.club/doc/c/2027/janusleste_20270214.jpg",
+      "descripcion": "Pop-rock/Indie · Entradas desde 25 €",
+      "precio": 25.0,
+      "tipo": "directo",
+      "visto": "2026-12-20",
+      "titulo_limpio": "Janus Lester",
+      "texto": "«Janus Lester» llega a Baluarte el domingo 14 de febrero a las 19:00. Es un plan por la tarde. Las entradas cuestan desde 25 €."
     },
     {
       "titulo": "Mafalda Cardenal",
@@ -1038,7 +1021,7 @@
       "imagen": "https://www.zentralpamplona.com/sites/default/files/styles/events_home_list/public/2026-10/Banner_Mafalda.jpg?itok=ZkuIN0Gk",
       "descripcion": "Con 24 años, se ha convertido en una de las artistas más destacadas de una nueva generación del pop en español. Desde un lenguaje cercano y honesto, sus canciones funcionan como un diario íntimo en el que miles de jóvenes encuentran sus propias historias, emociones y experiencias. En 2022, el lanzamiento de \"pa que me cantes en el coche\" marcó un punto de inflexión y abrió las puertas de la industria.",
       "tipo": "directo",
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "revisado": "2026-12-14",
       "titulo_limpio": "Mafalda Cardenal",
       "texto": "El jueves 18 de febrero a las 20:00, Zentral acoge «Mafalda Cardenal». Música en directo por la noche."
@@ -1053,7 +1036,7 @@
       "descripcion": "Ginebras dará un concierto en Pamplona, Navarra el 19 de febrero de 2027 en Sala Zentral. Entradas disponibles desde 27,5 € euros para este concierto de Punk Pop, Indie Pop, Indie Rock. Consulta toda la información de la gira, horarios y compra de entradas.",
       "precio": 27.5,
       "tipo": "directo",
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "revisado": "2026-12-19",
       "titulo_limpio": "Ginebras",
       "texto": "El viernes 19 de febrero a las 21:00, Zentral acoge «Ginebras». Es un plan por la noche. Entradas desde 27,50 €."
@@ -1067,7 +1050,7 @@
       "imagen": "https://www.navarrarena.com/sites/default/files/styles/listados_agenda/public/2026-10/RP_PAMPLONA_Cartel_Web.jpg.webp?itok=QmjBUsGD",
       "descripcion": "Winter Festival",
       "tipo": "directo",
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "titulo_limpio": "Remember Paradise 2027",
       "texto": "Cita en Navarra Arena el sábado 20 de febrero a las 18:00: «Remember Paradise 2027». Es un plan por la tarde."
     },
@@ -1080,7 +1063,7 @@
       "imagen": "https://www.salatotem.com/wp-content/uploads/2026/09/ZEA_MAYS_proyector-scaled.jpg",
       "descripcion": "EUSKARA INICIO AGENDA DALI DISCOTECA GALERÍA FAQ CONTACTO RIDER Menu INICIO AGENDA DALI DISCOTECA GALERÍA FAQ CONTACTO RIDER Facebook Twitter Instagram Youtube ZEA MAYS Entradas BANDIT TICKETS (KANPO SUSTATZAILEA) Hora PUERTAS: 19:00 CONCIERTO: 19:30 Precio € + G.G.",
       "tipo": "directo",
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "titulo_limpio": "ZEA Mays",
       "texto": "«ZEA Mays» se celebra en Sala Totem el sábado 20 de febrero a las 19:30. Música en directo por la tarde."
     },
@@ -1093,7 +1076,7 @@
       "imagen": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/izaro-2027.jpg",
       "descripcion": "Izaro dará un concierto en Auditorio Baluarte de Pamplona, Navarra el sábado 20 de febrero de 2027. Entradas disponibles para este concierto de Pop Rock, Folk, Música de Autor. Consulta toda la información de la gira, horarios y compra de entradas.",
       "tipo": "directo",
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "revisado": "2026-12-14",
       "titulo_limpio": "Izaro",
       "texto": "«Izaro» se celebra en Baluarte el sábado 20 de febrero a las 21:00. Música en directo por la noche."
@@ -1112,7 +1095,7 @@
         "Jero Ramiro",
         "Valkyria"
       ],
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "titulo_limpio": "Jero Ramiro + Valkyria",
       "texto": "«Jero Ramiro + Valkyria» llega a Sala Totem el sábado 20 de febrero a las 21:00. Es un plan por la noche. Las entradas cuestan desde 20 €."
     },
@@ -1125,7 +1108,7 @@
       "imagen": "https://www.zentralpamplona.com/sites/default/files/styles/events_home_list/public/2026-11/BANNERS%20%281920%20X%201080px%29%20%2811%29.jpg?itok=BfCc7QGX",
       "descripcion": "La Banda Nº 1 del mundo tributo a Creedence Clearwater Revival - Con músicos de The Animals, Paul Kossof (Free), Danny Lane (Small Faces) y uno de ellos ha estado en nuestro país en la última gira de FM.",
       "tipo": "directo",
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "revisado": "2026-12-14",
       "titulo_limpio": "Clearwater Revival",
       "texto": "«Clearwater Revival» se celebra en Zentral el domingo 21 de febrero a las 19:30. Música en directo por la tarde."
@@ -1140,7 +1123,7 @@
       "descripcion": "OSN - Temporada 26/27 · Sala Principal",
       "tipo": "directo",
       "recurrente": true,
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "titulo_limpio": "Orquesta Sinfónica de Navarra",
       "texto": "El jueves 25 de febrero a las 19:30, Baluarte acoge «Orquesta Sinfónica de Navarra». Es un plan por la tarde."
     },
@@ -1153,7 +1136,7 @@
       "imagen": "https://www.zentralpamplona.com/sites/default/files/styles/events_home_list/public/2026-10/Banner_Inazio_1.jpg?itok=-hHZS2fG",
       "descripcion": "INAZIO (Pamplona) es un talentoso músico que cautiva audiencias con su música indie folk combinando la calidez y melancolía con letras profundas. Su voz suave y emotiva crea atmósferas que transportan a paisajes sonoros íntimos y mágicos. Sus composiciones, que se apoyan en una gran sensibilidad poética y conexión con emociones humanas, hicieron que su gira en salas durante 2025 fuera todo un éxito.",
       "tipo": "directo",
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "revisado": "2026-12-14",
       "titulo_limpio": "Inazio",
       "texto": "El viernes 26 de febrero a las 20:30, Zentral acoge «Inazio». Música en directo por la noche."
@@ -1168,7 +1151,7 @@
       "descripcion": "Dirty Honey dará un concierto en Pamplona, Navarra el 27 de febrero de 2027 en Sala Zentral. Entradas disponibles desde 28 € euros para este concierto de Rock, Blues Rock. Consulta toda la información de la gira, horarios y compra de entradas.",
       "precio": 28.0,
       "tipo": "directo",
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "revisado": "2026-12-19",
       "titulo_limpio": "Dirty Honey",
       "texto": "El sábado 27 de febrero a las 19:30, Zentral acoge «Dirty Honey». Música en directo por la tarde. Las entradas cuestan desde 28 €."
@@ -1187,7 +1170,7 @@
         "Eider Saez",
         "Jagoba"
       ],
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "titulo_limpio": "Eider Saez + Jagoba",
       "texto": "Cita en Sala Totem el sábado 27 de febrero a las 20:00: «Eider Saez + Jagoba». Es un plan por la noche. Las entradas cuestan desde 10 €."
     },
@@ -1200,7 +1183,7 @@
       "imagen": "https://www.baluarte.com/medios/6dcb502e5ce38e46723d4aad878c4678.jpg",
       "descripcion": "Sala de Cámara",
       "tipo": "directo",
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "titulo_limpio": "Javi Sancho - Maemía Tour",
       "texto": "El sábado 27 de febrero a las 21:00, Baluarte acoge «Javi Sancho - Maemía Tour». Música en directo por la noche."
     },
@@ -1213,7 +1196,7 @@
       "imagen": "https://www.zentralpamplona.com/sites/default/files/styles/events_home_list/public/2026-09/BANNERS%20%281920%20X%201080px%29%20%285%29.jpg?itok=MbwZnPVF",
       "descripcion": "",
       "tipo": "directo",
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "revisado": "2026-12-14",
       "titulo_limpio": "Mercedes Cañas",
       "texto": "Cita en Zentral el jueves 4 de marzo a las 21:00: «Mercedes Cañas». Música en directo por la noche."
@@ -1227,7 +1210,7 @@
       "imagen": "https://www.salatotem.com/wp-content/uploads/2026/06/enemigos_PROYECTOR-scaled.jpg",
       "descripcion": "EUSKARA INICIO AGENDA DALI DISCOTECA GALERÍA FAQ CONTACTO RIDER Menu INICIO AGENDA DALI DISCOTECA GALERÍA FAQ CONTACTO RIDER Facebook Twitter Instagram Youtube LOS ENEMIGOS 6 años después de “Bestieza” vuelven LOS ENEMIGOS, grupo imprescindible en la historia de la música popular española.",
       "tipo": "directo",
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "titulo_limpio": "Los Enemigos",
       "texto": "Cita en Sala Totem el viernes 5 de marzo a las 20:00: «Los Enemigos». Es un plan por la noche."
     },
@@ -1240,7 +1223,7 @@
       "imagen": "https://www.zentralpamplona.com/sites/default/files/styles/events_home_list/public/2026-10/BANNER_GONABRIL.jpg?itok=VZM3qrr3",
       "descripcion": "Gon Abril presenta su primera gira de salas \"Lo que Importa De Verdad\". Un conjunto de canciones en directo con las que el artista vallisoletano muestra todo su potencial en directo con temas de toda su trayectoria así como las novedades \"Vértigo\" o \"1000 Canciones\" que tantos éxitos han cosechado en plataformas digitales.",
       "tipo": "directo",
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "revisado": "2026-12-14",
       "titulo_limpio": "GON Abril",
       "texto": "«GON Abril» llega a Zentral el viernes 5 de marzo a las 20:30. Música en directo por la noche."
@@ -1254,7 +1237,7 @@
       "imagen": "https://www.zentralpamplona.com/sites/default/files/styles/events_home_list/public/2026-05/BANNER%20WEB%20%281%29%20SHO%20HAI.jpg?itok=ccmTzNU0",
       "descripcion": "Sho-Hai se embarca en su cuarta gira en solitario, con su nuevo disco que verá la luz después de verano.Sus conciertos se caracterizan por desprender una potente energía en el escenario y durante más de 90 minutos de show, hará un amplio recorrido por su carrera musical repasando canciones de sus cuatro discos como solista, y como no, cantando alguna canción de su grupo Violadores del Verso.En resumen, los…",
       "tipo": "directo",
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "revisado": "2026-12-14",
       "titulo_limpio": "Sho-hai",
       "texto": "«Sho-hai» llega a Zentral el viernes 5 de marzo a las 21:00. Es un plan por la noche."
@@ -1274,7 +1257,7 @@
         "Rat-zinger",
         "Against YOU"
       ],
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "titulo_limpio": "K O P + Rat-zinger + Against YOU",
       "texto": "Cita en Sala Totem el sábado 6 de marzo a las 19:00: «K O P + Rat-zinger + Against YOU». Es un plan por la tarde. Entradas desde 18 €."
     },
@@ -1287,7 +1270,7 @@
       "imagen": "https://www.baluarte.com/medios/380a305de96cdfb59dc46ff73efe7169.jpg",
       "descripcion": "Euskadiko Orkestra - Temporada 26/27 · Sala Principal",
       "tipo": "directo",
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "titulo_limpio": "Euskadiko Orkestra",
       "texto": "«Euskadiko Orkestra» llega a Baluarte el viernes 12 de marzo a las 19:30. Música en directo por la tarde."
     },
@@ -1300,7 +1283,7 @@
       "imagen": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/sexy-zebras-2027.jpg",
       "descripcion": "Sexy Zebras dará un concierto en Sala Zentral de Pamplona, Navarra el viernes 12 de marzo de 2027. Entradas disponibles para este concierto de Indie Rock. Consulta toda la información de la gira, horarios y compra de entradas.",
       "tipo": "directo",
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "revisado": "2026-12-19",
       "titulo_limpio": "Sexy Zebras",
       "texto": "Cita en Zentral el viernes 12 de marzo a las 21:00: «Sexy Zebras». Música en directo por la noche."
@@ -1314,7 +1297,7 @@
       "imagen": "https://www.salatotem.com/wp-content/uploads/2026/12/BEGOÑA_proyector.jpg",
       "descripcion": "Sala Magna. EUSKARA INICIO AGENDA DALI DISCOTECA GALERÍA FAQ CONTACTO RIDER Menu INICIO AGENDA DALI DISCOTECA GALERÍA FAQ CONTACTO RIDER Facebook Twitter Instagram Youtube BEGOÑA BANG-MATU & ORQUESTA KINGSTON (SALA MAGNA) Begoña Bang-Matu es conocida por su labor en un monton de grupos, epecialmente con…",
       "tipo": "directo",
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "titulo_limpio": "Begoña Bang-matu & Orquesta Kingston",
       "texto": "«Begoña Bang-matu & Orquesta Kingston» se celebra en Sala Totem el viernes 12 de marzo."
     },
@@ -1328,7 +1311,7 @@
       "descripcion": "EUSKARA INICIO AGENDA DALI DISCOTECA GALERÍA FAQ CONTACTO RIDER Menu INICIO AGENDA DALI DISCOTECA GALERÍA FAQ CONTACTO RIDER Facebook Twitter Instagram Youtube HAMLET 35 ANIVERSARIO Entradas ENTERTICKET ( AGENTE EXTERNO ) Hora PUERTAS: CONCIERTO: Precio 25€ + G.G.",
       "precio": 25.0,
       "tipo": "directo",
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "titulo_limpio": "Hamlet -35 Aniversario",
       "texto": "«Hamlet -35 Aniversario» llega a Sala Totem el viernes 12 de marzo. Las entradas cuestan desde 25 €."
     },
@@ -1342,7 +1325,7 @@
       "descripcion": "EUSKARA INICIO AGENDA DALI DISCOTECA GALERÍA FAQ CONTACTO RIDER Menu INICIO AGENDA DALI DISCOTECA GALERÍA FAQ CONTACTO RIDER Facebook Twitter Instagram Youtube MICHAEL SCHENKER GROUP feat Robin Mcauley MICHAEL SCHENKER GROUP (MSG) feat.",
       "precio": 35.0,
       "tipo": "directo",
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "titulo_limpio": "Michael Schenker Group feat Robin Mcauley",
       "texto": "«Michael Schenker Group feat Robin Mcauley» llega a Sala Totem el sábado 13 de marzo a las 20:00. Es un plan por la noche. Las entradas cuestan desde 35 €."
     },
@@ -1359,7 +1342,7 @@
         "Chernobyl",
         "Hilotz"
       ],
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "titulo_limpio": "Chernobyl + Hilotz",
       "texto": "El sábado 13 de marzo a las 20:00, Sala Totem acoge «Chernobyl + Hilotz». Es un plan por la noche."
     },
@@ -1372,7 +1355,7 @@
       "imagen": "https://www.navarrarena.com/sites/default/files/styles/listados_agenda/public/2026-10/HP1%20ES%20Arena%20Imagen%20agenda%20800x1075.jpg.webp?itok=PF2eBjVV",
       "descripcion": "La Harry Potter™ Film Concert Series es un fenómeno cultural único que emociona a millones de fans en todo el mundo. En este concierto, Suakai Philharmonic interpretará cada nota de Harry Potter y la piedra filosofal™.",
       "tipo": "directo",
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "revisado": "2026-12-14",
       "titulo_limpio": "Harry Potter y la piedra filosofal en concierto",
       "texto": "Cita en Navarra Arena el sábado 13 de marzo a las 20:00: «Harry Potter y la piedra filosofal en concierto». Es un plan por la noche."
@@ -1387,7 +1370,7 @@
       "descripcion": "OSN - Temporada 26/27 · Sala Principal",
       "tipo": "directo",
       "recurrente": true,
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "titulo_limpio": "Orquesta Sinfónica de Navarra",
       "texto": "El jueves 18 de marzo a las 19:30, Baluarte acoge «Orquesta Sinfónica de Navarra». Es un plan por la tarde."
     },
@@ -1400,7 +1383,7 @@
       "imagen": "https://www.zentralpamplona.com/sites/default/files/styles/events_home_list/public/2026-09/Banner.jpg?itok=y7Ses9oy",
       "descripcion": "LENDAKARIS MUERTOS VUELVE A ZENTRALLa banda de punk nacida en Pamplona en 2004 vuelve a Zentral con su receta habitual: canciones rápidas, letras afiladas, humor, ironía y mucha actitud. Lendakaris Muertos aterriza de nuevo en casa dispuesto a poner patas arriba la sala con su punk directo, provocador y sin pelos en la lengua.",
       "tipo": "directo",
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "revisado": "2026-12-14",
       "titulo_limpio": "Lendakaris Muertos",
       "texto": "El viernes 19 de marzo a las 19:45, Zentral acoge «Lendakaris Muertos». Música en directo por la tarde."
@@ -1415,7 +1398,7 @@
       "descripcion": "Lucho RK nacido en Gran Canaria, es una de las promesas más destacadas de la nueva escena urbana en España. Su estilo versátil, influenciado por ritmos latinos y una amplia gama musical, lo ha impulsado a una carrera meteórica. En 2024, da un gran paso con \"¿QUIÉN ESTÁ AQUÍ?\", y su primer EP donde fusiona sonidos urbanos con una propuesta fresca y emotiva.",
       "estado": "agotado",
       "tipo": "directo",
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "revisado": "2026-12-14",
       "titulo_limpio": "Lucho RK",
       "texto": "«Lucho RK» llega a Zentral el sábado 20 de marzo a las 20:30. Es un plan por la noche."
@@ -1429,7 +1412,7 @@
       "imagen": "https://www.baluarte.com/medios/58be1206ea020b4cef5aa7e512e231bd.jpg",
       "descripcion": "Euskadiko Orkestra - Temporada 26/27 · Sala Principal",
       "tipo": "directo",
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "titulo_limpio": "Euskadiko Orkestra",
       "texto": "«Euskadiko Orkestra» llega a Baluarte el viernes 9 de abril a las 19:30. Es un plan por la tarde."
     },
@@ -1442,7 +1425,7 @@
       "imagen": "https://www.baluarte.com/medios/58b32a235968363234fa788219669240.jpg",
       "descripcion": "Baluarte Txiki · Sala de Cámara",
       "tipo": "directo",
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "titulo_limpio": "Funamviolistas Sinfónico",
       "texto": "«Funamviolistas Sinfónico» se celebra en Baluarte el sábado 10 de abril a las 18:30. Es un plan por la tarde."
     },
@@ -1455,7 +1438,7 @@
       "imagen": "https://www.salatotem.com/wp-content/uploads/2026/12/dupla_proyector.jpg",
       "descripcion": "EUSKARA INICIO AGENDA DALI DISCOTECA GALERÍA FAQ CONTACTO RIDER Menu INICIO AGENDA DALI DISCOTECA GALERÍA FAQ CONTACTO RIDER Facebook Twitter Instagram Youtube DUPLA DUPLA es una forma bastante especial de hacer música, humor, crítica y de mirar el mundo.",
       "tipo": "directo",
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "titulo_limpio": "Dupla",
       "texto": "«Dupla» llega a Sala Totem el sábado 10 de abril a las 19:00. Música en directo por la tarde."
     },
@@ -1468,7 +1451,7 @@
       "imagen": "https://www.zentralpamplona.com/sites/default/files/styles/events_home_list/public/2026-10/BANNER_TIERRA%20SANTA.jpg?itok=N5nyV6cT",
       "descripcion": "TIERRA SANTA celebra en Zentral su 30º aniversario de \"Medieval\", el álbum que inició su trayectoria.Han pasado tres décadas desde la publicación de \"Medieval\", el primer álbum del grupo, y el punto de partida de una trayectoria que ha convertido a los riojanos en una de las bandas imprescindibles del Heavy Metal en castellano.",
       "tipo": "directo",
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "revisado": "2026-12-14",
       "titulo_limpio": "Tierra Santa",
       "texto": "El sábado 10 de abril a las 21:00, Zentral acoge «Tierra Santa». Música en directo por la noche."
@@ -1483,7 +1466,7 @@
       "descripcion": "OSN - Temporada 26/27 · Sala Principal",
       "tipo": "directo",
       "recurrente": true,
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "titulo_limpio": "Orquesta Sinfónica de Navarra",
       "texto": "Cita en Baluarte el jueves 15 de abril a las 19:30: «Orquesta Sinfónica de Navarra». Música en directo por la tarde."
     },
@@ -1496,7 +1479,7 @@
       "imagen": "https://www.zentralpamplona.com/sites/default/files/styles/events_home_list/public/2026-11/BANNER%20CARLA%20COLLADO.jpg?itok=jGLx1EWp",
       "descripcion": "Carla Collado es una cantautora que combina la canción de autor con una mirada contemporánea, sensible y comprometida. A través de sus canciones explora las emociones, las relaciones y las inquietudes de su generación, siempre desde una perspectiva cercana, honesta, poética y reivindicativa.",
       "tipo": "directo",
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "revisado": "2026-12-14",
       "titulo_limpio": "Carla Collado",
       "texto": "«Carla Collado» se celebra en Zentral el viernes 16 de abril a las 20:30. Música en directo por la noche."
@@ -1511,7 +1494,7 @@
       "descripcion": "Nil Moliner dará un concierto en Sala Zentral de Pamplona, Navarra el viernes 16 de abril de 2027. Entradas disponibles para este concierto de Pop Rock. Consulta toda la información de la gira, horarios y compra de entradas.",
       "tipo": "directo",
       "estado": "agotado",
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "revisado": "2026-12-19",
       "titulo_limpio": "Nil Moliner",
       "texto": "Cita en Zentral el viernes 16 de abril a las 21:00: «Nil Moliner». Es un plan por la noche."
@@ -1526,7 +1509,7 @@
       "descripcion": "Sala Magna. EUSKARA INICIO AGENDA DALI DISCOTECA GALERÍA FAQ CONTACTO RIDER Menu INICIO AGENDA DALI DISCOTECA GALERÍA FAQ CONTACTO RIDER Facebook Twitter Instagram Youtube BIHOTZA Bihotza es una banda de punk rock resultado de la fusión de Iván Pozuelo “Guevo” baterista de SKA-P, junto a Calero LDN artista…",
       "precio": 15.0,
       "tipo": "directo",
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "titulo_limpio": "Bihotza",
       "texto": "Cita en Sala Totem el viernes 16 de abril a las 21:30: «Bihotza». Es un plan por la noche. Entradas desde 15 €."
     },
@@ -1540,7 +1523,7 @@
       "descripcion": "Nil Moliner presenta el NEXO World Tour, la gira de su nuevo álbum NEXO. Una nueva etapa en la que la conexión con su público es el centro de todo: canciones nuevas, los temas que le han acompañado hasta aquí y un directo pensado para compartirlo. Tras llenar recintos por toda España, Nil vuelve con su gira más ambiciosa, que le llevará por España, Europa y Latinoamérica. Siente el NEXO. 🔗",
       "estado": "agotado",
       "tipo": "directo",
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "revisado": "2026-12-14",
       "titulo_limpio": "NIL Moliner (17 Abril)",
       "texto": "«NIL Moliner (17 Abril)» llega a Zentral el sábado 17 de abril a las 19:30. Es un plan por la tarde."
@@ -1554,7 +1537,7 @@
       "imagen": "https://www.navarrarena.com/sites/default/files/styles/listados_agenda/public/2026-09/4.5_%20KOR_CARTEL-v3.png.webp?itok=fP8YgbjA",
       "descripcion": "Sabaton + artistas por confirmar",
       "tipo": "directo",
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "titulo_limpio": "Kingdom Of Rock 2027",
       "texto": "«Kingdom Of Rock 2027» llega a Navarra Arena el sábado 17 de abril."
     },
@@ -1567,7 +1550,7 @@
       "imagen": "https://www.zentralpamplona.com/sites/default/files/styles/events_home_list/public/2026-11/18%20nil%20moliner.jpg?itok=qWvaF2BE",
       "descripcion": "Nil Moliner presenta el NEXO World Tour, la gira de su nuevo álbum NEXO. Una nueva etapa en la que la conexión con su público es el centro de todo: canciones nuevas, los temas que le han acompañado hasta aquí y un directo pensado para compartirlo. Tras llenar recintos por toda España, Nil vuelve con su gira más ambiciosa, que le llevará por España, Europa y Latinoamérica. Siente el NEXO. 🔗",
       "tipo": "directo",
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "revisado": "2026-12-14",
       "titulo_limpio": "NIL Moliner",
       "texto": "«NIL Moliner» llega a Zentral el domingo 18 de abril a las 19:00. Es un plan por la tarde."
@@ -1581,7 +1564,7 @@
       "imagen": "https://www.baluarte.com/medios/afacadb17d11cc61178a7e8c820ad551.jpg",
       "descripcion": "Euskadiko Orkestra - Temporada 26/27 · Sala Principal",
       "tipo": "directo",
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "titulo_limpio": "Euskadiko Orkestra",
       "texto": "«Euskadiko Orkestra» se celebra en Baluarte el viernes 23 de abril a las 19:30. Música en directo por la tarde."
     },
@@ -1595,7 +1578,7 @@
       "descripcion": "AIE DeNuevo",
       "tipo": "directo",
       "precio": 12.0,
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "titulo_limpio": "La 126",
       "texto": "El viernes 23 de abril a las 20:30, Zentral acoge «La 126». Música en directo por la noche. Entradas desde 12 €."
     },
@@ -1609,7 +1592,7 @@
       "descripcion": "Las últimas 14 noches de la Gira 25 p*t*s años",
       "precio": 49.0,
       "tipo": "directo",
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "titulo_limpio": "Dani Martín",
       "texto": "Cita en Navarra Arena el viernes 23 de abril a las 21:00: «Dani Martín». Es un plan por la noche. Las entradas cuestan desde 49 €."
     },
@@ -1622,7 +1605,7 @@
       "imagen": "https://www.navarrarena.com/sites/default/files/styles/listados_agenda/public/2026-12/POST%20PAMPLONA%2024%20ABRIL%202027_0.jpg.webp?itok=GImsBOQx",
       "descripcion": "Afrodise 2027",
       "tipo": "directo",
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "titulo_limpio": "Aaron Sevilla",
       "texto": "«Aaron Sevilla» se celebra en Navarra Arena el sábado 24 de abril a las 20:00. Música en directo por la noche."
     },
@@ -1636,7 +1619,7 @@
       "descripcion": "EUSKARA INICIO AGENDA DALI DISCOTECA GALERÍA FAQ CONTACTO RIDER Menu INICIO AGENDA DALI DISCOTECA GALERÍA FAQ CONTACTO RIDER Facebook Twitter Instagram Youtube TALCO - FREEK TOUR - + FITO SKINS + SKAREGEKASKO Entradas HFMN CREW (PROMOTOR EXTERNO) Hora PUERTAS: proximamente CONCIERTO: proximamente…",
       "precio": 25.0,
       "tipo": "directo",
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "artistas": [
         "Talco",
         "Fito Skins",
@@ -1654,7 +1637,7 @@
       "imagen": "https://www.salatotem.com/wp-content/uploads/2026/11/TREGUA_proyector.jpg",
       "descripcion": "Sala Magna. EUSKARA INICIO AGENDA DALI DISCOTECA GALERÍA FAQ CONTACTO RIDER Menu INICIO AGENDA DALI DISCOTECA GALERÍA FAQ CONTACTO RIDER Facebook Twitter Instagram Youtube TREGUA Desde su primer trabajo comienzan a dar que hablar como una de las bandas llamadas a coger el testigo del relevo generacional del…",
       "tipo": "directo",
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "titulo_limpio": "Tregua",
       "texto": "El sábado 24 de abril a las 21:00, Sala Totem acoge «Tregua». Es un plan por la noche."
     },
@@ -1667,7 +1650,7 @@
       "imagen": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/alvaro-de-luna-2026.jpg",
       "descripcion": "",
       "tipo": "directo",
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "revisado": "2026-12-19",
       "titulo_limpio": "Álvaro De Luna",
       "texto": "«Álvaro De Luna» se celebra en Zentral el sábado 24 de abril a las 21:00. Música en directo por la noche."
@@ -1682,7 +1665,7 @@
       "descripcion": "OSN - Temporada 26/27 · Sala Principal",
       "tipo": "directo",
       "recurrente": true,
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "titulo_limpio": "Orquesta Sinfónica de Navarra",
       "texto": "«Orquesta Sinfónica de Navarra» llega a Baluarte el jueves 29 de abril a las 19:30. Es un plan por la tarde."
     },
@@ -1696,7 +1679,7 @@
       "descripcion": "EUSKARA INICIO AGENDA DALI DISCOTECA GALERÍA FAQ CONTACTO RIDER Menu INICIO AGENDA DALI DISCOTECA GALERÍA FAQ CONTACTO RIDER Facebook Twitter Instagram Youtube ISABEL AAIÚN \"LA POTRA SALVAJE\" Entradas MUSIKAZE Hora PUERTAS: 20:00 CONCIERTO: 21:00 Precio 22 € + G.G.",
       "precio": 22.0,
       "tipo": "directo",
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "titulo_limpio": "Isabel Aaiún “LA Potra Salvaje”",
       "texto": "«Isabel Aaiún “LA Potra Salvaje”» se celebra en Sala Totem el viernes 30 de abril a las 21:00. Es un plan por la noche. Entradas desde 22 €."
     },
@@ -1710,7 +1693,7 @@
       "descripcion": "Eros Ramazzotti dará un concierto en Pamplona, Navarra el 2 de mayo de 2027 en Navarra Arena. Entradas disponibles desde 50,99 € euros para este concierto de Pop Rock, Canción Melódica. Consulta toda la información de la gira, horarios y compra de entradas.",
       "precio": 50.99,
       "tipo": "directo",
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "revisado": "2026-12-14",
       "titulo_limpio": "Eros Ramazzotti",
       "texto": "Cita en Navarra Arena el domingo 2 de mayo a las 21:00: «Eros Ramazzotti». Música en directo por la noche. Entradas desde 50,99 €."
@@ -1724,7 +1707,7 @@
       "imagen": "https://www.baluarte.com/medios/bb66e9e460e2f5bf3140d97b12459ecf.jpg",
       "descripcion": "Temporada Principal 26/27 · Sala Principal",
       "tipo": "clasica",
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "titulo_limpio": "Gala de Zarzuela",
       "texto": "«Gala de Zarzuela» llega a Baluarte el viernes 7 de mayo a las 19:30. Música en directo por la tarde. Es música clásica."
     },
@@ -1737,7 +1720,7 @@
       "imagen": "https://www.zentralpamplona.com/sites/default/files/styles/events_home_list/public/2026-10/banner%20koma_0.jpg?itok=fkkG_AMJ",
       "descripcion": "Koma vuelve a Zentral el próximo 8 de mayo de 2027. El grupo de rock navarro llega a la ciudad dentro de su gira de presentación del disco en directo que están preparando.",
       "tipo": "directo",
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "revisado": "2026-12-14",
       "titulo_limpio": "KOMA",
       "texto": "El sábado 8 de mayo a las 18:00, Zentral acoge «KOMA». Es un plan por la tarde."
@@ -1752,7 +1735,7 @@
       "descripcion": "OSN - Temporada 26/27 · Sala Principal",
       "tipo": "directo",
       "recurrente": true,
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "titulo_limpio": "Orquesta Sinfónica de Navarra",
       "texto": "El jueves 13 de mayo a las 19:30, Baluarte acoge «Orquesta Sinfónica de Navarra». Es un plan por la tarde."
     },
@@ -1765,7 +1748,7 @@
       "imagen": "https://www.zentralpamplona.com/sites/default/files/styles/events_home_list/public/2026-10/BANNER_CHICASOBRESALTO.jpg?itok=4egCQxHb",
       "descripcion": "Chica Sobresalto vuelve a Zentral con PANGEA 2.0., el broche final de \"Pangea\", su gira en formato acústico. Serán dos conciertos especiales, el 8 de abril en La sala del Movistar Arena de Madrid y el 14 de mayo, aquí, en Zentral, en los que Maialen volverá a subirse al escenario acompañada de toda su banda.Después de recorrer el país en acústico, la artista quiere que el último capítulo de este viaje no lo escriba…",
       "tipo": "directo",
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "revisado": "2026-12-14",
       "titulo_limpio": "Chica Sobresalto",
       "texto": "Cita en Zentral el viernes 14 de mayo a las 21:00: «Chica Sobresalto». Es un plan por la noche."
@@ -1779,7 +1762,7 @@
       "imagen": "https://www.zentralpamplona.com/sites/default/files/styles/events_home_list/public/2026-08/BANNER%20BLACKSTARS.jpg?itok=4hWTWLOo",
       "descripcion": "Blackstars pone en escena a 8 músicos, liderados por la magnética y camaleónica voz de Javier Martí, en un show muy elegante que recrea el inmenso legado de Bowie, con un sonido muy respetuoso con los temas originales y una puesta en escena que recorre todas las etapas del genio británico.",
       "tipo": "directo",
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "revisado": "2026-12-14",
       "titulo_limpio": "Blackstars (bowie Experience)",
       "texto": "«Blackstars (bowie Experience)» se celebra en Zentral el domingo 16 de mayo a las 19:00. Es un plan por la tarde."
@@ -1793,7 +1776,7 @@
       "imagen": "https://www.zentralpamplona.com/sites/default/files/styles/events_home_list/public/2026-05/TENNESSE%20ZENTRAL%201800%20x%201200%20px.jpg?itok=qwWqY8MU",
       "descripcion": "La mítica banda Tennessee regresa a los escenarios con un concierto muy especial en Sala Zentral de Pamplona el próximo 22 de mayo de 2027. Una noche única para revivir sus grandes éxitos con toda la energía y nostalgia del mejor rock & roll nacional. ¡No te lo pierdas!",
       "tipo": "directo",
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "revisado": "2026-12-14",
       "titulo_limpio": "Tennessee",
       "texto": "Cita en Zentral el sábado 22 de mayo a las 19:30: «Tennessee». Música en directo por la tarde."
@@ -1808,7 +1791,7 @@
       "descripcion": "Tour Sinfónico 2027",
       "tipo": "directo",
       "precio": 66.0,
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "titulo_limpio": "Pablo Alborán",
       "texto": "«Pablo Alborán» se celebra en Navarra Arena el sábado 22 de mayo a las 21:30. Es un plan por la noche. Las entradas cuestan desde 66 €."
     },
@@ -1821,7 +1804,7 @@
       "imagen": "https://www.zentralpamplona.com/sites/default/files/styles/events_home_list/public/2026-10/500_musikaze_tamano_1494.jpg?itok=EXcG2EUI",
       "descripcion": "500 NOCHES lleva tiempo demostrando los motivos por los que es considerado el mejor espectáculo homenaje a Joaquín Sabina. Su espectáculo \"Sabina en las Venas\" supone un recorrido muy cuidado por la trayectoria del genio de Úbeda y un homenaje a su música.",
       "tipo": "directo",
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "revisado": "2026-12-14",
       "titulo_limpio": "500 Noches - Sabina en las Venas",
       "texto": "«500 Noches - Sabina en las Venas» se celebra en Zentral el domingo 23 de mayo a las 19:00. Es un plan por la tarde."
@@ -1835,7 +1818,7 @@
       "imagen": "https://www.baluarte.com/medios/c03b306919f7570ef0183a0039591d1b.jpg",
       "descripcion": "Euskadiko Orkestra - Temporada 26/27 · Sala Principal",
       "tipo": "directo",
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "titulo_limpio": "Euskadiko Orkestra",
       "texto": "El lunes 31 de mayo a las 19:30, Baluarte acoge «Euskadiko Orkestra». Música en directo por la tarde."
     },
@@ -1848,7 +1831,7 @@
       "imagen": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/delinquentes-2026.jpg",
       "descripcion": "En Vivo Festival 2027 dará un concierto en Ciudadela De Pamplona de Pamplona, Navarra el viernes 4 de junio de 2027. Entradas disponibles para este concierto de Rumba, Rock, Flamenco, Reggae. Consulta toda la información de la gira, horarios y compra de entradas.",
       "tipo": "directo",
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "revisado": "2026-12-14",
       "titulo_limpio": "En Vivo Festival 2027",
       "texto": "«En Vivo Festival 2027» llega a Ciudadela De el viernes 4 de junio a las 18:00. Es un plan por la tarde."
@@ -1862,7 +1845,7 @@
       "imagen": "https://www.zentralpamplona.com/sites/default/files/styles/events_home_list/public/2026-10/Banner_Burning.jpg?itok=Y5j8Oait",
       "descripcion": "BURNING CELEBRA SU 50º ANIVERSARIO CON UNA GIRA QUE LE LLEVARÁ A LAS PRINCIPALES CIUDADES EL PRÓXIMO AÑOLa legendaria banda madrileña conmemora medio siglo de puro rock con un tour por todo el territorio nacional y con la publicación de «En directo (50 Aniversario)».El trabajo, grabado en la sala La Riviera de Madrid, recorre todos sus grandes himnos y cuenta con colaboraciones especiales como Coque Malla y Jorge…",
       "tipo": "directo",
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "revisado": "2026-12-14",
       "titulo_limpio": "Burning",
       "texto": "«Burning» llega a Zentral el viernes 4 de junio a las 21:00. Es un plan por la noche."
@@ -1876,7 +1859,7 @@
       "imagen": "https://www.navarrarena.com/sites/default/files/styles/listados_agenda/public/2026-12/erramun%20800%20x%201075.jpg.webp?itok=Vshigq7b",
       "descripcion": "Agur Erramun",
       "tipo": "directo",
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "titulo_limpio": "Erramun Martikorena",
       "texto": "«Erramun Martikorena» llega a Navarra Arena el domingo 6 de junio a las 19:00. Música en directo por la tarde."
     },
@@ -1890,7 +1873,7 @@
       "descripcion": "OSN - Temporada 26/27 · Sala Principal",
       "tipo": "directo",
       "recurrente": true,
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "titulo_limpio": "Orquesta Sinfónica de Navarra",
       "texto": "«Orquesta Sinfónica de Navarra» se celebra en Baluarte el jueves 10 de junio a las 19:30. Es un plan por la tarde."
     },
@@ -1903,9 +1886,23 @@
       "imagen": "https://www.navarrarena.com/sites/default/files/styles/listados_agenda/public/2026-12/af9e8cd3-f8bd-4f05-baaa-97fb63403f03.jpg.webp?itok=6qkTx9Ik",
       "descripcion": "El perro que fuma Tour 2027",
       "tipo": "directo",
-      "visto": "2026-12-19",
+      "visto": "2026-12-20",
       "titulo_limpio": "Taburete",
       "texto": "El viernes 11 de junio, Navarra Arena acoge «Taburete»."
+    },
+    {
+      "titulo": "Camilo",
+      "fecha": "2027-06-18",
+      "hora": "21:00",
+      "sala": "Navarra Arena",
+      "url": "https://www.navarrarena.com/es/agenda/2027-06-18/camilo",
+      "imagen": "https://www.navarrarena.com/sites/default/files/styles/listados_agenda/public/2026-10/Camilo%20-%20Navarra%20Arena%20-%20800x1075.jpg.webp?itok=KvfcwE3u",
+      "descripcion": "Para Cuando Sean Mayores Tour",
+      "tipo": "directo",
+      "precio": 66.0,
+      "visto": "2026-12-20",
+      "titulo_limpio": "Camilo",
+      "texto": "«Camilo» llega a Navarra Arena el viernes 18 de junio a las 21:00. Es un plan por la noche. Las entradas cuestan desde 66 €."
     }
   ],
   "cancelados": [
@@ -1919,39 +1916,39 @@
   ],
   "fuentes": {
     "La Ganzua Navarra": {
-      "n": 38,
+      "n": 36,
       "error": "",
-      "ultimo_ok": "2026-12-19",
+      "ultimo_ok": "2026-12-20",
       "vacia_desde": ""
     },
     "Conciertos.club Pamplona": {
-      "n": 36,
+      "n": 35,
       "error": "",
-      "ultimo_ok": "2026-12-19",
+      "ultimo_ok": "2026-12-20",
       "vacia_desde": ""
     },
     "Sala Totem": {
       "n": 36,
       "error": "",
-      "ultimo_ok": "2026-12-19",
+      "ultimo_ok": "2026-12-20",
       "vacia_desde": ""
     },
     "Zentral": {
       "n": 56,
       "error": "",
-      "ultimo_ok": "2026-12-19",
+      "ultimo_ok": "2026-12-20",
       "vacia_desde": ""
     },
     "Navarra Arena": {
       "n": 20,
       "error": "",
-      "ultimo_ok": "2026-12-19",
+      "ultimo_ok": "2026-12-20",
       "vacia_desde": ""
     },
     "Baluarte": {
       "n": 25,
       "error": "",
-      "ultimo_ok": "2026-12-19",
+      "ultimo_ok": "2026-12-20",
       "vacia_desde": ""
     }
   }

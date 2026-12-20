@@ -1,194 +1,5 @@
 {
 "zaragoza": {
-"2026-12-19|acuario-zaragoza": [
-{
-"slug": "2026-12-19-ed-sheeran-y-coldplay-candlelight-acuario-zaragoza",
-"palabras": [
-"coldplay",
-"ed",
-"sheeran"
-]
-},
-{
-"slug": "2026-12-19-clasicos-navidenos-candlelight-acuario-zaragoza",
-"palabras": [
-"clasicos",
-"navidenos"
-]
-}
-],
-"2026-12-19|auditorio": [
-{
-"slug": "2026-12-19-sara-baras-auditorio",
-"palabras": [
-"baras",
-"sara"
-]
-},
-{
-"slug": "2026-12-19-fashion-pet-christmas-de-zaragoza-auditorio",
-"palabras": [
-"christmas",
-"fashion",
-"pet",
-"zaragoza"
-]
-}
-],
-"2026-12-19|corazon-verde": [
-{
-"slug": "2026-12-19-cristian-baquero-corazon-verde",
-"palabras": [
-"baquero",
-"cristian",
-"noche",
-"reina"
-]
-}
-],
-"2026-12-19|estacion-norte": [
-{
-"slug": "2026-12-19-ines-y-david-angulo-estacion-norte",
-"palabras": [
-"angulo",
-"david",
-"directo",
-"ines"
-]
-}
-],
-"2026-12-19|exterior": [
-{
-"slug": "2026-12-19-maracaibo-villancicos-exterior",
-"palabras": [
-"maracaibo",
-"villancicos"
-]
-}
-],
-"2026-12-19|lata-bombillas": [
-{
-"slug": "2026-12-19-los-modos-lata-bombillas",
-"palabras": [
-"modos"
-]
-}
-],
-"2026-12-19|ley-seca": [
-{
-"slug": "2026-12-19-contra-el-viento-cuarta-pulgada-ley-seca",
-"palabras": [
-"contra",
-"cuarta",
-"pulgada",
-"viento"
-]
-}
-],
-"2026-12-19|moliner7-terraza": [
-{
-"slug": "2026-12-19-induma-direi-moliner7-terraza",
-"palabras": [
-"direi",
-"induma"
-]
-}
-],
-"2026-12-19|palacio-congresos": [
-{
-"slug": "2026-12-19-diego-el-cigala-palacio-congresos",
-"palabras": [
-"aurora",
-"cigala",
-"diego"
-]
-}
-],
-"2026-12-19|pub-utopia": [
-{
-"slug": "2026-12-19-tyrants-tributo-a-judas-priest-pub-utopia",
-"palabras": [
-"judas",
-"priest",
-"tyrants"
-]
-}
-],
-"2026-12-19|refugio-crapula": [
-{
-"slug": "2026-12-19-pablo-p-fernando-p-y-mariano-b-doctor-bailongo-y-l-refugio-crapula",
-"palabras": [
-"bailongo",
-"doctor",
-"fernando",
-"hipertensos",
-"mariano",
-"pablo"
-]
-}
-],
-"2026-12-19|rock-blues": [
-{
-"slug": "2026-12-19-shake-a-round-los-torontos-rock-blues",
-"palabras": [
-"round",
-"shake",
-"torontos"
-]
-}
-],
-"2026-12-19|sala-creedence": [
-{
-"slug": "2026-12-19-el-bis-y-los-preslis-sala-creedence",
-"palabras": [
-"bis",
-"preslis"
-]
-},
-{
-"slug": "2026-12-19-shake-a-round-sala-creedence",
-"palabras": [
-"round",
-"shake"
-]
-}
-],
-"2026-12-19|sala-lopez": [
-{
-"slug": "2026-12-19-delacueva-sala-lopez",
-"palabras": [
-"delacueva"
-]
-},
-{
-"slug": "2026-12-19-teenage-chanel-christmas-party-sala-lopez",
-"palabras": [
-"chanel",
-"christmas",
-"party",
-"teenage"
-]
-}
-],
-"2026-12-19|sala-z": [
-{
-"slug": "2026-12-19-blue-brothers-tribute-band-sala-z",
-"palabras": [
-"band",
-"blue",
-"brothers",
-"tribute"
-]
-}
-],
-"2026-12-19|teatro-esquinas": [
-{
-"slug": "2026-12-19-depedro-teatro-esquinas",
-"palabras": [
-"depedro"
-]
-}
-],
 "2026-12-20|acuario-zaragoza": [
 {
 "slug": "2026-12-20-clasicos-navidenos-candlelight-acuario-zaragoza",
@@ -543,6 +354,15 @@
 "hoy",
 "molina",
 "pop"
+]
+},
+{
+"slug": "2026-12-26-ramiro-vergaz-white-bottom-exterior",
+"palabras": [
+"bottom",
+"ramiro",
+"vergaz",
+"white"
 ]
 }
 ],
@@ -1056,6 +876,7 @@
 "slug": "2027-01-08-iron-manos-la-casa-del-loco",
 "palabras": [
 "iron",
+"maiden",
 "manos"
 ]
 }
@@ -2355,6 +2176,17 @@
 ]
 }
 ],
+"2027-02-14|nh-gran-hotel": [
+{
+"slug": "2027-02-14-especial-dia-de-san-valentin-candlelight-nh-gran-hotel",
+"palabras": [
+"dia",
+"especial",
+"san",
+"valentin"
+]
+}
+],
 "2027-02-14|rock-blues": [
 {
 "slug": "2027-02-14-the-bronson-rock-blues",
@@ -2994,6 +2826,15 @@
 "band",
 "elliot",
 "murphy"
+]
+}
+],
+"2027-03-12|ley-seca": [
+{
+"slug": "2027-03-12-santa-canela-ley-seca",
+"palabras": [
+"canela",
+"santa"
 ]
 }
 ],
@@ -4136,24 +3977,6 @@
 ]
 },
 "pamplona": {
-"2026-12-19|baluarte": [
-{
-"slug": "2026-12-19-fito-fitipaldis-baluarte",
-"palabras": [
-"fitipaldis",
-"fito"
-]
-}
-],
-"2026-12-19|sala-totem": [
-{
-"slug": "2026-12-19-kabrones-lepoka-sala-totem",
-"palabras": [
-"kabrones",
-"lepoka"
-]
-}
-],
 "2026-12-20|baluarte": [
 {
 "slug": "2026-12-20-jazzy-leap-the-beatles-baluarte",
@@ -4776,6 +4599,15 @@
 ]
 }
 ],
+"2027-02-14|baluarte": [
+{
+"slug": "2027-02-14-janus-lester-baluarte",
+"palabras": [
+"janus",
+"lester"
+]
+}
+],
 "2027-02-18|zentral": [
 {
 "slug": "2027-02-18-mafalda-cardenal-zentral",
@@ -5329,6 +5161,14 @@
 "slug": "2027-06-11-taburete-navarra-arena",
 "palabras": [
 "taburete"
+]
+}
+],
+"2027-06-18|navarra-arena": [
+{
+"slug": "2027-06-18-camilo-navarra-arena",
+"palabras": [
+"camilo"
 ]
 }
 ]
