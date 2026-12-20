@@ -699,7 +699,12 @@ def scrape_teatro_esquinas():
     evs = []
     for b in soup.select(".box_product"):
         if not b.select_one(".v-17"): continue   # solo musica
+        # Las obras de teatro con musica llevan las dos etiquetas (El Funeral, El Imitador):
+        # fuera. Musica + humor sin teatro (Violinisticas) si es un concierto.
         tit = b.select_one("a.titol")
+        if b.select_one(".v-16"):
+            if tit: NO_CONCIERTOS.add(_titulo_clave(_titulo_sin_gritos(normalize(tit.get_text()))))
+            continue
         di = b.select_one(".data-inici")
         if not tit or not di: continue
         mf = re.search(r"(\d{1,2})\.(\d{1,2})\.(\d{2})", di.get_text())
@@ -718,6 +723,13 @@ def scrape_teatro_esquinas():
         evs.append(make_event(_titulo_sin_gritos(normalize(tit.get_text())), fecha, hora, "Teatro de las Esquinas",
                               tit.get("href", ESQ_URL), img, normalize(sub.get_text()) if sub else "", estado=estado))
     print(f"  teatro esquinas: {len(evs)}"); return evs
+
+# Titulos que la agenda del Auditorio clasifica como no musica (teatro, danza, galas):
+# el RSS no trae categoria y los colaba (Fashion Pet Christmas, El Lago de los Cisnes).
+_AUDITORIO_NO_MUSICA = set()
+# Titulos que alguna fuente ha descartado por no ser conciertos (teatro, danza,
+# talleres...). Sirve para que la pasada no los rescate del eventos.json anterior.
+NO_CONCIERTOS = set()
 
 def scrape_auditorio():
     """El titulo y su fecha viven en bloques hermanos, no anidados: de ahi que el
@@ -745,6 +757,8 @@ def scrape_auditorio():
         categoria = _slug(cat_el.get_text()) if cat_el else ""
         if categoria and categoria not in ("concierto", "conciertos", "musica"):
             no_conciertos += 1
+            _AUDITORIO_NO_MUSICA.add(_slug(titulo))
+            NO_CONCIERTOS.add(_titulo_clave(titulo))
             continue
         img_el = h.find_previous("img")
         img = (img_el.get("data-src") or img_el.get("src") or "") if img_el else ""
@@ -1054,6 +1068,7 @@ def scrape_auditorio_rss():
             for item in root.findall('.//item'):
                 title = (item.findtext('title') or '').strip()
                 if not title or len(title) < 3: continue
+                if _slug(title) in _AUDITORIO_NO_MUSICA: continue
                 link = (item.findtext('link') or '').strip()
                 # Try multiple date fields
                 fecha_raw = (item.findtext('pubDate') or
@@ -1117,7 +1132,10 @@ def scrape_taquilla_zgz():
 _AYTO_DIAS = {"Lunes": 0, "Martes": 1, "Miércoles": 2, "Jueves": 3, "Viernes": 4, "Sábado": 5, "Domingo": 6}
 # Lo que el Ayuntamiento mete en «Música» pero no es un concierto
 _AYTO_FUERA = re.compile(r"\b(curso|cursos|taller|talleres|clases?|monitor|comedia|mon[oó]logo|cuentacuentos|"
-                         r"cine|pel[ií]cula|charla|conferencia|exposici[oó]n|visita|campus|campamento|humor|bailes?)\b", re.I)
+                         r"cine|pel[ií]cula|charla|conferencia|exposici[oó]n|visita|campus|campamento|humor|bailes?|"
+                         r"teatro|sesi[oó]n de escucha)\b", re.I)
+# La descripcion delata talleres («Taller familiar.») y ballet («El aclamado Ballet Clasico...»)
+_AYTO_FUERA_DESC = re.compile(r"^\s*taller\b|\bballet cl[aá]sico\b|\bespect[aá]culo de danza\b", re.I)
 _AYTO_SIN_SALA = re.compile(r"^(ver descripci[oó]n|varios lugares|lugar por determinar|espacio exterior)$", re.I)
 
 
@@ -1160,13 +1178,21 @@ def scrape_ayuntamiento_zgz():
             continue
         if a.get("type") == "Cursos y talleres" or _AYTO_FUERA.search(titulo):
             fuera += 1
+            # Los cursos tienen titulos genericos («Flamenco», «Jota») que podrian
+            # coincidir con un concierto de otra fuente: solo se apuntan los demas
+            if a.get("type") != "Cursos y talleres":
+                NO_CONCIERTOS.add(_titulo_clave(titulo))
+            continue
+        desc = BeautifulSoup(a.get("description") or "", "lxml").get_text(" ", strip=True)[:500]
+        if _AYTO_FUERA_DESC.search(desc):
+            fuera += 1
+            NO_CONCIERTOS.add(_titulo_clave(titulo))
             continue
         img = a.get("image") or ""
         img = ("https:" + img) if img.startswith("//") else img
         precios = [p.get("hasCurrencyValue") for p in a.get("price") or [] if isinstance(p, dict)]
         precios = [float(x) for x in precios if isinstance(x, (int, float))]
         precio = min(precios) if precios else None
-        desc = BeautifulSoup(a.get("description") or "", "lxml").get_text(" ", strip=True)[:500]
         url = a.get("alt") or f"https://www.zaragoza.es/sede/servicio/cultura/evento/{a.get('id', '')}"
         for s in a.get("subEvent") or []:
             sala = (s.get("location") or {}).get("title") or a.get("location") or "Zaragoza"
@@ -1665,12 +1691,18 @@ def es_nombre_excluido(sala):
             or any(re.search(p, sala) for p in SALAS_CERRADAS))
 
 
-_RE_COMEDIA = re.compile(r"open mic comedy|comedy club|\bstand[\s-]?up\b|\bmon[oó]logos?\b|noche de humor", re.I)
+_RE_COMEDIA = re.compile(r"\bcomedy\b|\bstand[\s-]?up\b|\bmon[oó]logos?\b|noche de humor", re.I)
+# Danza: conciertos.club pone el genero al principio de la descripcion («Danza/Ballet · ...»).
+# Sara Baras va como «Flamenco/Copla» (baile con musicos en directo) y se queda.
+_RE_DANZA = re.compile(r"^\s*danza\b|\bballet\b", re.I)
 
 def es_sala_excluida(ev):
     """Locales que no son de conciertos, y espectaculos de humor en cualquier local
     (mismo criterio que Belushi: PinPlan es solo musica)."""
-    return es_nombre_excluido(ev.get("sala")) or bool(_RE_COMEDIA.search(ev.get("titulo", "")))
+    return (es_nombre_excluido(ev.get("sala")) or bool(_RE_COMEDIA.search(ev.get("titulo", "")))
+            or bool(_RE_DANZA.match(ev.get("descripcion") or ""))
+            or bool(re.search(r"\bballet\b", ev.get("titulo", ""), re.I))
+            or _titulo_clave(ev.get("titulo", "")) in NO_CONCIERTOS)
 
 
 def unificar_salas(events):
@@ -1817,7 +1849,7 @@ def main(scrapers=None, salida="eventos.json"):
             print(f"  Variantes fusionadas con eventos de runs anteriores: {antes - len(all_events)}")
     excluidos = [e for e in all_events if es_sala_excluida(e)]
     if excluidos:
-        print(f"  Quitados por ser de locales que no son de conciertos: {len(excluidos)} -> "
+        print(f"  Quitados por no ser conciertos (locales de humor, teatro, danza): {len(excluidos)} -> "
               f"{sorted(set(e['sala'] for e in excluidos))}")
         all_events = [e for e in all_events if not es_sala_excluida(e)]
     all_events = completar_fichas(unificar_salas(all_events), anterior.get("eventos", []))
