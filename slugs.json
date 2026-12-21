@@ -178,6 +178,15 @@
 ]
 }
 ],
+"2026-12-24|sala-lopez": [
+{
+"slug": "2026-12-24-nochebuena-remember-sala-lopez",
+"palabras": [
+"nochebuena",
+"remember"
+]
+}
+],
 "2026-12-25|refugio-crapula": [
 {
 "slug": "2026-12-25-giulietta-y-federico-canzione-italiane-per-tutti-refugio-crapula",
@@ -207,6 +216,17 @@
 "slug": "2026-12-25-el-practicante-rock-blues",
 "palabras": [
 "practicante"
+]
+}
+],
+"2026-12-25|sala-lopez": [
+{
+"slug": "2026-12-25-noches-lopez-noche-de-navidad-sala-lopez",
+"palabras": [
+"lopez",
+"navidad",
+"noche",
+"noches"
 ]
 }
 ],
@@ -1853,6 +1873,13 @@
 "band",
 "steepwater"
 ]
+},
+{
+"slug": "2027-02-06-juan-zelada-rock-blues",
+"palabras": [
+"juan",
+"zelada"
+]
 }
 ],
 "2027-02-06|sala-lopez": [
@@ -2471,6 +2498,15 @@
 "slug": "2027-02-27-patronato-lata-bombillas",
 "palabras": [
 "patronato"
+]
+}
+],
+"2027-02-27|rock-blues": [
+{
+"slug": "2027-02-27-contra-el-viento-rock-blues",
+"palabras": [
+"contra",
+"viento"
 ]
 }
 ],
@@ -3890,6 +3926,23 @@
 "eternos"
 ]
 }
+],
+"2027-06-19|auditorio": [
+{
+"slug": "2027-06-19-dancing-abba-auditorio",
+"palabras": [
+"abba",
+"dancing"
+]
+}
+],
+"2027-06-19|pabellon-principe": [
+{
+"slug": "2027-06-19-ultraligera-pabellon-principe",
+"palabras": [
+"ultraligera"
+]
+}
 ]
 },
 "pamplona": {
@@ -4627,6 +4680,7 @@
 {
 "slug": "2027-03-05-los-enemigos-sala-totem",
 "palabras": [
+"calma",
 "enemigos"
 ]
 }
@@ -4752,6 +4806,14 @@
 "palabras": [
 "lucho",
 "rk"
+]
+}
+],
+"2027-03-26|zentral": [
+{
+"slug": "2027-03-26-los-4-de-cuba-zentral",
+"palabras": [
+"cuba"
 ]
 }
 ],
@@ -5019,6 +5081,15 @@
 ]
 }
 ],
+"2027-05-30|zentral": [
+{
+"slug": "2027-05-30-milongas-extremas-zentral",
+"palabras": [
+"extremas",
+"milongas"
+]
+}
+],
 "2027-05-31|baluarte": [
 {
 "slug": "2027-05-31-euskadiko-orkestra-baluarte",
@@ -5068,6 +5139,15 @@
 "slug": "2027-06-18-camilo-navarra-arena",
 "palabras": [
 "camilo"
+]
+}
+],
+"2027-06-19|navarra-arena": [
+{
+"slug": "2027-06-19-los-tigres-del-norte-navarra-arena",
+"palabras": [
+"norte",
+"tigres"
 ]
 }
 ]
