@@ -6866,9 +6866,8 @@
 "sala": "auditorio",
 "sala_nombre": "Auditorio de Zaragoza",
 "direccion": "C. de Eduardo Ibarra, 3",
-"precio": 49.5,
 "tipo": "directo",
-"imagen": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/certamen-pop-rock-zaragoza-2027.jpg",
+"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2025/06/20250531-Obus-Auditorio-Sala-Multiusos-Luis-Lorente-34.jpg",
 "visto": "2026-12-21"
 },
 "2027-05-22-opera-la-traviata-de-verdi-auditorio": {
@@ -7041,6 +7040,7 @@
 "sala": "pabellon-principe",
 "sala_nombre": "Pabellón Príncipe Felipe",
 "direccion": "Av. de Cesáreo Alierta, 120",
+"precio": 55.0,
 "tipo": "directo",
 "imagen": "https://www.zaragoza.es/cont/paginas/actividades/imagen/davis_bisbalh.png",
 "visto": "2026-12-21"
