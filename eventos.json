@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-21T16:39:25.470734",
-  "total": 438,
+  "actualizado": "2026-12-21T20:05:42.168015",
+  "total": 440,
   "eventos": [
     {
       "titulo": "Yuri Ramos. Música Irresistible.",
@@ -2884,6 +2884,20 @@
       "texto": "El viernes 5 de febrero a las 21:00, Teatro de las Esquinas acoge «TANXUGUEIRAS. Inverfest». Es un plan por la noche. Las entradas cuestan desde 26,50 €."
     },
     {
+      "titulo": "Our Man In The Field",
+      "fecha": "2027-02-05",
+      "hora": "21:00",
+      "sala": "El Corazón Verde",
+      "url": "https://www.aragonmusical.com/agenda/our-man-in-the-field/",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/12/event_l_1000040043.jpg",
+      "descripcion": "OUR MAN IN THE FIELD PRESENTA SILVERADO (2026) Liderada por el compositor británico Alex Ellis, Our Man in the Field se ha consolidado como una de las bandas independientes más interesantes del panorama musical en directo del Reino Unido y Europa. A base de giras constantes y del boca a boca, el grupo ha construido",
+      "tipo": "directo",
+      "visto": "2026-12-21",
+      "revisado": "2026-12-21",
+      "titulo_limpio": "Our Man In The Field",
+      "texto": "«Our Man In The Field» se celebra en El Corazón Verde el viernes 5 de febrero a las 21:00. Es un plan por la noche."
+    },
+    {
       "titulo": "ESTER VALLEJO. Inverfest",
       "fecha": "2027-02-05",
       "hora": "22:00",
@@ -2994,20 +3008,6 @@
       "texto": "Cita en Auditorio de Zaragoza el sábado 6 de febrero a las 21:00: «BELQU Festival». Música en directo por la noche."
     },
     {
-      "titulo": "NIÑOS. Inverfest",
-      "fecha": "2027-02-06",
-      "hora": "21:00",
-      "sala": "La Lata de Bombillas",
-      "url": "https://www.aragonmusical.com/agenda/ninos-2/",
-      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/10/ninosbravos800.webp",
-      "descripcion": "Entradas desde 16,50 €",
-      "tipo": "directo",
-      "precio": 16.5,
-      "visto": "2026-12-21",
-      "titulo_limpio": "NIÑOS. Inverfest",
-      "texto": "«NIÑOS. Inverfest» llega a La Lata de Bombillas el sábado 6 de febrero a las 21:00. Música en directo por la noche. Las entradas cuestan desde 16,50 €."
-    },
-    {
       "titulo": "Sylvania + La Dama Negra",
       "fecha": "2027-02-06",
       "hora": "21:00",
@@ -3023,6 +3023,20 @@
       "visto": "2026-12-21",
       "titulo_limpio": "Sylvania + La Dama Negra",
       "texto": "«Sylvania + La Dama Negra» llega a Pub Utopia el sábado 6 de febrero a las 21:00. Es un plan por la noche."
+    },
+    {
+      "titulo": "NIÑOS. Inverfest",
+      "fecha": "2027-02-06",
+      "hora": "21:00",
+      "sala": "La Lata de Bombillas",
+      "url": "https://www.aragonmusical.com/agenda/ninos-2/",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/10/ninosbravos800.webp",
+      "descripcion": "Entradas desde 16,50 €",
+      "tipo": "directo",
+      "precio": 16.5,
+      "visto": "2026-12-21",
+      "titulo_limpio": "NIÑOS. Inverfest",
+      "texto": "«NIÑOS. Inverfest» llega a La Lata de Bombillas el sábado 6 de febrero a las 21:00. Música en directo por la noche. Las entradas cuestan desde 16,50 €."
     },
     {
       "titulo": "LA CABRA MECÁNICA. Inverfest",
@@ -4088,11 +4102,10 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/12/SALA_ZARAGOZA_IG_POST-e1797269837691.png",
       "descripcion": "Diego 900 es una de las propuestas más personales e innovadoras de la escena urbana española. Con un sonido que fusiona R&B, rap, trap y soul, el artista madrileño construye un universo musical marcado por la sensibilidad, la experimentación y la autenticidad. Con Ángel Mercado, inicia una nueva etapa artística en la que demuestra su",
       "tipo": "directo",
-      "precio": 28.4,
       "visto": "2026-12-21",
       "revisado": "2026-12-15",
       "titulo_limpio": "Diego 900",
-      "texto": "«Diego 900» llega a Sala Oasis el jueves 4 de marzo a las 08:16. Es un plan por la mañana. Las entradas cuestan desde 28,40 €."
+      "texto": "«Diego 900» llega a Sala Oasis el jueves 4 de marzo a las 08:16. Es un plan por la mañana."
     },
     {
       "titulo": "Balkan Paradise Orchestra",
@@ -5787,11 +5800,10 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/11/Viva-Belgrado.webp",
       "descripcion": "Viva Belgrado actuará el próximo 15 de mayo de 2027 en Sala Oasis de Zaragoza, donde presentarán en directo las canciones de Mientras el Guadalquivir fluye y fluye y fluye, su quinto álbum de estudio. El disco, que vio la luz el pasado 23 de octubre, continúa una trayectoria marcada por la transformación constante sin",
       "tipo": "directo",
-      "precio": 20.0,
       "visto": "2026-12-21",
       "revisado": "2026-12-12",
       "titulo_limpio": "Viva Belgrado",
-      "texto": "Cita en Sala Oasis el sábado 15 de mayo a las 21:30: «Viva Belgrado». Música en directo por la noche. Entradas desde 20 €."
+      "texto": "Cita en Sala Oasis el sábado 15 de mayo a las 21:30: «Viva Belgrado». Música en directo por la noche."
     },
     {
       "titulo": "English Chamber Orchestra",
@@ -5896,14 +5908,15 @@
       "fecha": "2027-05-22",
       "hora": "20:30",
       "sala": "Auditorio de Zaragoza",
-      "url": "https://www.aragonmusical.com/agenda/mago-de-oz-stratovarius-y-obus/",
-      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2025/06/20250531-Obus-Auditorio-Sala-Multiusos-Luis-Lorente-34.jpg",
-      "descripcion": "Décimo Certamen Pop-rock 90s Mägo de Oz, Stratovarius y Obús en Zaragoza el sábado 22 de mayo de 2027. Las tres bandas compartirán escenario en la Sala Multiusos del Auditorio de Zaragoza. Una noche dedicada al rock y al heavy metal que reunirá el sonido inconfundible de Mägo de Oz, el power metal internacional de",
+      "url": "https://www.laganzua.net/conciertos/mago-de-oz-stratovarius-obus-zaragoza-1017692",
+      "imagen": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/certamen-pop-rock-zaragoza-2027.jpg",
+      "descripcion": "Mägo De Oz + Stratovarius + Obús dará un concierto en Zaragoza el 22 de mayo de 2027 en Sala Multiusos Auditorio De Zaragoza. Entradas disponibles desde 49,5 € euros para este concierto de Hard Rock, Metal, Heaqvy Metal. Consulta toda la información de la gira, horarios y compra de entradas.",
+      "precio": 49.5,
       "tipo": "directo",
       "visto": "2026-12-21",
-      "revisado": "2026-12-12",
+      "revisado": "2026-12-21",
       "titulo_limpio": "Mägo de Oz, Stratovarius y Obús",
-      "texto": "El sábado 22 de mayo a las 20:30, Auditorio de Zaragoza acoge «Mägo de Oz, Stratovarius y Obús». Música en directo por la noche."
+      "texto": "El sábado 22 de mayo a las 20:30, Auditorio de Zaragoza acoge «Mägo de Oz, Stratovarius y Obús». Música en directo por la noche. Las entradas cuestan desde 49,50 €."
     },
     {
       "titulo": "Open Mic ZGZ Junior Mayo",
@@ -6102,6 +6115,20 @@
       "texto": "El jueves 3 de junio a las 20:00, Auditorio de Zaragoza acoge «Federico Albanese. The Blue Hour». Música en directo por la noche."
     },
     {
+      "titulo": "Mr. Goliath",
+      "fecha": "2027-06-10",
+      "hora": "20:30",
+      "sala": "La Ley Seca",
+      "url": "https://www.aragonmusical.com/agenda/mr-goliath/",
+      "imagen": "",
+      "descripcion": "",
+      "tipo": "directo",
+      "visto": "2026-12-21",
+      "revisado": "2026-12-21",
+      "titulo_limpio": "Mr. Goliath",
+      "texto": "«Mr. Goliath» se celebra en La Ley Seca el jueves 10 de junio a las 20:30. Es un plan por la noche."
+    },
+    {
       "titulo": "Estrella Morente & El Amor Brujo",
       "fecha": "2027-06-12",
       "hora": "19:30",
@@ -6266,7 +6293,7 @@
       "vacia_desde": ""
     },
     "Aragón Musical": {
-      "n": 328,
+      "n": 331,
       "error": "",
       "ultimo_ok": "2026-12-21",
       "vacia_desde": ""

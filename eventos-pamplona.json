@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-21T16:39:49.475581",
+  "actualizado": "2026-12-21T20:06:04.035749",
   "total": 130,
   "eventos": [
     {
@@ -1169,13 +1169,13 @@
       "imagen": "https://www.salatotem.com/wp-content/uploads/2026/06/enemigos_PROYECTOR-scaled.jpg",
       "descripcion": "EUSKARA INICIO AGENDA DALI DISCOTECA GALERÍA FAQ CONTACTO RIDER Menu INICIO AGENDA DALI DISCOTECA GALERÍA FAQ CONTACTO RIDER Facebook Twitter Instagram Youtube LOS ENEMIGOS 6 años después de “Bestieza” vuelven LOS ENEMIGOS, grupo imprescindible en la historia de la música popular española.",
       "tipo": "directo",
-      "visto": "2026-12-21",
-      "titulo_limpio": "Los Enemigos + la Calma",
-      "texto": "Cita en Sala Totem el viernes 5 de marzo a las 20:00: «Los Enemigos + la Calma». Es un plan por la noche.",
       "artistas": [
         "Los Enemigos",
         "la Calma"
-      ]
+      ],
+      "visto": "2026-12-21",
+      "titulo_limpio": "Los Enemigos + la Calma",
+      "texto": "Cita en Sala Totem el viernes 5 de marzo a las 20:00: «Los Enemigos + la Calma». Es un plan por la noche."
     },
     {
       "titulo": "GON Abril",

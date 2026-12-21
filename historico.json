@@ -4429,6 +4429,17 @@
 "imagen": "https://www.sweetcaroline.app/backoffice/eventos/05-02-2027-NUEI/foto.jpg",
 "visto": "2026-12-21"
 },
+"2027-02-05-our-man-in-the-field-corazon-verde": {
+"titulo": "Our Man In The Field",
+"fecha": "2027-02-05",
+"hora": "21:00",
+"sala": "corazon-verde",
+"sala_nombre": "El Corazón Verde",
+"direccion": "C. de África, 8",
+"tipo": "directo",
+"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/12/event_l_1000040043.jpg",
+"visto": "2026-12-21"
+},
 "2027-02-05-salvador-sobral-inverfest-teatro-principal": {
 "titulo": "Salvador Sobral. Inverfest",
 "fecha": "2027-02-05",
@@ -5421,7 +5432,6 @@
 "sala": "sala-oasis",
 "sala_nombre": "Sala Oasis",
 "direccion": "C. de Basilio Boggiero, 28",
-"precio": 28.4,
 "tipo": "directo",
 "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/12/SALA_ZARAGOZA_IG_POST-e1797269837691.png",
 "visto": "2026-12-21"
@@ -6768,7 +6778,6 @@
 "sala": "sala-oasis",
 "sala_nombre": "Sala Oasis",
 "direccion": "C. de Basilio Boggiero, 28",
-"precio": 20.0,
 "tipo": "directo",
 "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/11/Viva-Belgrado.webp",
 "visto": "2026-12-21"
@@ -6857,8 +6866,9 @@
 "sala": "auditorio",
 "sala_nombre": "Auditorio de Zaragoza",
 "direccion": "C. de Eduardo Ibarra, 3",
+"precio": 49.5,
 "tipo": "directo",
-"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2025/06/20250531-Obus-Auditorio-Sala-Multiusos-Luis-Lorente-34.jpg",
+"imagen": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/certamen-pop-rock-zaragoza-2027.jpg",
 "visto": "2026-12-21"
 },
 "2027-05-22-opera-la-traviata-de-verdi-auditorio": {
@@ -7012,6 +7022,16 @@
 "direccion": "C. de Eduardo Ibarra, 3",
 "tipo": "directo",
 "imagen": "https://www.zaragoza.es/cont/paginas/actividades/imagen/albaneseh.png",
+"visto": "2026-12-21"
+},
+"2027-06-10-mr-goliath-ley-seca": {
+"titulo": "Mr. Goliath",
+"fecha": "2027-06-10",
+"hora": "20:30",
+"sala": "ley-seca",
+"sala_nombre": "La Ley Seca",
+"direccion": "C. de Sevilla, 2",
+"tipo": "directo",
 "visto": "2026-12-21"
 },
 "2027-06-12-david-bisbal-pabellon-principe": {
