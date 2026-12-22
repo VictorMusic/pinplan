@@ -1,65 +1,5 @@
 {
 "zaragoza": {
-"2026-12-21|auditorio": [
-{
-"slug": "2026-12-21-orquesta-laudistica-harmonia-concierto-de-navidad-auditorio",
-"palabras": [
-"harmonia",
-"laudistica",
-"navidad",
-"orquesta"
-]
-},
-{
-"slug": "2026-12-21-carmina-burana-amici-musicae-auditorio",
-"palabras": [
-"amici",
-"burana",
-"carmina",
-"musicae"
-]
-}
-],
-"2026-12-21|cc-delicias": [
-{
-"slug": "2026-12-21-16o-pequepop-the-cucumbers-kids-cc-delicias",
-"palabras": [
-"16o",
-"cucumbers",
-"kids",
-"pequepop"
-]
-}
-],
-"2026-12-21|estacion-norte": [
-{
-"slug": "2026-12-21-xixefon-navidad-26-estacion-norte",
-"palabras": [
-"26",
-"navidad",
-"xixefon"
-]
-}
-],
-"2026-12-21|exterior": [
-{
-"slug": "2026-12-21-yuri-ramos-musica-irresistible-exterior",
-"palabras": [
-"irresistible",
-"musica",
-"ramos",
-"yuri"
-]
-},
-{
-"slug": "2026-12-21-selezz-frecuencia-unica-exterior",
-"palabras": [
-"frecuencia",
-"selezz",
-"unica"
-]
-}
-],
 "2026-12-22|auditorio": [
 {
 "slug": "2026-12-22-el-lago-de-los-cisnes-auditorio",
@@ -3963,18 +3903,18 @@
 "ultraligera"
 ]
 }
+],
+"2027-06-20|auditorio": [
+{
+"slug": "2027-06-20-mecano-forever-auditorio",
+"palabras": [
+"forever",
+"mecano"
+]
+}
 ]
 },
 "pamplona": {
-"2026-12-21|baluarte": [
-{
-"slug": "2026-12-21-el-lago-de-los-cisnes-baluarte",
-"palabras": [
-"cisnes",
-"lago"
-]
-}
-],
 "2026-12-22|baluarte": [
 {
 "slug": "2026-12-22-concierto-de-navidad-baluarte",
