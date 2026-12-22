@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-22T01:58:11.236327",
-  "total": 433,
+  "actualizado": "2026-12-22T14:49:12.647626",
+  "total": 436,
   "eventos": [
     {
       "titulo": "16º Pequepop: The Cucumbers Kids",
@@ -195,12 +195,13 @@
       "fecha": "2026-12-24",
       "hora": "00:00",
       "sala": "Sala López",
-      "url": "https://open.nyxell.com/city/las-mejores-discotecas-de-zaragoza/site/sala-lopez-zgz/event/32334-24-de-diciembre",
-      "imagen": "https://salalopez.com/wp-content/uploads/2026/12/NAVIDAD-LOPEZ-NOCHE.jpg",
+      "url": "https://aragonenvivo.com/evento/nochebuena-remember/",
+      "imagen": "https://aragonenvivo.com/wp-content/uploads/e0eca5e4d6be.webp",
       "descripcion": "",
-      "precio": 12.0,
       "tipo": "directo",
+      "precio": 12.0,
       "visto": "2026-12-22",
+      "revisado": "2026-12-22",
       "titulo_limpio": "Nochebuena Remember",
       "texto": "«Nochebuena Remember» se celebra en Sala López el jueves 24 de diciembre a las 00:00. Música en directo de madrugada. Las entradas cuestan desde 12 €."
     },
@@ -246,7 +247,7 @@
       "texto": "Cita en Rock & Blues Café el jueves 24 de diciembre a las 16:00: «Florida & Hermosso». Es un plan por la tarde. La entrada es libre."
     },
     {
-      "titulo": "Noches López Noche de Navidad",
+      "titulo": "Noches López | Noche de Navidad",
       "fecha": "2026-12-25",
       "hora": "00:00",
       "sala": "Sala López",
@@ -256,8 +257,8 @@
       "precio": 14.0,
       "tipo": "directo",
       "visto": "2026-12-22",
-      "titulo_limpio": "Noches López Noche de Navidad",
-      "texto": "El viernes 25 de diciembre a las 00:00, Sala López acoge «Noches López Noche de Navidad». Es un plan de madrugada. Entradas desde 14 €."
+      "titulo_limpio": "Noches López | Noche de Navidad",
+      "texto": "El viernes 25 de diciembre a las 00:00, Sala López acoge «Noches López | Noche de Navidad». Es un plan de madrugada. Entradas desde 14 €."
     },
     {
       "titulo": "ROBERTO GANDUL Y LAURA RUIZ – Giulietta & Federico",
@@ -777,17 +778,17 @@
       "texto": "«Concierto de Navidad.El Mesías. Concierto de Navidad» se celebra en Auditorio de Zaragoza el martes 29 de diciembre a las 19:30. Es un plan por la tarde. Es música clásica."
     },
     {
-      "titulo": "Musica y lecturas para una Navidad",
+      "titulo": "Música y lecturas para una Navidad",
       "fecha": "2026-12-29",
       "hora": "",
       "sala": "Centro de Historias",
       "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/318314",
       "imagen": "https://www.zaragoza.es/cont/paginas/actividades/imagen/image0-8.png",
-      "descripcion": "Sobre este mismo suelo en el que estaremos el 29 de diciembre, hace veinticuatro siglos se asentaba en la desembocadura del Huerva con el Ebro la vieja ciudad ibera de Salduie. Nos abrazamos desde hace miles de solsticios de invierno, muchas navidades alzando la copa y brindando por la vida y la libertad. Si aguzáis el oído, podréis oír todas las voces de nuestros ancestros sedetanos, romanos, visigodos, árabes y beréberes, cristianos del Reino de Aragón,hasta hoy Te invitamos a celebrar esta na",
+      "descripcion": "Sobre este mismo suelo en el que estaremos el 29 de diciembre, hace veinticuatro siglos se asentaba en la desembocadura del Huerva con el Ebro la vieja ciudad íbera de Salduie. Nos abrazamos desde hace miles de solsticios de invierno, muchas navidades alzando la copa y brindando por la vida y la libertad. Si aguzáis el oído, podréis oír todas las voces de nuestros ancestros sedetanos, romanos, visigodos, árabes y beréberes, cristianos del Reino de Aragón,hasta hoy. Te invitamos a celebrar esta n",
       "tipo": "directo",
       "visto": "2026-12-22",
-      "titulo_limpio": "Musica y lecturas para una Navidad",
-      "texto": "«Musica y lecturas para una Navidad» llega a Centro de Historias el martes 29 de diciembre."
+      "titulo_limpio": "Música y lecturas para una Navidad",
+      "texto": "«Música y lecturas para una Navidad» llega a Centro de Historias el martes 29 de diciembre."
     },
     {
       "titulo": "Mañanavieja en Puerto Venecia.",
@@ -3161,6 +3162,20 @@
       "texto": "«Los Invaders» se celebra en La Lata de Bombillas el sábado 13 de febrero a las 13:00. Es un plan por la mañana."
     },
     {
+      "titulo": "Concierto Musethica",
+      "fecha": "2027-02-13",
+      "hora": "19:00",
+      "sala": "Auditorio de Zaragoza",
+      "url": "https://auditoriozaragoza.com/programacion/concierto-musethica-17/",
+      "imagen": "https://auditoriozaragoza.com/wp-content/uploads/2026/12/13.02.2027-1-wpv_400x400_center_center.png",
+      "descripcion": "Músicos Louis Rodde (violonchelo) Lena-Marie Stoger (violín) Wiktoria Błaszczak (viola) Parya Moulaei (violonchelo) Louis Rodde (violonchelo): Nacido en el seno de una familia artística y literaria, se formó en París, Leipzig y Salzburgo con maestros como Roland Pidoux, Xavier Phillips, Peter Bruns y Clemens Hagen. Cofundador en...",
+      "tipo": "directo",
+      "visto": "2026-12-22",
+      "revisado": "2026-12-22",
+      "titulo_limpio": "Concierto Musethica",
+      "texto": "El sábado 13 de febrero a las 19:00, Auditorio de Zaragoza acoge «Concierto Musethica». Es un plan por la tarde."
+    },
+    {
       "titulo": "Streamer + Redshark",
       "fecha": "2027-02-13",
       "hora": "19:45",
@@ -3345,6 +3360,20 @@
       "revisado": "2026-12-17",
       "titulo_limpio": "Acordes Por La Eii",
       "texto": "El jueves 18 de febrero a las 19:00, Auditorio de Zaragoza acoge «Acordes Por La Eii». Es un plan por la tarde."
+    },
+    {
+      "titulo": "EL SELU",
+      "fecha": "2027-02-18",
+      "hora": "20:30",
+      "sala": "Auditorio de Zaragoza",
+      "url": "https://auditoriozaragoza.com/programacion/el-selu/",
+      "imagen": "https://auditoriozaragoza.com/wp-content/uploads/2026/12/selu-webZGZ_-wpv_400x400_center_center.jpg",
+      "descripcion": "Universo Cádi trasciende los límites del Carnaval para construir una propuesta escénica que combina música, performance y humor a través de una trama teatralizada. El espectáculo invita también al público a participar y convertirse, por momentos, en parte del propio show, sumergiéndose en un mundo de personajes, situaciones y nuevas...",
+      "tipo": "directo",
+      "visto": "2026-12-22",
+      "revisado": "2026-12-22",
+      "titulo_limpio": "EL SELU",
+      "texto": "Cita en Auditorio de Zaragoza el jueves 18 de febrero a las 20:30: «EL SELU». Música en directo por la noche."
     },
     {
       "titulo": "Cretino & The Cretiners",
@@ -3857,20 +3886,6 @@
       "texto": "«Iber Rock» llega a Sala López el sábado 27 de febrero a las 18:30. Es un plan por la tarde. Las entradas cuestan desde 16 €."
     },
     {
-      "titulo": "Contra El Viento",
-      "fecha": "2027-02-27",
-      "hora": "21:00",
-      "sala": "Rock & Blues Café",
-      "url": "https://www.rockandbluescafe.com/conciertos/contra-el-viento-zaragoza-27-02-2027/",
-      "imagen": "https://www.sweetcaroline.app/backoffice/eventos/27-02-2027-CONTRA-EL-VIENTO-/foto.jpg",
-      "descripcion": "Contra el Viento es una banda de pop rock originaria de Zaragoza, formada por un grupo de músicos que conjugan experiencia veteranía y juventud La banda desarrolla su creatividad inspirándose en los grandes sonidos del rock de los 70, y el pop de los 80 y 90, así como en la riqueza del country y el folk. Esta fusión de géneros les permite crear melodías vibrantes y letras emotivas.",
-      "tipo": "directo",
-      "visto": "2026-12-22",
-      "revisado": "2026-12-21",
-      "titulo_limpio": "Contra El Viento",
-      "texto": "«Contra El Viento» se celebra en Rock & Blues Café el sábado 27 de febrero a las 21:00. Música en directo por la noche."
-    },
-    {
       "titulo": "RODRIGO CUEVAS. Inverfest",
       "fecha": "2027-02-27",
       "hora": "21:00",
@@ -3882,6 +3897,20 @@
       "visto": "2026-12-22",
       "titulo_limpio": "Rodrigo Cuevas. Inverfest",
       "texto": "«Rodrigo Cuevas. Inverfest» se celebra en Auditorio de Zaragoza el sábado 27 de febrero a las 21:00. Música en directo por la noche."
+    },
+    {
+      "titulo": "Contra El Viento",
+      "fecha": "2027-02-27",
+      "hora": "21:00",
+      "sala": "Rock & Blues Café",
+      "url": "https://www.aragonmusical.com/agenda/contra-el-viento-5/",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/12/foto-10.jpg",
+      "descripcion": "Contra el Viento es una banda de pop rock originaria de Zaragoza, formada por un grupo de músicos que conjugan experiencia veteranía y juventud La banda desarrolla su creatividad inspirándose en los grandes sonidos del rock de los 70, y el pop de los 80 y 90, así como en la riqueza del country y",
+      "tipo": "directo",
+      "visto": "2026-12-22",
+      "revisado": "2026-12-22",
+      "titulo_limpio": "Contra El Viento",
+      "texto": "«Contra El Viento» se celebra en Rock & Blues Café el sábado 27 de febrero a las 21:00. Música en directo por la noche."
     },
     {
       "titulo": "Patronato",
@@ -4736,14 +4765,15 @@
       "fecha": "2027-04-02",
       "hora": "20:30",
       "sala": "Sala López",
-      "url": "https://www.aragonmusical.com/agenda/zetazen-4/",
-      "imagen": "",
-      "descripcion": "Zetazen destaca por su estilo personal dentro de la escena urbana, fusionando rap melódico, sensibilidad y letras introspectivas en una trayectoria marcada por la autenticidad y la evolución artística",
+      "url": "https://www.laganzua.net/conciertos/zetazen-zaragoza-1018248",
+      "imagen": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/zetazen-2027.jpg",
+      "descripcion": "Zetazen dará un concierto en Zaragoza el 2 de abril de 2027 en Sala López. Entradas disponibles desde 19,8 € euros para este concierto de Urbana, HipHop Rap. Consulta toda la información de la gira, horarios y compra de entradas.",
+      "precio": 19.8,
       "tipo": "directo",
       "visto": "2026-12-22",
-      "revisado": "2026-12-18",
+      "revisado": "2026-12-22",
       "titulo_limpio": "Zetazen",
-      "texto": "Cita en Sala López el viernes 2 de abril a las 20:30: «Zetazen». Música en directo por la noche."
+      "texto": "Cita en Sala López el viernes 2 de abril a las 20:30: «Zetazen». Música en directo por la noche. Entradas desde 19,80 €."
     },
     {
       "titulo": "Los Brioles",
@@ -5195,6 +5225,20 @@
       "revisado": "2026-12-11",
       "titulo_limpio": "El Factor Humano",
       "texto": "«El Factor Humano» se celebra en La Casa del Loco el sábado 17 de abril a las 21:00. Música en directo por la noche."
+    },
+    {
+      "titulo": "ABBEY ROAD",
+      "fecha": "2027-04-18",
+      "hora": "19:00",
+      "sala": "Auditorio de Zaragoza",
+      "url": "https://auditoriozaragoza.com/programacion/abbey-road/",
+      "imagen": "https://auditoriozaragoza.com/wp-content/uploads/2026/12/web-the-beatles-wpv_400x400_center_center.png",
+      "descripcion": "Abbey Road es, sin lugar a dudas, uno de los mejores tributos del mundo a los Beatles. En esa gira, la banda perfecciona aún más su ya aclamado espectáculo The Beatles Show. Con un repertorio renovado y la incorporación de 8 músicos de orquesta sinfónica, el espectáculo consigue recrear...",
+      "tipo": "directo",
+      "visto": "2026-12-22",
+      "revisado": "2026-12-22",
+      "titulo_limpio": "Abbey Road",
+      "texto": "«Abbey Road» llega a Auditorio de Zaragoza el domingo 18 de abril a las 19:00. Música en directo por la tarde."
     },
     {
       "titulo": "Andreu Domenech 4tet",
@@ -5693,11 +5737,10 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/11/Viva-Belgrado.webp",
       "descripcion": "Viva Belgrado actuará el próximo 15 de mayo de 2027 en Sala Oasis de Zaragoza, donde presentarán en directo las canciones de Mientras el Guadalquivir fluye y fluye y fluye, su quinto álbum de estudio. El disco, que vio la luz el pasado 23 de octubre, continúa una trayectoria marcada por la transformación constante sin",
       "tipo": "directo",
-      "precio": 20.0,
       "visto": "2026-12-22",
       "revisado": "2026-12-12",
       "titulo_limpio": "Viva Belgrado",
-      "texto": "Cita en Sala Oasis el sábado 15 de mayo a las 21:30: «Viva Belgrado». Música en directo por la noche. Entradas desde 20 €."
+      "texto": "Cita en Sala Oasis el sábado 15 de mayo a las 21:30: «Viva Belgrado». Música en directo por la noche."
     },
     {
       "titulo": "English Chamber Orchestra",
@@ -6164,7 +6207,7 @@
       "vacia_desde": ""
     },
     "Rock & Blues Café": {
-      "n": 74,
+      "n": 73,
       "error": "",
       "ultimo_ok": "2026-12-22",
       "vacia_desde": ""
@@ -6176,7 +6219,7 @@
       "vacia_desde": ""
     },
     "Auditorio Zaragoza": {
-      "n": 77,
+      "n": 80,
       "error": "",
       "ultimo_ok": "2026-12-22",
       "vacia_desde": ""
@@ -6200,7 +6243,7 @@
       "vacia_desde": ""
     },
     "Aragón Musical": {
-      "n": 330,
+      "n": 331,
       "error": "",
       "ultimo_ok": "2026-12-22",
       "vacia_desde": ""
@@ -6218,19 +6261,19 @@
       "vacia_desde": ""
     },
     "La Casa del Loco": {
-      "n": 101,
+      "n": 102,
       "error": "",
       "ultimo_ok": "2026-12-22",
       "vacia_desde": ""
     },
     "Arenarock": {
-      "n": 65,
+      "n": 66,
       "error": "",
       "ultimo_ok": "2026-12-22",
       "vacia_desde": ""
     },
     "La Ganzua": {
-      "n": 23,
+      "n": 22,
       "error": "",
       "ultimo_ok": "2026-12-22",
       "vacia_desde": ""

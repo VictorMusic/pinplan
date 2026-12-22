@@ -1213,6 +1213,18 @@
 "visto": "2026-12-22"
 },
 "2027-03-13-michael-schenker-group-feat-robin-mcauley-sala-totem": {
+"titulo": "Michael Schenker Group",
+"fecha": "2027-03-13",
+"hora": "20:00",
+"sala": "sala-totem",
+"sala_nombre": "Sala Totem",
+"direccion": "Polígono Landazabal, calle 2, 9, Villava",
+"precio": 36.0,
+"tipo": "directo",
+"imagen": "https://www.salatotem.com/wp-content/uploads/2026/11/MICHAEL-SCHEINKER_proyector.jpg",
+"visto": "2026-12-22"
+},
+"2027-03-13-michael-schenker-group-feat-robin-mcauley-sala-totem-2": {
 "titulo": "Michael Schenker Group feat Robin Mcauley",
 "fecha": "2027-03-13",
 "hora": "20:00",
@@ -1681,12 +1693,11 @@
 "2027-06-19-los-tigres-del-norte-navarra-arena": {
 "titulo": "Los Tigres del Norte",
 "fecha": "2027-06-19",
-"hora": "22:00",
 "sala": "navarra-arena",
 "sala_nombre": "Navarra Arena",
 "direccion": "Calle Aizagerria, 1, Pamplona",
 "tipo": "directo",
-"imagen": "https://www.navarrarena.com/sites/default/files/styles/listados_agenda/public/2026-12/243c714f-fbcb-4eb5-9e16-a88679cd9b4f.jpg.webp?itok=AB3aFA7L",
+"imagen": "https://www.navarrarena.com/sites/default/files/styles/listados_agenda/public/2026-12/TDN%20Pamplona%20-%20Agenda%20800x1075.jpg.webp?itok=1c0e61Nn",
 "visto": "2026-12-22"
 }
 },
@@ -2476,7 +2487,7 @@
 "direccion": "C. de Sixto Celorrio, 2",
 "precio": 12.0,
 "tipo": "directo",
-"imagen": "https://salalopez.com/wp-content/uploads/2026/12/NAVIDAD-LOPEZ-NOCHE.jpg",
+"imagen": "https://aragonenvivo.com/wp-content/uploads/e0eca5e4d6be.webp",
 "visto": "2026-12-22"
 },
 "2026-12-25-el-practicante-rock-blues": {
@@ -2513,7 +2524,7 @@
 "visto": "2026-12-22"
 },
 "2026-12-25-noches-lopez-noche-de-navidad-sala-lopez": {
-"titulo": "Noches López Noche de Navidad",
+"titulo": "Noches López | Noche de Navidad",
 "fecha": "2026-12-25",
 "hora": "00:00",
 "sala": "sala-lopez",
@@ -4762,6 +4773,17 @@
 "imagen": "https://www.zaragoza.es/cont/paginas/actividades/imagen/zg27molina1mozart_web.png",
 "visto": "2026-12-22"
 },
+"2027-02-13-concierto-musethica-auditorio": {
+"titulo": "Concierto Musethica",
+"fecha": "2027-02-13",
+"hora": "19:00",
+"sala": "auditorio",
+"sala_nombre": "Auditorio de Zaragoza",
+"direccion": "C. de Eduardo Ibarra, 3",
+"tipo": "directo",
+"imagen": "https://auditoriozaragoza.com/wp-content/uploads/2026/12/13.02.2027-1-wpv_400x400_center_center.png",
+"visto": "2026-12-22"
+},
 "2027-02-13-el-ultimo-vecino-lata-bombillas": {
 "titulo": "El último vecino",
 "fecha": "2027-02-13",
@@ -4923,6 +4945,17 @@
 "precio": 0.0,
 "tipo": "directo",
 "imagen": "https://www.sweetcaroline.app/backoffice/eventos/18-02-2027-CRETINO-%26-THE-CRETINERS/foto.jpg",
+"visto": "2026-12-22"
+},
+"2027-02-18-el-selu-auditorio": {
+"titulo": "EL SELU",
+"fecha": "2027-02-18",
+"hora": "20:30",
+"sala": "auditorio",
+"sala_nombre": "Auditorio de Zaragoza",
+"direccion": "C. de Eduardo Ibarra, 3",
+"tipo": "directo",
+"imagen": "https://auditoriozaragoza.com/wp-content/uploads/2026/12/selu-webZGZ_-wpv_400x400_center_center.jpg",
 "visto": "2026-12-22"
 },
 "2027-02-18-mujeres-sala-oasis": {
@@ -5307,7 +5340,7 @@
 "sala_nombre": "Rock & Blues Café",
 "direccion": "C. del Cuatro de Agosto, 5",
 "tipo": "directo",
-"imagen": "https://www.sweetcaroline.app/backoffice/eventos/27-02-2027-CONTRA-EL-VIENTO-/foto.jpg",
+"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/12/foto-10.jpg",
 "visto": "2026-12-22"
 },
 "2027-02-27-iber-rock-sala-lopez": {
@@ -6020,7 +6053,9 @@
 "sala": "sala-lopez",
 "sala_nombre": "Sala López",
 "direccion": "C. de Sixto Celorrio, 2",
+"precio": 19.8,
 "tipo": "directo",
+"imagen": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/zetazen-2027.jpg",
 "visto": "2026-12-22"
 },
 "2027-04-03-foyone-sala-lopez": {
@@ -6355,6 +6390,17 @@
 "precio": 15.0,
 "tipo": "directo",
 "imagen": "https://salalopez.com/wp-content/uploads/2026/12/Morodo_ZGZ_HZ_Nueva_Fecha.jpg",
+"visto": "2026-12-22"
+},
+"2027-04-18-abbey-road-auditorio": {
+"titulo": "Abbey Road",
+"fecha": "2027-04-18",
+"hora": "19:00",
+"sala": "auditorio",
+"sala_nombre": "Auditorio de Zaragoza",
+"direccion": "C. de Eduardo Ibarra, 3",
+"tipo": "directo",
+"imagen": "https://auditoriozaragoza.com/wp-content/uploads/2026/12/web-the-beatles-wpv_400x400_center_center.png",
 "visto": "2026-12-22"
 },
 "2027-04-18-andreu-domenech-4tet-rock-blues": {
@@ -6778,7 +6824,6 @@
 "sala": "sala-oasis",
 "sala_nombre": "Sala Oasis",
 "direccion": "C. de Basilio Boggiero, 28",
-"precio": 20.0,
 "tipo": "directo",
 "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/11/Viva-Belgrado.webp",
 "visto": "2026-12-22"

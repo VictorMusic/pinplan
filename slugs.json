@@ -2006,6 +2006,12 @@
 "inverfest",
 "molina"
 ]
+},
+{
+"slug": "2027-02-13-concierto-musethica-auditorio",
+"palabras": [
+"musethica"
+]
 }
 ],
 "2027-02-13|la-casa-del-loco": [
@@ -2120,6 +2126,12 @@
 "palabras": [
 "acordes",
 "eii"
+]
+},
+{
+"slug": "2027-02-18-el-selu-auditorio",
+"palabras": [
+"selu"
 ]
 }
 ],
@@ -3301,6 +3313,15 @@
 "lions",
 "morodo",
 "okoume"
+]
+}
+],
+"2027-04-18|auditorio": [
+{
+"slug": "2027-04-18-abbey-road-auditorio",
+"palabras": [
+"abbey",
+"road"
 ]
 }
 ],
@@ -4731,6 +4752,17 @@
 },
 {
 "slug": "2027-03-13-michael-schenker-group-feat-robin-mcauley-sala-totem",
+"palabras": [
+"feat",
+"group",
+"mcauley",
+"michael",
+"robin",
+"schenker"
+]
+},
+{
+"slug": "2027-03-13-michael-schenker-group-feat-robin-mcauley-sala-totem-2",
 "palabras": [
 "feat",
 "group",

@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-22T01:58:36.719789",
-  "total": 130,
+  "actualizado": "2026-12-22T14:49:32.896854",
+  "total": 131,
   "eventos": [
     {
       "titulo": "Concierto de Navidad",
@@ -1167,7 +1167,7 @@
       "sala": "Sala Totem",
       "url": "https://www.salatotem.com/2027-5-de-marzo-los-enemigos/",
       "imagen": "https://www.salatotem.com/wp-content/uploads/2026/06/enemigos_PROYECTOR-scaled.jpg",
-      "descripcion": "EUSKARA INICIO AGENDA DALI DISCOTECA GALERÍA FAQ CONTACTO RIDER Menu INICIO AGENDA DALI DISCOTECA GALERÍA FAQ CONTACTO RIDER Facebook Twitter Instagram Youtube LOS ENEMIGOS 6 años después de “Bestieza” vuelven LOS ENEMIGOS, grupo imprescindible en la historia de la música popular española.",
+      "descripcion": "EUSKARA INICIO AGENDA DALI DISCOTECA GALERÍA FAQ CONTACTO RIDER Menu INICIO AGENDA DALI DISCOTECA GALERÍA FAQ CONTACTO RIDER Facebook Twitter Instagram Youtube LOS ENEMIGOS + LA CALMA 6 años después de “Bestieza” vuelven LOS ENEMIGOS, grupo imprescindible en la historia de la música popular…",
       "tipo": "directo",
       "artistas": [
         "Los Enemigos",
@@ -1290,7 +1290,7 @@
       "tipo": "directo",
       "visto": "2026-12-22",
       "titulo_limpio": "Michael Schenker Group feat Robin Mcauley",
-      "texto": "«Michael Schenker Group feat Robin Mcauley» llega a Sala Totem el sábado 13 de marzo a las 20:00. Es un plan por la noche. Las entradas cuestan desde 35 €."
+      "texto": "Cita en Sala Totem el sábado 13 de marzo a las 20:00: «Michael Schenker Group feat Robin Mcauley». Es un plan por la noche. Entradas desde 35 €."
     },
     {
       "titulo": "Chernobyl + Hilotz",
@@ -1308,6 +1308,20 @@
       "visto": "2026-12-22",
       "titulo_limpio": "Chernobyl + Hilotz",
       "texto": "El sábado 13 de marzo a las 20:00, Sala Totem acoge «Chernobyl + Hilotz». Es un plan por la noche."
+    },
+    {
+      "titulo": "Michael Schenker Group",
+      "fecha": "2027-03-13",
+      "hora": "20:00",
+      "sala": "Sala Totem",
+      "url": "https://www.salatotem.com/2027-13-de-marzo-michael-scheinker/",
+      "imagen": "https://www.salatotem.com/wp-content/uploads/2026/11/MICHAEL-SCHEINKER_proyector.jpg",
+      "descripcion": "EUSKARA INICIO AGENDA DALI DISCOTECA GALERÍA FAQ CONTACTO RIDER Menu INICIO AGENDA DALI DISCOTECA GALERÍA FAQ CONTACTO RIDER Facebook Twitter Instagram Youtube MICHAEL SCHENKER GROUP Entradas MUSIKAZE Hora PUERTAS: 19:00 CONCIERTO: 20:00 Precio 36 € + G.G.",
+      "precio": 36.0,
+      "tipo": "directo",
+      "visto": "2026-12-22",
+      "titulo_limpio": "Michael Schenker Group",
+      "texto": "«Michael Schenker Group» llega a Sala Totem el sábado 13 de marzo a las 20:00. Es un plan por la noche. Las entradas cuestan desde 36 €."
     },
     {
       "titulo": "Harry Potter y la piedra filosofal en concierto",
@@ -1898,15 +1912,15 @@
     {
       "titulo": "Los Tigres del Norte",
       "fecha": "2027-06-19",
-      "hora": "22:00",
+      "hora": "",
       "sala": "Navarra Arena",
       "url": "https://www.navarrarena.com/es/agenda/2027-06-19/los-tigres-del-norte",
-      "imagen": "https://www.navarrarena.com/sites/default/files/styles/listados_agenda/public/2026-12/243c714f-fbcb-4eb5-9e16-a88679cd9b4f.jpg.webp?itok=AB3aFA7L",
+      "imagen": "https://www.navarrarena.com/sites/default/files/styles/listados_agenda/public/2026-12/TDN%20Pamplona%20-%20Agenda%20800x1075.jpg.webp?itok=1c0e61Nn",
       "descripcion": "Los Tigres del Mundo Tour 2027",
       "tipo": "directo",
       "visto": "2026-12-22",
       "titulo_limpio": "Los Tigres del Norte",
-      "texto": "«Los Tigres del Norte» se celebra en Navarra Arena el sábado 19 de junio a las 22:00. Es un plan por la noche."
+      "texto": "«Los Tigres del Norte» se celebra en Navarra Arena el sábado 19 de junio."
     }
   ],
   "cancelados": [
@@ -1926,19 +1940,19 @@
       "vacia_desde": ""
     },
     "Conciertos.club Pamplona": {
-      "n": 34,
+      "n": 33,
       "error": "",
       "ultimo_ok": "2026-12-22",
       "vacia_desde": ""
     },
     "Sala Totem": {
-      "n": 35,
+      "n": 36,
       "error": "",
       "ultimo_ok": "2026-12-22",
       "vacia_desde": ""
     },
     "Zentral": {
-      "n": 57,
+      "n": 58,
       "error": "",
       "ultimo_ok": "2026-12-22",
       "vacia_desde": ""
