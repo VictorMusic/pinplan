@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-22T14:49:12.647626",
+  "actualizado": "2026-12-22T17:52:33.439856",
   "total": 436,
   "eventos": [
     {
@@ -4765,15 +4765,14 @@
       "fecha": "2027-04-02",
       "hora": "20:30",
       "sala": "Sala López",
-      "url": "https://www.laganzua.net/conciertos/zetazen-zaragoza-1018248",
-      "imagen": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/zetazen-2027.jpg",
-      "descripcion": "Zetazen dará un concierto en Zaragoza el 2 de abril de 2027 en Sala López. Entradas disponibles desde 19,8 € euros para este concierto de Urbana, HipHop Rap. Consulta toda la información de la gira, horarios y compra de entradas.",
-      "precio": 19.8,
+      "url": "https://www.aragonmusical.com/agenda/zetazen-4/",
+      "imagen": "",
+      "descripcion": "Zetazen destaca por su estilo personal dentro de la escena urbana, fusionando rap melódico, sensibilidad y letras introspectivas en una trayectoria marcada por la autenticidad y la evolución artística",
       "tipo": "directo",
       "visto": "2026-12-22",
       "revisado": "2026-12-22",
       "titulo_limpio": "Zetazen",
-      "texto": "Cita en Sala López el viernes 2 de abril a las 20:30: «Zetazen». Música en directo por la noche. Entradas desde 19,80 €."
+      "texto": "Cita en Sala López el viernes 2 de abril a las 20:30: «Zetazen». Música en directo por la noche."
     },
     {
       "titulo": "Los Brioles",
@@ -5467,10 +5466,11 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/10/na.avif",
       "descripcion": "Activos desde 2015, Nerve Agent ha recorrido salas y escenarios de todo el territorio nacional en varias extensas giras, consolidando una identidad propia dentro de la nueva ola que fusiona punk, rock y electrónica en España. Sus letras, atravesadas por referencias a su contexto geográfico y cultural, capturan la frustración y las inquietudes de una",
       "tipo": "directo",
+      "precio": 19.8,
       "visto": "2026-12-22",
       "revisado": "2026-12-12",
       "titulo_limpio": "Nerve Agent",
-      "texto": "«Nerve Agent» se celebra en La Casa del Loco el viernes 30 de abril a las 21:30. Es un plan por la noche."
+      "texto": "«Nerve Agent» se celebra en La Casa del Loco el viernes 30 de abril a las 21:30. Es un plan por la noche. Entradas desde 19,80 €."
     },
     {
       "titulo": "El Kanka",
@@ -5793,10 +5793,11 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2017/12/Los-Punsetes.jpg",
       "descripcion": "Los Punsetes llegan a Zaragoza con su inconfundible mezcla de indie rock, ironía y letras afiladas. Una de las bandas más singulares de la escena independiente española, reconocida por su sonido directo, sus guitarras contundentes y unas canciones que combinan humor ácido, crítica social y actitud desenfadada. Con su particular personalidad sobre el escenario y",
       "tipo": "directo",
+      "precio": 20.0,
       "visto": "2026-12-22",
       "revisado": "2026-12-20",
       "titulo_limpio": "Los Punsetes",
-      "texto": "Cita en Sala Oasis el viernes 21 de mayo a las 22:00: «Los Punsetes». Es un plan por la noche."
+      "texto": "Cita en Sala Oasis el viernes 21 de mayo a las 22:00: «Los Punsetes». Es un plan por la noche. Las entradas cuestan desde 20 €."
     },
     {
       "titulo": "Ópera: «La Traviata» de Verdi",
@@ -6273,7 +6274,7 @@
       "vacia_desde": ""
     },
     "La Ganzua": {
-      "n": 22,
+      "n": 23,
       "error": "",
       "ultimo_ok": "2026-12-22",
       "vacia_desde": ""
