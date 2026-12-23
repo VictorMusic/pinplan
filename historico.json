@@ -564,6 +564,22 @@
 ],
 "visto": "2026-12-23"
 },
+"2027-01-22-i-anai-atrako-kriminal-sala-totem": {
+"titulo": "I.ANAI + Atrako Kriminal",
+"fecha": "2027-01-22",
+"hora": "20:00",
+"sala": "sala-totem",
+"sala_nombre": "Sala Totem",
+"direccion": "Polígono Landazabal, calle 2, 9, Villava",
+"precio": 10.0,
+"tipo": "directo",
+"imagen": "https://www.salatotem.com/wp-content/uploads/2026/12/ianai-atrako_proyector.jpg",
+"artistas": [
+"I.ANAI",
+"Atrako Kriminal"
+],
+"visto": "2026-12-23"
+},
 "2027-01-22-queen86-zentral": {
 "titulo": "Queen86",
 "fecha": "2027-01-22",
@@ -1221,7 +1237,7 @@
 "direccion": "Polígono Landazabal, calle 2, 9, Villava",
 "precio": 36.0,
 "tipo": "directo",
-"imagen": "https://www.salatotem.com/wp-content/uploads/2026/11/MICHAEL-SCHEINKER_proyector.jpg",
+"imagen": "https://www.salatotem.com/wp-content/uploads/2003/01/PROYECTOR_Schenker_.jpg",
 "visto": "2026-12-23"
 },
 "2027-03-13-michael-schenker-group-feat-robin-mcauley-sala-totem-2": {
@@ -2462,6 +2478,7 @@
 "sala": "teatro-esquinas",
 "sala_nombre": "Teatro de las Esquinas",
 "direccion": "Vía Univérsitas, 30-32",
+"precio": 23.0,
 "tipo": "directo",
 "imagen": "https://www.teatrodelasesquinas.com/img/image/fotos/portadawebconciertonavidad2026.webp",
 "visto": "2026-12-23"
@@ -2700,7 +2717,7 @@
 "sala_nombre": "Espacio Exterior",
 "direccion": "Zaragoza",
 "tipo": "directo",
-"visto": "2026-12-22"
+"visto": "2026-12-23"
 },
 "2026-12-26-tributo-a-michael-jackson-candlelight-acuario-zaragoza": {
 "titulo": "Tributo a Michael Jackson. Candlelight",
@@ -3051,12 +3068,10 @@
 "2027-01-02-mambo-party-la-casa-del-loco": {
 "titulo": "Mambo! Party",
 "fecha": "2027-01-02",
-"hora": "21:00",
 "sala": "la-casa-del-loco",
 "sala_nombre": "La Casa del Loco",
 "direccion": "C. Mayor, 10",
-"tipo": "directo",
-"imagen": "https://aragonenvivo.com/wp-content/uploads/fa043c2740ba.webp",
+"estado": "aplazado",
 "visto": "2026-12-23"
 },
 "2027-01-02-the-eric-clapton-experience-teatro-esquinas": {
@@ -3167,6 +3182,18 @@
 "sala_nombre": "Sala Z",
 "direccion": "C. de Félix Latassa, 14",
 "tipo": "jam",
+"visto": "2026-12-23"
+},
+"2027-01-07-erase-una-vez-los-80-jorge-santini-teatro-esquinas": {
+"titulo": "Érase una vez los 80. Jorge Santini",
+"fecha": "2027-01-07",
+"hora": "20:00",
+"sala": "teatro-esquinas",
+"sala_nombre": "Teatro de las Esquinas",
+"direccion": "Vía Univérsitas, 30-32",
+"precio": 15.0,
+"tipo": "directo",
+"imagen": "https://www.zaragoza.es/cont/paginas/actividades/imagen/erase_una_vezh.png",
 "visto": "2026-12-23"
 },
 "2027-01-08-amar-es-combatir-show-20-aniversario-teatro-esquinas": {
@@ -3775,6 +3802,18 @@
 "imagen": "https://www.teatrodelasesquinas.com/img/image/fotos/portadawebbluesdelmediterraneo.webp",
 "visto": "2026-12-23"
 },
+"2027-01-20-noche-flamenco-rock-blues": {
+"titulo": "Noche Flamenco",
+"fecha": "2027-01-20",
+"hora": "21:00",
+"sala": "rock-blues",
+"sala_nombre": "Rock & Blues Café",
+"direccion": "C. del Cuatro de Agosto, 5",
+"precio": 0.0,
+"tipo": "directo",
+"imagen": "https://www.sweetcaroline.app/backoffice/eventos/20-01-2027-NOCHE-FLAMENCO/foto.jpg",
+"visto": "2026-12-23"
+},
 "2027-01-21-the-pink-stones-restos-rock-blues": {
 "titulo": "The Pink Stones + Restos",
 "fecha": "2027-01-21",
@@ -3964,7 +4003,7 @@
 "2027-01-23-ruben-pozo-lata-bombillas": {
 "titulo": "Rubén Pozo. Inverfest",
 "fecha": "2027-01-23",
-"hora": "22:00",
+"hora": "19:00",
 "sala": "lata-bombillas",
 "sala_nombre": "La Lata de Bombillas",
 "direccion": "C. de Espoz y Mina, 19",
@@ -4655,6 +4694,18 @@
 "imagen": "https://auditoriozaragoza.com/wp-content/uploads/2026/08/laguirlande-wpv_400x400_center_center.jpg",
 "visto": "2026-12-23"
 },
+"2027-02-09-musethica-rock-blues": {
+"titulo": "Musethica",
+"fecha": "2027-02-09",
+"hora": "21:00",
+"sala": "rock-blues",
+"sala_nombre": "Rock & Blues Café",
+"direccion": "C. del Cuatro de Agosto, 5",
+"precio": 0.0,
+"tipo": "directo",
+"imagen": "https://www.sweetcaroline.app/backoffice/eventos/09-02-2027-MUSETHICA/foto.jpg",
+"visto": "2026-12-23"
+},
 "2027-02-09-royal-concertgebouw-orchestra-auditorio": {
 "titulo": "Royal Concertgebouw Orchestra",
 "fecha": "2027-02-09",
@@ -4922,6 +4973,18 @@
 "direccion": "C. de Eduardo Ibarra, 3",
 "tipo": "directo",
 "imagen": "https://auditoriozaragoza.com/wp-content/uploads/2026/12/Vestir-y-dirigir-los-pilares-de-una-pelicula-2-wpv_400x400_center_center.png",
+"visto": "2026-12-23"
+},
+"2027-02-16-musethica-rock-blues": {
+"titulo": "Musethica",
+"fecha": "2027-02-16",
+"hora": "21:00",
+"sala": "rock-blues",
+"sala_nombre": "Rock & Blues Café",
+"direccion": "C. del Cuatro de Agosto, 5",
+"precio": 0.0,
+"tipo": "directo",
+"imagen": "https://www.sweetcaroline.app/backoffice/eventos/16-02-2027-MUSETHICA/foto.jpg",
 "visto": "2026-12-23"
 },
 "2027-02-18-acordes-por-la-eii-auditorio": {
@@ -5267,6 +5330,7 @@
 "sala": "auditorio",
 "sala_nombre": "Auditorio de Zaragoza",
 "direccion": "C. de Eduardo Ibarra, 3",
+"precio": 31.0,
 "tipo": "directo",
 "imagen": "https://www.zaragoza.es/cont/paginas/actividades/imagen/zg27valentino1multiusos_web.png",
 "visto": "2026-12-23"
@@ -5384,6 +5448,7 @@
 "sala": "auditorio",
 "sala_nombre": "Auditorio de Zaragoza",
 "direccion": "C. de Eduardo Ibarra, 3",
+"precio": 44.0,
 "tipo": "directo",
 "imagen": "https://www.zaragoza.es/cont/paginas/actividades/imagen/rodrigo_cuevas-1.png",
 "visto": "2026-12-23"
@@ -5864,6 +5929,17 @@
 "imagen": "https://auditoriozaragoza.com/wp-content/uploads/2026/08/csmosuz-157-wpv_400x400_center_center.jpg",
 "visto": "2026-12-23"
 },
+"2027-03-18-copacabana-rock-blues": {
+"titulo": "Copacabana",
+"fecha": "2027-03-18",
+"hora": "21:00",
+"sala": "rock-blues",
+"sala_nombre": "Rock & Blues Café",
+"direccion": "C. del Cuatro de Agosto, 5",
+"tipo": "directo",
+"imagen": "https://www.sweetcaroline.app/backoffice/eventos/18-03-2027-COPACABANA/foto.jpg",
+"visto": "2026-12-23"
+},
 "2027-03-19-connie-and-the-rockets-rock-blues": {
 "titulo": "Connie And The Rockets",
 "fecha": "2027-03-19",
@@ -5926,8 +6002,9 @@
 "sala": "auditorio",
 "sala_nombre": "Auditorio de Zaragoza",
 "direccion": "C. de Eduardo Ibarra, 3",
+"precio": 38.5,
 "tipo": "directo",
-"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2024/09/20240927-Vive-Latino-Sabado-Luis-Lorente-072.jpg",
+"imagen": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/certamen-pop-rock-2027-zaragoza.jpg",
 "artistas": [
 "Hermanos Martínez",
 "Niños Del Brasil",
@@ -7111,7 +7188,7 @@
 "visto": "2026-12-23"
 },
 "2027-06-19-ultraligera-pabellon-principe": {
-"titulo": "Ultraligera",
+"titulo": "Concierto de Ultraligera. Lapsus Tour 2027",
 "fecha": "2027-06-19",
 "hora": "21:30",
 "sala": "pabellon-principe",

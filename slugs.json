@@ -681,6 +681,18 @@
 ]
 }
 ],
+"2027-01-07|teatro-esquinas": [
+{
+"slug": "2027-01-07-erase-una-vez-los-80-jorge-santini-teatro-esquinas",
+"palabras": [
+"80",
+"erase",
+"jorge",
+"santini",
+"vez"
+]
+}
+],
 "2027-01-08|la-casa-del-loco": [
 {
 "slug": "2027-01-08-iron-manos-la-casa-del-loco",
@@ -1151,6 +1163,15 @@
 "slug": "2027-01-19-el-cascanueces-auditorio",
 "palabras": [
 "cascanueces"
+]
+}
+],
+"2027-01-20|rock-blues": [
+{
+"slug": "2027-01-20-noche-flamenco-rock-blues",
+"palabras": [
+"flamenco",
+"noche"
 ]
 }
 ],
@@ -1863,6 +1884,14 @@
 ]
 }
 ],
+"2027-02-09|rock-blues": [
+{
+"slug": "2027-02-09-musethica-rock-blues",
+"palabras": [
+"musethica"
+]
+}
+],
 "2027-02-10|rock-blues": [
 {
 "slug": "2027-02-10-con-v-de-voz-rock-blues",
@@ -2051,6 +2080,14 @@
 "palabras": [
 "eclipse",
 "total"
+]
+}
+],
+"2027-02-16|rock-blues": [
+{
+"slug": "2027-02-16-musethica-rock-blues",
+"palabras": [
+"musethica"
 ]
 }
 ],
@@ -2818,6 +2855,14 @@
 "sinfonica",
 "universitaria",
 "zaragoza"
+]
+}
+],
+"2027-03-18|rock-blues": [
+{
+"slug": "2027-03-18-copacabana-rock-blues",
+"palabras": [
+"copacabana"
 ]
 }
 ],
@@ -3855,6 +3900,7 @@
 {
 "slug": "2027-06-19-ultraligera-pabellon-principe",
 "palabras": [
+"lapsus",
 "ultraligera"
 ]
 }
@@ -4163,6 +4209,16 @@
 "mcsix",
 "ogan",
 "orden"
+]
+}
+],
+"2027-01-22|sala-totem": [
+{
+"slug": "2027-01-22-i-anai-atrako-kriminal-sala-totem",
+"palabras": [
+"anai",
+"atrako",
+"kriminal"
 ]
 }
 ],

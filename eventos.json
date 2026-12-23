@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-23T00:07:36.070052",
-  "total": 428,
+  "actualizado": "2026-12-23T14:40:26.871764",
+  "total": 434,
   "eventos": [
     {
       "titulo": "Mediterráneos, Actuación musical.",
@@ -79,9 +79,10 @@
       "imagen": "https://www.teatrodelasesquinas.com/img/image/fotos/portadawebconciertonavidad2026.webp",
       "descripcion": "Concierto de Navidad",
       "tipo": "directo",
+      "precio": 23.0,
       "visto": "2026-12-23",
       "titulo_limpio": "Zaragoza Xmas Band",
-      "texto": "«Zaragoza Xmas Band» llega a Teatro de las Esquinas el miércoles 23 de diciembre a las 20:00. Es un plan por la noche."
+      "texto": "«Zaragoza Xmas Band» llega a Teatro de las Esquinas el miércoles 23 de diciembre a las 20:00. Es un plan por la noche. Entradas desde 23 €."
     },
     {
       "titulo": "Concierto de Navidad",
@@ -222,19 +223,6 @@
       "texto": "El viernes 25 de diciembre a las 21:00, Sala Z acoge «Jam del Zorro». Música en directo por la noche. Es una jam session abierta."
     },
     {
-      "titulo": "Ramiro Vergaz. White Bottom",
-      "fecha": "2026-12-26",
-      "hora": "12:00",
-      "sala": "Andador Ignacio Menaya Reinoso. Almozara",
-      "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317930",
-      "imagen": "",
-      "descripcion": "",
-      "tipo": "directo",
-      "visto": "2026-12-23",
-      "titulo_limpio": "Ramiro Vergaz. White Bottom",
-      "texto": "Cita en Andador Ignacio Menaya Reinoso. Almozara el sábado 26 de diciembre a las 12:00: «Ramiro Vergaz. White Bottom». Es un plan por la mañana."
-    },
-    {
       "titulo": "Yuri Ramos. Música Irresistible.",
       "fecha": "2026-12-26",
       "hora": "12:00",
@@ -314,6 +302,19 @@
       "visto": "2026-12-23",
       "titulo_limpio": "Viki And The Christmas Jazz Band",
       "texto": "«Viki And The Christmas Jazz Band» se celebra en Apa Ildefonso Manuel Gil del Colegio Pub el sábado 26 de diciembre a las 17:30. Música en directo por la tarde."
+    },
+    {
+      "titulo": "Ramiro Vergaz. White Bottom",
+      "fecha": "2026-12-26",
+      "hora": "17:30",
+      "sala": "Espacio Exterior",
+      "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317930",
+      "imagen": "",
+      "descripcion": "",
+      "tipo": "directo",
+      "visto": "2026-12-23",
+      "titulo_limpio": "Ramiro Vergaz. White Bottom",
+      "texto": "Cita en Espacio Exterior el sábado 26 de diciembre a las 17:30: «Ramiro Vergaz. White Bottom». Música en directo por la tarde."
     },
     {
       "titulo": "Clásicos Navideños. Candlelight",
@@ -489,7 +490,7 @@
       "sala": "Auditorio de Zaragoza",
       "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317016",
       "imagen": "https://www.zaragoza.es/cont/paginas/actividades/imagen/concierto_ano_nuevo_2027_2048x1152.png",
-      "descripcion": "Orquesta Sinfónica Ciudad de Zaragoza",
+      "descripcion": "Orquesta Sinfónica Ciudad de Zaragoza Laura Pérez Soria, directora invitada Eduardo Aladrén, tenor Estudio de Danza María de Ávila El Gran Concierto de Año Nuevo se ha consolidado como una de las tradiciones musicales y culturales más arraigadas de la Navidad aragonesa. Desde hace ya quince años, Zaragoza se une a la celebración de las grandes capitales musicales como Viena, Venecia o Berlín, ofreciendo una producción de primer nivel diseñada tanto para el público melómano como para el disfrute",
       "tipo": "clasica",
       "visto": "2026-12-23",
       "titulo_limpio": "Gran Concierto de Año Nuevo 2027 de Zaragoza",
@@ -575,6 +576,19 @@
       "visto": "2026-12-23",
       "titulo_limpio": "Vexilla Regis. FEDARCOR",
       "texto": "El lunes 28 de diciembre a las 19:00, Espacio Exterior acoge «Vexilla Regis. FEDARCOR». Música en directo por la tarde."
+    },
+    {
+      "titulo": "CONCIERTO VERSIONES IMPOSIBLES. Melus & Velilla",
+      "fecha": "2026-12-28",
+      "hora": "19:00",
+      "sala": "Biblioteca Pública de Casetas",
+      "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/318391",
+      "imagen": "https://www.zaragoza.es/cont/paginas/actividades/imagen/casetas_28_diciembre_320x480.png",
+      "descripcion": "La Biblioteca Pública Municipal de Casetas programa un concierto de versiones a cargo de Melus & Velilla, dentro de las X Jornadas de la Rockoteca «El Horno». La entrada es libre hasta completar aforo y está abierta a todos los públicos. Más información, Biblioteca Pública Casetas C/ Del Palacio 15 50620 Zaragoza -876 536 521 Email: bibliotecas-casetas@zaragoza.es Horario:Lunes a viernes: de 10:45 a 13:30h y de 16:30 a 20:00h.",
+      "tipo": "directo",
+      "visto": "2026-12-23",
+      "titulo_limpio": "Concierto Versiones Imposibles. Melus & Velilla",
+      "texto": "Cita en Biblioteca Pública de Casetas el lunes 28 de diciembre a las 19:00: «Concierto Versiones Imposibles. Melus & Velilla». Es un plan por la tarde."
     },
     {
       "titulo": "Navidad Contigo. B Vocal",
@@ -999,20 +1013,6 @@
       "texto": "«The Roadhouse» se celebra en Rock & Blues Café el sábado 2 de enero a las 21:00. Música en directo por la noche. Se puede ir sin pagar entrada. Es un tributo."
     },
     {
-      "titulo": "Mambo! Party",
-      "fecha": "2027-01-02",
-      "hora": "21:00",
-      "sala": "La Casa del Loco",
-      "url": "https://aragonenvivo.com/evento/manbo-party/",
-      "imagen": "https://aragonenvivo.com/wp-content/uploads/fa043c2740ba.webp",
-      "descripcion": "⏰ 21:00h Apertura Puertas ⏰ 21:30h Concierto 🎟️ Anticipadas Online 12€ +g.g. entradium.com 🎟️ Taquilla 15€ Comenzar el año con garbo y estilo es un gesto que puede tener varias consecuencias, todas",
-      "tipo": "directo",
-      "visto": "2026-12-23",
-      "revisado": "2026-12-19",
-      "titulo_limpio": "Mambo! Party",
-      "texto": "«Mambo! Party» llega a La Casa del Loco el sábado 2 de enero a las 21:00. Es un plan por la noche."
-    },
-    {
       "titulo": "Toifelthal",
       "fecha": "2027-01-02",
       "hora": "21:00",
@@ -1118,6 +1118,20 @@
       "visto": "2026-12-23",
       "titulo_limpio": "Jam del Zorro",
       "texto": "«Jam del Zorro» llega a Sala Z el martes 5 de enero a las 21:00. Música en directo por la noche. Es una jam session abierta."
+    },
+    {
+      "titulo": "Érase una vez los 80. Jorge Santini",
+      "fecha": "2027-01-07",
+      "hora": "20:00",
+      "sala": "Teatro de las Esquinas",
+      "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/318402",
+      "imagen": "https://www.zaragoza.es/cont/paginas/actividades/imagen/erase_una_vezh.png",
+      "descripcion": "Érase una vez los 80 es un monólogo donde Jorge Santini repasará cómo se vivió esa década mágica, desde la infancia hasta la adolescencia. Jorge tocará temas muy variados, como se vivía en família, los juegos, la televisión, la tecnología, la comunión, el cole, la primera novieta o noviete, así como algunos momentos históricos de los 80. Un monólogo donde te reirás y te emocionarás, lleno de buen rollo y con un punto nostálgico. Si dijiste frases de tipo Efestiviwonder, si te forraste carpetas c",
+      "precio": 15.0,
+      "tipo": "directo",
+      "visto": "2026-12-23",
+      "titulo_limpio": "Érase una vez los 80. Jorge Santini",
+      "texto": "«Érase una vez los 80. Jorge Santini» llega a Teatro de las Esquinas el jueves 7 de enero a las 20:00. Es un plan por la noche. Entradas desde 15 €."
     },
     {
       "titulo": "The Rapants",
@@ -1400,6 +1414,19 @@
       "visto": "2026-12-23",
       "titulo_limpio": "Open Mic ZGZ Junior Enero",
       "texto": "«Open Mic ZGZ Junior Enero» se celebra en El Túnel. Centro de Artes Para Jóvenes el domingo 10 de enero a las 11:30. Música en directo por la mañana. Se puede ir sin pagar entrada. Es una jam session abierta."
+    },
+    {
+      "titulo": "Combo Barrio La Jota: concierto de Año Nuevo",
+      "fecha": "2027-01-10",
+      "hora": "18:00",
+      "sala": "Centro Cívico Santa Isabel",
+      "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/318405",
+      "imagen": "https://www.zaragoza.es/cont/paginas/actividades/imagen/cartel_combo_la_jota_10_enero.png",
+      "descripcion": "Concierto a cargo del grupo Combo Barrio La Jota , perteneciente a la Asociación Vecinal de la Jota. El grupo, que cuenta con 21 integrantes y 5 años haciendo música en grupo, nos ofrecerá un repertorio variado donde mezclarán canciones del pop español con canciones cubanas. Una propuesta musical que no hay que perderse.",
+      "tipo": "clasica",
+      "visto": "2026-12-23",
+      "titulo_limpio": "Combo Barrio La Jota: concierto de Año Nuevo",
+      "texto": "Cita en Centro Cívico Santa Isabel el domingo 10 de enero a las 18:00: «Combo Barrio La Jota: concierto de Año Nuevo». Es un plan por la tarde. Es música clásica."
     },
     {
       "titulo": "Concierto: Viena en Año Nuevo",
@@ -1879,6 +1906,21 @@
       "texto": "«Blues del Mediterráneo» llega a Teatro de las Esquinas el miércoles 20 de enero a las 20:00. Es un plan por la noche."
     },
     {
+      "titulo": "Noche Flamenco",
+      "fecha": "2027-01-20",
+      "hora": "21:00",
+      "sala": "Rock & Blues Café",
+      "url": "https://www.rockandbluescafe.com/conciertos/noche-flamenco-zaragoza-20-01-2027/",
+      "imagen": "https://www.sweetcaroline.app/backoffice/eventos/20-01-2027-NOCHE-FLAMENCO/foto.jpg",
+      "descripcion": "Ana Isabel Torres Sánchez, cordobesa de nacimiento, es una cantaora de raíz que domina los cantes puros como la soleá, tarantas, seguiriyas, etc.... Su cante, metal de voz rasgado y con pellizco, muestra una gran versatilidad para cantar cualquier estilo que se le proponga. Sus referentes son Niña Pastori, Camarón, Rocío Jurado, La Paquera de Jerez, entre otros.",
+      "precio": 0.0,
+      "tipo": "directo",
+      "visto": "2026-12-23",
+      "revisado": "2026-12-23",
+      "titulo_limpio": "Noche Flamenco",
+      "texto": "«Noche Flamenco» se celebra en Rock & Blues Café el miércoles 20 de enero a las 21:00. Es un plan por la noche. Se puede ir sin pagar entrada."
+    },
+    {
       "titulo": "The Pink Stones + Restos",
       "fecha": "2027-01-21",
       "hora": "21:00",
@@ -1999,6 +2041,20 @@
       "texto": "El viernes 22 de enero a las 22:00, Sala Oasis acoge «La Bien Querida. Inverfest». Música en directo por la noche. Entradas desde 27,50 €."
     },
     {
+      "titulo": "RUBÉN POZO. Inverfest",
+      "fecha": "2027-01-23",
+      "hora": "19:00",
+      "sala": "La Lata de Bombillas",
+      "url": "https://conciertos.club/zaragoza/conciertos/130495-ruben-pozo",
+      "imagen": "https://conciertos.club/doc/a/2025/a_rubenpozo.jpg",
+      "descripcion": "Rock/Rock Alternativo",
+      "tipo": "directo",
+      "precio": 22.0,
+      "visto": "2026-12-23",
+      "titulo_limpio": "Rubén Pozo. Inverfest",
+      "texto": "El sábado 23 de enero a las 19:00, La Lata de Bombillas acoge «Rubén Pozo. Inverfest». Música en directo por la tarde. Entradas desde 22 €."
+    },
+    {
       "titulo": "YERAI CORTÉS. Inverfest",
       "fecha": "2027-01-23",
       "hora": "20:00",
@@ -2116,20 +2172,6 @@
       "revisado": "2026-12-18",
       "titulo_limpio": "Recuerdos Locos",
       "texto": "«Recuerdos Locos» llega a La Casa del Loco el sábado 23 de enero a las 21:30. Es un plan por la noche."
-    },
-    {
-      "titulo": "RUBÉN POZO. Inverfest",
-      "fecha": "2027-01-23",
-      "hora": "22:00",
-      "sala": "La Lata de Bombillas",
-      "url": "https://conciertos.club/zaragoza/conciertos/130495-ruben-pozo",
-      "imagen": "https://conciertos.club/doc/a/2025/a_rubenpozo.jpg",
-      "descripcion": "Rock/Rock Alternativo · Entradas desde 22 €",
-      "precio": 22.0,
-      "tipo": "directo",
-      "visto": "2026-12-23",
-      "titulo_limpio": "Rubén Pozo. Inverfest",
-      "texto": "El sábado 23 de enero a las 22:00, La Lata de Bombillas acoge «Rubén Pozo. Inverfest». Música en directo por la noche. Entradas desde 22 €."
     },
     {
       "titulo": "LA MILAGROSA. Inverfest",
@@ -2940,6 +2982,22 @@
       "texto": "«Royal Concertgebouw Orchestra» se celebra en Auditorio de Zaragoza el martes 9 de febrero a las 19:30. Es un plan por la tarde. Es música clásica."
     },
     {
+      "titulo": "Musethica",
+      "fecha": "2027-02-09",
+      "hora": "21:00",
+      "sala": "Rock & Blues Café",
+      "url": "https://www.rockandbluescafe.com/conciertos/musethica-zaragoza-09-02-2027/",
+      "imagen": "https://www.sweetcaroline.app/backoffice/eventos/09-02-2027-MUSETHICA/foto.jpg",
+      "descripcion": "MUSETHICA en Zaragoza el 9 de febrero de 2027 a las 21:00 en Rock & Blues Café Zaragoza. MÚSICA CLÁSICA. Acceso libre hasta completar aforo.",
+      "precio": 0.0,
+      "tipo": "directo",
+      "recurrente": true,
+      "visto": "2026-12-23",
+      "revisado": "2026-12-23",
+      "titulo_limpio": "Musethica",
+      "texto": "«Musethica» llega a Rock & Blues Café el martes 9 de febrero a las 21:00. Es un plan por la noche. Se puede ir sin pagar entrada."
+    },
+    {
       "titulo": "Con V De Voz",
       "fecha": "2027-02-10",
       "hora": "19:00",
@@ -3252,6 +3310,22 @@
       "revisado": "2026-12-11",
       "titulo_limpio": "Total eclipse",
       "texto": "El lunes 15 de febrero a las 19:30, Auditorio de Zaragoza acoge «Total eclipse». Música en directo por la tarde."
+    },
+    {
+      "titulo": "Musethica",
+      "fecha": "2027-02-16",
+      "hora": "21:00",
+      "sala": "Rock & Blues Café",
+      "url": "https://www.rockandbluescafe.com/conciertos/musethica-zaragoza-16-02-2027/",
+      "imagen": "https://www.sweetcaroline.app/backoffice/eventos/16-02-2027-MUSETHICA/foto.jpg",
+      "descripcion": "Cuarteto de violas + Quinteto de cuerdas Silvia Simionescu, viola Avri Levitan, viola Lara Stibal, viola Kevin Saw, viola Kirill Volkov, viola Adriana Snape, viola Leyang Tang, violín Haerim Oh, violín Damian Klein, violonchelo",
+      "precio": 0.0,
+      "tipo": "directo",
+      "recurrente": true,
+      "visto": "2026-12-23",
+      "revisado": "2026-12-23",
+      "titulo_limpio": "Musethica",
+      "texto": "El martes 16 de febrero a las 21:00, Rock & Blues Café acoge «Musethica». Es un plan por la noche. Se puede ir sin pagar entrada."
     },
     {
       "titulo": "Acordes Por La Eii",
@@ -3713,9 +3787,10 @@
       "imagen": "https://www.zaragoza.es/cont/paginas/actividades/imagen/zg27valentino1multiusos_web.png",
       "descripcion": "R&B moderno con pulso de club. Después de su paso por la Riviera, la gira y su Su EP¿ Ciao! ¿ y la ráfaga de singles,¿ Prettygyal o no quiere bailar , entre otros, lo han colocado en el radar de la nueva escena y sin duda ha sido una de las giras del año logrando agotar en todas y cada una de las ciudades que ha pisado con su tour.¿ Con un directo íntimo pero implacable: suave por fuera, contundente por dentro y colaboraciones con productores y artistas como Sneaky WH o¿Mvrk¿y tras tres Rivieras",
       "tipo": "directo",
+      "precio": 31.0,
       "visto": "2026-12-23",
       "titulo_limpio": "D. VALENTINO. Inverfest",
-      "texto": "El viernes 26 de febrero a las 21:00, Auditorio de Zaragoza acoge «D. VALENTINO. Inverfest». Música en directo por la noche."
+      "texto": "El viernes 26 de febrero a las 21:00, Auditorio de Zaragoza acoge «D. VALENTINO. Inverfest». Música en directo por la noche. Las entradas cuestan desde 31 €."
     },
     {
       "titulo": "Adam Cohen",
@@ -3800,9 +3875,10 @@
       "imagen": "https://www.zaragoza.es/cont/paginas/actividades/imagen/rodrigo_cuevas-1.png",
       "descripcion": "Dicen las buenas lenguas que no hay tres sin cuatro y, así, tras La Romería, nos complace anunciar el advenimiento de La Belleza, la nueva propuesta escénica de Rodrigo Cuevas, la cual apunta hacia donde los sueños y lo bello se funden con lo terrenal. Junto a las virtudes populistas de nuestro showman más irreverente y a sus capacidades de seducción y juego, se unen, esta vez también, los deleites de la palabra, de lo escénico y del humor. Como decíamos no hay tres sin cuatro, y este trabajo es",
       "tipo": "directo",
+      "precio": 44.0,
       "visto": "2026-12-23",
       "titulo_limpio": "Rodrigo Cuevas. Inverfest",
-      "texto": "«Rodrigo Cuevas. Inverfest» se celebra en Auditorio de Zaragoza el sábado 27 de febrero a las 21:00. Música en directo por la noche."
+      "texto": "«Rodrigo Cuevas. Inverfest» se celebra en Auditorio de Zaragoza el sábado 27 de febrero a las 21:00. Música en directo por la noche. Las entradas cuestan desde 44 €."
     },
     {
       "titulo": "Contra El Viento",
@@ -4450,6 +4526,20 @@
       "texto": "El miércoles 17 de marzo a las 19:30, Auditorio de Zaragoza acoge «Orquesta Sinfónica Universitaria De Zaragoza». Es un plan por la tarde. Es música clásica."
     },
     {
+      "titulo": "Copacabana",
+      "fecha": "2027-03-18",
+      "hora": "21:00",
+      "sala": "Rock & Blues Café",
+      "url": "https://www.rockandbluescafe.com/conciertos/copacabana-zaragoza-18-03-2027/",
+      "imagen": "https://www.sweetcaroline.app/backoffice/eventos/18-03-2027-COPACABANA/foto.jpg",
+      "descripcion": "COPACABANA en Zaragoza el 18 de marzo de 2027 a las 21:00 en Rock & Blues Café Zaragoza. VERSIONES. Información y entradas.",
+      "tipo": "directo",
+      "visto": "2026-12-23",
+      "revisado": "2026-12-23",
+      "titulo_limpio": "Copacabana",
+      "texto": "El jueves 18 de marzo a las 21:00, Rock & Blues Café acoge «Copacabana». Música en directo por la noche."
+    },
+    {
       "titulo": "Connie And The Rockets",
       "fecha": "2027-03-19",
       "hora": "21:00",
@@ -4539,19 +4629,20 @@
       "fecha": "2027-03-20",
       "hora": "20:30",
       "sala": "Auditorio de Zaragoza",
-      "url": "https://www.aragonmusical.com/agenda/hermanos-martinez-ninos-del-brasil-nacha-pop/",
-      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2024/09/20240927-Vive-Latino-Sabado-Luis-Lorente-072.jpg",
-      "descripcion": "El Noveno Certamen Pop-Rock 90’s en Zaragoza reúne a Niños del Brasil, Hermanos Martínez y Nacha Pop el 20 de marzo de 2027 en la Sala Multiusos del Auditorio de Zaragoza. Parranda Producciones presenta una noche para disfrutar del pop-rock en directo, compartir canciones y vivir tres conciertos en una misma cita. Ven con los",
+      "url": "https://www.laganzua.net/conciertos/nacha-pop-ninos-del-brasil-hermanos-martinez-zaragoza-1019361",
+      "imagen": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/certamen-pop-rock-2027-zaragoza.jpg",
+      "descripcion": "Nacha Pop + Niños Del Brasil + Hermanos Martínez dará un concierto en Zaragoza el 20 de marzo de 2027 en Sala Multiusos Auditorio De Zaragoza. Entradas disponibles desde 38,5 € euros para este concierto de Pop Rock. Consulta toda la información de la gira, horarios y compra de entradas.",
+      "precio": 38.5,
       "tipo": "directo",
+      "visto": "2026-12-23",
+      "revisado": "2026-12-23",
       "artistas": [
         "Hermanos Martínez",
         "Niños Del Brasil",
         "Nacha Pop"
       ],
-      "visto": "2026-12-23",
-      "revisado": "2026-12-19",
       "titulo_limpio": "Hermanos Martínez + Niños Del Brasil + Nacha Pop",
-      "texto": "«Hermanos Martínez + Niños Del Brasil + Nacha Pop» se celebra en Auditorio de Zaragoza el sábado 20 de marzo a las 20:30. Es un plan por la noche."
+      "texto": "«Hermanos Martínez + Niños Del Brasil + Nacha Pop» se celebra en Auditorio de Zaragoza el sábado 20 de marzo a las 20:30. Es un plan por la noche. Las entradas cuestan desde 38,50 €."
     },
     {
       "titulo": "Rata",
@@ -6025,7 +6116,7 @@
       "texto": "«Dancing ABBA» se celebra en Auditorio de Zaragoza el sábado 19 de junio a las 20:00. Música en directo por la noche."
     },
     {
-      "titulo": "Ultraligera",
+      "titulo": "Concierto de Ultraligera. Lapsus Tour 2027",
       "fecha": "2027-06-19",
       "hora": "21:30",
       "sala": "Pabellón Príncipe Felipe",
@@ -6035,8 +6126,8 @@
       "tipo": "directo",
       "visto": "2026-12-23",
       "revisado": "2026-12-21",
-      "titulo_limpio": "Ultraligera",
-      "texto": "El sábado 19 de junio a las 21:30, Pabellón Príncipe Felipe acoge «Ultraligera». Es un plan por la noche."
+      "titulo_limpio": "Concierto de Ultraligera. Lapsus Tour 2027",
+      "texto": "El sábado 19 de junio a las 21:30, Pabellón Príncipe Felipe acoge «Concierto de Ultraligera. Lapsus Tour 2027». Es un plan por la noche."
     },
     {
       "titulo": "Mecano Forever",
@@ -6053,7 +6144,15 @@
       "texto": "«Mecano Forever» llega a Auditorio de Zaragoza el domingo 20 de junio a las 19:00. Música en directo por la tarde."
     }
   ],
-  "cancelados": [],
+  "cancelados": [
+    {
+      "titulo": "Mambo! Party",
+      "fecha": "2027-01-02",
+      "sala": "La Casa del Loco",
+      "estado": "aplazado",
+      "url": "https://aragonenvivo.com/evento/manbo-party/"
+    }
+  ],
   "fuentes": {
     "ZGZ Conciertos": {
       "n": 34,
@@ -6098,7 +6197,7 @@
       "vacia_desde": ""
     },
     "Rock & Blues Café": {
-      "n": 72,
+      "n": 76,
       "error": "",
       "ultimo_ok": "2026-12-23",
       "vacia_desde": ""
@@ -6152,13 +6251,13 @@
       "vacia_desde": ""
     },
     "La Casa del Loco": {
-      "n": 102,
+      "n": 101,
       "error": "",
       "ultimo_ok": "2026-12-23",
       "vacia_desde": ""
     },
     "Arenarock": {
-      "n": 66,
+      "n": 65,
       "error": "",
       "ultimo_ok": "2026-12-23",
       "vacia_desde": ""
@@ -6176,13 +6275,13 @@
       "vacia_desde": ""
     },
     "Conciertos.club": {
-      "n": 99,
+      "n": 98,
       "error": "",
       "ultimo_ok": "2026-12-23",
       "vacia_desde": ""
     },
     "Ayuntamiento ZGZ": {
-      "n": 108,
+      "n": 114,
       "error": "",
       "ultimo_ok": "2026-12-23",
       "vacia_desde": ""

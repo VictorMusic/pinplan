@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-23T00:08:01.215705",
-  "total": 129,
+  "actualizado": "2026-12-23T14:40:48.541561",
+  "total": 130,
   "eventos": [
     {
       "titulo": "Peiremans + IRUÑEA",
@@ -478,6 +478,24 @@
       "visto": "2026-12-23",
       "titulo_limpio": "Orden Ogan + Ensiferum + Angus Mcsix",
       "texto": "Cita en Sala Totem el jueves 21 de enero a las 19:00: «Orden Ogan + Ensiferum + Angus Mcsix». Música en directo por la tarde. Entradas desde 35 €."
+    },
+    {
+      "titulo": "I.ANAI + Atrako Kriminal",
+      "fecha": "2027-01-22",
+      "hora": "20:00",
+      "sala": "Sala Totem",
+      "url": "https://www.salatotem.com/2027-22-de-enero-i-anai-atrako-kriminal-sala-magna/",
+      "imagen": "https://www.salatotem.com/wp-content/uploads/2026/12/ianai-atrako_proyector.jpg",
+      "descripcion": "Sala Magna. EUSKARA INICIO AGENDA DALI DISCOTECA GALERÍA FAQ CONTACTO RIDER Menu INICIO AGENDA DALI DISCOTECA GALERÍA FAQ CONTACTO RIDER Facebook Twitter Instagram Youtube I.ANAI + ATRAKO KRIMINAL Entradas MUSIKAZE Hora PUERTAS: 19:30 CONCIERTO: 20:00 Precio 10 € + G.G.",
+      "precio": 10.0,
+      "tipo": "directo",
+      "artistas": [
+        "I.ANAI",
+        "Atrako Kriminal"
+      ],
+      "visto": "2026-12-23",
+      "titulo_limpio": "I.ANAI + Atrako Kriminal",
+      "texto": "«I.ANAI + Atrako Kriminal» llega a Sala Totem el viernes 22 de enero a las 20:00. Es un plan por la noche. Entradas desde 10 €."
     },
     {
       "titulo": "Queen86",
@@ -1287,7 +1305,7 @@
       "hora": "20:00",
       "sala": "Sala Totem",
       "url": "https://www.salatotem.com/2027-13-de-marzo-michael-scheinker/",
-      "imagen": "https://www.salatotem.com/wp-content/uploads/2026/11/MICHAEL-SCHEINKER_proyector.jpg",
+      "imagen": "https://www.salatotem.com/wp-content/uploads/2003/01/PROYECTOR_Schenker_.jpg",
       "descripcion": "EUSKARA INICIO AGENDA DALI DISCOTECA GALERÍA FAQ CONTACTO RIDER Menu INICIO AGENDA DALI DISCOTECA GALERÍA FAQ CONTACTO RIDER Facebook Twitter Instagram Youtube MICHAEL SCHENKER GROUP Entradas MUSIKAZE Hora PUERTAS: 19:00 CONCIERTO: 20:00 Precio 36 € + G.G.",
       "precio": 36.0,
       "tipo": "directo",
@@ -1912,19 +1930,19 @@
       "vacia_desde": ""
     },
     "Conciertos.club Pamplona": {
-      "n": 33,
+      "n": 32,
       "error": "",
       "ultimo_ok": "2026-12-23",
       "vacia_desde": ""
     },
     "Sala Totem": {
-      "n": 36,
+      "n": 37,
       "error": "",
       "ultimo_ok": "2026-12-23",
       "vacia_desde": ""
     },
     "Zentral": {
-      "n": 58,
+      "n": 57,
       "error": "",
       "ultimo_ok": "2026-12-23",
       "vacia_desde": ""
