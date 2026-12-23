@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-23T14:40:26.871764",
+  "actualizado": "2026-12-23T17:45:51.893713",
   "total": 434,
   "eventos": [
     {
@@ -1421,8 +1421,8 @@
       "hora": "18:00",
       "sala": "Centro Cívico Santa Isabel",
       "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/318405",
-      "imagen": "https://www.zaragoza.es/cont/paginas/actividades/imagen/cartel_combo_la_jota_10_enero.png",
-      "descripcion": "Concierto a cargo del grupo Combo Barrio La Jota , perteneciente a la Asociación Vecinal de la Jota. El grupo, que cuenta con 21 integrantes y 5 años haciendo música en grupo, nos ofrecerá un repertorio variado donde mezclarán canciones del pop español con canciones cubanas. Una propuesta musical que no hay que perderse.",
+      "imagen": "https://www.zaragoza.es/cont/paginas/actividades/imagen/cartel_combo_la_jota_10_enero_2027.png",
+      "descripcion": "Concierto a cargo del grupo Combo Barrio La Jota , perteneciente a la Asociación Vecinal de la Jota. El grupo creado por Yuri Ramos , que cuenta con 21 integrantes y 5 años haciendo música en grupo, nos ofrecerá un repertorio variado donde mezclarán canciones del pop español con canciones cubanas. Una propuesta musical que no hay que perderse.",
       "tipo": "clasica",
       "visto": "2026-12-23",
       "titulo_limpio": "Combo Barrio La Jota: concierto de Año Nuevo",
@@ -3787,10 +3787,9 @@
       "imagen": "https://www.zaragoza.es/cont/paginas/actividades/imagen/zg27valentino1multiusos_web.png",
       "descripcion": "R&B moderno con pulso de club. Después de su paso por la Riviera, la gira y su Su EP¿ Ciao! ¿ y la ráfaga de singles,¿ Prettygyal o no quiere bailar , entre otros, lo han colocado en el radar de la nueva escena y sin duda ha sido una de las giras del año logrando agotar en todas y cada una de las ciudades que ha pisado con su tour.¿ Con un directo íntimo pero implacable: suave por fuera, contundente por dentro y colaboraciones con productores y artistas como Sneaky WH o¿Mvrk¿y tras tres Rivieras",
       "tipo": "directo",
-      "precio": 31.0,
       "visto": "2026-12-23",
       "titulo_limpio": "D. VALENTINO. Inverfest",
-      "texto": "El viernes 26 de febrero a las 21:00, Auditorio de Zaragoza acoge «D. VALENTINO. Inverfest». Música en directo por la noche. Las entradas cuestan desde 31 €."
+      "texto": "El viernes 26 de febrero a las 21:00, Auditorio de Zaragoza acoge «D. VALENTINO. Inverfest». Música en directo por la noche."
     },
     {
       "titulo": "Adam Cohen",
@@ -3833,10 +3832,11 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2024/10/Ginebras.png",
       "descripcion": "Ginebras aterriza en Oasis Zaragoza con su gira “Donde nada es para tanto”, para convertir la noche en una fiesta de principio a fin.",
       "tipo": "directo",
+      "precio": 27.5,
       "visto": "2026-12-23",
       "revisado": "2026-12-11",
       "titulo_limpio": "Ginebras",
-      "texto": "«Ginebras» se celebra en Sala Oasis el viernes 26 de febrero a las 21:00. Música en directo por la noche."
+      "texto": "«Ginebras» se celebra en Sala Oasis el viernes 26 de febrero a las 21:00. Música en directo por la noche. Las entradas cuestan desde 27,50 €."
     },
     {
       "titulo": "Bihotza",
@@ -3875,10 +3875,9 @@
       "imagen": "https://www.zaragoza.es/cont/paginas/actividades/imagen/rodrigo_cuevas-1.png",
       "descripcion": "Dicen las buenas lenguas que no hay tres sin cuatro y, así, tras La Romería, nos complace anunciar el advenimiento de La Belleza, la nueva propuesta escénica de Rodrigo Cuevas, la cual apunta hacia donde los sueños y lo bello se funden con lo terrenal. Junto a las virtudes populistas de nuestro showman más irreverente y a sus capacidades de seducción y juego, se unen, esta vez también, los deleites de la palabra, de lo escénico y del humor. Como decíamos no hay tres sin cuatro, y este trabajo es",
       "tipo": "directo",
-      "precio": 44.0,
       "visto": "2026-12-23",
       "titulo_limpio": "Rodrigo Cuevas. Inverfest",
-      "texto": "«Rodrigo Cuevas. Inverfest» se celebra en Auditorio de Zaragoza el sábado 27 de febrero a las 21:00. Música en directo por la noche. Las entradas cuestan desde 44 €."
+      "texto": "«Rodrigo Cuevas. Inverfest» se celebra en Auditorio de Zaragoza el sábado 27 de febrero a las 21:00. Música en directo por la noche."
     },
     {
       "titulo": "Contra El Viento",
@@ -4629,20 +4628,19 @@
       "fecha": "2027-03-20",
       "hora": "20:30",
       "sala": "Auditorio de Zaragoza",
-      "url": "https://www.laganzua.net/conciertos/nacha-pop-ninos-del-brasil-hermanos-martinez-zaragoza-1019361",
-      "imagen": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/certamen-pop-rock-2027-zaragoza.jpg",
-      "descripcion": "Nacha Pop + Niños Del Brasil + Hermanos Martínez dará un concierto en Zaragoza el 20 de marzo de 2027 en Sala Multiusos Auditorio De Zaragoza. Entradas disponibles desde 38,5 € euros para este concierto de Pop Rock. Consulta toda la información de la gira, horarios y compra de entradas.",
-      "precio": 38.5,
+      "url": "https://www.aragonmusical.com/agenda/hermanos-martinez-ninos-del-brasil-nacha-pop/",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2024/09/20240927-Vive-Latino-Sabado-Luis-Lorente-072.jpg",
+      "descripcion": "El Noveno Certamen Pop-Rock 90’s en Zaragoza reúne a Niños del Brasil, Hermanos Martínez y Nacha Pop el 20 de marzo de 2027 en la Sala Multiusos del Auditorio de Zaragoza. Parranda Producciones presenta una noche para disfrutar del pop-rock en directo, compartir canciones y vivir tres conciertos en una misma cita. Ven con los",
       "tipo": "directo",
-      "visto": "2026-12-23",
-      "revisado": "2026-12-23",
       "artistas": [
         "Hermanos Martínez",
         "Niños Del Brasil",
         "Nacha Pop"
       ],
+      "visto": "2026-12-23",
+      "revisado": "2026-12-23",
       "titulo_limpio": "Hermanos Martínez + Niños Del Brasil + Nacha Pop",
-      "texto": "«Hermanos Martínez + Niños Del Brasil + Nacha Pop» se celebra en Auditorio de Zaragoza el sábado 20 de marzo a las 20:30. Es un plan por la noche. Las entradas cuestan desde 38,50 €."
+      "texto": "«Hermanos Martínez + Niños Del Brasil + Nacha Pop» se celebra en Auditorio de Zaragoza el sábado 20 de marzo a las 20:30. Es un plan por la noche."
     },
     {
       "titulo": "Rata",
@@ -6120,12 +6118,11 @@
       "fecha": "2027-06-19",
       "hora": "21:30",
       "sala": "Pabellón Príncipe Felipe",
-      "url": "https://www.aragonmusical.com/agenda/ultraligera-3/",
-      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2024/11/Ultraligera.webp",
-      "descripcion": "Ultraligera nace en Madrid en 2021 y construye su público a la antigua: tocando en directo, concierto tras concierto, hasta llenar las salas. La forman Gisme (Javier Gismero) a la voz, Coque (Jorge Fernández) a la guitarra, Santi (Santiago Urruela) al bajo, Martín Aparicio a la batería y Mario Díez Llorente a la guitarra. Su",
+      "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/318400",
+      "imagen": "https://www.zaragoza.es/cont/paginas/actividades/imagen/ultraligerah.png",
+      "descripcion": "Formados hace apenas cuatro años, y partiendo desde la más absoluta independencia, el grupo ha alcanzado más de 1 millón de seguidores en plataformas digitales. En 2023 lanzaron su primer EP, Europa han recibido dos importantes nominaciones en los Premios de la Academia de la Música de España: Mejor Nuevo Artista por su álbum debut Pelo de foca y Evento del Año por las siete Rivieras.Ultraligera ha sido galardonada como Artista Revelación Rock en la 7ª edición de los Premios Odeón, y han recibid",
       "tipo": "directo",
       "visto": "2026-12-23",
-      "revisado": "2026-12-21",
       "titulo_limpio": "Concierto de Ultraligera. Lapsus Tour 2027",
       "texto": "El sábado 19 de junio a las 21:30, Pabellón Príncipe Felipe acoge «Concierto de Ultraligera. Lapsus Tour 2027». Es un plan por la noche."
     },

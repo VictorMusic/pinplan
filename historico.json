@@ -5330,7 +5330,6 @@
 "sala": "auditorio",
 "sala_nombre": "Auditorio de Zaragoza",
 "direccion": "C. de Eduardo Ibarra, 3",
-"precio": 31.0,
 "tipo": "directo",
 "imagen": "https://www.zaragoza.es/cont/paginas/actividades/imagen/zg27valentino1multiusos_web.png",
 "visto": "2026-12-23"
@@ -5380,6 +5379,7 @@
 "sala": "sala-oasis",
 "sala_nombre": "Sala Oasis",
 "direccion": "C. de Basilio Boggiero, 28",
+"precio": 27.5,
 "tipo": "directo",
 "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2024/10/Ginebras.png",
 "visto": "2026-12-23"
@@ -5448,7 +5448,6 @@
 "sala": "auditorio",
 "sala_nombre": "Auditorio de Zaragoza",
 "direccion": "C. de Eduardo Ibarra, 3",
-"precio": 44.0,
 "tipo": "directo",
 "imagen": "https://www.zaragoza.es/cont/paginas/actividades/imagen/rodrigo_cuevas-1.png",
 "visto": "2026-12-23"
@@ -6002,9 +6001,8 @@
 "sala": "auditorio",
 "sala_nombre": "Auditorio de Zaragoza",
 "direccion": "C. de Eduardo Ibarra, 3",
-"precio": 38.5,
 "tipo": "directo",
-"imagen": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/certamen-pop-rock-2027-zaragoza.jpg",
+"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2024/09/20240927-Vive-Latino-Sabado-Luis-Lorente-072.jpg",
 "artistas": [
 "Hermanos Martínez",
 "Niños Del Brasil",
@@ -7195,7 +7193,7 @@
 "sala_nombre": "Pabellón Príncipe Felipe",
 "direccion": "Av. de Cesáreo Alierta, 120",
 "tipo": "directo",
-"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2024/11/Ultraligera.webp",
+"imagen": "https://www.zaragoza.es/cont/paginas/actividades/imagen/ultraligerah.png",
 "visto": "2026-12-23"
 },
 "2027-06-20-mecano-forever-auditorio": {
