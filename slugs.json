@@ -1,48 +1,5 @@
 {
 "zaragoza": {
-"2026-12-23|estacion-norte": [
-{
-"slug": "2026-12-23-coral-picarral-estacion-norte",
-"palabras": [
-"coral",
-"picarral"
-]
-}
-],
-"2026-12-23|exterior": [
-{
-"slug": "2026-12-23-a-la-una-y-a-la-do-beatbox-juano-exterior",
-"palabras": [
-"beatbox",
-"do",
-"juano"
-]
-}
-],
-"2026-12-23|rock-blues": [
-{
-"slug": "2026-12-23-con-v-de-voz-rock-blues",
-"palabras": [
-"voz"
-]
-}
-],
-"2026-12-23|teatro-esquinas": [
-{
-"slug": "2026-12-23-zaragoza-xmas-band-teatro-esquinas",
-"palabras": [
-"band",
-"xmas",
-"zaragoza"
-]
-},
-{
-"slug": "2026-12-23-concierto-de-navidad-teatro-esquinas",
-"palabras": [
-"navidad"
-]
-}
-],
 "2026-12-24|rock-blues": [
 {
 "slug": "2026-12-24-florida-hermosso-rock-blues",
@@ -3916,15 +3873,6 @@
 ]
 },
 "pamplona": {
-"2026-12-23|zentral": [
-{
-"slug": "2026-12-23-peiremans-irunea-zentral",
-"palabras": [
-"irunea",
-"peiremans"
-]
-}
-],
 "2026-12-25|zentral": [
 {
 "slug": "2026-12-25-kiliki-ezezez-zentral",

@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-23T20:30:27.063985",
+  "actualizado": "2026-12-23T23:56:38.011055",
   "total": 434,
   "eventos": [
     {
@@ -11,9 +11,7 @@
       "imagen": "",
       "descripcion": "",
       "tipo": "directo",
-      "visto": "2026-12-23",
-      "titulo_limpio": "Mediterráneos, Actuación musical",
-      "texto": "«Mediterráneos, Actuación musical» se celebra en Zaragoza el miércoles 23 de diciembre a las 17:30. La sala está por confirmar. Es un plan por la tarde."
+      "visto": "2026-12-23"
     },
     {
       "titulo": "Coral Picarral",
@@ -24,9 +22,7 @@
       "imagen": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027v-40.png",
       "descripcion": "Concierto de Navidad.",
       "tipo": "directo",
-      "visto": "2026-12-23",
-      "titulo_limpio": "Coral Picarral",
-      "texto": "«Coral Picarral» llega a Estación del Norte el miércoles 23 de diciembre a las 18:00. Música en directo por la tarde."
+      "visto": "2026-12-23"
     },
     {
       "titulo": "Actuación de Navidad \"Rondalla del laín\"",
@@ -38,12 +34,10 @@
       "descripcion": "",
       "precio": 0.0,
       "tipo": "directo",
-      "visto": "2026-12-23",
-      "titulo_limpio": "Actuación de Navidad \"Rondalla del laín\"",
-      "texto": "El miércoles 23 de diciembre a las 18:00, Centro de Convivencia para Mayores Pedro Lain Entralgo acoge «Actuación de Navidad \"Rondalla del laín\"». Música en directo por la tarde. Se puede ir sin pagar entrada."
+      "visto": "2026-12-23"
     },
     {
-      "titulo": "Con V De Voz",
+      "titulo": "CON V DE VOZ",
       "fecha": "2026-12-23",
       "hora": "19:00",
       "sala": "Rock & Blues Café",
@@ -51,11 +45,8 @@
       "imagen": "https://aragonenvivo.com/wp-content/uploads/00997dbbacd9.webp",
       "descripcion": "¡Noche de Micro Abierto con Con V de Voz en Rock and Blues! En Rock and Blues Café, nos encanta ser el escenario donde la magia del talento local cobra vida. Por eso, cada mes abrimos nuestras puertas",
       "tipo": "directo",
-      "precio": 0.0,
       "visto": "2026-12-23",
-      "revisado": "2026-12-23",
-      "titulo_limpio": "Con V De Voz",
-      "texto": "El miércoles 23 de diciembre a las 19:00, Rock & Blues Café acoge «Con V De Voz». Música en directo por la tarde. Se puede ir sin pagar entrada."
+      "revisado": "2026-12-23"
     },
     {
       "titulo": "A la una y a la dó, beatbox. Juano",
@@ -66,23 +57,19 @@
       "imagen": "",
       "descripcion": "",
       "tipo": "directo",
-      "visto": "2026-12-23",
-      "titulo_limpio": "A la una y a la dó, beatbox. Juano",
-      "texto": "«A la una y a la dó, beatbox. Juano» llega a Espacio Exterior el miércoles 23 de diciembre a las 19:00. Música en directo por la tarde."
+      "visto": "2026-12-23"
     },
     {
-      "titulo": "Zaragoza Xmas Band",
+      "titulo": "ZARAGOZA XMAS BAND",
       "fecha": "2026-12-23",
       "hora": "20:00",
       "sala": "Teatro de las Esquinas",
-      "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/318401",
-      "imagen": "https://www.zaragoza.es/cont/paginas/actividades/imagen/cartelacordesydescuerdosh.png",
-      "descripcion": "Llega el gran concierto de la Navidad, llega la gran celebración de la época más esperada, entrañable, emotiva y mágica del año. Una cita con la navidad de la mano de la Zaragoza Xmas Band (Acordes y Desacuerdos, Cuarteto Concuerda, Josemi Sagaste y Chabi Benedé) la formación musical más increíble para disfrutar del auténtico espíritu navideño ¡a todo ritmo!. Una fiesta inolvidable conducida por David Marqueta , perfecta para compartir con abuelos, padres, hijos, tíos, vecinos, amigos y todos lo",
-      "precio": 23.0,
+      "url": "https://aragonenvivo.com/evento/zaragoza-xmas-band/",
+      "imagen": "https://aragonenvivo.com/wp-content/uploads/f94c890ed3d8.webp",
+      "descripcion": "Llega el gran concierto de la Navidad, llega la gran celebración de la época más esperada, entrañable, emotiva y mágica del año. Una cita con la navidad de la mano de la Zaragoza Xmas Band (Acordes y",
       "tipo": "directo",
       "visto": "2026-12-23",
-      "titulo_limpio": "Zaragoza Xmas Band",
-      "texto": "«Zaragoza Xmas Band» llega a Teatro de las Esquinas el miércoles 23 de diciembre a las 20:00. Es un plan por la noche. Entradas desde 23 €."
+      "revisado": "2026-12-23"
     },
     {
       "titulo": "Concierto de Navidad",
@@ -93,9 +80,7 @@
       "imagen": "",
       "descripcion": "Zaragoza Xmas Band",
       "tipo": "clasica",
-      "visto": "2026-12-23",
-      "titulo_limpio": "Concierto de Navidad",
-      "texto": "«Concierto de Navidad» llega a Teatro de las Esquinas el miércoles 23 de diciembre a las 20:00. Música en directo por la noche. Es música clásica."
+      "visto": "2026-12-23"
     },
     {
       "titulo": "Nochebuena Remember",
@@ -3832,11 +3817,10 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2024/10/Ginebras.png",
       "descripcion": "Ginebras aterriza en Oasis Zaragoza con su gira “Donde nada es para tanto”, para convertir la noche en una fiesta de principio a fin.",
       "tipo": "directo",
-      "precio": 27.5,
       "visto": "2026-12-23",
       "revisado": "2026-12-11",
       "titulo_limpio": "Ginebras",
-      "texto": "«Ginebras» se celebra en Sala Oasis el viernes 26 de febrero a las 21:00. Música en directo por la noche. Las entradas cuestan desde 27,50 €."
+      "texto": "«Ginebras» se celebra en Sala Oasis el viernes 26 de febrero a las 21:00. Música en directo por la noche."
     },
     {
       "titulo": "Bihotza",
@@ -4419,11 +4403,12 @@
       "url": "https://www.laganzua.net/conciertos/gilberto-santa-rosa-zaragoza-1019419",
       "imagen": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/gilberto-santa-rosa-2027.jpg",
       "descripcion": "Gilberto Santa Rosa dará un concierto en Auditorio De Zaragoza - Sala Mozart de Zaragoza el sábado 13 de marzo de 2027. Entradas disponibles para este concierto de Salsa, Bolero, Canción Melódica. Consulta toda la información de la gira, horarios y compra de entradas.",
+      "precio": 51.7,
       "tipo": "directo",
-      "visto": "2026-12-17",
+      "visto": "2026-12-23",
       "revisado": "2026-12-15",
       "titulo_limpio": "Gilberto Santa Rosa",
-      "texto": "Cita en Auditorio de Zaragoza el sábado 13 de marzo a las 21:00: «Gilberto Santa Rosa». Es un plan por la noche."
+      "texto": "Cita en Auditorio de Zaragoza el sábado 13 de marzo a las 21:00: «Gilberto Santa Rosa». Es un plan por la noche. Entradas desde 51,70 €."
     },
     {
       "titulo": "Sons Of Aguirre & Scila",
@@ -4736,10 +4721,11 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/02/Barry-B.-Sala-Lopez-de-Zaragoza-20226.-Foto-de-Alejandro-Meavilla-para-Aragon-Musical-98.jpg",
       "descripcion": "Segunda Fecha. Barry B llega a Zaragoza con una nueva fecha tras agotar las entradas de su primer concierto en la ciudad. El artista presentará su particular universo musical, que combina pop, guitarras y electrónica. Con temas como Silverado, No pega igual y Una vida en llamas, Barry B continúa explorando nuevos sonidos y emociones",
       "tipo": "directo",
+      "precio": 28.0,
       "visto": "2026-12-23",
       "revisado": "2026-12-11",
       "titulo_limpio": "Barry B",
-      "texto": "«Barry B» se celebra en Sala Oasis el miércoles 31 de marzo a las 22:00. Música en directo por la noche."
+      "texto": "«Barry B» se celebra en Sala Oasis el miércoles 31 de marzo a las 22:00. Música en directo por la noche. Entradas desde 28 €."
     },
     {
       "titulo": "Barry B",
@@ -6193,7 +6179,7 @@
       "vacia_desde": ""
     },
     "Rock & Blues Café": {
-      "n": 76,
+      "n": 75,
       "error": "",
       "ultimo_ok": "2026-12-23",
       "vacia_desde": ""
@@ -6277,7 +6263,7 @@
       "vacia_desde": ""
     },
     "Ayuntamiento ZGZ": {
-      "n": 114,
+      "n": 109,
       "error": "",
       "ultimo_ok": "2026-12-23",
       "vacia_desde": ""
