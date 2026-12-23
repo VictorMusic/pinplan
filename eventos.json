@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-23T17:45:51.893713",
+  "actualizado": "2026-12-23T20:30:27.063985",
   "total": 434,
   "eventos": [
     {
@@ -75,11 +75,11 @@
       "fecha": "2026-12-23",
       "hora": "20:00",
       "sala": "Teatro de las Esquinas",
-      "url": "https://www.teatrodelasesquinas.com/es/programacion/c/936-zaragoza-xmas-band.html",
-      "imagen": "https://www.teatrodelasesquinas.com/img/image/fotos/portadawebconciertonavidad2026.webp",
-      "descripcion": "Concierto de Navidad",
-      "tipo": "directo",
+      "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/318401",
+      "imagen": "https://www.zaragoza.es/cont/paginas/actividades/imagen/cartelacordesydescuerdosh.png",
+      "descripcion": "Llega el gran concierto de la Navidad, llega la gran celebración de la época más esperada, entrañable, emotiva y mágica del año. Una cita con la navidad de la mano de la Zaragoza Xmas Band (Acordes y Desacuerdos, Cuarteto Concuerda, Josemi Sagaste y Chabi Benedé) la formación musical más increíble para disfrutar del auténtico espíritu navideño ¡a todo ritmo!. Una fiesta inolvidable conducida por David Marqueta , perfecta para compartir con abuelos, padres, hijos, tíos, vecinos, amigos y todos lo",
       "precio": 23.0,
+      "tipo": "directo",
       "visto": "2026-12-23",
       "titulo_limpio": "Zaragoza Xmas Band",
       "texto": "«Zaragoza Xmas Band» llega a Teatro de las Esquinas el miércoles 23 de diciembre a las 20:00. Es un plan por la noche. Entradas desde 23 €."
@@ -5104,6 +5104,19 @@
       "texto": "Cita en Rock & Blues Café el jueves 15 de abril a las 21:00: «The Skatalites». Es un plan por la noche."
     },
     {
+      "titulo": "The Watch Plays Genesis",
+      "fecha": "2027-04-16",
+      "hora": "20:00",
+      "sala": "Teatro de las Esquinas",
+      "url": "https://www.teatrodelasesquinas.com/es/programacion/c/876-the-watch-plays-genesis.html",
+      "imagen": "https://www.teatrodelasesquinas.com/img/image/fotos/portadawebthewatchgenesis.webp",
+      "descripcion": "Tales from 1970-1976",
+      "tipo": "directo",
+      "visto": "2026-12-23",
+      "titulo_limpio": "The Watch Plays Genesis",
+      "texto": "«The Watch Plays Genesis» se celebra en Teatro de las Esquinas el viernes 16 de abril a las 20:00. Música en directo por la noche."
+    },
+    {
       "titulo": "Elephant Stone",
       "fecha": "2027-04-16",
       "hora": "21:00",
@@ -5130,20 +5143,6 @@
       "revisado": "2026-12-11",
       "titulo_limpio": "Nuevos Vicios",
       "texto": "«Nuevos Vicios» se celebra en La Lata de Bombillas el viernes 16 de abril a las 21:00. Es un plan por la noche."
-    },
-    {
-      "titulo": "The Watch Plays Genesis",
-      "fecha": "2027-04-16",
-      "hora": "21:00",
-      "sala": "Teatro de las Esquinas",
-      "url": "https://www.aragonmusical.com/agenda/the-watch-plays-genesis/",
-      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/06/portadawebthewatchgenesis.webp",
-      "descripcion": "The Watch Plays Genesis presenta su nueva gira TALES FROM 1970-1976, un repaso a lo mejor de los primeros años de Genesis. Tendrás la oportunidad de ver una actuación de alta intensidad con una esmerada selección para transportarte a principios de los años setenta. Cuando cierres los ojos parecerá que estás en un concierto de",
-      "tipo": "directo",
-      "visto": "2026-12-23",
-      "revisado": "2026-12-11",
-      "titulo_limpio": "The Watch Plays Genesis",
-      "texto": "«The Watch Plays Genesis» se celebra en Teatro de las Esquinas el viernes 16 de abril a las 21:00. Música en directo por la noche."
     },
     {
       "titulo": "Rulo Y La Contrabanda",
