@@ -2494,6 +2494,17 @@
 "imagen": "https://www.zaragoza.es/cont/paginas/actividades/imagen/cartelacordesydescuerdosh.png",
 "visto": "2026-12-23"
 },
+"2026-12-24-felices-fiestas-corazon-verde": {
+"titulo": "¡Felices Fiestas!",
+"fecha": "2026-12-24",
+"hora": "15:41",
+"sala": "corazon-verde",
+"sala_nombre": "El Corazón Verde",
+"direccion": "C. de África, 8",
+"tipo": "directo",
+"imagen": "https://1.gravatar.com/avatar/a0b8cc4349f44ad03842a6633c849f3cad6b314315144c47ee2463e78cba811c?s=48&d=identicon&r=G",
+"visto": "2026-12-24"
+},
 "2026-12-24-florida-hermosso-rock-blues": {
 "titulo": "Florida & Hermosso",
 "fecha": "2026-12-24",
@@ -5408,7 +5419,7 @@
 "direccion": "C. de Sixto Celorrio, 2",
 "precio": 20.0,
 "tipo": "directo",
-"imagen": "https://salalopez.com/wp-content/uploads/2026/11/GARA-DURAN-INVERFEST-LOPEZ.png",
+"imagen": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/gara-duran-2026.jpg",
 "visto": "2026-12-24"
 },
 "2027-02-26-ginebras-sala-oasis": {
@@ -6066,8 +6077,9 @@
 "sala": "auditorio",
 "sala_nombre": "Auditorio de Zaragoza",
 "direccion": "C. de Eduardo Ibarra, 3",
+"precio": 38.5,
 "tipo": "directo",
-"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2024/09/20240927-Vive-Latino-Sabado-Luis-Lorente-072.jpg",
+"imagen": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/certamen-pop-rock-2027-zaragoza.jpg",
 "artistas": [
 "Hermanos Martínez",
 "Niños Del Brasil",

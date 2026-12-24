@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-24T17:34:18.784590",
-  "total": 435,
+  "actualizado": "2026-12-24T20:31:22.221421",
+  "total": 436,
   "eventos": [
     {
       "titulo": "Nochebuena Remember",
@@ -42,6 +42,19 @@
       "visto": "2026-12-24",
       "titulo_limpio": "Viki And The Christmas Jazz Band",
       "texto": "«Viki And The Christmas Jazz Band» llega a Andador Ignacio Menaya Reinoso. Almozara el jueves 24 de diciembre a las 12:00. Música en directo por la mañana."
+    },
+    {
+      "titulo": "¡FELICES FIESTAS!",
+      "fecha": "2026-12-24",
+      "hora": "15:41",
+      "sala": "El Corazón Verde",
+      "url": "https://elcorazonverdebar.com/2026/12/24/felices-fiestas/",
+      "imagen": "https://1.gravatar.com/avatar/a0b8cc4349f44ad03842a6633c849f3cad6b314315144c47ee2463e78cba811c?s=48&d=identicon&r=G",
+      "descripcion": "",
+      "tipo": "directo",
+      "visto": "2026-12-24",
+      "titulo_limpio": "¡Felices Fiestas!",
+      "texto": "«¡Felices Fiestas!» se celebra en El Corazón Verde el jueves 24 de diciembre a las 15:41. Es un plan por la tarde."
     },
     {
       "titulo": "Florida & Hermosso",
@@ -3705,12 +3718,13 @@
       "fecha": "2027-02-26",
       "hora": "20:00",
       "sala": "Sala López",
-      "url": "https://inverfest.com/events/gara-duran-3/",
-      "imagen": "https://salalopez.com/wp-content/uploads/2026/11/GARA-DURAN-INVERFEST-LOPEZ.png",
-      "descripcion": "",
+      "url": "https://www.laganzua.net/conciertos/gara-duran-zaragoza-1018139",
+      "imagen": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/gara-duran-2026.jpg",
+      "descripcion": "Gara Durán dará un concierto en Zaragoza el 26 de febrero de 2027 en Sala López. Entradas disponibles desde 20 € euros para este concierto de Indie Pop. Consulta toda la información de la gira, horarios y compra de entradas.",
       "precio": 20.0,
       "tipo": "directo",
       "visto": "2026-12-24",
+      "revisado": "2026-12-24",
       "titulo_limpio": "Gara Durán",
       "texto": "«Gara Durán» se celebra en Sala López el viernes 26 de febrero a las 20:00. Es un plan por la noche. Las entradas cuestan desde 20 €."
     },
@@ -4624,19 +4638,20 @@
       "fecha": "2027-03-20",
       "hora": "20:30",
       "sala": "Auditorio de Zaragoza",
-      "url": "https://www.aragonmusical.com/agenda/hermanos-martinez-ninos-del-brasil-nacha-pop/",
-      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2024/09/20240927-Vive-Latino-Sabado-Luis-Lorente-072.jpg",
-      "descripcion": "El Noveno Certamen Pop-Rock 90’s en Zaragoza reúne a Niños del Brasil, Hermanos Martínez y Nacha Pop el 20 de marzo de 2027 en la Sala Multiusos del Auditorio de Zaragoza. Parranda Producciones presenta una noche para disfrutar del pop-rock en directo, compartir canciones y vivir tres conciertos en una misma cita. Ven con los",
+      "url": "https://www.laganzua.net/conciertos/nacha-pop-ninos-del-brasil-hermanos-martinez-zaragoza-1019361",
+      "imagen": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/certamen-pop-rock-2027-zaragoza.jpg",
+      "descripcion": "Nacha Pop + Niños Del Brasil + Hermanos Martínez dará un concierto en Zaragoza el 20 de marzo de 2027 en Sala Multiusos Auditorio De Zaragoza. Entradas disponibles desde 38,5 € euros para este concierto de Pop Rock. Consulta toda la información de la gira, horarios y compra de entradas.",
+      "precio": 38.5,
       "tipo": "directo",
+      "visto": "2026-12-24",
+      "revisado": "2026-12-24",
       "artistas": [
         "Hermanos Martínez",
         "Niños Del Brasil",
         "Nacha Pop"
       ],
-      "visto": "2026-12-24",
-      "revisado": "2026-12-23",
       "titulo_limpio": "Hermanos Martínez + Niños Del Brasil + Nacha Pop",
-      "texto": "«Hermanos Martínez + Niños Del Brasil + Nacha Pop» se celebra en Auditorio de Zaragoza el sábado 20 de marzo a las 20:30. Es un plan por la noche."
+      "texto": "«Hermanos Martínez + Niños Del Brasil + Nacha Pop» se celebra en Auditorio de Zaragoza el sábado 20 de marzo a las 20:30. Es un plan por la noche. Las entradas cuestan desde 38,50 €."
     },
     {
       "titulo": "Rata",
@@ -6265,7 +6280,7 @@
       "vacia_desde": ""
     },
     "Green Heart": {
-      "n": 4,
+      "n": 5,
       "error": "",
       "ultimo_ok": "2026-12-24",
       "vacia_desde": ""
