@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-24T14:39:48.217552",
+  "actualizado": "2026-12-24T17:34:18.784590",
   "total": 435,
   "eventos": [
     {
@@ -3346,6 +3346,23 @@
       "texto": "«Ricardo Vicente» se celebra en La Lata de Bombillas el jueves 18 de febrero a las 21:00. Es un plan por la noche."
     },
     {
+      "titulo": "Mujeres + Go Cactus",
+      "fecha": "2027-02-18",
+      "hora": "21:00",
+      "sala": "Sala Oasis",
+      "url": "https://conciertos.club/zaragoza/conciertos/120718-mujeres-go-cactus",
+      "imagen": "https://doc.conciertos.club/doc/c/2027/mujeres_20270218.jpg",
+      "descripcion": "Rock and roll/Garage",
+      "tipo": "directo",
+      "artistas": [
+        "Mujeres",
+        "Go Cactus"
+      ],
+      "visto": "2026-12-24",
+      "titulo_limpio": "Mujeres + Go Cactus",
+      "texto": "Cita en Sala Oasis el jueves 18 de febrero a las 21:00: «Mujeres + Go Cactus». Música en directo por la noche."
+    },
+    {
       "titulo": "Rupatrupa",
       "fecha": "2027-02-18",
       "hora": "21:00",
@@ -3358,24 +3375,6 @@
       "visto": "2026-12-24",
       "titulo_limpio": "Rupatrupa",
       "texto": "Cita en La Casa del Loco el jueves 18 de febrero a las 21:00: «Rupatrupa». Música en directo por la noche. Entradas desde 24,20 €."
-    },
-    {
-      "titulo": "Mujeres + Go Cactus",
-      "fecha": "2027-02-18",
-      "hora": "22:00",
-      "sala": "Sala Oasis",
-      "url": "https://www.aragonmusical.com/agenda/mujeres-6/",
-      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2017/12/Mujeres.jpg",
-      "descripcion": "Somos tres tipos con instrumentos. Hacemos música vieja con zapatos nuevos. https://open.spotify.com/intl-es/artist/5vnfKgHNYLnKeuFA6c2jJO",
-      "tipo": "directo",
-      "visto": "2026-12-24",
-      "revisado": "2026-12-19",
-      "titulo_limpio": "Mujeres + Go Cactus",
-      "texto": "Cita en Sala Oasis el jueves 18 de febrero a las 22:00: «Mujeres + Go Cactus». Música en directo por la noche.",
-      "artistas": [
-        "Mujeres",
-        "Go Cactus"
-      ]
     },
     {
       "titulo": "BEGUT. Inverfest",
@@ -3706,13 +3705,12 @@
       "fecha": "2027-02-26",
       "hora": "20:00",
       "sala": "Sala López",
-      "url": "https://www.laganzua.net/conciertos/gara-duran-zaragoza-1018139",
-      "imagen": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/gara-duran-2026.jpg",
-      "descripcion": "Gara Durán dará un concierto en Zaragoza el 26 de febrero de 2027 en Sala López. Entradas disponibles desde 20 € euros para este concierto de Indie Pop. Consulta toda la información de la gira, horarios y compra de entradas.",
+      "url": "https://inverfest.com/events/gara-duran-3/",
+      "imagen": "https://salalopez.com/wp-content/uploads/2026/11/GARA-DURAN-INVERFEST-LOPEZ.png",
+      "descripcion": "",
       "precio": 20.0,
       "tipo": "directo",
       "visto": "2026-12-24",
-      "revisado": "2026-12-24",
       "titulo_limpio": "Gara Durán",
       "texto": "«Gara Durán» se celebra en Sala López el viernes 26 de febrero a las 20:00. Es un plan por la noche. Las entradas cuestan desde 20 €."
     },
@@ -5486,11 +5484,10 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2024/06/20240608-EBS-04-El-Kanka-Luis-Lorente-79.jpg",
       "descripcion": "El Kanka regresa a los escenarios con La Calma, una propuesta que mantiene intacta su particular forma de entender la música. El cantautor malagueño combina poesía, humor y sensibilidad con melodías que fusionan diferentes estilos. Un directo cercano y vitalista, repleto de canciones que invitan a sonreír, emocionarse y disfrutar de las pequeñas cosas de",
       "tipo": "directo",
-      "precio": 38.5,
       "visto": "2026-12-24",
       "revisado": "2026-12-12",
       "titulo_limpio": "El Kanka",
-      "texto": "«El Kanka» llega a Sala Oasis el viernes 30 de abril a las 22:00. Es un plan por la noche. Las entradas cuestan desde 38,50 €."
+      "texto": "«El Kanka» llega a Sala Oasis el viernes 30 de abril a las 22:00. Es un plan por la noche."
     },
     {
       "titulo": "DIEGO RAMOS. HOMENAJE A JULIO IGLESIAS.",

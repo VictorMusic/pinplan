@@ -5047,12 +5047,12 @@
 "2027-02-18-mujeres-sala-oasis": {
 "titulo": "Mujeres + Go Cactus",
 "fecha": "2027-02-18",
-"hora": "22:00",
+"hora": "21:00",
 "sala": "sala-oasis",
 "sala_nombre": "Sala Oasis",
 "direccion": "C. de Basilio Boggiero, 28",
 "tipo": "directo",
-"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2017/12/Mujeres.jpg",
+"imagen": "https://doc.conciertos.club/doc/c/2027/mujeres_20270218.jpg",
 "artistas": [
 "Mujeres",
 "Go Cactus"
@@ -5408,7 +5408,7 @@
 "direccion": "C. de Sixto Celorrio, 2",
 "precio": 20.0,
 "tipo": "directo",
-"imagen": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/gara-duran-2026.jpg",
+"imagen": "https://salalopez.com/wp-content/uploads/2026/11/GARA-DURAN-INVERFEST-LOPEZ.png",
 "visto": "2026-12-24"
 },
 "2027-02-26-ginebras-sala-oasis": {
@@ -6751,7 +6751,6 @@
 "sala": "sala-oasis",
 "sala_nombre": "Sala Oasis",
 "direccion": "C. de Basilio Boggiero, 28",
-"precio": 38.5,
 "tipo": "directo",
 "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2024/06/20240608-EBS-04-El-Kanka-Luis-Lorente-79.jpg",
 "visto": "2026-12-24"
