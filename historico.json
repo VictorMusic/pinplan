@@ -1124,7 +1124,7 @@
 "sala_nombre": "Sala Totem",
 "direccion": "Polígono Landazabal, calle 2, 9, Villava",
 "tipo": "directo",
-"imagen": "https://www.salatotem.com/wp-content/uploads/2026/06/enemigos_PROYECTOR-scaled.jpg",
+"imagen": "https://www.salatotem.com/wp-content/uploads/2003/01/LOS_ENEMIGOS_proyectorla_calma-scaled.jpg",
 "artistas": [
 "Los Enemigos",
 "la Calma"
@@ -1350,6 +1350,17 @@
 "direccion": "Plaza del Baluarte, Pamplona",
 "tipo": "directo",
 "imagen": "https://www.baluarte.com/medios/494f8fcce9e7179fc5ccd7d4fc3fa36b.jpg",
+"visto": "2026-12-24"
+},
+"2027-04-15-pedra-tributo-a-extremoduro-sala-totem": {
+"titulo": "Pedrá [ Tributo a Extremoduro ]",
+"fecha": "2027-04-15",
+"hora": "20:00",
+"sala": "sala-totem",
+"sala_nombre": "Sala Totem",
+"direccion": "Polígono Landazabal, calle 2, 9, Villava",
+"tipo": "tributo",
+"imagen": "https://www.salatotem.com/wp-content/uploads/2003/01/05-03_PAMPLONA_A3.jpg",
 "visto": "2026-12-24"
 },
 "2027-04-16-bihotza-sala-totem": {
@@ -2749,6 +2760,7 @@
 "direccion": "Vía Univérsitas, 30-32",
 "precio": 25.0,
 "tipo": "clasica",
+"estado": "agotado",
 "imagen": "https://www.teatrodelasesquinas.com/img/image/fotos/261227carlosnunez.webp",
 "visto": "2026-12-24"
 },
@@ -4286,7 +4298,7 @@
 "2027-01-30-saratoga-cc-delicias": {
 "titulo": "Saratoga",
 "fecha": "2027-01-30",
-"hora": "21:30",
+"hora": "19:30",
 "sala": "cc-delicias",
 "sala_nombre": "Centro Cívico Delicias",
 "direccion": "C. Alfamén",
@@ -4777,6 +4789,17 @@
 "imagen": "https://doc.conciertos.club/doc/c/2027/carlangas_20270212.jpg",
 "visto": "2026-12-24"
 },
+"2027-02-12-hnos-munoz-lata-bombillas": {
+"titulo": "Hnos Munoz",
+"fecha": "2027-02-12",
+"hora": "21:00",
+"sala": "lata-bombillas",
+"sala_nombre": "La Lata de Bombillas",
+"direccion": "C. de Espoz y Mina, 19",
+"tipo": "directo",
+"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/12/hnos-munoz.jpg",
+"visto": "2026-12-24"
+},
 "2027-02-12-kiko-veneno-auditorio": {
 "titulo": "Kiko Veneno. Inverfest",
 "fecha": "2027-02-12",
@@ -4999,15 +5022,15 @@
 "visto": "2026-12-24"
 },
 "2027-02-18-cretino-the-cretiners-rock-blues": {
-"titulo": "Cretino & The Cretiners",
+"titulo": "Cretino & the Cretiners",
 "fecha": "2027-02-18",
 "hora": "21:00",
 "sala": "rock-blues",
 "sala_nombre": "Rock & Blues Café",
 "direccion": "C. del Cuatro de Agosto, 5",
 "precio": 0.0,
-"tipo": "directo",
-"imagen": "https://www.sweetcaroline.app/backoffice/eventos/18-02-2027-CRETINO-%26-THE-CRETINERS/foto.jpg",
+"tipo": "tributo",
+"imagen": "https://doc.conciertos.club/doc/c/2027/cretinothecr_20270218.jpg",
 "visto": "2026-12-24"
 },
 "2027-02-18-el-selu-auditorio": {
@@ -5022,7 +5045,7 @@
 "visto": "2026-12-24"
 },
 "2027-02-18-mujeres-sala-oasis": {
-"titulo": "Mujeres",
+"titulo": "Mujeres + Go Cactus",
 "fecha": "2027-02-18",
 "hora": "22:00",
 "sala": "sala-oasis",
@@ -5030,6 +5053,10 @@
 "direccion": "C. de Basilio Boggiero, 28",
 "tipo": "directo",
 "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2017/12/Mujeres.jpg",
+"artistas": [
+"Mujeres",
+"Go Cactus"
+],
 "visto": "2026-12-24"
 },
 "2027-02-18-paco-moreno-sala-creedence": {
@@ -5052,6 +5079,18 @@
 "direccion": "C. de Espoz y Mina, 19",
 "tipo": "directo",
 "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/12/b50aafc2-79c2-4d23-a81d-8ca5d978f6d5_cartel.png",
+"visto": "2026-12-24"
+},
+"2027-02-18-rupatrupa-la-casa-del-loco": {
+"titulo": "Rupatrupa",
+"fecha": "2027-02-18",
+"hora": "21:00",
+"sala": "la-casa-del-loco",
+"sala_nombre": "La Casa del Loco",
+"direccion": "C. Mayor, 10",
+"precio": 24.2,
+"tipo": "directo",
+"imagen": "https://doc.conciertos.club/doc/c/2027/rupatrupa_20270218.jpg",
 "visto": "2026-12-24"
 },
 "2027-02-19-begut-sala-lopez": {
@@ -5369,7 +5408,7 @@
 "direccion": "C. de Sixto Celorrio, 2",
 "precio": 20.0,
 "tipo": "directo",
-"imagen": "https://salalopez.com/wp-content/uploads/2026/11/GARA-DURAN-INVERFEST-LOPEZ.png",
+"imagen": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/gara-duran-2026.jpg",
 "visto": "2026-12-24"
 },
 "2027-02-26-ginebras-sala-oasis": {
@@ -5462,6 +5501,21 @@
 "artistas": [
 "Spammerheads",
 "Azote Mental"
+],
+"visto": "2026-12-24"
+},
+"2027-02-27-valkyria-ariday-pub-utopia": {
+"titulo": "Valkyria + Ariday",
+"fecha": "2027-02-27",
+"hora": "20:30",
+"sala": "pub-utopia",
+"sala_nombre": "Pub Utopia",
+"direccion": "C. de Luis del Valle, 19",
+"tipo": "directo",
+"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2021/10/ARIDAY1.jpg",
+"artistas": [
+"Valkyria",
+"Ariday"
 ],
 "visto": "2026-12-24"
 },
@@ -5782,6 +5836,17 @@
 "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/11/igexport-Dfo5GvfApDZ.jpg",
 "visto": "2026-12-24"
 },
+"2027-03-12-carasueno-lata-bombillas": {
+"titulo": "Carasueño",
+"fecha": "2027-03-12",
+"hora": "21:00",
+"sala": "lata-bombillas",
+"sala_nombre": "La Lata de Bombillas",
+"direccion": "C. de Espoz y Mina, 19",
+"tipo": "directo",
+"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/12/carasueno_mar_26.jpg",
+"visto": "2026-12-24"
+},
 "2027-03-12-el-homenaje-que-sabina-se-merece-teatro-esquinas": {
 "titulo": "El Homenaje QUE Sabina SE Merece",
 "fecha": "2027-03-12",
@@ -6073,7 +6138,6 @@
 "sala": "sala-oasis",
 "sala_nombre": "Sala Oasis",
 "direccion": "C. de Basilio Boggiero, 28",
-"precio": 28.0,
 "tipo": "directo",
 "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/02/Barry-B.-Sala-Lopez-de-Zaragoza-20226.-Foto-de-Alejandro-Meavilla-para-Aragon-Musical-98.jpg",
 "visto": "2026-12-24"
@@ -6208,6 +6272,17 @@
 "direccion": "C. de Eduardo Ibarra, 3",
 "tipo": "clasica",
 "imagen": "https://auditoriozaragoza.com/wp-content/uploads/2026/12/768X600_galaxias-wpv_400x400_center_center.jpg",
+"visto": "2026-12-24"
+},
+"2027-04-03-melon-diesel-sala-oasis": {
+"titulo": "Melon Diesel",
+"fecha": "2027-04-03",
+"hora": "22:00",
+"sala": "sala-oasis",
+"sala_nombre": "Sala Oasis",
+"direccion": "C. de Basilio Boggiero, 28",
+"tipo": "directo",
+"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/04/Melon-Diesel-e1798115100383.jpg",
 "visto": "2026-12-24"
 },
 "2027-04-04-kind-of-metal-5tet-rock-blues": {
@@ -6676,6 +6751,7 @@
 "sala": "sala-oasis",
 "sala_nombre": "Sala Oasis",
 "direccion": "C. de Basilio Boggiero, 28",
+"precio": 38.5,
 "tipo": "directo",
 "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2024/06/20240608-EBS-04-El-Kanka-Luis-Lorente-79.jpg",
 "visto": "2026-12-24"
@@ -7206,6 +7282,17 @@
 "direccion": "C. de Eduardo Ibarra, 3",
 "tipo": "directo",
 "imagen": "https://auditoriozaragoza.com/wp-content/uploads/2026/12/2X3-WEB-wpv_400x400_center_center.jpg",
+"visto": "2026-12-24"
+},
+"2027-06-22-orquesta-sinfonica-reino-de-aragon-auditorio": {
+"titulo": "Orquesta Sinfónica Reino de Aragón",
+"fecha": "2027-06-22",
+"hora": "19:30",
+"sala": "auditorio",
+"sala_nombre": "Auditorio de Zaragoza",
+"direccion": "C. de Eduardo Ibarra, 3",
+"tipo": "clasica",
+"imagen": "https://auditoriozaragoza.com/wp-content/uploads/2021/11/orquesta-reino-de-aragon-wpv_400x400_center_center.jpg",
 "visto": "2026-12-24"
 }
 }

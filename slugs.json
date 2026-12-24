@@ -1891,6 +1891,15 @@
 ]
 }
 ],
+"2027-02-12|lata-bombillas": [
+{
+"slug": "2027-02-12-hnos-munoz-lata-bombillas",
+"palabras": [
+"hnos",
+"munoz"
+]
+}
+],
 "2027-02-12|rock-blues": [
 {
 "slug": "2027-02-12-true-strays-rock-blues",
@@ -2063,6 +2072,14 @@
 ]
 }
 ],
+"2027-02-18|la-casa-del-loco": [
+{
+"slug": "2027-02-18-rupatrupa-la-casa-del-loco",
+"palabras": [
+"rupatrupa"
+]
+}
+],
 "2027-02-18|lata-bombillas": [
 {
 "slug": "2027-02-18-ricardo-vicente-lata-bombillas",
@@ -2094,6 +2111,8 @@
 {
 "slug": "2027-02-18-mujeres-sala-oasis",
 "palabras": [
+"cactus",
+"go",
 "mujeres"
 ]
 }
@@ -2392,6 +2411,15 @@
 ]
 }
 ],
+"2027-02-27|pub-utopia": [
+{
+"slug": "2027-02-27-valkyria-ariday-pub-utopia",
+"palabras": [
+"ariday",
+"valkyria"
+]
+}
+],
 "2027-02-27|rock-blues": [
 {
 "slug": "2027-02-27-contra-el-viento-rock-blues",
@@ -2669,6 +2697,14 @@
 "band",
 "elliot",
 "murphy"
+]
+}
+],
+"2027-03-12|lata-bombillas": [
+{
+"slug": "2027-03-12-carasueno-lata-bombillas",
+"palabras": [
+"carasueno"
 ]
 }
 ],
@@ -3032,6 +3068,15 @@
 "slug": "2027-04-03-foyone-sala-lopez",
 "palabras": [
 "foyone"
+]
+}
+],
+"2027-04-03|sala-oasis": [
+{
+"slug": "2027-04-03-melon-diesel-sala-oasis",
+"palabras": [
+"diesel",
+"melon"
 ]
 }
 ],
@@ -3868,6 +3913,17 @@
 "palabras": [
 "forever",
 "mecano"
+]
+}
+],
+"2027-06-22|auditorio": [
+{
+"slug": "2027-06-22-orquesta-sinfonica-reino-de-aragon-auditorio",
+"palabras": [
+"aragon",
+"orquesta",
+"reino",
+"sinfonica"
 ]
 }
 ]
@@ -4773,6 +4829,15 @@
 "navarra",
 "orquesta",
 "sinfonica"
+]
+}
+],
+"2027-04-15|sala-totem": [
+{
+"slug": "2027-04-15-pedra-tributo-a-extremoduro-sala-totem",
+"palabras": [
+"extremoduro",
+"pedra"
 ]
 }
 ],
