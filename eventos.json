@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-24T20:31:22.221421",
-  "total": 436,
+  "actualizado": "2026-12-24T23:53:17.541415",
+  "total": 437,
   "eventos": [
     {
       "titulo": "Nochebuena Remember",
@@ -13,22 +13,7 @@
       "tipo": "directo",
       "precio": 12.0,
       "visto": "2026-12-24",
-      "revisado": "2026-12-22",
-      "titulo_limpio": "Nochebuena Remember",
-      "texto": "«Nochebuena Remember» se celebra en Sala López el jueves 24 de diciembre a las 00:00. Música en directo de madrugada. Las entradas cuestan desde 12 €."
-    },
-    {
-      "titulo": "Mediterráneos, Actuación musical.",
-      "fecha": "2026-12-24",
-      "hora": "12:00",
-      "sala": "Centro Cívico Torrero",
-      "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317206",
-      "imagen": "",
-      "descripcion": "",
-      "tipo": "directo",
-      "visto": "2026-12-24",
-      "titulo_limpio": "Mediterráneos, Actuación musical",
-      "texto": "El jueves 24 de diciembre a las 12:00, Centro Cívico Torrero acoge «Mediterráneos, Actuación musical». Música en directo por la mañana."
+      "revisado": "2026-12-22"
     },
     {
       "titulo": "Viki And The Christmas Jazz Band",
@@ -39,9 +24,18 @@
       "imagen": "",
       "descripcion": "",
       "tipo": "directo",
-      "visto": "2026-12-24",
-      "titulo_limpio": "Viki And The Christmas Jazz Band",
-      "texto": "«Viki And The Christmas Jazz Band» llega a Andador Ignacio Menaya Reinoso. Almozara el jueves 24 de diciembre a las 12:00. Música en directo por la mañana."
+      "visto": "2026-12-24"
+    },
+    {
+      "titulo": "Mediterráneos, Actuación musical.",
+      "fecha": "2026-12-24",
+      "hora": "12:00",
+      "sala": "Centro Cívico Torrero",
+      "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317206",
+      "imagen": "",
+      "descripcion": "",
+      "tipo": "directo",
+      "visto": "2026-12-24"
     },
     {
       "titulo": "¡FELICES FIESTAS!",
@@ -52,12 +46,10 @@
       "imagen": "https://1.gravatar.com/avatar/a0b8cc4349f44ad03842a6633c849f3cad6b314315144c47ee2463e78cba811c?s=48&d=identicon&r=G",
       "descripcion": "",
       "tipo": "directo",
-      "visto": "2026-12-24",
-      "titulo_limpio": "¡Felices Fiestas!",
-      "texto": "«¡Felices Fiestas!» se celebra en El Corazón Verde el jueves 24 de diciembre a las 15:41. Es un plan por la tarde."
+      "visto": "2026-12-24"
     },
     {
-      "titulo": "Florida & Hermosso",
+      "titulo": "FLORIDA & HERMOSSO",
       "fecha": "2026-12-24",
       "hora": "16:00",
       "sala": "Rock & Blues Café",
@@ -65,11 +57,8 @@
       "imagen": "https://aragonenvivo.com/wp-content/uploads/7dbcbd4cfb4e.webp",
       "descripcion": "Los culpables de que nadie sepa quién es Florida y quién es Hermosso… (y tampoco importa). Hermosso, con doble s. Isabel Palacín + César Gimeno. Desde 2015, electrúñica de autor y fiesta con criterio",
       "tipo": "directo",
-      "precio": 0.0,
       "visto": "2026-12-24",
-      "revisado": "2026-12-23",
-      "titulo_limpio": "Florida & Hermosso",
-      "texto": "Cita en Rock & Blues Café el jueves 24 de diciembre a las 16:00: «Florida & Hermosso». Es un plan por la tarde. La entrada es libre."
+      "revisado": "2026-12-23"
     },
     {
       "titulo": "Noches López | Noche de Navidad",
@@ -136,9 +125,10 @@
       "imagen": "",
       "descripcion": "Jamsession.",
       "tipo": "jam",
+      "precio": 0.0,
       "visto": "2026-12-24",
       "titulo_limpio": "Jam del Zorro",
-      "texto": "El viernes 25 de diciembre a las 21:00, Sala Z acoge «Jam del Zorro». Música en directo por la noche. Es una jam session abierta."
+      "texto": "El viernes 25 de diciembre a las 21:00, Sala Z acoge «Jam del Zorro». Música en directo por la noche. La entrada es libre. Es una jam session abierta."
     },
     {
       "titulo": "Yuri Ramos. Música Irresistible.",
@@ -304,6 +294,19 @@
       "visto": "2026-12-24",
       "titulo_limpio": "MORRICONE + 100 Años de Cine. Royal Film Concert Orchestra",
       "texto": "«MORRICONE + 100 Años de Cine. Royal Film Concert Orchestra» se celebra en Auditorio de Zaragoza el sábado 26 de diciembre a las 19:30. Música en directo por la tarde. Es un tributo."
+    },
+    {
+      "titulo": "Hueco",
+      "fecha": "2026-12-26",
+      "hora": "19:30",
+      "sala": "Sala Z",
+      "url": "https://conciertos.club/zaragoza/conciertos/134325-hueco",
+      "imagen": "https://doc.conciertos.club/doc/c/2026/poster-1798148772.jpg",
+      "descripcion": "Urbana/Reggaeton/Trap",
+      "tipo": "directo",
+      "visto": "2026-12-24",
+      "titulo_limpio": "Hueco",
+      "texto": "«Hueco» llega a Sala Z el sábado 26 de diciembre a las 19:30. Es un plan por la tarde."
     },
     {
       "titulo": "Tributo a Michael Jackson. Candlelight",
@@ -555,13 +558,14 @@
       "fecha": "2026-12-28",
       "hora": "20:30",
       "sala": "Sala Z",
-      "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317525",
-      "imagen": "",
-      "descripcion": "DJ Set.",
+      "url": "https://conciertos.club/zaragoza/conciertos/134324-yo-diablo",
+      "imagen": "https://doc.conciertos.club/doc/c/2026/poster-1798148772.jpg",
+      "descripcion": "Rock and roll/Garage · Entradas desde 14 €",
+      "precio": 14.0,
       "tipo": "directo",
       "visto": "2026-12-24",
       "titulo_limpio": "Yo Diablo",
-      "texto": "«Yo Diablo» llega a Sala Z el lunes 28 de diciembre a las 20:30. Es un plan por la noche."
+      "texto": "«Yo Diablo» llega a Sala Z el lunes 28 de diciembre a las 20:30. Es un plan por la noche. Entradas desde 14 €."
     },
     {
       "titulo": "Navidad en San José. Música Irresistible.",
@@ -2522,19 +2526,18 @@
       "texto": "Cita en Auditorio de Zaragoza el domingo 31 de enero a las 20:00: «Molan Los 90 Festival Zaragoza». Es un plan por la noche. Entradas desde 26 €."
     },
     {
-      "titulo": "Young Fresh Fellows",
+      "titulo": "The Young Fresh Fellows",
       "fecha": "2027-01-31",
-      "hora": "20:00",
+      "hora": "21:00",
       "sala": "Rock & Blues Café",
-      "url": "https://www.rockandbluescafe.com/conciertos/young-fresh-fellows-zaragoza-31-01-2027/",
-      "imagen": "https://www.sweetcaroline.app/backoffice/eventos/31-01-2027-YOUNG-FRESH-FELLOWS/foto.jpg",
-      "descripcion": "Gira de Young Fresh Fellows en enero donde los norteamericanos han dedicado un disco entero a nuestro país, «Bocetos de España (dyc)», publicado por FOLC Records, donde reúnen doce canciones inspiradas en sus aventuras por nuestro país, con títulos como Gora Euskadi, La Vía Láctea, Barcelona Rag o Desde una furgoneta cerca de Burgos.",
-      "precio": 0.0,
+      "url": "https://conciertos.club/zaragoza/conciertos/134274-the-young-fresh-fellows",
+      "imagen": "https://doc.conciertos.club/doc/c/2026/poster-1798144251.jpg",
+      "descripcion": "Rock and roll/Garage",
       "tipo": "directo",
+      "precio": 0.0,
       "visto": "2026-12-24",
-      "revisado": "2026-12-11",
-      "titulo_limpio": "Young Fresh Fellows",
-      "texto": "Cita en Rock & Blues Café el domingo 31 de enero a las 20:00: «Young Fresh Fellows». Es un plan por la noche. Se puede ir sin pagar entrada."
+      "titulo_limpio": "The Young Fresh Fellows",
+      "texto": "Cita en Rock & Blues Café el domingo 31 de enero a las 21:00: «The Young Fresh Fellows». Es un plan por la noche. Se puede ir sin pagar entrada."
     },
     {
       "titulo": "WIM MERTENS. Inverfest",
@@ -3718,13 +3721,12 @@
       "fecha": "2027-02-26",
       "hora": "20:00",
       "sala": "Sala López",
-      "url": "https://www.laganzua.net/conciertos/gara-duran-zaragoza-1018139",
-      "imagen": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/gara-duran-2026.jpg",
-      "descripcion": "Gara Durán dará un concierto en Zaragoza el 26 de febrero de 2027 en Sala López. Entradas disponibles desde 20 € euros para este concierto de Indie Pop. Consulta toda la información de la gira, horarios y compra de entradas.",
+      "url": "https://inverfest.com/events/gara-duran-3/",
+      "imagen": "https://salalopez.com/wp-content/uploads/2026/11/GARA-DURAN-INVERFEST-LOPEZ.png",
+      "descripcion": "",
       "precio": 20.0,
       "tipo": "directo",
       "visto": "2026-12-24",
-      "revisado": "2026-12-24",
       "titulo_limpio": "Gara Durán",
       "texto": "«Gara Durán» se celebra en Sala López el viernes 26 de febrero a las 20:00. Es un plan por la noche. Las entradas cuestan desde 20 €."
     },
@@ -4158,10 +4160,11 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2022/08/Anabel-Lee-Luis-Lorente-15.jpg",
       "descripcion": "El cuarteto formado por Víctor, Perdi, Jordi y Vio vuelve a subirse a los escenarios para presentar su tercer álbum, \"Todas las vidas\", un nuevo disco en el que el grupo se ha acercado más a un pop luminoso, sin perder su esencia punk rock. Así lo demuestran canciones como \"Ven a jugar\", \"Harto de",
       "tipo": "directo",
+      "precio": 17.61,
       "visto": "2026-12-24",
       "revisado": "2026-12-20",
       "titulo_limpio": "Anabel Lee",
-      "texto": "«Anabel Lee» llega a La Lata de Bombillas el sábado 6 de marzo a las 20:30. Música en directo por la noche."
+      "texto": "«Anabel Lee» llega a La Lata de Bombillas el sábado 6 de marzo a las 20:30. Música en directo por la noche. Las entradas cuestan desde 17,61 €."
     },
     {
       "titulo": "Jodie Cash",
@@ -4638,20 +4641,19 @@
       "fecha": "2027-03-20",
       "hora": "20:30",
       "sala": "Auditorio de Zaragoza",
-      "url": "https://www.laganzua.net/conciertos/nacha-pop-ninos-del-brasil-hermanos-martinez-zaragoza-1019361",
-      "imagen": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/certamen-pop-rock-2027-zaragoza.jpg",
-      "descripcion": "Nacha Pop + Niños Del Brasil + Hermanos Martínez dará un concierto en Zaragoza el 20 de marzo de 2027 en Sala Multiusos Auditorio De Zaragoza. Entradas disponibles desde 38,5 € euros para este concierto de Pop Rock. Consulta toda la información de la gira, horarios y compra de entradas.",
-      "precio": 38.5,
+      "url": "https://www.aragonmusical.com/agenda/hermanos-martinez-ninos-del-brasil-nacha-pop/",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2024/09/20240927-Vive-Latino-Sabado-Luis-Lorente-072.jpg",
+      "descripcion": "El Noveno Certamen Pop-Rock 90’s en Zaragoza reúne a Niños del Brasil, Hermanos Martínez y Nacha Pop el 20 de marzo de 2027 en la Sala Multiusos del Auditorio de Zaragoza. Parranda Producciones presenta una noche para disfrutar del pop-rock en directo, compartir canciones y vivir tres conciertos en una misma cita. Ven con los",
       "tipo": "directo",
-      "visto": "2026-12-24",
-      "revisado": "2026-12-24",
       "artistas": [
         "Hermanos Martínez",
         "Niños Del Brasil",
         "Nacha Pop"
       ],
+      "visto": "2026-12-24",
+      "revisado": "2026-12-24",
       "titulo_limpio": "Hermanos Martínez + Niños Del Brasil + Nacha Pop",
-      "texto": "«Hermanos Martínez + Niños Del Brasil + Nacha Pop» se celebra en Auditorio de Zaragoza el sábado 20 de marzo a las 20:30. Es un plan por la noche. Las entradas cuestan desde 38,50 €."
+      "texto": "«Hermanos Martínez + Niños Del Brasil + Nacha Pop» se celebra en Auditorio de Zaragoza el sábado 20 de marzo a las 20:30. Es un plan por la noche."
     },
     {
       "titulo": "Rata",
@@ -6091,9 +6093,10 @@
       "imagen": "https://www.zaragoza.es/cont/paginas/actividades/imagen/davis_bisbalh.png",
       "descripcion": "Como no podía ser de otra manera, el espectáculo combinará sus grandes éxitos, como Ave María, Bulería o Dígale, con temas de su nuevo álbum \"ETERNOS\", como Vivir Así Es Morir De Amor, Quijote, Frente A Frente o Amor Eterno entre otros. Un concierto que une canciones profundamente arraigadas en la memoria colectiva con la inconfundible personalidad artística de uno de los intérpretes españoles más reconocidos de las últimas décadas.",
       "tipo": "directo",
+      "precio": 55.0,
       "visto": "2026-12-24",
       "titulo_limpio": "Concierto de David Bisbal. Tour Eternos 2027",
-      "texto": "«Concierto de David Bisbal. Tour Eternos 2027» llega a Pabellón Príncipe Felipe el sábado 12 de junio a las 21:30. Es un plan por la noche."
+      "texto": "«Concierto de David Bisbal. Tour Eternos 2027» llega a Pabellón Príncipe Felipe el sábado 12 de junio a las 21:30. Es un plan por la noche. Entradas desde 55 €."
     },
     {
       "titulo": "Open Mic ZGZ Junior 13 Junio",
@@ -6232,7 +6235,7 @@
       "vacia_desde": ""
     },
     "Rock & Blues Café": {
-      "n": 75,
+      "n": 74,
       "error": "",
       "ultimo_ok": "2026-12-24",
       "vacia_desde": ""
@@ -6268,7 +6271,7 @@
       "vacia_desde": ""
     },
     "Aragón Musical": {
-      "n": 338,
+      "n": 337,
       "error": "",
       "ultimo_ok": "2026-12-24",
       "vacia_desde": ""
@@ -6310,13 +6313,13 @@
       "vacia_desde": ""
     },
     "Conciertos.club": {
-      "n": 101,
+      "n": 105,
       "error": "",
       "ultimo_ok": "2026-12-24",
       "vacia_desde": ""
     },
     "Ayuntamiento ZGZ": {
-      "n": 110,
+      "n": 109,
       "error": "",
       "ultimo_ok": "2026-12-24",
       "vacia_desde": ""

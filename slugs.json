@@ -1,32 +1,5 @@
 {
 "zaragoza": {
-"2026-12-24|corazon-verde": [
-{
-"slug": "2026-12-24-felices-fiestas-corazon-verde",
-"palabras": [
-"felices",
-"fiestas"
-]
-}
-],
-"2026-12-24|rock-blues": [
-{
-"slug": "2026-12-24-florida-hermosso-rock-blues",
-"palabras": [
-"florida",
-"hermosso"
-]
-}
-],
-"2026-12-24|sala-lopez": [
-{
-"slug": "2026-12-24-nochebuena-remember-sala-lopez",
-"palabras": [
-"nochebuena",
-"remember"
-]
-}
-],
 "2026-12-25|refugio-crapula": [
 {
 "slug": "2026-12-25-giulietta-y-federico-canzione-italiane-per-tutti-refugio-crapula",
@@ -225,6 +198,12 @@
 "palabras": [
 "edu",
 "mecanismo"
+]
+},
+{
+"slug": "2026-12-26-hueco-sala-z",
+"palabras": [
+"hueco"
 ]
 }
 ],
