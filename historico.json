@@ -970,7 +970,7 @@
 "direccion": "Burguen plaza, Pamplona",
 "precio": 27.5,
 "tipo": "directo",
-"imagen": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/ginebras-2027.jpg",
+"imagen": "https://conciertos.club/doc/a/2021/a_ginebras.jpg",
 "visto": "2026-12-25"
 },
 "2027-02-20-izaro-baluarte": {
@@ -5076,6 +5076,7 @@
 "sala": "sala-oasis",
 "sala_nombre": "Sala Oasis",
 "direccion": "C. de Basilio Boggiero, 28",
+"precio": 18.0,
 "tipo": "directo",
 "imagen": "https://doc.conciertos.club/doc/c/2027/mujeres_20270218.jpg",
 "artistas": [
@@ -5127,7 +5128,7 @@
 "direccion": "C. de Sixto Celorrio, 2",
 "precio": 20.0,
 "tipo": "directo",
-"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2017/10/PILAR-2017__ARAGONMUSICAL-XIII__26.jpg",
+"imagen": "https://conciertos.club/doc/a/2021/a_begut.jpg",
 "visto": "2026-12-25"
 },
 "2027-02-19-carlos-sadness-sala-oasis": {
@@ -5137,12 +5138,13 @@
 "sala": "sala-oasis",
 "sala_nombre": "Sala Oasis",
 "direccion": "C. de Basilio Boggiero, 28",
+"precio": 27.5,
 "tipo": "directo",
-"imagen": "https://www.zaragoza.es/cont/paginas/actividades/imagen/zg27sadness1oasis_web.png",
+"imagen": "https://doc.conciertos.club/doc/c/2027/carlossadnes_20270219.jpg",
 "visto": "2026-12-25"
 },
 "2027-02-19-corazones-electricos-rock-blues": {
-"titulo": "Corazones Electricos",
+"titulo": "Corazones eléctricos",
 "fecha": "2027-02-19",
 "hora": "21:00",
 "sala": "rock-blues",
@@ -5150,7 +5152,7 @@
 "direccion": "C. del Cuatro de Agosto, 5",
 "precio": 0.0,
 "tipo": "directo",
-"imagen": "https://www.sweetcaroline.app/backoffice/eventos/19-02-2027-CORAZONES-ELECTRICOS/foto.jpg",
+"imagen": "https://doc.conciertos.club/doc/c/2027/corazonesele_20270219.jpg",
 "visto": "2026-12-25"
 },
 "2027-02-19-festival-hay-poco-rock-and-roll-la-casa-del-loco": {
@@ -5166,12 +5168,13 @@
 "2027-02-19-paco-pecado-lata-bombillas": {
 "titulo": "Paco Pecado. Inverfest",
 "fecha": "2027-02-19",
-"hora": "22:00",
+"hora": "21:00",
 "sala": "lata-bombillas",
 "sala_nombre": "La Lata de Bombillas",
 "direccion": "C. de Espoz y Mina, 19",
+"precio": 16.5,
 "tipo": "directo",
-"imagen": "https://www.zaragoza.es/cont/paginas/actividades/imagen/paco_pecado_web.png",
+"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/04/Paco-Pecado.jpg",
 "visto": "2026-12-25"
 },
 "2027-02-20-kase-o-pabellon-principe": {
@@ -5688,7 +5691,6 @@
 "sala": "lata-bombillas",
 "sala_nombre": "La Lata de Bombillas",
 "direccion": "C. de Espoz y Mina, 19",
-"precio": 17.61,
 "tipo": "directo",
 "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2022/08/Anabel-Lee-Luis-Lorente-15.jpg",
 "visto": "2026-12-25"
@@ -7261,7 +7263,6 @@
 "sala": "pabellon-principe",
 "sala_nombre": "Pabellón Príncipe Felipe",
 "direccion": "Av. de Cesáreo Alierta, 120",
-"precio": 55.0,
 "tipo": "directo",
 "imagen": "https://www.zaragoza.es/cont/paginas/actividades/imagen/davis_bisbalh.png",
 "visto": "2026-12-25"
