@@ -598,7 +598,6 @@
 "sala": "sala-totem",
 "sala_nombre": "Sala Totem",
 "direccion": "Polígono Landazabal, calle 2, 9, Villava",
-"precio": 33.0,
 "tipo": "directo",
 "estado": "agotado",
 "imagen": "https://conciertos.club/doc/a/2026/a_lorimeyers.jpg",
@@ -1058,13 +1057,12 @@
 "2027-02-27-dirty-honey-zentral": {
 "titulo": "Dirty Honey",
 "fecha": "2027-02-27",
-"hora": "19:30",
+"hora": "19:00",
 "sala": "zentral",
 "sala_nombre": "Zentral",
 "direccion": "Burguen plaza, Pamplona",
-"precio": 28.0,
 "tipo": "directo",
-"imagen": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/dirty-honey-2027.jpg",
+"imagen": "https://www.zentralpamplona.com/sites/default/files/styles/events_home_list/public/2026-09/BANNERS%20%281920%20X%201080px%29%20%287%29.jpg?itok=ccI_GDQN",
 "visto": "2026-12-25"
 },
 "2027-02-27-eider-saez-jagoba-sala-totem": {
@@ -1194,12 +1192,12 @@
 "2027-03-12-sexy-zebras-zentral": {
 "titulo": "Sexy Zebras",
 "fecha": "2027-03-12",
-"hora": "21:00",
+"hora": "20:00",
 "sala": "zentral",
 "sala_nombre": "Zentral",
 "direccion": "Burguen plaza, Pamplona",
 "tipo": "directo",
-"imagen": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/sexy-zebras-2027.jpg",
+"imagen": "https://www.zentralpamplona.com/sites/default/files/styles/events_home_list/public/2026-10/Banner_SexyZebras_0.jpg?itok=i9zikx2N",
 "visto": "2026-12-25"
 },
 "2027-03-13-chernobyl-hilotz-sala-totem": {
@@ -1229,7 +1227,7 @@
 "visto": "2026-12-25"
 },
 "2027-03-13-michael-schenker-group-feat-robin-mcauley-sala-totem": {
-"titulo": "Michael Schenker Group",
+"titulo": "Michael Schenker Group feat Robin Mcauley",
 "fecha": "2027-03-13",
 "hora": "20:00",
 "sala": "sala-totem",
@@ -1387,7 +1385,7 @@
 "visto": "2026-12-25"
 },
 "2027-04-16-nil-moliner-zentral": {
-"titulo": "Nil Moliner",
+"titulo": "NIL Moliner",
 "fecha": "2027-04-16",
 "hora": "21:00",
 "sala": "zentral",
@@ -1395,7 +1393,7 @@
 "direccion": "Burguen plaza, Pamplona",
 "tipo": "directo",
 "estado": "agotado",
-"imagen": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/nil-moliner-2027.jpg",
+"imagen": "https://www.zentralpamplona.com/sites/default/files/styles/events_home_list/public/2026-11/Banner%20web%20Nil.jpg?itok=djdagKiY",
 "visto": "2026-12-25"
 },
 "2027-04-17-kingdom-of-rock-2027-navarra-arena": {
@@ -1434,13 +1432,11 @@
 "2027-04-23-dani-martin-navarra-arena": {
 "titulo": "Dani Martín",
 "fecha": "2027-04-23",
-"hora": "21:00",
 "sala": "navarra-arena",
 "sala_nombre": "Navarra Arena",
 "direccion": "Calle Aizagerria, 1, Pamplona",
-"precio": 49.0,
 "tipo": "directo",
-"imagen": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/dani-martin-2027.jpg",
+"imagen": "https://www.navarrarena.com/sites/default/files/styles/listados_agenda/public/2026-11/800-x-1075.jpg.webp?itok=zYbozAOB",
 "visto": "2026-12-25"
 },
 "2027-04-23-euskadiko-orkestra-baluarte": {
@@ -1461,7 +1457,6 @@
 "sala": "zentral",
 "sala_nombre": "Zentral",
 "direccion": "Burguen plaza, Pamplona",
-"precio": 12.0,
 "tipo": "directo",
 "imagen": "https://www.zentralpamplona.com/sites/default/files/styles/events_home_list/public/2026-12/BANNERS%20%281920%20X%201080px%29%20%2814%29.jpg?itok=lu7NZyaQ",
 "visto": "2026-12-25"
@@ -1478,26 +1473,25 @@
 "visto": "2026-12-25"
 },
 "2027-04-24-alvaro-de-luna-zentral": {
-"titulo": "Álvaro De Luna",
+"titulo": "Álvaro de Luna",
 "fecha": "2027-04-24",
-"hora": "21:00",
+"hora": "19:00",
 "sala": "zentral",
 "sala_nombre": "Zentral",
 "direccion": "Burguen plaza, Pamplona",
 "tipo": "directo",
-"imagen": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/alvaro-de-luna-2026.jpg",
+"imagen": "https://www.zentralpamplona.com/sites/default/files/styles/events_home_list/public/2026-11/alvarodluna.jpg?itok=IIJI29W1",
 "visto": "2026-12-25"
 },
 "2027-04-24-talco-fito-skins-skaregekasko-sala-totem": {
 "titulo": "Talco + Fito Skins + Skaregekasko",
 "fecha": "2027-04-24",
-"hora": "21:00",
 "sala": "sala-totem",
 "sala_nombre": "Sala Totem",
 "direccion": "Polígono Landazabal, calle 2, 9, Villava",
 "precio": 25.0,
 "tipo": "directo",
-"imagen": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/talco-2027.jpg",
+"imagen": "https://www.salatotem.com/wp-content/uploads/2026/04/TALCO_proyector-scaled.jpg",
 "artistas": [
 "Talco",
 "Fito Skins",
@@ -1613,7 +1607,6 @@
 "sala": "navarra-arena",
 "sala_nombre": "Navarra Arena",
 "direccion": "Calle Aizagerria, 1, Pamplona",
-"precio": 66.0,
 "tipo": "directo",
 "imagen": "https://www.navarrarena.com/sites/default/files/styles/listados_agenda/public/2026-12/8b268ece-d579-4f80-b632-2aa6989174ed.jpg.webp?itok=eDqmQkkt",
 "visto": "2026-12-25"
@@ -1712,7 +1705,6 @@
 "sala": "navarra-arena",
 "sala_nombre": "Navarra Arena",
 "direccion": "Calle Aizagerria, 1, Pamplona",
-"precio": 66.0,
 "tipo": "directo",
 "imagen": "https://www.navarrarena.com/sites/default/files/styles/listados_agenda/public/2026-10/Camilo%20-%20Navarra%20Arena%20-%20800x1075.jpg.webp?itok=KvfcwE3u",
 "visto": "2026-12-25"
@@ -2619,7 +2611,7 @@
 "sala_nombre": "Rock & Blues Café",
 "direccion": "C. del Cuatro de Agosto, 5",
 "tipo": "directo",
-"imagen": "https://aragonenvivo.com/wp-content/uploads/842bd2681134.webp",
+"imagen": "https://www.sweetcaroline.app/backoffice/eventos/26-12-2026-CALLESE-SE%C3%91ORA/foto.jpg",
 "visto": "2026-12-25"
 },
 "2026-12-26-callese-senora-tributo-a-siniestro-total-rock-blues": {
@@ -2649,12 +2641,11 @@
 "2026-12-26-descubriendo-a-extremoduro-teatro-esquinas": {
 "titulo": "Descubriendo a Extremoduro",
 "fecha": "2026-12-26",
-"hora": "17:00",
 "sala": "teatro-esquinas",
 "sala_nombre": "Teatro de las Esquinas",
 "direccion": "Vía Univérsitas, 30-32",
 "tipo": "directo",
-"imagen": "https://aragonenvivo.com/wp-content/uploads/17ae31ed16f3.webp",
+"imagen": "https://www.teatrodelasesquinas.com/img/image/fotos/descubriendoaextremoduroportadaweb.webp",
 "visto": "2026-12-25"
 },
 "2026-12-26-edu-mecanismo-sala-z": {
@@ -2696,7 +2687,6 @@
 "sala_nombre": "La Ley Seca",
 "direccion": "C. de Sevilla, 2",
 "tipo": "directo",
-"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2023/05/WhatsApp-Image-2026-03-10-at-21.22.48.jpeg",
 "visto": "2026-12-25"
 },
 "2026-12-26-morricone-100-anos-de-cine-royal-film-concert-orch-auditorio": {
@@ -2807,7 +2797,7 @@
 "direccion": "C. del Cuatro de Agosto, 5",
 "precio": 0.0,
 "tipo": "jam",
-"imagen": "https://aragonenvivo.com/wp-content/uploads/e30cc7ad7327.webp",
+"imagen": "https://www.sweetcaroline.app/backoffice/eventos/27-12-2026-JAZZ-%26-JAM-VOL-VII/foto.jpg",
 "visto": "2026-12-25"
 },
 "2026-12-27-lo-mejor-de-ludovico-einaudi-candlelight-acuario-zaragoza": {
@@ -3119,7 +3109,7 @@
 "sala_nombre": "Teatro de las Esquinas",
 "direccion": "Vía Univérsitas, 30-32",
 "tipo": "directo",
-"imagen": "https://aragonenvivo.com/wp-content/uploads/33b07a27707a.webp",
+"imagen": "https://www.teatrodelasesquinas.com/img/image/fotos/clapton2.webp",
 "visto": "2026-12-25"
 },
 "2027-01-02-the-roadhouse-rock-blues": {
@@ -3174,7 +3164,7 @@
 "direccion": "C. del Cuatro de Agosto, 5",
 "precio": 0.0,
 "tipo": "directo",
-"imagen": "https://aragonenvivo.com/wp-content/uploads/8d9cd4dcdd8f.webp",
+"imagen": "https://www.sweetcaroline.app/backoffice/eventos/03-01-2027-ARIADNA-REDONDO/foto.jpg",
 "visto": "2026-12-25"
 },
 "2027-01-03-el-mantel-de-noa-corazon-verde": {
@@ -3298,7 +3288,7 @@
 "direccion": "C. del Cuatro de Agosto, 5",
 "precio": 0.0,
 "tipo": "directo",
-"imagen": "https://aragonenvivo.com/wp-content/uploads/6b7fcf5cc71f.webp",
+"imagen": "https://www.sweetcaroline.app/backoffice/eventos/08-01-2027-LOBO-ANDRADE/foto.jpg",
 "visto": "2026-12-25"
 },
 "2027-01-08-party-goodfhader-sala-creedence": {
@@ -3370,7 +3360,6 @@
 "direccion": "C. de Eduardo Ibarra, 3",
 "precio": 29.7,
 "tipo": "directo",
-"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2025/09/Vive-Latino-2025.-Recinto-Expo-de-Zaragoza-6925.-Por-Mariano-Val-para-Aragon-Musical-153.jpg",
 "visto": "2026-12-25"
 },
 "2027-01-09-moonshine-wagon-rock-blues": {
@@ -3382,7 +3371,7 @@
 "direccion": "C. del Cuatro de Agosto, 5",
 "precio": 0.0,
 "tipo": "directo",
-"imagen": "https://aragonenvivo.com/wp-content/uploads/0abfbc4a45fc.webp",
+"imagen": "https://www.sweetcaroline.app/backoffice/eventos/09-01-2027-MOONSHINE-WAGON/foto.jpg",
 "visto": "2026-12-25"
 },
 "2027-01-09-non-servium-sala-oasis": {
@@ -3404,7 +3393,6 @@
 "sala_nombre": "Sala Creedence",
 "direccion": "Pl. de San Lamberto, 3",
 "tipo": "directo",
-"imagen": "https://aragonenvivo.com/wp-content/uploads/4337c296bead.webp",
 "visto": "2026-12-25"
 },
 "2027-01-09-tributo-a-estopa-y-melendi-la-casa-del-loco": {
@@ -4044,7 +4032,6 @@
 "sala": "lata-bombillas",
 "sala_nombre": "La Lata de Bombillas",
 "direccion": "C. de Espoz y Mina, 19",
-"precio": 22.0,
 "tipo": "directo",
 "imagen": "https://conciertos.club/doc/a/2025/a_rubenpozo.jpg",
 "visto": "2026-12-25"
@@ -4068,7 +4055,6 @@
 "sala": "auditorio",
 "sala_nombre": "Auditorio de Zaragoza",
 "direccion": "C. de Eduardo Ibarra, 3",
-"precio": 39.0,
 "tipo": "directo",
 "imagen": "https://conciertos.club/doc/a/2024/a_yeraicortes.jpg",
 "visto": "2026-12-25"
@@ -4265,7 +4251,6 @@
 "sala": "sala-oasis",
 "sala_nombre": "Sala Oasis",
 "direccion": "C. de Basilio Boggiero, 28",
-"precio": 27.5,
 "tipo": "directo",
 "imagen": "https://doc.conciertos.club/doc/c/2027/elyella_20270130.jpg",
 "visto": "2026-12-25"
@@ -4457,7 +4442,6 @@
 "direccion": "C. de Espoz y Mina, 19",
 "precio": 13.54,
 "tipo": "directo",
-"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/11/marina_feb_27.jpg",
 "visto": "2026-12-25"
 },
 "2027-02-05-ester-vallejo-lata-bombillas": {
@@ -4545,7 +4529,7 @@
 "sala": "teatro-esquinas",
 "sala_nombre": "Teatro de las Esquinas",
 "direccion": "Vía Univérsitas, 30-32",
-"precio": 26.5,
+"precio": 24.0,
 "tipo": "directo",
 "imagen": "https://www.teatrodelasesquinas.com/img/image/fotos/tanxuteatroesquinas.webp",
 "visto": "2026-12-25"
@@ -4606,7 +4590,7 @@
 "direccion": "C. de Espoz y Mina, 19",
 "precio": 16.5,
 "tipo": "directo",
-"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/10/ninosbravos800.webp",
+"imagen": "https://www.zaragoza.es/cont/paginas/actividades/imagen/zg27ninos1lata_web.png",
 "visto": "2026-12-25"
 },
 "2027-02-06-puno-dragon-teatro-esquinas": {
@@ -5167,13 +5151,13 @@
 "2027-02-19-paco-pecado-lata-bombillas": {
 "titulo": "Paco Pecado. Inverfest",
 "fecha": "2027-02-19",
-"hora": "21:00",
+"hora": "22:00",
 "sala": "lata-bombillas",
 "sala_nombre": "La Lata de Bombillas",
 "direccion": "C. de Espoz y Mina, 19",
 "precio": 16.5,
 "tipo": "directo",
-"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/04/Paco-Pecado.jpg",
+"imagen": "https://www.zaragoza.es/cont/paginas/actividades/imagen/paco_pecado_web.png",
 "visto": "2026-12-25"
 },
 "2027-02-20-kase-o-pabellon-principe": {
@@ -5566,7 +5550,7 @@
 "direccion": "C. del Cuatro de Agosto, 5",
 "precio": 0.0,
 "tipo": "tributo",
-"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/12/foto-2.jpg",
+"imagen": "https://www.sweetcaroline.app/backoffice/eventos/28-02-2027-SEVEN-%28-TRIBUTO-A-SABINA-%29/foto.jpg",
 "visto": "2026-12-25"
 },
 "2027-03-01-ese-oscuro-objeto-del-deseo-auditorio": {
@@ -7189,7 +7173,7 @@
 "sala_nombre": "Rock & Blues Café",
 "direccion": "C. del Cuatro de Agosto, 5",
 "tipo": "directo",
-"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/12/foto-6.jpg",
+"imagen": "https://www.sweetcaroline.app/backoffice/eventos/29-05-2027-JP-HARRIS-%26-THE-TOUGH-CHOICES/foto.jpg",
 "visto": "2026-12-25"
 },
 "2027-05-29-mescalina-homenaje-grandes-bandas-de-los-80-sala-lopez": {
