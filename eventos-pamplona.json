@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-25T20:39:10.578825",
-  "total": 129,
+  "actualizado": "2026-12-25T23:41:19.799511",
+  "total": 130,
   "eventos": [
     {
       "titulo": "Kiliki + Ezezez",
@@ -9,16 +9,13 @@
       "sala": "Zentral",
       "url": "https://conciertos.club/navarra-pamplona-iruna/conciertos/121061-kiliki-ezezez",
       "imagen": "https://doc.conciertos.club/doc/c/2026/kilikiezez_20261225.jpg",
-      "descripcion": "Rock/Rock Alternativo · Entradas desde 20 €",
-      "precio": 20.0,
+      "descripcion": "Rock/Rock Alternativo",
       "tipo": "directo",
       "artistas": [
         "Kiliki",
         "Ezezez"
       ],
-      "visto": "2026-12-25",
-      "titulo_limpio": "Kiliki + Ezezez",
-      "texto": "«Kiliki + Ezezez» llega a Zentral el viernes 25 de diciembre a las 19:00. Música en directo por la tarde. Las entradas cuestan desde 20 €."
+      "visto": "2026-12-25"
     },
     {
       "titulo": "Martín",
@@ -515,10 +512,11 @@
       "imagen": "https://conciertos.club/doc/a/2026/a_lorimeyers.jpg",
       "descripcion": "Pop-rock/Indie",
       "tipo": "directo",
+      "precio": 33.0,
       "estado": "agotado",
       "visto": "2026-12-25",
       "titulo_limpio": "Lori Meyers (vibra Mahou)",
-      "texto": "«Lori Meyers (vibra Mahou)» llega a Sala Totem el sábado 23 de enero a las 21:00. Es un plan por la noche."
+      "texto": "«Lori Meyers (vibra Mahou)» llega a Sala Totem el sábado 23 de enero a las 21:00. Es un plan por la noche. Entradas desde 33 €."
     },
     {
       "titulo": "Mango Wood",
@@ -1072,16 +1070,17 @@
     {
       "titulo": "Dirty Honey",
       "fecha": "2027-02-27",
-      "hora": "19:00",
+      "hora": "19:30",
       "sala": "Zentral",
-      "url": "https://www.zentralpamplona.com/es/agenda/dirty-honey",
-      "imagen": "https://www.zentralpamplona.com/sites/default/files/styles/events_home_list/public/2026-09/BANNERS%20%281920%20X%201080px%29%20%287%29.jpg?itok=ccI_GDQN",
-      "descripcion": "",
+      "url": "https://www.laganzua.net/conciertos/dirty-honey-pamplona-1017428",
+      "imagen": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/dirty-honey-2027.jpg",
+      "descripcion": "Dirty Honey dará un concierto en Pamplona, Navarra el 27 de febrero de 2027 en Sala Zentral. Entradas disponibles desde 28 € euros para este concierto de Rock, Blues Rock. Consulta toda la información de la gira, horarios y compra de entradas.",
+      "precio": 28.0,
       "tipo": "directo",
       "visto": "2026-12-25",
       "revisado": "2026-12-25",
       "titulo_limpio": "Dirty Honey",
-      "texto": "El sábado 27 de febrero a las 19:00, Zentral acoge «Dirty Honey». Música en directo por la tarde."
+      "texto": "El sábado 27 de febrero a las 19:30, Zentral acoge «Dirty Honey». Música en directo por la tarde. Las entradas cuestan desde 28 €."
     },
     {
       "titulo": "Eider Saez + Jagoba",
@@ -1208,16 +1207,16 @@
     {
       "titulo": "Sexy Zebras",
       "fecha": "2027-03-12",
-      "hora": "20:00",
+      "hora": "21:00",
       "sala": "Zentral",
-      "url": "https://www.zentralpamplona.com/es/agenda/sexy-zebras",
-      "imagen": "https://www.zentralpamplona.com/sites/default/files/styles/events_home_list/public/2026-10/Banner_SexyZebras_0.jpg?itok=i9zikx2N",
-      "descripcion": "Después de convertir sus canciones en himnos, poner el cartel de todo vendido en su primer Movistar Arena y reunir a miles de personas alrededor de sus guitarras y sus pogos en los escenarios principales de los grandes festivales del país, el trío madrileño anuncia \"El principio llega al final Tour\".",
+      "url": "https://www.laganzua.net/conciertos/sexy-zebras-pamplona-1017770",
+      "imagen": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/sexy-zebras-2027.jpg",
+      "descripcion": "Sexy Zebras dará un concierto en Sala Zentral de Pamplona, Navarra el viernes 12 de marzo de 2027. Entradas disponibles para este concierto de Indie Rock. Consulta toda la información de la gira, horarios y compra de entradas.",
       "tipo": "directo",
       "visto": "2026-12-25",
       "revisado": "2026-12-25",
       "titulo_limpio": "Sexy Zebras",
-      "texto": "Cita en Zentral el viernes 12 de marzo a las 20:00: «Sexy Zebras». Música en directo por la noche."
+      "texto": "Cita en Zentral el viernes 12 de marzo a las 21:00: «Sexy Zebras». Música en directo por la noche."
     },
     {
       "titulo": "Begoña Bang-matu & Orquesta Kingston",
@@ -1247,6 +1246,20 @@
       "texto": "«Hamlet -35 Aniversario» llega a Sala Totem el viernes 12 de marzo. Las entradas cuestan desde 25 €."
     },
     {
+      "titulo": "MICHAEL SCHENKER GROUP feat Robin Mcauley",
+      "fecha": "2027-03-13",
+      "hora": "20:00",
+      "sala": "Sala Totem",
+      "url": "https://www.salatotem.com/2027-13-de-marzo-michael-scheinker/",
+      "imagen": "https://www.salatotem.com/wp-content/uploads/2003/01/PROYECTOR_Schenker_.jpg",
+      "descripcion": "EUSKARA INICIO AGENDA DALI DISCOTECA GALERÍA FAQ CONTACTO RIDER Menu INICIO AGENDA DALI DISCOTECA GALERÍA FAQ CONTACTO RIDER Facebook Twitter Instagram Youtube MICHAEL SCHENKER GROUP Entradas MUSIKAZE Hora PUERTAS: 19:00 CONCIERTO: 20:00 Precio 36 € + G.G.",
+      "precio": 36.0,
+      "tipo": "directo",
+      "visto": "2026-12-25",
+      "titulo_limpio": "Michael Schenker Group feat Robin Mcauley",
+      "texto": "Cita en Sala Totem el sábado 13 de marzo a las 20:00: «Michael Schenker Group feat Robin Mcauley». Es un plan por la noche. Entradas desde 36 €."
+    },
+    {
       "titulo": "Chernobyl + Hilotz",
       "fecha": "2027-03-13",
       "hora": "20:00",
@@ -1264,7 +1277,7 @@
       "texto": "El sábado 13 de marzo a las 20:00, Sala Totem acoge «Chernobyl + Hilotz». Es un plan por la noche."
     },
     {
-      "titulo": "MICHAEL SCHENKER GROUP feat Robin Mcauley",
+      "titulo": "Michael Schenker Group",
       "fecha": "2027-03-13",
       "hora": "20:00",
       "sala": "Sala Totem",
@@ -1274,8 +1287,8 @@
       "precio": 36.0,
       "tipo": "directo",
       "visto": "2026-12-25",
-      "titulo_limpio": "Michael Schenker Group feat Robin Mcauley",
-      "texto": "«Michael Schenker Group feat Robin Mcauley» llega a Sala Totem el sábado 13 de marzo a las 20:00. Es un plan por la noche. Las entradas cuestan desde 36 €."
+      "titulo_limpio": "Michael Schenker Group",
+      "texto": "«Michael Schenker Group» llega a Sala Totem el sábado 13 de marzo a las 20:00. Es un plan por la noche. Las entradas cuestan desde 36 €."
     },
     {
       "titulo": "Harry Potter y la piedra filosofal en concierto",
@@ -1443,19 +1456,19 @@
       "texto": "«Carla Collado» se celebra en Zentral el viernes 16 de abril a las 20:30. Música en directo por la noche."
     },
     {
-      "titulo": "NIL Moliner",
+      "titulo": "Nil Moliner",
       "fecha": "2027-04-16",
       "hora": "21:00",
       "sala": "Zentral",
-      "url": "https://www.zentralpamplona.com/es/agenda/nil-moliner-1",
-      "imagen": "https://www.zentralpamplona.com/sites/default/files/styles/events_home_list/public/2026-11/Banner%20web%20Nil.jpg?itok=djdagKiY",
-      "descripcion": "Nil Moliner presenta el NEXO World Tour, la gira de su nuevo álbum NEXO. Una nueva etapa en la que la conexión con su público es el centro de todo: canciones nuevas, los temas que le han acompañado hasta aquí y un directo pensado para compartirlo. Tras llenar recintos por toda España, Nil vuelve con su gira más ambiciosa, que le llevará por España, Europa y Latinoamérica. Siente el NEXO. 🔗",
-      "estado": "agotado",
+      "url": "https://www.laganzua.net/conciertos/nil-moliner-pamplona-1018522",
+      "imagen": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/nil-moliner-2027.jpg",
+      "descripcion": "Nil Moliner dará un concierto en Sala Zentral de Pamplona, Navarra el viernes 16 de abril de 2027. Entradas disponibles para este concierto de Pop Rock. Consulta toda la información de la gira, horarios y compra de entradas.",
       "tipo": "directo",
+      "estado": "agotado",
       "visto": "2026-12-25",
       "revisado": "2026-12-25",
-      "titulo_limpio": "NIL Moliner",
-      "texto": "Cita en Zentral el viernes 16 de abril a las 21:00: «NIL Moliner». Es un plan por la noche."
+      "titulo_limpio": "Nil Moliner",
+      "texto": "Cita en Zentral el viernes 16 de abril a las 21:00: «Nil Moliner». Es un plan por la noche."
     },
     {
       "titulo": "Bihotza",
@@ -1535,36 +1548,24 @@
       "imagen": "https://www.zentralpamplona.com/sites/default/files/styles/events_home_list/public/2026-12/BANNERS%20%281920%20X%201080px%29%20%2814%29.jpg?itok=lu7NZyaQ",
       "descripcion": "AIE DeNuevo",
       "tipo": "directo",
+      "precio": 12.0,
       "visto": "2026-12-25",
       "titulo_limpio": "La 126",
-      "texto": "El viernes 23 de abril a las 20:30, Zentral acoge «La 126». Música en directo por la noche."
+      "texto": "El viernes 23 de abril a las 20:30, Zentral acoge «La 126». Música en directo por la noche. Entradas desde 12 €."
     },
     {
       "titulo": "Dani Martín",
       "fecha": "2027-04-23",
-      "hora": "",
+      "hora": "21:00",
       "sala": "Navarra Arena",
-      "url": "https://www.navarrarena.com/es/agenda/2027-04-23/dani-martin",
-      "imagen": "https://www.navarrarena.com/sites/default/files/styles/listados_agenda/public/2026-11/800-x-1075.jpg.webp?itok=zYbozAOB",
+      "url": "https://www.laganzua.net/conciertos/dani-martin-pamplona-1018225",
+      "imagen": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/dani-martin-2027.jpg",
       "descripcion": "Las últimas 14 noches de la Gira 25 p*t*s años",
+      "precio": 49.0,
       "tipo": "directo",
       "visto": "2026-12-25",
       "titulo_limpio": "Dani Martín",
-      "texto": "Cita en Navarra Arena el viernes 23 de abril: «Dani Martín»."
-    },
-    {
-      "titulo": "Álvaro de Luna",
-      "fecha": "2027-04-24",
-      "hora": "19:00",
-      "sala": "Zentral",
-      "url": "https://www.zentralpamplona.com/es/agenda/alvaro-de-luna",
-      "imagen": "https://www.zentralpamplona.com/sites/default/files/styles/events_home_list/public/2026-11/alvarodluna.jpg?itok=IIJI29W1",
-      "descripcion": "",
-      "tipo": "directo",
-      "visto": "2026-12-25",
-      "revisado": "2026-12-25",
-      "titulo_limpio": "Álvaro de Luna",
-      "texto": "«Álvaro de Luna» se celebra en Zentral el sábado 24 de abril a las 19:00. Música en directo por la tarde."
+      "texto": "Cita en Navarra Arena el viernes 23 de abril a las 21:00: «Dani Martín». Es un plan por la noche. Las entradas cuestan desde 49 €."
     },
     {
       "titulo": "Aarón Sevilla",
@@ -1580,6 +1581,25 @@
       "texto": "«Aarón Sevilla» se celebra en Navarra Arena el sábado 24 de abril a las 20:00. Música en directo por la noche."
     },
     {
+      "titulo": "Talco + Fito Skins + Skaregekasko",
+      "fecha": "2027-04-24",
+      "hora": "21:00",
+      "sala": "Sala Totem",
+      "url": "https://www.laganzua.net/conciertos/talco-villava-1017183",
+      "imagen": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/talco-2027.jpg",
+      "descripcion": "EUSKARA INICIO AGENDA DALI DISCOTECA GALERÍA FAQ CONTACTO RIDER Menu INICIO AGENDA DALI DISCOTECA GALERÍA FAQ CONTACTO RIDER Facebook Twitter Instagram Youtube TALCO - FREEK TOUR - + FITO SKINS + SKAREGEKASKO Entradas HFMN CREW (PROMOTOR EXTERNO) Hora PUERTAS: proximamente CONCIERTO: proximamente…",
+      "precio": 25.0,
+      "tipo": "directo",
+      "visto": "2026-12-25",
+      "artistas": [
+        "Talco",
+        "Fito Skins",
+        "Skaregekasko"
+      ],
+      "titulo_limpio": "Talco + Fito Skins + Skaregekasko",
+      "texto": "«Talco + Fito Skins + Skaregekasko» llega a Sala Totem el sábado 24 de abril a las 21:00. Música en directo por la noche. Entradas desde 25 €."
+    },
+    {
       "titulo": "Tregua",
       "fecha": "2027-04-24",
       "hora": "21:00",
@@ -1593,23 +1613,18 @@
       "texto": "El sábado 24 de abril a las 21:00, Sala Totem acoge «Tregua». Es un plan por la noche."
     },
     {
-      "titulo": "Talco + Fito Skins + Skaregekasko",
+      "titulo": "Álvaro De Luna",
       "fecha": "2027-04-24",
-      "hora": "",
-      "sala": "Sala Totem",
-      "url": "https://www.salatotem.com/2027-24-de-abril-talco-freek-tour/",
-      "imagen": "https://www.salatotem.com/wp-content/uploads/2026/04/TALCO_proyector-scaled.jpg",
-      "descripcion": "EUSKARA INICIO AGENDA DALI DISCOTECA GALERÍA FAQ CONTACTO RIDER Menu INICIO AGENDA DALI DISCOTECA GALERÍA FAQ CONTACTO RIDER Facebook Twitter Instagram Youtube TALCO - FREEK TOUR - + FITO SKINS + SKAREGEKASKO Entradas HFMN CREW (PROMOTOR EXTERNO) Hora PUERTAS: proximamente CONCIERTO: proximamente…",
-      "precio": 25.0,
+      "hora": "21:00",
+      "sala": "Zentral",
+      "url": "https://www.laganzua.net/conciertos/alvaro de-luna-pamplona-1018290",
+      "imagen": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/alvaro-de-luna-2026.jpg",
+      "descripcion": "",
       "tipo": "directo",
-      "artistas": [
-        "Talco",
-        "Fito Skins",
-        "Skaregekasko"
-      ],
       "visto": "2026-12-25",
-      "titulo_limpio": "Talco + Fito Skins + Skaregekasko",
-      "texto": "«Talco + Fito Skins + Skaregekasko» llega a Sala Totem el sábado 24 de abril. Entradas desde 25 €."
+      "revisado": "2026-12-25",
+      "titulo_limpio": "Álvaro De Luna",
+      "texto": "«Álvaro De Luna» se celebra en Zentral el sábado 24 de abril a las 21:00. Música en directo por la noche."
     },
     {
       "titulo": "Orquesta Sinfónica de Navarra",
@@ -1746,9 +1761,10 @@
       "imagen": "https://www.navarrarena.com/sites/default/files/styles/listados_agenda/public/2026-12/8b268ece-d579-4f80-b632-2aa6989174ed.jpg.webp?itok=eDqmQkkt",
       "descripcion": "Tour Sinfónico 2027",
       "tipo": "directo",
+      "precio": 66.0,
       "visto": "2026-12-25",
       "titulo_limpio": "Pablo Alborán",
-      "texto": "«Pablo Alborán» se celebra en Navarra Arena el sábado 22 de mayo a las 21:30. Es un plan por la noche."
+      "texto": "«Pablo Alborán» se celebra en Navarra Arena el sábado 22 de mayo a las 21:30. Es un plan por la noche. Las entradas cuestan desde 66 €."
     },
     {
       "titulo": "500 Noches - Sabina en las Venas",
@@ -1868,9 +1884,10 @@
       "imagen": "https://www.navarrarena.com/sites/default/files/styles/listados_agenda/public/2026-10/Camilo%20-%20Navarra%20Arena%20-%20800x1075.jpg.webp?itok=KvfcwE3u",
       "descripcion": "Para Cuando Sean Mayores Tour",
       "tipo": "directo",
+      "precio": 66.0,
       "visto": "2026-12-25",
       "titulo_limpio": "Camilo",
-      "texto": "«Camilo» llega a Navarra Arena el viernes 18 de junio a las 21:00. Es un plan por la noche."
+      "texto": "«Camilo» llega a Navarra Arena el viernes 18 de junio a las 21:00. Es un plan por la noche. Las entradas cuestan desde 66 €."
     },
     {
       "titulo": "Los Tigres del Norte",
@@ -1897,10 +1914,10 @@
   ],
   "fuentes": {
     "La Ganzua Navarra": {
-      "n": 0,
+      "n": 36,
       "error": "",
       "ultimo_ok": "2026-12-25",
-      "vacia_desde": "2026-12-25"
+      "vacia_desde": ""
     },
     "Conciertos.club Pamplona": {
       "n": 31,

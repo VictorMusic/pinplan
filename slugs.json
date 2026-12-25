@@ -1,57 +1,5 @@
 {
 "zaragoza": {
-"2026-12-25|refugio-crapula": [
-{
-"slug": "2026-12-25-giulietta-y-federico-canzione-italiane-per-tutti-refugio-crapula",
-"palabras": [
-"canzione",
-"federico",
-"giulietta",
-"italiane",
-"per",
-"tutti"
-]
-},
-{
-"slug": "2026-12-25-roberto-gandul-y-laura-ruiz-giulietta-federico-refugio-crapula",
-"palabras": [
-"federico",
-"gandul",
-"giulietta",
-"laura",
-"roberto",
-"ruiz"
-]
-}
-],
-"2026-12-25|rock-blues": [
-{
-"slug": "2026-12-25-el-practicante-rock-blues",
-"palabras": [
-"practicante"
-]
-}
-],
-"2026-12-25|sala-lopez": [
-{
-"slug": "2026-12-25-noches-lopez-noche-de-navidad-sala-lopez",
-"palabras": [
-"lopez",
-"navidad",
-"noche",
-"noches"
-]
-}
-],
-"2026-12-25|sala-z": [
-{
-"slug": "2026-12-25-jam-del-zorro-sala-z",
-"palabras": [
-"jam",
-"zorro"
-]
-}
-],
 "2026-12-26|acuario-zaragoza": [
 {
 "slug": "2026-12-26-clasicos-navidenos-candlelight-acuario-zaragoza",
@@ -635,6 +583,16 @@
 "jorge",
 "santini",
 "vez"
+]
+}
+],
+"2027-01-08|corazon-verde": [
+{
+"slug": "2027-01-08-mabuse-y-dos-compayos-corazon-verde",
+"palabras": [
+"compayos",
+"dos",
+"mabuse"
 ]
 }
 ],
@@ -1640,6 +1598,15 @@
 "ester",
 "inverfest",
 "vallejo"
+]
+}
+],
+"2027-02-05|pub-utopia": [
+{
+"slug": "2027-02-05-nukore-shivers-pub-utopia",
+"palabras": [
+"nukore",
+"shivers"
 ]
 }
 ],
@@ -3917,15 +3884,6 @@
 ]
 },
 "pamplona": {
-"2026-12-25|zentral": [
-{
-"slug": "2026-12-25-kiliki-ezezez-zentral",
-"palabras": [
-"ezezez",
-"kiliki"
-]
-}
-],
 "2026-12-26|baluarte": [
 {
 "slug": "2026-12-26-luz-casal-baluarte",
