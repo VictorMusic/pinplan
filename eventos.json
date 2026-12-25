@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-25T14:32:08.741198",
+  "actualizado": "2026-12-25T17:31:01.836363",
   "total": 432,
   "eventos": [
     {
@@ -3316,10 +3316,9 @@
         "Mujeres",
         "Go Cactus"
       ],
-      "precio": 18.0,
       "visto": "2026-12-25",
       "titulo_limpio": "Mujeres + Go Cactus",
-      "texto": "Cita en Sala Oasis el jueves 18 de febrero a las 21:00: «Mujeres + Go Cactus». Música en directo por la noche. Entradas desde 18 €."
+      "texto": "Cita en Sala Oasis el jueves 18 de febrero a las 21:00: «Mujeres + Go Cactus». Música en directo por la noche."
     },
     {
       "titulo": "Rupatrupa",
@@ -3959,10 +3958,11 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/09/Balkan-Paradise-Orchestra-e1788975661563.avif",
       "descripcion": "🌟 ¡Balkan Paradise Orchestra llega hasta Zaragoza con nueva gira! Qué vas a disfrutar 🎤 Un directo de Balkan Paradise Orchestra en Zaragoza 👉 Un concierto lleno de energía y emoción 🎵 Una noche única en una de las mejores salas de la ciudad Información 📅 Fecha: 4 de marzo de 2027 🕐 Horario: -",
       "tipo": "directo",
+      "precio": 18.0,
       "visto": "2026-12-25",
       "revisado": "2026-12-11",
       "titulo_limpio": "Balkan Paradise Orchestra",
-      "texto": "«Balkan Paradise Orchestra» se celebra en Sala López el jueves 4 de marzo a las 20:30. Música en directo por la noche."
+      "texto": "«Balkan Paradise Orchestra» se celebra en Sala López el jueves 4 de marzo a las 20:30. Música en directo por la noche. Entradas desde 18 €."
     },
     {
       "titulo": "Leif De Leeuw Band",
@@ -5793,14 +5793,15 @@
       "fecha": "2027-05-22",
       "hora": "20:30",
       "sala": "Auditorio de Zaragoza",
-      "url": "https://www.aragonmusical.com/agenda/mago-de-oz-stratovarius-y-obus/",
-      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2025/06/20250531-Obus-Auditorio-Sala-Multiusos-Luis-Lorente-34.jpg",
-      "descripcion": "Décimo Certamen Pop-rock 90s Mägo de Oz, Stratovarius y Obús en Zaragoza el sábado 22 de mayo de 2027. Las tres bandas compartirán escenario en la Sala Multiusos del Auditorio de Zaragoza. Una noche dedicada al rock y al heavy metal que reunirá el sonido inconfundible de Mägo de Oz, el power metal internacional de",
+      "url": "https://www.laganzua.net/conciertos/mago-de-oz-stratovarius-obus-zaragoza-1017692",
+      "imagen": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/certamen-pop-rock-zaragoza-2027.jpg",
+      "descripcion": "Mägo De Oz + Stratovarius + Obús dará un concierto en Zaragoza el 22 de mayo de 2027 en Sala Multiusos Auditorio De Zaragoza. Entradas disponibles desde 49,5 € euros para este concierto de Hard Rock, Metal, Heaqvy Metal. Consulta toda la información de la gira, horarios y compra de entradas.",
+      "precio": 49.5,
       "tipo": "directo",
       "visto": "2026-12-25",
-      "revisado": "2026-12-21",
+      "revisado": "2026-12-25",
       "titulo_limpio": "Mägo de Oz, Stratovarius y Obús",
-      "texto": "El sábado 22 de mayo a las 20:30, Auditorio de Zaragoza acoge «Mägo de Oz, Stratovarius y Obús». Música en directo por la noche."
+      "texto": "El sábado 22 de mayo a las 20:30, Auditorio de Zaragoza acoge «Mägo de Oz, Stratovarius y Obús». Música en directo por la noche. Las entradas cuestan desde 49,50 €."
     },
     {
       "titulo": "Open Mic ZGZ Junior Mayo",

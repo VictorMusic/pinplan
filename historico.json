@@ -5076,7 +5076,6 @@
 "sala": "sala-oasis",
 "sala_nombre": "Sala Oasis",
 "direccion": "C. de Basilio Boggiero, 28",
-"precio": 18.0,
 "tipo": "directo",
 "imagen": "https://doc.conciertos.club/doc/c/2027/mujeres_20270218.jpg",
 "artistas": [
@@ -5599,6 +5598,7 @@
 "sala": "sala-lopez",
 "sala_nombre": "Sala López",
 "direccion": "C. de Sixto Celorrio, 2",
+"precio": 18.0,
 "tipo": "directo",
 "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/09/Balkan-Paradise-Orchestra-e1788975661563.avif",
 "visto": "2026-12-25"
@@ -7089,8 +7089,9 @@
 "sala": "auditorio",
 "sala_nombre": "Auditorio de Zaragoza",
 "direccion": "C. de Eduardo Ibarra, 3",
+"precio": 49.5,
 "tipo": "directo",
-"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2025/06/20250531-Obus-Auditorio-Sala-Multiusos-Luis-Lorente-34.jpg",
+"imagen": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/certamen-pop-rock-zaragoza-2027.jpg",
 "visto": "2026-12-25"
 },
 "2027-05-22-opera-la-traviata-de-verdi-auditorio": {
