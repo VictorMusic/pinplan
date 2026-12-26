@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-26T13:59:03.363409",
+  "actualizado": "2026-12-26T16:47:45.543746",
   "total": 432,
   "eventos": [
     {
@@ -36,12 +36,11 @@
       "sala": "Rock & Blues Café",
       "url": "https://conciertos.club/zaragoza/conciertos/124002-callese-senora-tributo-a-siniestro-total",
       "imagen": "https://doc.conciertos.club/doc/c/2026/callesesen_20261226.jpg",
-      "descripcion": "Versiones/Tributos · Entradas desde 14 €",
-      "precio": 14.0,
+      "descripcion": "Versiones/Tributos",
       "tipo": "tributo",
       "visto": "2026-12-26",
       "titulo_limpio": "Cállese señora. Tributo a Siniestro Total",
-      "texto": "El sábado 26 de diciembre a las 12:30, Rock & Blues Café acoge «Cállese señora. Tributo a Siniestro Total». Es un plan por la mañana. Entradas desde 14 €. Es un tributo."
+      "texto": "El sábado 26 de diciembre a las 12:30, Rock & Blues Café acoge «Cállese señora. Tributo a Siniestro Total». Es un plan por la mañana. Es un tributo."
     },
     {
       "titulo": "Descubriendo a Extremoduro",
@@ -1415,12 +1414,12 @@
       "precio": 16.5,
       "visto": "2026-12-26",
       "revisado": "2026-12-20",
-      "titulo_limpio": "Axolotes Mexicanos + Aeronave Adolescente",
-      "texto": "Cita en La Lata de Bombillas el viernes 15 de enero a las 20:30: «Axolotes Mexicanos + Aeronave Adolescente». Música en directo por la noche. Entradas desde 16,50 €.",
       "artistas": [
         "Axolotes Mexicanos",
         "Aeronave Adolescente"
-      ]
+      ],
+      "titulo_limpio": "Axolotes Mexicanos + Aeronave Adolescente",
+      "texto": "Cita en La Lata de Bombillas el viernes 15 de enero a las 20:30: «Axolotes Mexicanos + Aeronave Adolescente». Música en directo por la noche. Entradas desde 16,50 €."
     },
     {
       "titulo": "3 (tres)",
@@ -3671,12 +3670,13 @@
       "fecha": "2027-02-26",
       "hora": "20:00",
       "sala": "Sala López",
-      "url": "https://inverfest.com/events/gara-duran-3/",
-      "imagen": "https://salalopez.com/wp-content/uploads/2026/11/GARA-DURAN-INVERFEST-LOPEZ.png",
-      "descripcion": "",
+      "url": "https://www.laganzua.net/conciertos/gara-duran-zaragoza-1018139",
+      "imagen": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/gara-duran-2026.jpg",
+      "descripcion": "Gara Durán dará un concierto en Zaragoza el 26 de febrero de 2027 en Sala López. Entradas disponibles desde 20 € euros para este concierto de Indie Pop. Consulta toda la información de la gira, horarios y compra de entradas.",
       "precio": 20.0,
       "tipo": "directo",
       "visto": "2026-12-26",
+      "revisado": "2026-12-26",
       "titulo_limpio": "Gara Durán",
       "texto": "«Gara Durán» se celebra en Sala López el viernes 26 de febrero a las 20:00. Es un plan por la noche. Las entradas cuestan desde 20 €."
     },
@@ -3822,10 +3822,9 @@
       "imagen": "https://www.zaragoza.es/cont/paginas/actividades/imagen/rodrigo_cuevas-1.png",
       "descripcion": "Dicen las buenas lenguas que no hay tres sin cuatro y, así, tras La Romería, nos complace anunciar el advenimiento de La Belleza, la nueva propuesta escénica de Rodrigo Cuevas, la cual apunta hacia donde los sueños y lo bello se funden con lo terrenal. Junto a las virtudes populistas de nuestro showman más irreverente y a sus capacidades de seducción y juego, se unen, esta vez también, los deleites de la palabra, de lo escénico y del humor. Como decíamos no hay tres sin cuatro, y este trabajo es",
       "tipo": "directo",
-      "precio": 44.0,
       "visto": "2026-12-26",
       "titulo_limpio": "Rodrigo Cuevas. Inverfest",
-      "texto": "«Rodrigo Cuevas. Inverfest» se celebra en Auditorio de Zaragoza el sábado 27 de febrero a las 21:00. Música en directo por la noche. Las entradas cuestan desde 44 €."
+      "texto": "«Rodrigo Cuevas. Inverfest» se celebra en Auditorio de Zaragoza el sábado 27 de febrero a las 21:00. Música en directo por la noche."
     },
     {
       "titulo": "Contra El Viento",
@@ -5451,10 +5450,11 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2024/06/20240608-EBS-04-El-Kanka-Luis-Lorente-79.jpg",
       "descripcion": "El Kanka regresa a los escenarios con La Calma, una propuesta que mantiene intacta su particular forma de entender la música. El cantautor malagueño combina poesía, humor y sensibilidad con melodías que fusionan diferentes estilos. Un directo cercano y vitalista, repleto de canciones que invitan a sonreír, emocionarse y disfrutar de las pequeñas cosas de",
       "tipo": "directo",
+      "precio": 38.5,
       "visto": "2026-12-26",
       "revisado": "2026-12-12",
       "titulo_limpio": "El Kanka",
-      "texto": "«El Kanka» llega a Sala Oasis el viernes 30 de abril a las 22:00. Es un plan por la noche."
+      "texto": "«El Kanka» llega a Sala Oasis el viernes 30 de abril a las 22:00. Es un plan por la noche. Las entradas cuestan desde 38,50 €."
     },
     {
       "titulo": "DIEGO RAMOS. HOMENAJE A JULIO IGLESIAS.",
@@ -6232,7 +6232,7 @@
       "vacia_desde": ""
     },
     "Green Heart": {
-      "n": 5,
+      "n": 4,
       "error": "",
       "ultimo_ok": "2026-12-26",
       "vacia_desde": ""
@@ -6250,7 +6250,7 @@
       "vacia_desde": ""
     },
     "La Ganzua": {
-      "n": 23,
+      "n": 22,
       "error": "",
       "ultimo_ok": "2026-12-26",
       "vacia_desde": ""

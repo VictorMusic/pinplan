@@ -2630,7 +2630,6 @@
 "sala": "rock-blues",
 "sala_nombre": "Rock & Blues Café",
 "direccion": "C. del Cuatro de Agosto, 5",
-"precio": 14.0,
 "tipo": "tributo",
 "imagen": "https://doc.conciertos.club/doc/c/2026/callesesen_20261226.jpg",
 "visto": "2026-12-26"
@@ -5503,7 +5502,7 @@
 "direccion": "C. de Sixto Celorrio, 2",
 "precio": 20.0,
 "tipo": "directo",
-"imagen": "https://salalopez.com/wp-content/uploads/2026/11/GARA-DURAN-INVERFEST-LOPEZ.png",
+"imagen": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/gara-duran-2026.jpg",
 "visto": "2026-12-26"
 },
 "2027-02-26-ginebras-sala-oasis": {
@@ -5581,7 +5580,6 @@
 "sala": "auditorio",
 "sala_nombre": "Auditorio de Zaragoza",
 "direccion": "C. de Eduardo Ibarra, 3",
-"precio": 44.0,
 "tipo": "directo",
 "imagen": "https://www.zaragoza.es/cont/paginas/actividades/imagen/rodrigo_cuevas-1.png",
 "visto": "2026-12-26"
@@ -6847,6 +6845,7 @@
 "sala": "sala-oasis",
 "sala_nombre": "Sala Oasis",
 "direccion": "C. de Basilio Boggiero, 28",
+"precio": 38.5,
 "tipo": "directo",
 "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2024/06/20240608-EBS-04-El-Kanka-Luis-Lorente-79.jpg",
 "visto": "2026-12-26"
