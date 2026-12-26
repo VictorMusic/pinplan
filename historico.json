@@ -976,12 +976,13 @@
 "2027-02-20-izaro-baluarte": {
 "titulo": "Izaro",
 "fecha": "2027-02-20",
-"hora": "21:00",
+"hora": "20:00",
 "sala": "baluarte",
 "sala_nombre": "Baluarte",
 "direccion": "Plaza del Baluarte, Pamplona",
+"precio": 38.0,
 "tipo": "directo",
-"imagen": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/izaro-2027.jpg",
+"imagen": "https://doc.conciertos.club/doc/c/2027/izaroarkit_20270220.jpg",
 "visto": "2026-12-26"
 },
 "2027-02-20-jero-ramiro-valkyria-sala-totem": {
@@ -1012,14 +1013,14 @@
 "visto": "2026-12-26"
 },
 "2027-02-20-zea-mays-sala-totem": {
-"titulo": "ZEA Mays",
+"titulo": "Zea Mays",
 "fecha": "2027-02-20",
 "hora": "19:30",
 "sala": "sala-totem",
 "sala_nombre": "Sala Totem",
 "direccion": "Polígono Landazabal, calle 2, 9, Villava",
 "tipo": "directo",
-"imagen": "https://www.salatotem.com/wp-content/uploads/2026/09/ZEA_MAYS_proyector-scaled.jpg",
+"imagen": "https://doc.conciertos.club/doc/c/2027/zeamays_20270220.jpg",
 "visto": "2026-12-26"
 },
 "2027-02-21-clearwater-revival-zentral": {
@@ -3111,6 +3112,17 @@
 "estado": "aplazado",
 "visto": "2026-12-26"
 },
+"2027-01-02-pirineos-gipsy-jazz-band-pirineos-gipsy-jazz-refugio-crapula": {
+"titulo": "Pirineos Gipsy Jazz Band – Pirineos Gipsy Jazz",
+"fecha": "2027-01-02",
+"hora": "19:00",
+"sala": "refugio-crapula",
+"sala_nombre": "El Refugio del Crápula",
+"direccion": "C. de Méndez Núñez, 39",
+"tipo": "directo",
+"imagen": "https://aragonenvivo.com/wp-content/uploads/34f15e368c9a.webp",
+"visto": "2026-12-26"
+},
 "2027-01-02-the-eric-clapton-experience-teatro-esquinas": {
 "titulo": "The Eric Clapton Experience",
 "fecha": "2027-01-02",
@@ -3523,7 +3535,7 @@
 "visto": "2026-12-26"
 },
 "2027-01-15-axolotes-mexicanos-lata-bombillas": {
-"titulo": "Axolotes Mexicanos",
+"titulo": "Axolotes Mexicanos + Aeronave Adolescente",
 "fecha": "2027-01-15",
 "hora": "20:30",
 "sala": "lata-bombillas",
@@ -3532,6 +3544,10 @@
 "precio": 16.5,
 "tipo": "directo",
 "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2022/02/Axolotes-Mexicanos-e1643980678478.jpg",
+"artistas": [
+"Axolotes Mexicanos",
+"Aeronave Adolescente"
+],
 "visto": "2026-12-26"
 },
 "2027-01-15-carino-sala-oasis": {
@@ -5201,6 +5217,18 @@
 "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/04/Paco-Pecado.jpg",
 "visto": "2026-12-26"
 },
+"2027-02-20-disney-journeys-candlelight-acuario-zaragoza": {
+"titulo": "Disney Journeys. Candlelight",
+"fecha": "2027-02-20",
+"hora": "16:30",
+"sala": "acuario-zaragoza",
+"sala_nombre": "Acuario de Zaragoza",
+"direccion": "Expo Zaragoza 2008",
+"precio": 23.0,
+"tipo": "candlelight",
+"imagen": "https://applications-media.feverup.com/image/upload/f_auto,w_550,h_550/fever2/plan/photo/c5dbbea2-2fff-4239-b559-a47c9d1b47cc.jpg",
+"visto": "2026-12-26"
+},
 "2027-02-20-kase-o-pabellon-principe": {
 "titulo": "Kase.O. Gira Camisa de Fuerza 2027",
 "fecha": "2027-02-20",
@@ -5208,8 +5236,9 @@
 "sala": "pabellon-principe",
 "sala_nombre": "Pabellón Príncipe Felipe",
 "direccion": "Av. de Cesáreo Alierta, 120",
+"precio": 49.5,
 "tipo": "directo",
-"imagen": "https://www.zaragoza.es/cont/paginas/actividades/imagen/kaseoh-1.png",
+"imagen": "https://doc.conciertos.club/doc/c/2027/kaseocamis_20270220.jpg",
 "visto": "2026-12-26"
 },
 "2027-02-20-la-frontera-sala-oasis": {
@@ -5220,7 +5249,7 @@
 "sala_nombre": "Sala Oasis",
 "direccion": "C. de Basilio Boggiero, 28",
 "tipo": "directo",
-"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/05/20260509-La-Frontera-Sala-Multiusos-Luis-Lorente-19.jpg",
+"imagen": "https://doc.conciertos.club/doc/c/2027/lafrontera_20270220.jpg",
 "visto": "2026-12-26"
 },
 "2027-02-20-lendakaris-muertos-teatro-esquinas": {
@@ -5231,7 +5260,7 @@
 "sala_nombre": "Teatro de las Esquinas",
 "direccion": "Vía Univérsitas, 30-32",
 "tipo": "directo",
-"imagen": "https://www.teatrodelasesquinas.com/img/image/fotos/3779.png",
+"imagen": "https://conciertos.club/doc/a/2017/a_lendakarismuertos.jpg",
 "visto": "2026-12-26"
 },
 "2027-02-20-los-estanques-rock-blues": {
@@ -5241,8 +5270,9 @@
 "sala": "rock-blues",
 "sala_nombre": "Rock & Blues Café",
 "direccion": "C. del Cuatro de Agosto, 5",
+"precio": 18.0,
 "tipo": "directo",
-"imagen": "https://www.sweetcaroline.app/backoffice/eventos/20-02-2027-LOS-ESTANQUES/foto.jpg",
+"imagen": "https://conciertos.club/doc/a/2024/a_losestanques.jpg",
 "visto": "2026-12-26"
 },
 "2027-02-20-nepal-nepal-lata-bombillas": {
@@ -5252,6 +5282,7 @@
 "sala": "lata-bombillas",
 "sala_nombre": "La Lata de Bombillas",
 "direccion": "C. de Espoz y Mina, 19",
+"precio": 16.5,
 "tipo": "directo",
 "imagen": "https://www.zaragoza.es/cont/paginas/actividades/imagen/ng27nepal1lata_web.png",
 "visto": "2026-12-26"
@@ -5279,6 +5310,18 @@
 "Spino",
 "Cöntraband"
 ],
+"visto": "2026-12-26"
+},
+"2027-02-20-tributo-a-creedence-clearwater-revival-la-casa-del-loco": {
+"titulo": "Tributo a Creedence Clearwater Revival",
+"fecha": "2027-02-20",
+"hora": "20:00",
+"sala": "la-casa-del-loco",
+"sala_nombre": "La Casa del Loco",
+"direccion": "C. Mayor, 10",
+"precio": 29.7,
+"tipo": "tributo",
+"imagen": "https://doc.conciertos.club/doc/c/2027/clearwater_20270220.jpg",
 "visto": "2026-12-26"
 },
 "2027-02-21-ludovico-einaudi-esencial-teatro-esquinas": {
@@ -5460,7 +5503,7 @@
 "direccion": "C. de Sixto Celorrio, 2",
 "precio": 20.0,
 "tipo": "directo",
-"imagen": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/gara-duran-2026.jpg",
+"imagen": "https://salalopez.com/wp-content/uploads/2026/11/GARA-DURAN-INVERFEST-LOPEZ.png",
 "visto": "2026-12-26"
 },
 "2027-02-26-ginebras-sala-oasis": {
@@ -5516,7 +5559,6 @@
 "sala": "sala-oasis",
 "sala_nombre": "Sala Oasis",
 "direccion": "C. de Basilio Boggiero, 28",
-"precio": 24.0,
 "tipo": "directo",
 "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/09/SaveClip.App_799601895_18036331604833164_1508183846929361225_n_896.jpg",
 "visto": "2026-12-26"
@@ -5539,6 +5581,7 @@
 "sala": "auditorio",
 "sala_nombre": "Auditorio de Zaragoza",
 "direccion": "C. de Eduardo Ibarra, 3",
+"precio": 44.0,
 "tipo": "directo",
 "imagen": "https://www.zaragoza.es/cont/paginas/actividades/imagen/rodrigo_cuevas-1.png",
 "visto": "2026-12-26"

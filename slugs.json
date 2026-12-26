@@ -488,6 +488,17 @@
 ]
 }
 ],
+"2027-01-02|refugio-crapula": [
+{
+"slug": "2027-01-02-pirineos-gipsy-jazz-band-pirineos-gipsy-jazz-refugio-crapula",
+"palabras": [
+"band",
+"gipsy",
+"jazz",
+"pirineos"
+]
+}
+],
 "2027-01-02|rock-blues": [
 {
 "slug": "2027-01-02-the-roadhouse-rock-blues",
@@ -845,6 +856,8 @@
 {
 "slug": "2027-01-15-axolotes-mexicanos-lata-bombillas",
 "palabras": [
+"adolescente",
+"aeronave",
 "axolotes",
 "mexicanos"
 ]
@@ -2122,11 +2135,30 @@
 ]
 }
 ],
+"2027-02-20|acuario-zaragoza": [
+{
+"slug": "2027-02-20-disney-journeys-candlelight-acuario-zaragoza",
+"palabras": [
+"disney",
+"journeys"
+]
+}
+],
 "2027-02-20|auditorio": [
 {
 "slug": "2027-02-20-pignoise-auditorio",
 "palabras": [
 "pignoise"
+]
+}
+],
+"2027-02-20|la-casa-del-loco": [
+{
+"slug": "2027-02-20-tributo-a-creedence-clearwater-revival-la-casa-del-loco",
+"palabras": [
+"clearwater",
+"creedence",
+"revival"
 ]
 }
 ],
