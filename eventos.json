@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-26T19:19:39.865111",
+  "actualizado": "2026-12-26T23:17:57.490683",
   "total": 433,
   "eventos": [
     {
@@ -11,12 +11,10 @@
       "imagen": "",
       "descripcion": "",
       "tipo": "directo",
-      "visto": "2026-12-26",
-      "titulo_limpio": "Yuri Ramos. Música Irresistible",
-      "texto": "Cita en Centro Comercial Independencia (El Caracol) el sábado 26 de diciembre a las 12:00: «Yuri Ramos. Música Irresistible». Música en directo por la mañana."
+      "visto": "2026-12-26"
     },
     {
-      "titulo": "Callese Señora (noche)",
+      "titulo": "CALLESE SEÑORA (NOCHE)",
       "fecha": "2026-12-26",
       "hora": "12:30",
       "sala": "Rock & Blues Café",
@@ -25,9 +23,7 @@
       "descripcion": "Grupo tributo a los primeros discos de Siniestro Total.",
       "tipo": "directo",
       "visto": "2026-12-26",
-      "revisado": "2026-12-25",
-      "titulo_limpio": "Callese Señora (noche)",
-      "texto": "«Callese Señora (noche)» llega a Rock & Blues Café el sábado 26 de diciembre a las 12:30. Es un plan por la mañana."
+      "revisado": "2026-12-25"
     },
     {
       "titulo": "Cállese señora. Tributo a Siniestro Total",
@@ -38,9 +34,7 @@
       "imagen": "https://doc.conciertos.club/doc/c/2026/callesesen_20261226.jpg",
       "descripcion": "Versiones/Tributos",
       "tipo": "tributo",
-      "visto": "2026-12-26",
-      "titulo_limpio": "Cállese señora. Tributo a Siniestro Total",
-      "texto": "El sábado 26 de diciembre a las 12:30, Rock & Blues Café acoge «Cállese señora. Tributo a Siniestro Total». Es un plan por la mañana. Es un tributo."
+      "visto": "2026-12-26"
     },
     {
       "titulo": "DESCUBRIENDO A EXTREMODURO",
@@ -51,9 +45,7 @@
       "imagen": "https://aragonenvivo.com/wp-content/uploads/17ae31ed16f3.webp",
       "descripcion": "Rock en familia",
       "tipo": "directo",
-      "visto": "2026-12-26",
-      "titulo_limpio": "Descubriendo a Extremoduro",
-      "texto": "Cita en Teatro de las Esquinas el sábado 26 de diciembre a las 17:00: «Descubriendo a Extremoduro». Música en directo por la tarde."
+      "visto": "2026-12-26"
     },
     {
       "titulo": "Funk Attack, R de Rumba y Pendejo",
@@ -65,9 +57,7 @@
       "descripcion": "Un homenaje a las salas que marcaron nuestra historia. TE DEBO UN BAILE reúne a quienes dieron vida a las salas de música de Zaragoza. Cada edición está dedicada a un espacio que cerró sus puertas y recupera su música, sus recuerdos y las relaciones que nacieron allí. El punto de partida son las aportaciones",
       "tipo": "directo",
       "visto": "2026-12-26",
-      "revisado": "2026-12-26",
-      "titulo_limpio": "Funk Attack, R de Rumba y Pendejo",
-      "texto": "«Funk Attack, R de Rumba y Pendejo» se celebra en Centro Cívico la Almozara el sábado 26 de diciembre a las 17:00. Es un plan por la tarde."
+      "revisado": "2026-12-26"
     },
     {
       "titulo": "Ramiro Vergaz. White Bottom",
@@ -78,9 +68,7 @@
       "imagen": "",
       "descripcion": "",
       "tipo": "directo",
-      "visto": "2026-12-26",
-      "titulo_limpio": "Ramiro Vergaz. White Bottom",
-      "texto": "Cita en Espacio Exterior el sábado 26 de diciembre a las 17:30: «Ramiro Vergaz. White Bottom». Música en directo por la tarde."
+      "visto": "2026-12-26"
     },
     {
       "titulo": "Viki And The Christmas Jazz Band",
@@ -91,9 +79,7 @@
       "imagen": "",
       "descripcion": "",
       "tipo": "directo",
-      "visto": "2026-12-26",
-      "titulo_limpio": "Viki And The Christmas Jazz Band",
-      "texto": "«Viki And The Christmas Jazz Band» se celebra en Apa Ildefonso Manuel Gil del Colegio Pub el sábado 26 de diciembre a las 17:30. Música en directo por la tarde."
+      "visto": "2026-12-26"
     },
     {
       "titulo": "Clásicos Navideños. Candlelight",
@@ -102,12 +88,10 @@
       "sala": "Acuario de Zaragoza",
       "url": "https://conciertos.club/zaragoza/conciertos/132372-clasicos-navidenos-candlelight",
       "imagen": "https://applications-media.feverup.com/image/upload/f_auto,w_550,h_550/fever2/plan/photo/52a3d270-3f95-11f0-8e93-ca060e10daed.jpg",
-      "descripcion": "Clásica · Entradas desde 23 €",
-      "precio": 23.0,
+      "descripcion": "Clásica",
       "tipo": "candlelight",
-      "visto": "2026-12-26",
-      "titulo_limpio": "Clásicos Navideños. Candlelight",
-      "texto": "«Clásicos Navideños. Candlelight» llega a Acuario de Zaragoza el sábado 26 de diciembre a las 18:00. Música en directo por la tarde. Entradas desde 23 €. Es un concierto a la luz de las velas."
+      "precio": 23.0,
+      "visto": "2026-12-26"
     },
     {
       "titulo": "32 Aniversario. Nico X + Santi Almusic",
@@ -122,23 +106,7 @@
         "32 Aniversario. Nico X",
         "Santi Almusic"
       ],
-      "visto": "2026-12-26",
-      "titulo_limpio": "32 Aniversario. Nico X + Santi Almusic",
-      "texto": "«32 Aniversario. Nico X + Santi Almusic» se celebra en Sala Creedence el sábado 26 de diciembre a las 18:00. Es un plan por la tarde."
-    },
-    {
-      "titulo": "Múltipla. Primer pase. 19h",
-      "fecha": "2026-12-26",
-      "hora": "18:30",
-      "sala": "La Lata de Bombillas",
-      "url": "https://conciertos.club/zaragoza/conciertos/130401-multipla",
-      "imagen": "https://doc.conciertos.club/doc/c/2026/multipla_20261226.jpg",
-      "descripcion": "Entradas desde 11,99 €",
-      "precio": 11.99,
-      "tipo": "directo",
-      "visto": "2026-12-26",
-      "titulo_limpio": "Múltipla. Primer pase. 19h",
-      "texto": "Cita en La Lata de Bombillas el sábado 26 de diciembre a las 18:30: «Múltipla. Primer pase. 19h». Música en directo por la tarde. Las entradas cuestan desde 11,99 €."
+      "visto": "2026-12-26"
     },
     {
       "titulo": "Pop del 2000 hasta hoy. Diego Molina.",
@@ -149,9 +117,7 @@
       "imagen": "",
       "descripcion": "",
       "tipo": "directo",
-      "visto": "2026-12-26",
-      "titulo_limpio": "Pop del 2000 hasta hoy. Diego Molina",
-      "texto": "«Pop del 2000 hasta hoy. Diego Molina» llega a Espacio Exterior el sábado 26 de diciembre a las 19:00. Música en directo por la tarde."
+      "visto": "2026-12-26"
     },
     {
       "titulo": "MORRICONE + 100 AÑOS DE CINE. Royal Film Concert Orchestra",
@@ -162,9 +128,7 @@
       "imagen": "https://doc.conciertos.club/doc/c/2026/morriconey10_20261226.jpg",
       "descripcion": "Versiones/Tributos",
       "tipo": "tributo",
-      "visto": "2026-12-26",
-      "titulo_limpio": "MORRICONE + 100 Años de Cine. Royal Film Concert Orchestra",
-      "texto": "«MORRICONE + 100 Años de Cine. Royal Film Concert Orchestra» se celebra en Auditorio de Zaragoza el sábado 26 de diciembre a las 19:30. Música en directo por la tarde. Es un tributo."
+      "visto": "2026-12-26"
     },
     {
       "titulo": "Hueco",
@@ -175,9 +139,7 @@
       "imagen": "https://doc.conciertos.club/doc/c/2026/poster-1798148772.jpg",
       "descripcion": "Urbana/Reggaeton/Trap",
       "tipo": "directo",
-      "visto": "2026-12-26",
-      "titulo_limpio": "Hueco",
-      "texto": "«Hueco» llega a Sala Z el sábado 26 de diciembre a las 19:30. Es un plan por la tarde."
+      "visto": "2026-12-26"
     },
     {
       "titulo": "Tributo a Michael Jackson. Candlelight",
@@ -186,29 +148,36 @@
       "sala": "Acuario de Zaragoza",
       "url": "https://conciertos.club/zaragoza/conciertos/132366-tributo-a-michael-jackson-candlelight",
       "imagen": "https://applications-media.feverup.com/image/upload/f_auto,w_550,h_550/fever2/plan/photo/73893830-1917-11f0-af90-de92939c34e1.jpg",
-      "descripcion": "Versiones/Tributos · Entradas desde 22 €",
-      "precio": 22.0,
+      "descripcion": "Versiones/Tributos",
       "tipo": "candlelight",
+      "visto": "2026-12-26"
+    },
+    {
+      "titulo": "Múltipla. Primer pase. 19h",
+      "fecha": "2026-12-26",
+      "hora": "21:00",
+      "sala": "La Lata de Bombillas",
+      "url": "https://aragonenvivo.com/evento/multipla-3/",
+      "imagen": "https://aragonenvivo.com/wp-content/uploads/f4c1af47f94a.webp",
+      "descripcion": "",
+      "tipo": "directo",
       "visto": "2026-12-26",
-      "titulo_limpio": "Tributo a Michael Jackson. Candlelight",
-      "texto": "Cita en Acuario de Zaragoza el sábado 26 de diciembre a las 20:00: «Tributo a Michael Jackson. Candlelight». Es un plan por la noche. Entradas desde 22 €. Es un concierto a la luz de las velas."
+      "revisado": "2026-12-26"
     },
     {
       "titulo": "La Séptima Farola",
       "fecha": "2026-12-26",
       "hora": "21:00",
       "sala": "La Ley Seca",
-      "url": "https://www.aragonmusical.com/agenda/la-septima-farola-7/",
-      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2023/05/WhatsApp-Image-2026-03-10-at-21.22.48.jpeg",
-      "descripcion": "LA SÉPTIMA FAROLA — ENTRE NOTAS Y SILENCIOS ¡Despedimos el año a lo grande! La Séptima Farola llega a Sala La Ley Seca con su gira «Entre Notas y Silencios» en un concierto muy especial para cerrar el año como se merece: con música, emoción y mucha energía en directo. Una noche para cantar, sentir",
+      "url": "https://conciertos.club/zaragoza/conciertos/130534-la-septima-farola",
+      "imagen": "",
+      "descripcion": "La Séptima Farola. Concierto en La Ley Seca, Zaragoza (Zaragoza) el Sábado 26 de Diciembre de 2026.",
       "tipo": "directo",
       "visto": "2026-12-26",
-      "revisado": "2026-12-25",
-      "titulo_limpio": "La Séptima Farola",
-      "texto": "«La Séptima Farola» se celebra en La Ley Seca el sábado 26 de diciembre a las 21:00. Es un plan por la noche."
+      "revisado": "2026-12-26"
     },
     {
-      "titulo": "Alma Animal",
+      "titulo": "ALMA ANIMAL",
       "fecha": "2026-12-26",
       "hora": "21:30",
       "sala": "La Casa del Loco",
@@ -217,9 +186,7 @@
       "descripcion": "⏰ 21:30h Apertura Puertas ⏰ 22:00h Concierto ENTRADAS LIBRE ALMA ANIMAL PRESENTA SU NUEVO DISCO «TODOLOGÍA» Alma Animal vuelve a casa. El próximo sábado 26 de diciembre de 2026, la formación",
       "tipo": "directo",
       "visto": "2026-12-26",
-      "revisado": "2026-12-14",
-      "titulo_limpio": "Alma Animal",
-      "texto": "Cita en La Casa del Loco el sábado 26 de diciembre a las 21:30: «Alma Animal». Música en directo por la noche."
+      "revisado": "2026-12-14"
     },
     {
       "titulo": "Múltipla. Segundo pase. 22h.",
@@ -231,9 +198,7 @@
       "descripcion": "",
       "tipo": "directo",
       "visto": "2026-12-26",
-      "revisado": "2026-12-22",
-      "titulo_limpio": "Múltipla. Segundo pase. 22h",
-      "texto": "«Múltipla. Segundo pase. 22h» se celebra en La Lata de Bombillas el sábado 26 de diciembre a las 22:00. Es un plan por la noche."
+      "revisado": "2026-12-22"
     },
     {
       "titulo": "Edu Mecanismo",
@@ -244,9 +209,7 @@
       "imagen": "",
       "descripcion": "DJ Set.",
       "tipo": "directo",
-      "visto": "2026-12-26",
-      "titulo_limpio": "Edu Mecanismo",
-      "texto": "Cita en Sala Z el sábado 26 de diciembre a las 23:00: «Edu Mecanismo». Es un plan por la noche."
+      "visto": "2026-12-26"
     },
     {
       "titulo": "Songs Shane Song",
@@ -533,15 +496,15 @@
     {
       "titulo": "Zambomba flamenca",
       "fecha": "2026-12-30",
-      "hora": "12:00",
-      "sala": "Centro Cívico Torrero",
+      "hora": "17:30",
+      "sala": "Espacio Exterior",
       "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317926",
       "imagen": "",
       "descripcion": "Alejandro Monserrat, Josué Barrés y Nacho Estévez El Niño. Zambomba flamenca",
       "tipo": "directo",
       "visto": "2026-12-26",
       "titulo_limpio": "Zambomba flamenca",
-      "texto": "«Zambomba flamenca» se celebra en Centro Cívico Torrero el miércoles 30 de diciembre a las 12:00. Es un plan por la mañana."
+      "texto": "«Zambomba flamenca» se celebra en Espacio Exterior el miércoles 30 de diciembre a las 17:30. Es un plan por la tarde."
     },
     {
       "titulo": "Coral Boayen (Boquiñeni). FEDARCOR.",
@@ -3821,9 +3784,10 @@
       "imagen": "https://www.zaragoza.es/cont/paginas/actividades/imagen/rodrigo_cuevas-1.png",
       "descripcion": "Dicen las buenas lenguas que no hay tres sin cuatro y, así, tras La Romería, nos complace anunciar el advenimiento de La Belleza, la nueva propuesta escénica de Rodrigo Cuevas, la cual apunta hacia donde los sueños y lo bello se funden con lo terrenal. Junto a las virtudes populistas de nuestro showman más irreverente y a sus capacidades de seducción y juego, se unen, esta vez también, los deleites de la palabra, de lo escénico y del humor. Como decíamos no hay tres sin cuatro, y este trabajo es",
       "tipo": "directo",
+      "precio": 44.0,
       "visto": "2026-12-26",
       "titulo_limpio": "Rodrigo Cuevas. Inverfest",
-      "texto": "«Rodrigo Cuevas. Inverfest» se celebra en Auditorio de Zaragoza el sábado 27 de febrero a las 21:00. Música en directo por la noche."
+      "texto": "«Rodrigo Cuevas. Inverfest» se celebra en Auditorio de Zaragoza el sábado 27 de febrero a las 21:00. Música en directo por la noche. Las entradas cuestan desde 44 €."
     },
     {
       "titulo": "Contra El Viento",
@@ -3880,11 +3844,10 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/09/SaveClip.App_799601895_18036331604833164_1508183846929361225_n_896.jpg",
       "descripcion": "Metrika se ha convertido en una de las voces más personales y provocadoras de la nueva escena urbana española. Con un universo propio donde conviven el trap, el reguetón, la estética oscura y una actitud abiertamente punk, la artista castellonense llega con La Orden, su nueva etapa musical. Un directo intenso, irreverente y sin filtros",
       "tipo": "directo",
-      "precio": 24.0,
       "visto": "2026-12-26",
       "revisado": "2026-12-11",
       "titulo_limpio": "Metrika",
-      "texto": "«Metrika» llega a Sala Oasis el sábado 27 de febrero a las 22:00. Música en directo por la noche. Entradas desde 24 €."
+      "texto": "«Metrika» llega a Sala Oasis el sábado 27 de febrero a las 22:00. Música en directo por la noche."
     },
     {
       "titulo": "Grupo Enigma",
@@ -3966,11 +3929,10 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/09/Balkan-Paradise-Orchestra-e1788975661563.avif",
       "descripcion": "🌟 ¡Balkan Paradise Orchestra llega hasta Zaragoza con nueva gira! Qué vas a disfrutar 🎤 Un directo de Balkan Paradise Orchestra en Zaragoza 👉 Un concierto lleno de energía y emoción 🎵 Una noche única en una de las mejores salas de la ciudad Información 📅 Fecha: 4 de marzo de 2027 🕐 Horario: -",
       "tipo": "directo",
-      "precio": 18.0,
       "visto": "2026-12-26",
       "revisado": "2026-12-11",
       "titulo_limpio": "Balkan Paradise Orchestra",
-      "texto": "«Balkan Paradise Orchestra» se celebra en Sala López el jueves 4 de marzo a las 20:30. Música en directo por la noche. Entradas desde 18 €."
+      "texto": "«Balkan Paradise Orchestra» se celebra en Sala López el jueves 4 de marzo a las 20:30. Música en directo por la noche."
     },
     {
       "titulo": "Leif De Leeuw Band",
@@ -5464,10 +5426,11 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2024/06/20240608-EBS-04-El-Kanka-Luis-Lorente-79.jpg",
       "descripcion": "El Kanka regresa a los escenarios con La Calma, una propuesta que mantiene intacta su particular forma de entender la música. El cantautor malagueño combina poesía, humor y sensibilidad con melodías que fusionan diferentes estilos. Un directo cercano y vitalista, repleto de canciones que invitan a sonreír, emocionarse y disfrutar de las pequeñas cosas de",
       "tipo": "directo",
+      "precio": 38.5,
       "visto": "2026-12-26",
       "revisado": "2026-12-12",
       "titulo_limpio": "El Kanka",
-      "texto": "«El Kanka» llega a Sala Oasis el viernes 30 de abril a las 22:00. Es un plan por la noche."
+      "texto": "«El Kanka» llega a Sala Oasis el viernes 30 de abril a las 22:00. Es un plan por la noche. Las entradas cuestan desde 38,50 €."
     },
     {
       "titulo": "DIEGO RAMOS. HOMENAJE A JULIO IGLESIAS.",
@@ -5762,10 +5725,11 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2017/12/Los-Punsetes.jpg",
       "descripcion": "Los Punsetes llegan a Zaragoza con su inconfundible mezcla de indie rock, ironía y letras afiladas. Una de las bandas más singulares de la escena independiente española, reconocida por su sonido directo, sus guitarras contundentes y unas canciones que combinan humor ácido, crítica social y actitud desenfadada. Con su particular personalidad sobre el escenario y",
       "tipo": "directo",
+      "precio": 20.0,
       "visto": "2026-12-26",
       "revisado": "2026-12-20",
       "titulo_limpio": "Los Punsetes",
-      "texto": "Cita en Sala Oasis el viernes 21 de mayo a las 22:00: «Los Punsetes». Es un plan por la noche."
+      "texto": "Cita en Sala Oasis el viernes 21 de mayo a las 22:00: «Los Punsetes». Es un plan por la noche. Las entradas cuestan desde 20 €."
     },
     {
       "titulo": "Ópera: «La Traviata» de Verdi",
@@ -6197,7 +6161,7 @@
       "vacia_desde": ""
     },
     "Rock & Blues Café": {
-      "n": 73,
+      "n": 71,
       "error": "",
       "ultimo_ok": "2026-12-26",
       "vacia_desde": ""
@@ -6209,7 +6173,7 @@
       "vacia_desde": ""
     },
     "Auditorio Zaragoza": {
-      "n": 80,
+      "n": 79,
       "error": "",
       "ultimo_ok": "2026-12-26",
       "vacia_desde": ""
@@ -6233,7 +6197,7 @@
       "vacia_desde": ""
     },
     "Aragón Musical": {
-      "n": 336,
+      "n": 331,
       "error": "",
       "ultimo_ok": "2026-12-26",
       "vacia_desde": ""
@@ -6263,7 +6227,7 @@
       "vacia_desde": ""
     },
     "La Ganzua": {
-      "n": 23,
+      "n": 22,
       "error": "",
       "ultimo_ok": "2026-12-26",
       "vacia_desde": ""
@@ -6281,7 +6245,7 @@
       "vacia_desde": ""
     },
     "Ayuntamiento ZGZ": {
-      "n": 106,
+      "n": 97,
       "error": "",
       "ultimo_ok": "2026-12-26",
       "vacia_desde": ""

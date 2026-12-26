@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-26T19:20:00.445914",
+  "actualizado": "2026-12-26T23:18:18.316741",
   "total": 130,
   "eventos": [
     {
@@ -9,12 +9,10 @@
       "sala": "Sala Totem",
       "url": "https://conciertos.club/navarra-pamplona-iruna/conciertos/128443-martin",
       "imagen": "https://doc.conciertos.club/doc/c/2026/martinnmc_20261226.jpg",
-      "descripcion": "Pop-rock/Indie · Entradas desde 26 €",
-      "precio": 26.0,
+      "descripcion": "Pop-rock/Indie",
       "tipo": "directo",
-      "visto": "2026-12-26",
-      "titulo_limpio": "Martín",
-      "texto": "Cita en Sala Totem el sábado 26 de diciembre a las 20:00: «Martín». Es un plan por la noche. Las entradas cuestan desde 26 €."
+      "precio": 26.0,
+      "visto": "2026-12-26"
     },
     {
       "titulo": "Luz Casal",
@@ -23,12 +21,9 @@
       "sala": "Baluarte",
       "url": "https://conciertos.club/navarra-pamplona-iruna/conciertos/128454-luz-casal",
       "imagen": "https://doc.conciertos.club/doc/c/2026/luzcasalme_20261226.jpg",
-      "descripcion": "Pop-rock/Indie · Entradas desde 75 €",
-      "precio": 75.0,
+      "descripcion": "Pop-rock/Indie",
       "tipo": "directo",
-      "visto": "2026-12-26",
-      "titulo_limpio": "Luz Casal",
-      "texto": "«Luz Casal» llega a Baluarte el sábado 26 de diciembre a las 20:00. Es un plan por la noche. Las entradas cuestan desde 75 €."
+      "visto": "2026-12-26"
     },
     {
       "titulo": "Pantxoa ETA Peio",
