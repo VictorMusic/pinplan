@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-26T16:47:45.543746",
-  "total": 432,
+  "actualizado": "2026-12-26T19:19:39.865111",
+  "total": 433,
   "eventos": [
     {
       "titulo": "Yuri Ramos. Música Irresistible.",
@@ -43,7 +43,7 @@
       "texto": "El sábado 26 de diciembre a las 12:30, Rock & Blues Café acoge «Cállese señora. Tributo a Siniestro Total». Es un plan por la mañana. Es un tributo."
     },
     {
-      "titulo": "Descubriendo a Extremoduro",
+      "titulo": "DESCUBRIENDO A EXTREMODURO",
       "fecha": "2026-12-26",
       "hora": "17:00",
       "sala": "Teatro de las Esquinas",
@@ -3670,13 +3670,12 @@
       "fecha": "2027-02-26",
       "hora": "20:00",
       "sala": "Sala López",
-      "url": "https://www.laganzua.net/conciertos/gara-duran-zaragoza-1018139",
-      "imagen": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/gara-duran-2026.jpg",
-      "descripcion": "Gara Durán dará un concierto en Zaragoza el 26 de febrero de 2027 en Sala López. Entradas disponibles desde 20 € euros para este concierto de Indie Pop. Consulta toda la información de la gira, horarios y compra de entradas.",
+      "url": "https://inverfest.com/events/gara-duran-3/",
+      "imagen": "https://salalopez.com/wp-content/uploads/2026/11/GARA-DURAN-INVERFEST-LOPEZ.png",
+      "descripcion": "",
       "precio": 20.0,
       "tipo": "directo",
       "visto": "2026-12-26",
-      "revisado": "2026-12-26",
       "titulo_limpio": "Gara Durán",
       "texto": "«Gara Durán» se celebra en Sala López el viernes 26 de febrero a las 20:00. Es un plan por la noche. Las entradas cuestan desde 20 €."
     },
@@ -3881,10 +3880,11 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/09/SaveClip.App_799601895_18036331604833164_1508183846929361225_n_896.jpg",
       "descripcion": "Metrika se ha convertido en una de las voces más personales y provocadoras de la nueva escena urbana española. Con un universo propio donde conviven el trap, el reguetón, la estética oscura y una actitud abiertamente punk, la artista castellonense llega con La Orden, su nueva etapa musical. Un directo intenso, irreverente y sin filtros",
       "tipo": "directo",
+      "precio": 24.0,
       "visto": "2026-12-26",
       "revisado": "2026-12-11",
       "titulo_limpio": "Metrika",
-      "texto": "«Metrika» llega a Sala Oasis el sábado 27 de febrero a las 22:00. Música en directo por la noche."
+      "texto": "«Metrika» llega a Sala Oasis el sábado 27 de febrero a las 22:00. Música en directo por la noche. Entradas desde 24 €."
     },
     {
       "titulo": "Grupo Enigma",
@@ -3966,10 +3966,11 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/09/Balkan-Paradise-Orchestra-e1788975661563.avif",
       "descripcion": "🌟 ¡Balkan Paradise Orchestra llega hasta Zaragoza con nueva gira! Qué vas a disfrutar 🎤 Un directo de Balkan Paradise Orchestra en Zaragoza 👉 Un concierto lleno de energía y emoción 🎵 Una noche única en una de las mejores salas de la ciudad Información 📅 Fecha: 4 de marzo de 2027 🕐 Horario: -",
       "tipo": "directo",
+      "precio": 18.0,
       "visto": "2026-12-26",
       "revisado": "2026-12-11",
       "titulo_limpio": "Balkan Paradise Orchestra",
-      "texto": "«Balkan Paradise Orchestra» se celebra en Sala López el jueves 4 de marzo a las 20:30. Música en directo por la noche."
+      "texto": "«Balkan Paradise Orchestra» se celebra en Sala López el jueves 4 de marzo a las 20:30. Música en directo por la noche. Entradas desde 18 €."
     },
     {
       "titulo": "Leif De Leeuw Band",
@@ -5428,6 +5429,19 @@
       "texto": "«Juan Pardo & Larisa Tedtoeva» se celebra en Auditorio de Zaragoza el jueves 29 de abril a las 19:30. Música en directo por la tarde."
     },
     {
+      "titulo": "Ariel ROT",
+      "fecha": "2027-04-29",
+      "hora": "21:00",
+      "sala": "Teatro de las Esquinas",
+      "url": "https://www.teatrodelasesquinas.com/es/programacion/c/970-ariel-rot.html",
+      "imagen": "https://www.teatrodelasesquinas.com/img/image/fotos/3946.png",
+      "descripcion": "Vals de los recuerdos - 50 Aniversario",
+      "tipo": "directo",
+      "visto": "2026-12-26",
+      "titulo_limpio": "Ariel ROT",
+      "texto": "«Ariel ROT» se celebra en Teatro de las Esquinas el jueves 29 de abril a las 21:00. Es un plan por la noche."
+    },
+    {
       "titulo": "Nerve Agent",
       "fecha": "2027-04-30",
       "hora": "21:30",
@@ -5450,11 +5464,10 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2024/06/20240608-EBS-04-El-Kanka-Luis-Lorente-79.jpg",
       "descripcion": "El Kanka regresa a los escenarios con La Calma, una propuesta que mantiene intacta su particular forma de entender la música. El cantautor malagueño combina poesía, humor y sensibilidad con melodías que fusionan diferentes estilos. Un directo cercano y vitalista, repleto de canciones que invitan a sonreír, emocionarse y disfrutar de las pequeñas cosas de",
       "tipo": "directo",
-      "precio": 38.5,
       "visto": "2026-12-26",
       "revisado": "2026-12-12",
       "titulo_limpio": "El Kanka",
-      "texto": "«El Kanka» llega a Sala Oasis el viernes 30 de abril a las 22:00. Es un plan por la noche. Las entradas cuestan desde 38,50 €."
+      "texto": "«El Kanka» llega a Sala Oasis el viernes 30 de abril a las 22:00. Es un plan por la noche."
     },
     {
       "titulo": "DIEGO RAMOS. HOMENAJE A JULIO IGLESIAS.",
@@ -6232,7 +6245,7 @@
       "vacia_desde": ""
     },
     "Green Heart": {
-      "n": 4,
+      "n": 5,
       "error": "",
       "ultimo_ok": "2026-12-26",
       "vacia_desde": ""
@@ -6250,7 +6263,7 @@
       "vacia_desde": ""
     },
     "La Ganzua": {
-      "n": 22,
+      "n": 23,
       "error": "",
       "ultimo_ok": "2026-12-26",
       "vacia_desde": ""
