@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-27T19:30:08.390352",
+  "actualizado": "2026-12-27T23:26:43.109758",
   "total": 419,
   "eventos": [
     {
@@ -11,9 +11,7 @@
       "imagen": "",
       "descripcion": "Homenaje a Shane MacGowan.",
       "tipo": "tributo",
-      "visto": "2026-12-27",
-      "titulo_limpio": "Songs Shane Song",
-      "texto": "«Songs Shane Song» se celebra en Zaragoza el domingo 27 de diciembre a las 13:00. La sala está por confirmar. Es un plan por la mañana. Es un tributo."
+      "visto": "2026-12-27"
     },
     {
       "titulo": "Lo Mejor de Ludovico Einaudi. Candlelight",
@@ -22,25 +20,21 @@
       "sala": "Acuario de Zaragoza",
       "url": "https://conciertos.club/zaragoza/conciertos/132365-lo-mejor-de-ludovico-einaudi-candlelight",
       "imagen": "https://applications-media.feverup.com/image/upload/f_auto,w_550,h_550/fever2/plan/photo/e03b23d8-1a9a-11f0-beec-c2689c0ee367.jpg",
-      "descripcion": "Versiones/Tributos · Entradas desde 23 €",
-      "precio": 23.0,
+      "descripcion": "Versiones/Tributos",
       "tipo": "candlelight",
-      "visto": "2026-12-27",
-      "titulo_limpio": "Lo Mejor de Ludovico Einaudi. Candlelight",
-      "texto": "«Lo Mejor de Ludovico Einaudi. Candlelight» se celebra en Acuario de Zaragoza el domingo 27 de diciembre a las 18:00. Es un plan por la tarde. Entradas desde 23 €. Es un concierto a la luz de las velas."
+      "visto": "2026-12-27"
     },
     {
       "titulo": "Gran Concierto de Año Nuevo 2027 de Zaragoza",
       "fecha": "2026-12-27",
       "hora": "19:00",
       "sala": "Auditorio de Zaragoza",
-      "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317016",
-      "imagen": "https://www.zaragoza.es/cont/paginas/actividades/imagen/concierto_ano_nuevo_2027_2048x1152.png",
-      "descripcion": "Orquesta Sinfónica Ciudad de Zaragoza Laura Pérez Soria, directora invitada Eduardo Aladrén, tenor Estudio de Danza María de Ávila El Gran Concierto de Año Nuevo se ha consolidado como una de las tradiciones musicales y culturales más arraigadas de la Navidad aragonesa. Desde hace ya quince años, Zaragoza se une a la celebración de las grandes capitales musicales como Viena, Venecia o Berlín, ofreciendo una producción de primer nivel diseñada tanto para el público melómano como para el disfrute",
+      "url": "https://auditoriozaragoza.com/programacion/gran-concierto-de-ano-nuevo-2027-de-zaragoza/",
+      "imagen": "https://auditoriozaragoza.com/wp-content/uploads/2026/06/Concierto-ano-nuevo-2027-scaled-wpv_400x400_center_center.jpg",
+      "descripcion": "Orquesta Sinfónica Ciudad de Zaragoza Laura Pérez Soria, directora invitada Eduardo Aladrén, tenor Estudio de Danza María de Ávila El Gran Concierto de Año Nuevo se ha consolidado como una de las tradiciones musicales y culturales más arraigadas de la Navidad aragonesa. Desde hace ya quince años, Zaragoza...",
       "tipo": "clasica",
       "visto": "2026-12-27",
-      "titulo_limpio": "Gran Concierto de Año Nuevo 2027 de Zaragoza",
-      "texto": "Cita en Auditorio de Zaragoza el domingo 27 de diciembre a las 19:00: «Gran Concierto de Año Nuevo 2027 de Zaragoza». Es un plan por la tarde. Es música clásica."
+      "revisado": "2026-12-27"
     },
     {
       "titulo": "Tote. El Entreverao.",
@@ -51,9 +45,7 @@
       "imagen": "",
       "descripcion": "",
       "tipo": "directo",
-      "visto": "2026-12-27",
-      "titulo_limpio": "Tote. El Entreverao",
-      "texto": "«Tote. El Entreverao» se celebra en Espacio Exterior el domingo 27 de diciembre a las 19:00. Música en directo por la tarde."
+      "visto": "2026-12-27"
     },
     {
       "titulo": "Carlos Núñez",
@@ -62,15 +54,12 @@
       "sala": "Teatro de las Esquinas",
       "url": "https://conciertos.club/zaragoza/conciertos/123999-carlos-nunez",
       "imagen": "https://conciertos.club/doc/a/2017/a_carlosnunez.jpg",
-      "descripcion": "Folk · Entradas desde 25 €",
-      "precio": 25.0,
-      "tipo": "clasica",
-      "visto": "2026-12-27",
-      "titulo_limpio": "Carlos Núñez",
-      "texto": "«Carlos Núñez» llega a Teatro de las Esquinas el domingo 27 de diciembre a las 19:30. Música en directo por la tarde. Las entradas cuestan desde 25 €. Es música clásica."
+      "descripcion": "Folk",
+      "tipo": "directo",
+      "visto": "2026-12-27"
     },
     {
-      "titulo": "Jazz & Jam Vol VII",
+      "titulo": "JAZZ & JAM VOL VII",
       "fecha": "2026-12-27",
       "hora": "20:00",
       "sala": "Rock & Blues Café",
@@ -78,11 +67,8 @@
       "imagen": "https://aragonenvivo.com/wp-content/uploads/e30cc7ad7327.webp",
       "descripcion": "El trompetista Álvaro Ocón y el saxofonista y flautista Dani Miguel representan una nueva generación del jazz aragonés con proyección internacional. Sus trayectorias confluyen en el Jazzcampus de",
       "tipo": "jam",
-      "precio": 0.0,
       "visto": "2026-12-27",
-      "revisado": "2026-12-25",
-      "titulo_limpio": "Jazz & Jam Vol VII",
-      "texto": "El domingo 27 de diciembre a las 20:00, Rock & Blues Café acoge «Jazz & Jam Vol VII». Es un plan por la noche. Se puede ir sin pagar entrada. Es una jam session abierta."
+      "revisado": "2026-12-25"
     },
     {
       "titulo": "Exhibición de cante",
@@ -111,17 +97,17 @@
       "texto": "«Concierto de Navidad en San Pablo» se celebra en Iglesia de San Pablo el lunes 28 de diciembre a las 18:00. Música en directo por la tarde. Es música clásica."
     },
     {
-      "titulo": "Navidad Contigo. B Vocal",
+      "titulo": "Vexilla Regis. FEDARCOR.",
       "fecha": "2026-12-28",
       "hora": "19:00",
-      "sala": "Caja Rural de Aragón",
-      "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317290",
-      "imagen": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027v-28.png",
-      "descripcion": "B Vocal.",
+      "sala": "Espacio Exterior",
+      "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317138",
+      "imagen": "",
+      "descripcion": "",
       "tipo": "directo",
       "visto": "2026-12-27",
-      "titulo_limpio": "Navidad Contigo. B Vocal",
-      "texto": "El lunes 28 de diciembre a las 19:00, Caja Rural de Aragón acoge «Navidad Contigo. B Vocal». Música en directo por la tarde."
+      "titulo_limpio": "Vexilla Regis. FEDARCOR",
+      "texto": "El lunes 28 de diciembre a las 19:00, Espacio Exterior acoge «Vexilla Regis. FEDARCOR». Música en directo por la tarde."
     },
     {
       "titulo": "CONCIERTO VERSIONES IMPOSIBLES. Melus & Velilla",
@@ -137,17 +123,17 @@
       "texto": "Cita en Biblioteca Pública de Casetas el lunes 28 de diciembre a las 19:00: «Concierto Versiones Imposibles. Melus & Velilla». Es un plan por la tarde."
     },
     {
-      "titulo": "Vexilla Regis. FEDARCOR.",
+      "titulo": "Navidad Contigo. B Vocal",
       "fecha": "2026-12-28",
       "hora": "19:00",
-      "sala": "Espacio Exterior",
-      "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317138",
-      "imagen": "",
-      "descripcion": "",
+      "sala": "Caja Rural de Aragón",
+      "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317290",
+      "imagen": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027v-28.png",
+      "descripcion": "B Vocal.",
       "tipo": "directo",
       "visto": "2026-12-27",
-      "titulo_limpio": "Vexilla Regis. FEDARCOR",
-      "texto": "El lunes 28 de diciembre a las 19:00, Espacio Exterior acoge «Vexilla Regis. FEDARCOR». Música en directo por la tarde."
+      "titulo_limpio": "Navidad Contigo. B Vocal",
+      "texto": "El lunes 28 de diciembre a las 19:00, Caja Rural de Aragón acoge «Navidad Contigo. B Vocal». Música en directo por la tarde."
     },
     {
       "titulo": "ESENZIA: 10 AÑOS DE HISTORIA",
@@ -3616,9 +3602,10 @@
       "imagen": "https://www.zaragoza.es/cont/paginas/actividades/imagen/rodrigo_cuevas-1.png",
       "descripcion": "Dicen las buenas lenguas que no hay tres sin cuatro y, así, tras La Romería, nos complace anunciar el advenimiento de La Belleza, la nueva propuesta escénica de Rodrigo Cuevas, la cual apunta hacia donde los sueños y lo bello se funden con lo terrenal. Junto a las virtudes populistas de nuestro showman más irreverente y a sus capacidades de seducción y juego, se unen, esta vez también, los deleites de la palabra, de lo escénico y del humor. Como decíamos no hay tres sin cuatro, y este trabajo es",
       "tipo": "directo",
+      "precio": 44.0,
       "visto": "2026-12-27",
       "titulo_limpio": "Rodrigo Cuevas. Inverfest",
-      "texto": "«Rodrigo Cuevas. Inverfest» se celebra en Auditorio de Zaragoza el sábado 27 de febrero a las 21:00. Música en directo por la noche."
+      "texto": "«Rodrigo Cuevas. Inverfest» se celebra en Auditorio de Zaragoza el sábado 27 de febrero a las 21:00. Música en directo por la noche. Las entradas cuestan desde 44 €."
     },
     {
       "titulo": "Contra El Viento",
@@ -3760,11 +3747,10 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/09/Balkan-Paradise-Orchestra-e1788975661563.avif",
       "descripcion": "🌟 ¡Balkan Paradise Orchestra llega hasta Zaragoza con nueva gira! Qué vas a disfrutar 🎤 Un directo de Balkan Paradise Orchestra en Zaragoza 👉 Un concierto lleno de energía y emoción 🎵 Una noche única en una de las mejores salas de la ciudad Información 📅 Fecha: 4 de marzo de 2027 🕐 Horario: -",
       "tipo": "directo",
-      "precio": 18.0,
       "visto": "2026-12-27",
       "revisado": "2026-12-11",
       "titulo_limpio": "Balkan Paradise Orchestra",
-      "texto": "«Balkan Paradise Orchestra» se celebra en Sala López el jueves 4 de marzo a las 20:30. Música en directo por la noche. Entradas desde 18 €."
+      "texto": "«Balkan Paradise Orchestra» se celebra en Sala López el jueves 4 de marzo a las 20:30. Música en directo por la noche."
     },
     {
       "titulo": "Leif De Leeuw Band",
@@ -4493,11 +4479,10 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/02/Barry-B.-Sala-Lopez-de-Zaragoza-20226.-Foto-de-Alejandro-Meavilla-para-Aragon-Musical-98.jpg",
       "descripcion": "Segunda Fecha. Barry B llega a Zaragoza con una nueva fecha tras agotar las entradas de su primer concierto en la ciudad. El artista presentará su particular universo musical, que combina pop, guitarras y electrónica. Con temas como Silverado, No pega igual y Una vida en llamas, Barry B continúa explorando nuevos sonidos y emociones",
       "tipo": "directo",
-      "precio": 28.0,
       "visto": "2026-12-27",
       "revisado": "2026-12-11",
       "titulo_limpio": "Barry B",
-      "texto": "«Barry B» se celebra en Sala Oasis el miércoles 31 de marzo a las 22:00. Música en directo por la noche. Entradas desde 28 €."
+      "texto": "«Barry B» se celebra en Sala Oasis el miércoles 31 de marzo a las 22:00. Música en directo por la noche."
     },
     {
       "titulo": "Barry B",
@@ -6005,7 +5990,7 @@
       "vacia_desde": ""
     },
     "Rock & Blues Café": {
-      "n": 71,
+      "n": 70,
       "error": "",
       "ultimo_ok": "2026-12-27",
       "vacia_desde": ""
@@ -6041,7 +6026,7 @@
       "vacia_desde": ""
     },
     "Aragón Musical": {
-      "n": 330,
+      "n": 327,
       "error": "",
       "ultimo_ok": "2026-12-27",
       "vacia_desde": ""
@@ -6089,7 +6074,7 @@
       "vacia_desde": ""
     },
     "Ayuntamiento ZGZ": {
-      "n": 96,
+      "n": 91,
       "error": "",
       "ultimo_ok": "2026-12-27",
       "vacia_desde": ""
