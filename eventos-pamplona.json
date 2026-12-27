@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-27T14:16:10.811441",
+  "actualizado": "2026-12-27T17:18:03.762242",
   "total": 129,
   "eventos": [
     {
@@ -1012,17 +1012,16 @@
     {
       "titulo": "Tributo a Creedence Clearwater Revival",
       "fecha": "2027-02-21",
-      "hora": "19:30",
+      "hora": "20:00",
       "sala": "Zentral",
-      "url": "https://www.zentralpamplona.com/es/agenda/clearwater-revival",
-      "imagen": "https://www.zentralpamplona.com/sites/default/files/styles/events_home_list/public/2026-11/BANNERS%20%281920%20X%201080px%29%20%2811%29.jpg?itok=BfCc7QGX",
-      "descripcion": "La Banda Nº 1 del mundo tributo a Creedence Clearwater Revival - Con músicos de The Animals, Paul Kossof (Free), Danny Lane (Small Faces) y uno de ellos ha estado en nuestro país en la última gira de FM.",
+      "url": "https://conciertos.club/navarra-pamplona-iruna/conciertos/121082-tributo-a-creedence-clearwater-revival",
+      "imagen": "https://doc.conciertos.club/doc/c/2027/clearwater_20270221.jpg",
+      "descripcion": "Versiones/Tributos · Entradas desde 29,70 €",
+      "precio": 29.7,
       "tipo": "tributo",
       "visto": "2026-12-27",
-      "revisado": "2026-12-14",
       "titulo_limpio": "Tributo a Creedence Clearwater Revival",
-      "texto": "«Tributo a Creedence Clearwater Revival» se celebra en Zentral el domingo 21 de febrero a las 19:30. Música en directo por la tarde. Las entradas cuestan desde 29,70 €. Es un tributo.",
-      "precio": 29.7
+      "texto": "«Tributo a Creedence Clearwater Revival» se celebra en Zentral el domingo 21 de febrero a las 20:00. Música en directo por la noche. Las entradas cuestan desde 29,70 €. Es un tributo."
     },
     {
       "titulo": "Orquesta Sinfónica de Navarra",

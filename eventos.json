@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-27T14:15:49.424345",
+  "actualizado": "2026-12-27T17:17:41.490393",
   "total": 418,
   "eventos": [
     {
@@ -3557,10 +3557,11 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2024/10/Ginebras.png",
       "descripcion": "Ginebras aterriza en Oasis Zaragoza con su gira “Donde nada es para tanto”, para convertir la noche en una fiesta de principio a fin.",
       "tipo": "directo",
+      "precio": 27.5,
       "visto": "2026-12-27",
       "revisado": "2026-12-11",
       "titulo_limpio": "Ginebras",
-      "texto": "«Ginebras» se celebra en Sala Oasis el viernes 26 de febrero a las 21:00. Música en directo por la noche."
+      "texto": "«Ginebras» se celebra en Sala Oasis el viernes 26 de febrero a las 21:00. Música en directo por la noche. Las entradas cuestan desde 27,50 €."
     },
     {
       "titulo": "Bihotza",
@@ -3761,10 +3762,11 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/09/Balkan-Paradise-Orchestra-e1788975661563.avif",
       "descripcion": "🌟 ¡Balkan Paradise Orchestra llega hasta Zaragoza con nueva gira! Qué vas a disfrutar 🎤 Un directo de Balkan Paradise Orchestra en Zaragoza 👉 Un concierto lleno de energía y emoción 🎵 Una noche única en una de las mejores salas de la ciudad Información 📅 Fecha: 4 de marzo de 2027 🕐 Horario: -",
       "tipo": "directo",
+      "precio": 18.0,
       "visto": "2026-12-27",
       "revisado": "2026-12-11",
       "titulo_limpio": "Balkan Paradise Orchestra",
-      "texto": "«Balkan Paradise Orchestra» se celebra en Sala López el jueves 4 de marzo a las 20:30. Música en directo por la noche."
+      "texto": "«Balkan Paradise Orchestra» se celebra en Sala López el jueves 4 de marzo a las 20:30. Música en directo por la noche. Entradas desde 18 €."
     },
     {
       "titulo": "Leif De Leeuw Band",
@@ -3905,10 +3907,11 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2022/08/Anabel-Lee-Luis-Lorente-15.jpg",
       "descripcion": "El cuarteto formado por Víctor, Perdi, Jordi y Vio vuelve a subirse a los escenarios para presentar su tercer álbum, \"Todas las vidas\", un nuevo disco en el que el grupo se ha acercado más a un pop luminoso, sin perder su esencia punk rock. Así lo demuestran canciones como \"Ven a jugar\", \"Harto de",
       "tipo": "directo",
+      "precio": 17.61,
       "visto": "2026-12-27",
       "revisado": "2026-12-20",
       "titulo_limpio": "Anabel Lee",
-      "texto": "«Anabel Lee» llega a La Lata de Bombillas el sábado 6 de marzo a las 20:30. Música en directo por la noche."
+      "texto": "«Anabel Lee» llega a La Lata de Bombillas el sábado 6 de marzo a las 20:30. Música en directo por la noche. Las entradas cuestan desde 17,61 €."
     },
     {
       "titulo": "Jodie Cash",
@@ -5244,11 +5247,10 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/10/na.avif",
       "descripcion": "Activos desde 2015, Nerve Agent ha recorrido salas y escenarios de todo el territorio nacional en varias extensas giras, consolidando una identidad propia dentro de la nueva ola que fusiona punk, rock y electrónica en España. Sus letras, atravesadas por referencias a su contexto geográfico y cultural, capturan la frustración y las inquietudes de una",
       "tipo": "directo",
-      "precio": 19.8,
       "visto": "2026-12-27",
       "revisado": "2026-12-12",
       "titulo_limpio": "Nerve Agent",
-      "texto": "«Nerve Agent» se celebra en La Casa del Loco el viernes 30 de abril a las 21:30. Es un plan por la noche. Entradas desde 19,80 €."
+      "texto": "«Nerve Agent» se celebra en La Casa del Loco el viernes 30 de abril a las 21:30. Es un plan por la noche."
     },
     {
       "titulo": "El Kanka",
@@ -5259,11 +5261,10 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2024/06/20240608-EBS-04-El-Kanka-Luis-Lorente-79.jpg",
       "descripcion": "El Kanka regresa a los escenarios con La Calma, una propuesta que mantiene intacta su particular forma de entender la música. El cantautor malagueño combina poesía, humor y sensibilidad con melodías que fusionan diferentes estilos. Un directo cercano y vitalista, repleto de canciones que invitan a sonreír, emocionarse y disfrutar de las pequeñas cosas de",
       "tipo": "directo",
-      "precio": 38.5,
       "visto": "2026-12-27",
       "revisado": "2026-12-12",
       "titulo_limpio": "El Kanka",
-      "texto": "«El Kanka» llega a Sala Oasis el viernes 30 de abril a las 22:00. Es un plan por la noche. Las entradas cuestan desde 38,50 €."
+      "texto": "«El Kanka» llega a Sala Oasis el viernes 30 de abril a las 22:00. Es un plan por la noche."
     },
     {
       "titulo": "DIEGO RAMOS. HOMENAJE A JULIO IGLESIAS.",
@@ -6029,7 +6030,7 @@
       "vacia_desde": ""
     },
     "Aragón Musical": {
-      "n": 331,
+      "n": 330,
       "error": "",
       "ultimo_ok": "2026-12-27",
       "vacia_desde": ""
@@ -6041,7 +6042,7 @@
       "vacia_desde": ""
     },
     "Green Heart": {
-      "n": 5,
+      "n": 4,
       "error": "",
       "ultimo_ok": "2026-12-27",
       "vacia_desde": ""

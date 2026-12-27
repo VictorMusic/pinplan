@@ -1037,13 +1037,13 @@
 "2027-02-21-clearwater-revival-zentral": {
 "titulo": "Tributo a Creedence Clearwater Revival",
 "fecha": "2027-02-21",
-"hora": "19:30",
+"hora": "20:00",
 "sala": "zentral",
 "sala_nombre": "Zentral",
 "direccion": "Burguen plaza, Pamplona",
 "precio": 29.7,
 "tipo": "tributo",
-"imagen": "https://www.zentralpamplona.com/sites/default/files/styles/events_home_list/public/2026-11/BANNERS%20%281920%20X%201080px%29%20%2811%29.jpg?itok=BfCc7QGX",
+"imagen": "https://doc.conciertos.club/doc/c/2027/clearwater_20270221.jpg",
 "visto": "2026-12-27"
 },
 "2027-02-25-orquesta-sinfonica-de-navarra-baluarte": {
@@ -5559,6 +5559,7 @@
 "sala": "sala-oasis",
 "sala_nombre": "Sala Oasis",
 "direccion": "C. de Basilio Boggiero, 28",
+"precio": 27.5,
 "tipo": "directo",
 "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2024/10/Ginebras.png",
 "visto": "2026-12-27"
@@ -5712,6 +5713,7 @@
 "sala": "sala-lopez",
 "sala_nombre": "Sala López",
 "direccion": "C. de Sixto Celorrio, 2",
+"precio": 18.0,
 "tipo": "directo",
 "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/09/Balkan-Paradise-Orchestra-e1788975661563.avif",
 "visto": "2026-12-27"
@@ -5804,6 +5806,7 @@
 "sala": "lata-bombillas",
 "sala_nombre": "La Lata de Bombillas",
 "direccion": "C. de Espoz y Mina, 19",
+"precio": 17.61,
 "tipo": "directo",
 "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2022/08/Anabel-Lee-Luis-Lorente-15.jpg",
 "visto": "2026-12-27"
@@ -6903,7 +6906,6 @@
 "sala": "sala-oasis",
 "sala_nombre": "Sala Oasis",
 "direccion": "C. de Basilio Boggiero, 28",
-"precio": 38.5,
 "tipo": "directo",
 "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2024/06/20240608-EBS-04-El-Kanka-Luis-Lorente-79.jpg",
 "visto": "2026-12-27"
@@ -6915,7 +6917,6 @@
 "sala": "la-casa-del-loco",
 "sala_nombre": "La Casa del Loco",
 "direccion": "C. Mayor, 10",
-"precio": 19.8,
 "tipo": "directo",
 "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/10/na.avif",
 "visto": "2026-12-27"
