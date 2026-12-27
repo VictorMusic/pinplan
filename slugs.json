@@ -795,6 +795,16 @@
 {
 "slug": "2027-01-16-el-roce-de-platero-la-casa-del-loco",
 "palabras": [
+"fito",
+"noche",
+"platero",
+"roce",
+"tu"
+]
+},
+{
+"slug": "2027-01-16-el-roce-de-platero-la-casa-del-loco-2",
+"palabras": [
 "platero",
 "roce"
 ]
@@ -2073,6 +2083,23 @@
 "minimal",
 "she",
 "synth"
+]
+}
+],
+"2027-02-21|nh-gran-hotel": [
+{
+"slug": "2027-02-21-la-ley-innata-candlelight-nh-gran-hotel",
+"palabras": [
+"innata",
+"ley"
+]
+},
+{
+"slug": "2027-02-21-queen-vs-the-beatles-candlelight-nh-gran-hotel",
+"palabras": [
+"beatles",
+"queen",
+"vs"
 ]
 }
 ],
@@ -4281,6 +4308,16 @@
 ]
 }
 ],
+"2027-02-12|sala-totem": [
+{
+"slug": "2027-02-12-northcore-x-demon-hard-sala-totem",
+"palabras": [
+"demon",
+"hard",
+"northcore"
+]
+}
+],
 "2027-02-12|txintxarri": [
 {
 "slug": "2027-02-12-los-invaders-txintxarri",
@@ -4381,6 +4418,7 @@
 "slug": "2027-02-21-clearwater-revival-zentral",
 "palabras": [
 "clearwater",
+"creedence",
 "revival"
 ]
 }
