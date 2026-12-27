@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-27T17:17:41.490393",
-  "total": 418,
+  "actualizado": "2026-12-27T19:30:08.390352",
+  "total": 419,
   "eventos": [
     {
       "titulo": "Songs Shane Song",
@@ -60,12 +60,11 @@
       "fecha": "2026-12-27",
       "hora": "19:30",
       "sala": "Teatro de las Esquinas",
-      "url": "https://www.teatrodelasesquinas.com/es/programacion/c/781-carlos-nunez.html",
-      "imagen": "https://www.teatrodelasesquinas.com/img/image/fotos/261227carlosnunez.webp",
-      "descripcion": "Gira The Seventh Chieftain",
-      "estado": "agotado",
-      "tipo": "clasica",
+      "url": "https://conciertos.club/zaragoza/conciertos/123999-carlos-nunez",
+      "imagen": "https://conciertos.club/doc/a/2017/a_carlosnunez.jpg",
+      "descripcion": "Folk · Entradas desde 25 €",
       "precio": 25.0,
+      "tipo": "clasica",
       "visto": "2026-12-27",
       "titulo_limpio": "Carlos Núñez",
       "texto": "«Carlos Núñez» llega a Teatro de las Esquinas el domingo 27 de diciembre a las 19:30. Música en directo por la tarde. Las entradas cuestan desde 25 €. Es música clásica."
@@ -3557,11 +3556,10 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2024/10/Ginebras.png",
       "descripcion": "Ginebras aterriza en Oasis Zaragoza con su gira “Donde nada es para tanto”, para convertir la noche en una fiesta de principio a fin.",
       "tipo": "directo",
-      "precio": 27.5,
       "visto": "2026-12-27",
       "revisado": "2026-12-11",
       "titulo_limpio": "Ginebras",
-      "texto": "«Ginebras» se celebra en Sala Oasis el viernes 26 de febrero a las 21:00. Música en directo por la noche. Las entradas cuestan desde 27,50 €."
+      "texto": "«Ginebras» se celebra en Sala Oasis el viernes 26 de febrero a las 21:00. Música en directo por la noche."
     },
     {
       "titulo": "Bihotza",
@@ -3907,11 +3905,10 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2022/08/Anabel-Lee-Luis-Lorente-15.jpg",
       "descripcion": "El cuarteto formado por Víctor, Perdi, Jordi y Vio vuelve a subirse a los escenarios para presentar su tercer álbum, \"Todas las vidas\", un nuevo disco en el que el grupo se ha acercado más a un pop luminoso, sin perder su esencia punk rock. Así lo demuestran canciones como \"Ven a jugar\", \"Harto de",
       "tipo": "directo",
-      "precio": 17.61,
       "visto": "2026-12-27",
       "revisado": "2026-12-20",
       "titulo_limpio": "Anabel Lee",
-      "texto": "«Anabel Lee» llega a La Lata de Bombillas el sábado 6 de marzo a las 20:30. Música en directo por la noche. Las entradas cuestan desde 17,61 €."
+      "texto": "«Anabel Lee» llega a La Lata de Bombillas el sábado 6 de marzo a las 20:30. Música en directo por la noche."
     },
     {
       "titulo": "Jodie Cash",
@@ -4496,10 +4493,11 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/02/Barry-B.-Sala-Lopez-de-Zaragoza-20226.-Foto-de-Alejandro-Meavilla-para-Aragon-Musical-98.jpg",
       "descripcion": "Segunda Fecha. Barry B llega a Zaragoza con una nueva fecha tras agotar las entradas de su primer concierto en la ciudad. El artista presentará su particular universo musical, que combina pop, guitarras y electrónica. Con temas como Silverado, No pega igual y Una vida en llamas, Barry B continúa explorando nuevos sonidos y emociones",
       "tipo": "directo",
+      "precio": 28.0,
       "visto": "2026-12-27",
       "revisado": "2026-12-11",
       "titulo_limpio": "Barry B",
-      "texto": "«Barry B» se celebra en Sala Oasis el miércoles 31 de marzo a las 22:00. Música en directo por la noche."
+      "texto": "«Barry B» se celebra en Sala Oasis el miércoles 31 de marzo a las 22:00. Música en directo por la noche. Entradas desde 28 €."
     },
     {
       "titulo": "Barry B",
@@ -5480,6 +5478,19 @@
       "texto": "El viernes 14 de mayo a las 21:00, Rock & Blues Café acoge «Indigo». Música en directo por la noche."
     },
     {
+      "titulo": "Mind2mode",
+      "fecha": "2027-05-14",
+      "hora": "21:00",
+      "sala": "Teatro de las Esquinas",
+      "url": "https://www.teatrodelasesquinas.com/es/programacion/c/946-mindmode.html",
+      "imagen": "https://www.teatrodelasesquinas.com/img/image/fotos/3863.png",
+      "descripcion": "Tres tributos…¡un mega show!",
+      "tipo": "directo",
+      "visto": "2026-12-27",
+      "titulo_limpio": "Mind2mode",
+      "texto": "Cita en Teatro de las Esquinas el viernes 14 de mayo a las 21:00: «Mind2mode». Música en directo por la noche."
+    },
+    {
       "titulo": "Muchachito Bombo Infierno",
       "fecha": "2027-05-14",
       "hora": "22:00",
@@ -6042,7 +6053,7 @@
       "vacia_desde": ""
     },
     "Green Heart": {
-      "n": 4,
+      "n": 5,
       "error": "",
       "ultimo_ok": "2026-12-27",
       "vacia_desde": ""

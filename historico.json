@@ -2795,8 +2795,7 @@
 "direccion": "Vía Univérsitas, 30-32",
 "precio": 25.0,
 "tipo": "clasica",
-"estado": "agotado",
-"imagen": "https://www.teatrodelasesquinas.com/img/image/fotos/261227carlosnunez.webp",
+"imagen": "https://conciertos.club/doc/a/2017/a_carlosnunez.jpg",
 "visto": "2026-12-27"
 },
 "2026-12-27-gran-concierto-de-ano-nuevo-2027-de-zaragoza-auditorio": {
@@ -5559,7 +5558,6 @@
 "sala": "sala-oasis",
 "sala_nombre": "Sala Oasis",
 "direccion": "C. de Basilio Boggiero, 28",
-"precio": 27.5,
 "tipo": "directo",
 "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2024/10/Ginebras.png",
 "visto": "2026-12-27"
@@ -5806,7 +5804,6 @@
 "sala": "lata-bombillas",
 "sala_nombre": "La Lata de Bombillas",
 "direccion": "C. de Espoz y Mina, 19",
-"precio": 17.61,
 "tipo": "directo",
 "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2022/08/Anabel-Lee-Luis-Lorente-15.jpg",
 "visto": "2026-12-27"
@@ -6282,6 +6279,7 @@
 "sala": "sala-oasis",
 "sala_nombre": "Sala Oasis",
 "direccion": "C. de Basilio Boggiero, 28",
+"precio": 28.0,
 "tipo": "directo",
 "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/02/Barry-B.-Sala-Lopez-de-Zaragoza-20226.-Foto-de-Alejandro-Meavilla-para-Aragon-Musical-98.jpg",
 "visto": "2026-12-27"
@@ -7096,6 +7094,17 @@
 "direccion": "C. de Sixto Celorrio, 2",
 "tipo": "directo",
 "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/12/Miguelichi-Lopez.jpeg",
+"visto": "2026-12-27"
+},
+"2027-05-14-mind2mode-teatro-esquinas": {
+"titulo": "Mind2mode",
+"fecha": "2027-05-14",
+"hora": "21:00",
+"sala": "teatro-esquinas",
+"sala_nombre": "Teatro de las Esquinas",
+"direccion": "Vía Univérsitas, 30-32",
+"tipo": "directo",
+"imagen": "https://www.teatrodelasesquinas.com/img/image/fotos/3863.png",
 "visto": "2026-12-27"
 },
 "2027-05-14-muchachito-bombo-infierno-sala-oasis": {
