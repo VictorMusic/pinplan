@@ -508,7 +508,9 @@
 {
 "slug": "2027-01-09-derivas-teatro-esquinas",
 "palabras": [
-"derivas"
+"derivas",
+"heroes",
+"silencio"
 ]
 }
 ],
@@ -558,6 +560,22 @@
 ]
 }
 ],
+"2027-01-10|teatro-esquinas": [
+{
+"slug": "2027-01-10-edu-soto-mas-vale-solo-que-ciento-volando-revoluti-teatro-esquinas",
+"palabras": [
+"ciento",
+"edu",
+"mas",
+"que",
+"revolution",
+"solo",
+"soto",
+"vale",
+"volando"
+]
+}
+],
 "2027-01-13|rock-blues": [
 {
 "slug": "2027-01-13-cosimo-the-hot-coals-rock-blues",
@@ -574,6 +592,17 @@
 "palabras": [
 "calaveras",
 "swingin"
+]
+}
+],
+"2027-01-14|teatro-esquinas": [
+{
+"slug": "2027-01-14-noticiero-de-nosoloviernes-live-show-teatro-esquinas",
+"palabras": [
+"live",
+"nosoloviernes",
+"noticiero",
+"show"
 ]
 }
 ],
@@ -659,6 +688,8 @@
 {
 "slug": "2027-01-15-violinisticas-teatro-esquinas",
 "palabras": [
+"musical",
+"revolucion",
 "violinisticas"
 ]
 }
@@ -1680,7 +1711,9 @@
 {
 "slug": "2027-02-13-concierto-musethica-auditorio",
 "palabras": [
-"musethica"
+"camara",
+"musethica",
+"musica"
 ]
 }
 ],
@@ -3258,6 +3291,14 @@
 "palabras": [
 "agent",
 "nerve"
+]
+}
+],
+"2027-04-30|rock-blues": [
+{
+"slug": "2027-04-30-micromambo-rock-blues",
+"palabras": [
+"micromambo"
 ]
 }
 ],
