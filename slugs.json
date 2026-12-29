@@ -1,43 +1,5 @@
 {
 "zaragoza": {
-"2026-12-28|auditorio": [
-{
-"slug": "2026-12-28-esenzia-10-anos-de-historia-auditorio",
-"palabras": [
-"10",
-"anos",
-"esenzia",
-"historia"
-]
-}
-],
-"2026-12-28|campana-underground": [
-{
-"slug": "2026-12-28-tergal-campana-underground",
-"palabras": [
-"tergal"
-]
-}
-],
-"2026-12-28|exterior": [
-{
-"slug": "2026-12-28-vexilla-regis-fedarcor-exterior",
-"palabras": [
-"fedarcor",
-"regis",
-"vexilla"
-]
-}
-],
-"2026-12-28|sala-z": [
-{
-"slug": "2026-12-28-yo-diablo-sala-z",
-"palabras": [
-"diablo",
-"yo"
-]
-}
-],
 "2026-12-29|auditorio": [
 {
 "slug": "2026-12-29-el-mesias-concierto-de-navidad-auditorio",
@@ -3772,28 +3734,6 @@
 ]
 },
 "pamplona": {
-"2026-12-28|baluarte": [
-{
-"slug": "2026-12-28-pica-pica-baluarte",
-"palabras": [
-"pica"
-]
-}
-],
-"2026-12-28|zentral": [
-{
-"slug": "2026-12-28-enaut-elorrieta-baobabs-will-destroy-your-planet-zentral",
-"palabras": [
-"baobabs",
-"destroy",
-"elorrieta",
-"enaut",
-"planet",
-"will",
-"your"
-]
-}
-],
 "2026-12-29|baluarte": [
 {
 "slug": "2026-12-29-alabama-gospel-choir-baluarte",
