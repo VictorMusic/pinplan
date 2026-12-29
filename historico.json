@@ -3115,6 +3115,16 @@
 "2027-01-02-mambo-party-la-casa-del-loco": {
 "titulo": "Mambo! Party",
 "fecha": "2027-01-02",
+"hora": "21:00",
+"sala": "la-casa-del-loco",
+"sala_nombre": "La Casa del Loco",
+"direccion": "C. Mayor, 10",
+"tipo": "directo",
+"visto": "2026-12-29"
+},
+"2027-01-02-mambo-party-la-casa-del-loco-2": {
+"titulo": "Mambo! Party",
+"fecha": "2027-01-02",
 "sala": "la-casa-del-loco",
 "sala_nombre": "La Casa del Loco",
 "direccion": "C. Mayor, 10",
@@ -3129,7 +3139,6 @@
 "sala_nombre": "El Refugio del Crápula",
 "direccion": "C. de Méndez Núñez, 39",
 "tipo": "directo",
-"imagen": "https://aragonenvivo.com/wp-content/uploads/b16a6881ac11.webp",
 "visto": "2026-12-29"
 },
 "2027-01-02-the-eric-clapton-experience-teatro-esquinas": {
@@ -3140,7 +3149,7 @@
 "sala_nombre": "Teatro de las Esquinas",
 "direccion": "Vía Univérsitas, 30-32",
 "tipo": "directo",
-"imagen": "https://aragonenvivo.com/wp-content/uploads/33b07a27707a.webp",
+"imagen": "https://www.teatrodelasesquinas.com/img/image/fotos/clapton2.webp",
 "visto": "2026-12-29"
 },
 "2027-01-02-the-roadhouse-rock-blues": {
@@ -3195,7 +3204,7 @@
 "direccion": "C. del Cuatro de Agosto, 5",
 "precio": 0.0,
 "tipo": "directo",
-"imagen": "https://aragonenvivo.com/wp-content/uploads/8d9cd4dcdd8f.webp",
+"imagen": "https://www.sweetcaroline.app/backoffice/eventos/03-01-2027-ARIADNA-REDONDO/foto.jpg",
 "visto": "2026-12-29"
 },
 "2027-01-03-el-mantel-de-noa-corazon-verde": {
@@ -3266,14 +3275,14 @@
 "visto": "2026-12-29"
 },
 "2027-01-08-corazn-banda-invitada-sorpresa-lata-bombillas": {
-"titulo": "Corazn + banda invitada sorpresa",
+"titulo": "Corazn + Banda Invitada Sorpresa",
 "fecha": "2027-01-08",
 "hora": "21:00",
 "sala": "lata-bombillas",
 "sala_nombre": "La Lata de Bombillas",
 "direccion": "C. de Espoz y Mina, 19",
 "tipo": "directo",
-"imagen": "https://aragonenvivo.com/wp-content/uploads/1570a18ed5ec.webp",
+"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/12/corazon_enero_27.jpg",
 "visto": "2026-12-29"
 },
 "2027-01-08-damn-nazion-sala-creedence": {
@@ -3284,7 +3293,6 @@
 "sala_nombre": "Sala Creedence",
 "direccion": "Pl. de San Lamberto, 3",
 "tipo": "directo",
-"imagen": "https://aragonenvivo.com/wp-content/uploads/2e71f2af5719.webp",
 "visto": "2026-12-29"
 },
 "2027-01-08-dmana-tributo-a-mana-teatro-esquinas": {
@@ -3319,7 +3327,7 @@
 "direccion": "C. del Cuatro de Agosto, 5",
 "precio": 0.0,
 "tipo": "directo",
-"imagen": "https://aragonenvivo.com/wp-content/uploads/6b7fcf5cc71f.webp",
+"imagen": "https://www.sweetcaroline.app/backoffice/eventos/08-01-2027-LOBO-ANDRADE/foto.jpg",
 "visto": "2026-12-29"
 },
 "2027-01-08-mabuse-y-dos-compayos-corazon-verde": {
@@ -3352,7 +3360,7 @@
 "direccion": "C. de Sixto Celorrio, 2",
 "precio": 16.5,
 "tipo": "directo",
-"imagen": "https://aragonenvivo.com/wp-content/uploads/97b789e91df6.webp",
+"imagen": "https://salalopez.com/wp-content/uploads/2026/11/THE-RAPANTS-INVERFEST-LOPEZ.png",
 "visto": "2026-12-29"
 },
 "2027-01-09-crowded-perfect-blue-sala-creedence": {
@@ -3415,7 +3423,7 @@
 "direccion": "C. del Cuatro de Agosto, 5",
 "precio": 0.0,
 "tipo": "directo",
-"imagen": "https://aragonenvivo.com/wp-content/uploads/0abfbc4a45fc.webp",
+"imagen": "https://www.sweetcaroline.app/backoffice/eventos/09-01-2027-MOONSHINE-WAGON/foto.jpg",
 "visto": "2026-12-29"
 },
 "2027-01-09-non-servium-sala-oasis": {
@@ -3437,18 +3445,16 @@
 "sala_nombre": "Sala Creedence",
 "direccion": "Pl. de San Lamberto, 3",
 "tipo": "directo",
-"imagen": "https://aragonenvivo.com/wp-content/uploads/4337c296bead.webp",
 "visto": "2026-12-29"
 },
 "2027-01-09-tributo-a-estopa-y-melendi-la-casa-del-loco": {
-"titulo": "Tributo a Estopa y Melendi",
+"titulo": "Tributo A Estopa Y Melendi",
 "fecha": "2027-01-09",
-"hora": "20:00",
+"hora": "20:30",
 "sala": "la-casa-del-loco",
 "sala_nombre": "La Casa del Loco",
 "direccion": "C. Mayor, 10",
 "tipo": "tributo",
-"imagen": "https://aragonenvivo.com/wp-content/uploads/3a29fa656142.webp",
 "visto": "2026-12-29"
 },
 "2027-01-10-beefhead-rock-blues": {
@@ -3599,12 +3605,12 @@
 "2027-01-15-david-reece-s-bangalore-choir-la-casa-del-loco": {
 "titulo": "David Reece's Bangalore Choir",
 "fecha": "2027-01-15",
-"hora": "21:00",
+"hora": "21:30",
 "sala": "la-casa-del-loco",
 "sala_nombre": "La Casa del Loco",
 "direccion": "C. Mayor, 10",
 "tipo": "directo",
-"imagen": "https://aragonenvivo.com/wp-content/uploads/550c9d439d46.webp",
+"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/12/Bangalore-Choir-2026.webp",
 "visto": "2026-12-29"
 },
 "2027-01-15-hot-hands-corazon-verde": {
@@ -3745,7 +3751,7 @@
 "sala_nombre": "Sala Creedence",
 "direccion": "Pl. de San Lamberto, 3",
 "tipo": "directo",
-"imagen": "https://aragonenvivo.com/wp-content/uploads/7850331cd95c.webp",
+"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2018/10/O-Zaguer-Chilo-Luis-Lorente-14.jpg",
 "visto": "2026-12-29"
 },
 "2027-01-16-joven-orquesta-nacional-de-espana-jonde-auditorio": {
@@ -3784,7 +3790,7 @@
 "visto": "2026-12-29"
 },
 "2027-01-16-mescalina-homenaje-iconos-del-rock-latino-sala-lopez": {
-"titulo": "MESCALINA | Homenaje Iconos del Rock Latino",
+"titulo": "Mescalina Homenaje Iconos del Rock Latino",
 "fecha": "2027-01-16",
 "hora": "19:00",
 "sala": "sala-lopez",
@@ -5538,7 +5544,6 @@
 "sala": "auditorio",
 "sala_nombre": "Auditorio de Zaragoza",
 "direccion": "C. de Eduardo Ibarra, 3",
-"precio": 31.0,
 "tipo": "directo",
 "imagen": "https://www.zaragoza.es/cont/paginas/actividades/imagen/zg27valentino1multiusos_web.png",
 "visto": "2026-12-29"
@@ -6319,6 +6324,7 @@
 "sala": "sala-oasis",
 "sala_nombre": "Sala Oasis",
 "direccion": "C. de Basilio Boggiero, 28",
+"precio": 28.0,
 "tipo": "directo",
 "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/02/Barry-B.-Sala-Lopez-de-Zaragoza-20226.-Foto-de-Alejandro-Meavilla-para-Aragon-Musical-98.jpg",
 "visto": "2026-12-29"
@@ -6374,7 +6380,9 @@
 "sala": "sala-lopez",
 "sala_nombre": "Sala López",
 "direccion": "C. de Sixto Celorrio, 2",
+"precio": 19.8,
 "tipo": "directo",
+"imagen": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/zetazen-2027.jpg",
 "visto": "2026-12-29"
 },
 "2027-04-03-foyone-sala-lopez": {
@@ -7449,7 +7457,6 @@
 "sala": "pabellon-principe",
 "sala_nombre": "Pabellón Príncipe Felipe",
 "direccion": "Av. de Cesáreo Alierta, 120",
-"precio": 55.0,
 "tipo": "directo",
 "imagen": "https://www.zaragoza.es/cont/paginas/actividades/imagen/davis_bisbalh.png",
 "visto": "2026-12-29"
