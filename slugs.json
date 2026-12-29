@@ -2216,6 +2216,13 @@
 "contra",
 "viento"
 ]
+},
+{
+"slug": "2027-02-27-tiburona-gps-rock-blues",
+"palabras": [
+"gps",
+"tiburona"
+]
 }
 ],
 "2027-02-27|sala-lopez": [
@@ -2281,6 +2288,17 @@
 "amberes",
 "orquesta",
 "sinfonica"
+]
+}
+],
+"2027-03-03|rock-blues": [
+{
+"slug": "2027-03-03-miguel-montalban-the-southern-vultures-rock-blues",
+"palabras": [
+"miguel",
+"montalban",
+"southern",
+"vultures"
 ]
 }
 ],
