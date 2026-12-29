@@ -696,6 +696,18 @@
 "imagen": "https://doc.conciertos.club/doc/c/2027/depedro_20270129.jpg",
 "visto": "2026-12-29"
 },
+"2027-01-29-void-frequency-sala-totem": {
+"titulo": "Void Frequency",
+"fecha": "2027-01-29",
+"hora": "00:00",
+"sala": "sala-totem",
+"sala_nombre": "Sala Totem",
+"direccion": "Polígono Landazabal, calle 2, 9, Villava",
+"precio": 12.0,
+"tipo": "directo",
+"imagen": "https://www.salatotem.com/wp-content/uploads/2026/12/VOID_proyector-1.jpg",
+"visto": "2026-12-29"
+},
 "2027-01-30-festival-grunge-is-not-dead-zentral": {
 "titulo": "Festival Grunge Is Not Dead",
 "fecha": "2027-01-30",
@@ -3115,11 +3127,10 @@
 "2027-01-02-mambo-party-la-casa-del-loco": {
 "titulo": "Mambo! Party",
 "fecha": "2027-01-02",
-"hora": "21:00",
 "sala": "la-casa-del-loco",
 "sala_nombre": "La Casa del Loco",
 "direccion": "C. Mayor, 10",
-"tipo": "directo",
+"estado": "aplazado",
 "visto": "2026-12-29"
 },
 "2027-01-02-mambo-party-la-casa-del-loco-2": {
@@ -3139,6 +3150,7 @@
 "sala_nombre": "El Refugio del Crápula",
 "direccion": "C. de Méndez Núñez, 39",
 "tipo": "directo",
+"imagen": "https://aragonenvivo.com/wp-content/uploads/b16a6881ac11.webp",
 "visto": "2026-12-29"
 },
 "2027-01-02-the-eric-clapton-experience-teatro-esquinas": {
@@ -3149,7 +3161,7 @@
 "sala_nombre": "Teatro de las Esquinas",
 "direccion": "Vía Univérsitas, 30-32",
 "tipo": "directo",
-"imagen": "https://www.teatrodelasesquinas.com/img/image/fotos/clapton2.webp",
+"imagen": "https://aragonenvivo.com/wp-content/uploads/33b07a27707a.webp",
 "visto": "2026-12-29"
 },
 "2027-01-02-the-roadhouse-rock-blues": {
@@ -3202,9 +3214,8 @@
 "sala": "rock-blues",
 "sala_nombre": "Rock & Blues Café",
 "direccion": "C. del Cuatro de Agosto, 5",
-"precio": 0.0,
 "tipo": "directo",
-"imagen": "https://www.sweetcaroline.app/backoffice/eventos/03-01-2027-ARIADNA-REDONDO/foto.jpg",
+"imagen": "https://aragonenvivo.com/wp-content/uploads/8d9cd4dcdd8f.webp",
 "visto": "2026-12-29"
 },
 "2027-01-03-el-mantel-de-noa-corazon-verde": {
@@ -3275,14 +3286,14 @@
 "visto": "2026-12-29"
 },
 "2027-01-08-corazn-banda-invitada-sorpresa-lata-bombillas": {
-"titulo": "Corazn + Banda Invitada Sorpresa",
+"titulo": "Corazn + banda invitada sorpresa",
 "fecha": "2027-01-08",
 "hora": "21:00",
 "sala": "lata-bombillas",
 "sala_nombre": "La Lata de Bombillas",
 "direccion": "C. de Espoz y Mina, 19",
 "tipo": "directo",
-"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/12/corazon_enero_27.jpg",
+"imagen": "https://aragonenvivo.com/wp-content/uploads/1570a18ed5ec.webp",
 "visto": "2026-12-29"
 },
 "2027-01-08-damn-nazion-sala-creedence": {
@@ -3293,6 +3304,7 @@
 "sala_nombre": "Sala Creedence",
 "direccion": "Pl. de San Lamberto, 3",
 "tipo": "directo",
+"imagen": "https://aragonenvivo.com/wp-content/uploads/2e71f2af5719.webp",
 "visto": "2026-12-29"
 },
 "2027-01-08-dmana-tributo-a-mana-teatro-esquinas": {
@@ -3325,9 +3337,8 @@
 "sala": "rock-blues",
 "sala_nombre": "Rock & Blues Café",
 "direccion": "C. del Cuatro de Agosto, 5",
-"precio": 0.0,
 "tipo": "directo",
-"imagen": "https://www.sweetcaroline.app/backoffice/eventos/08-01-2027-LOBO-ANDRADE/foto.jpg",
+"imagen": "https://aragonenvivo.com/wp-content/uploads/6b7fcf5cc71f.webp",
 "visto": "2026-12-29"
 },
 "2027-01-08-mabuse-y-dos-compayos-corazon-verde": {
@@ -3360,7 +3371,7 @@
 "direccion": "C. de Sixto Celorrio, 2",
 "precio": 16.5,
 "tipo": "directo",
-"imagen": "https://salalopez.com/wp-content/uploads/2026/11/THE-RAPANTS-INVERFEST-LOPEZ.png",
+"imagen": "https://aragonenvivo.com/wp-content/uploads/97b789e91df6.webp",
 "visto": "2026-12-29"
 },
 "2027-01-09-crowded-perfect-blue-sala-creedence": {
@@ -3421,9 +3432,8 @@
 "sala": "rock-blues",
 "sala_nombre": "Rock & Blues Café",
 "direccion": "C. del Cuatro de Agosto, 5",
-"precio": 0.0,
 "tipo": "directo",
-"imagen": "https://www.sweetcaroline.app/backoffice/eventos/09-01-2027-MOONSHINE-WAGON/foto.jpg",
+"imagen": "https://aragonenvivo.com/wp-content/uploads/0abfbc4a45fc.webp",
 "visto": "2026-12-29"
 },
 "2027-01-09-non-servium-sala-oasis": {
@@ -3445,16 +3455,18 @@
 "sala_nombre": "Sala Creedence",
 "direccion": "Pl. de San Lamberto, 3",
 "tipo": "directo",
+"imagen": "https://aragonenvivo.com/wp-content/uploads/4337c296bead.webp",
 "visto": "2026-12-29"
 },
 "2027-01-09-tributo-a-estopa-y-melendi-la-casa-del-loco": {
-"titulo": "Tributo A Estopa Y Melendi",
+"titulo": "Tributo a Estopa y Melendi",
 "fecha": "2027-01-09",
-"hora": "20:30",
+"hora": "20:00",
 "sala": "la-casa-del-loco",
 "sala_nombre": "La Casa del Loco",
 "direccion": "C. Mayor, 10",
 "tipo": "tributo",
+"imagen": "https://aragonenvivo.com/wp-content/uploads/3a29fa656142.webp",
 "visto": "2026-12-29"
 },
 "2027-01-10-beefhead-rock-blues": {
@@ -3605,12 +3617,12 @@
 "2027-01-15-david-reece-s-bangalore-choir-la-casa-del-loco": {
 "titulo": "David Reece's Bangalore Choir",
 "fecha": "2027-01-15",
-"hora": "21:30",
+"hora": "21:00",
 "sala": "la-casa-del-loco",
 "sala_nombre": "La Casa del Loco",
 "direccion": "C. Mayor, 10",
 "tipo": "directo",
-"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/12/Bangalore-Choir-2026.webp",
+"imagen": "https://aragonenvivo.com/wp-content/uploads/550c9d439d46.webp",
 "visto": "2026-12-29"
 },
 "2027-01-15-hot-hands-corazon-verde": {
@@ -3751,7 +3763,7 @@
 "sala_nombre": "Sala Creedence",
 "direccion": "Pl. de San Lamberto, 3",
 "tipo": "directo",
-"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2018/10/O-Zaguer-Chilo-Luis-Lorente-14.jpg",
+"imagen": "https://aragonenvivo.com/wp-content/uploads/7850331cd95c.webp",
 "visto": "2026-12-29"
 },
 "2027-01-16-joven-orquesta-nacional-de-espana-jonde-auditorio": {
@@ -3790,7 +3802,7 @@
 "visto": "2026-12-29"
 },
 "2027-01-16-mescalina-homenaje-iconos-del-rock-latino-sala-lopez": {
-"titulo": "Mescalina Homenaje Iconos del Rock Latino",
+"titulo": "MESCALINA | Homenaje Iconos del Rock Latino",
 "fecha": "2027-01-16",
 "hora": "19:00",
 "sala": "sala-lopez",
@@ -3925,9 +3937,8 @@
 "sala": "rock-blues",
 "sala_nombre": "Rock & Blues Café",
 "direccion": "C. del Cuatro de Agosto, 5",
-"precio": 0.0,
 "tipo": "directo",
-"imagen": "https://www.sweetcaroline.app/backoffice/eventos/20-01-2027-NOCHE-FLAMENCO/foto.jpg",
+"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/12/foto-11.jpg",
 "visto": "2026-12-29"
 },
 "2027-01-21-the-pink-stones-restos-rock-blues": {
@@ -3970,6 +3981,21 @@
 "precio": 16.5,
 "tipo": "tributo",
 "imagen": "https://doc.conciertos.club/doc/c/2027/conciertocie_20270122.jpg",
+"visto": "2026-12-29"
+},
+"2027-01-22-duendes-del-parke-lassi-0-ley-seca": {
+"titulo": "Duendes Del Parke + Lassi.0",
+"fecha": "2027-01-22",
+"hora": "20:30",
+"sala": "ley-seca",
+"sala_nombre": "La Ley Seca",
+"direccion": "C. de Sevilla, 2",
+"tipo": "directo",
+"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/12/duendesok2027_1400x875.jpg",
+"artistas": [
+"Duendes Del Parke",
+"Lassi.0"
+],
 "visto": "2026-12-29"
 },
 "2027-01-22-funambulista-teatro-esquinas": {
@@ -4181,9 +4207,8 @@
 "sala": "rock-blues",
 "sala_nombre": "Rock & Blues Café",
 "direccion": "C. del Cuatro de Agosto, 5",
-"precio": 0.0,
 "tipo": "directo",
-"imagen": "https://www.sweetcaroline.app/backoffice/eventos/24-01-2027-PACOME-ROTONDO/foto.jpg",
+"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/11/foto-11.jpg",
 "visto": "2026-12-29"
 },
 "2027-01-24-queen-vs-abba-candlelight-nh-gran-hotel": {
@@ -4490,7 +4515,6 @@
 "sala": "rock-blues",
 "sala_nombre": "Rock & Blues Café",
 "direccion": "C. del Cuatro de Agosto, 5",
-"precio": 0.0,
 "tipo": "directo",
 "imagen": "https://doc.conciertos.club/doc/c/2026/poster-1798144251.jpg",
 "visto": "2026-12-29"
@@ -4591,9 +4615,8 @@
 "sala": "rock-blues",
 "sala_nombre": "Rock & Blues Café",
 "direccion": "C. del Cuatro de Agosto, 5",
-"precio": 0.0,
 "tipo": "directo",
-"imagen": "https://www.sweetcaroline.app/backoffice/eventos/05-02-2027-NUEI/foto.jpg",
+"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/11/foto-6.jpg",
 "visto": "2026-12-29"
 },
 "2027-02-05-nukore-shivers-pub-utopia": {
@@ -4674,9 +4697,8 @@
 "sala": "rock-blues",
 "sala_nombre": "Rock & Blues Café",
 "direccion": "C. del Cuatro de Agosto, 5",
-"precio": 0.0,
 "tipo": "directo",
-"imagen": "https://www.sweetcaroline.app/backoffice/eventos/06-02-2027-JUAN-ZELADA/foto.jpg",
+"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/12/foto-9.jpg",
 "visto": "2026-12-29"
 },
 "2027-02-06-la-cabra-mecanica-sala-oasis": {
@@ -4783,9 +4805,8 @@
 "sala": "rock-blues",
 "sala_nombre": "Rock & Blues Café",
 "direccion": "C. del Cuatro de Agosto, 5",
-"precio": 0.0,
 "tipo": "directo",
-"imagen": "https://www.sweetcaroline.app/backoffice/eventos/07-02-2027-NADIA-SHEIKH-%2B-COMANCHE-/foto.jpg",
+"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/11/foto-13.jpg",
 "artistas": [
 "Nadia Sheikh",
 "Comanche"
@@ -4832,9 +4853,8 @@
 "sala": "rock-blues",
 "sala_nombre": "Rock & Blues Café",
 "direccion": "C. del Cuatro de Agosto, 5",
-"precio": 0.0,
 "tipo": "directo",
-"imagen": "https://www.sweetcaroline.app/backoffice/eventos/09-02-2027-MUSETHICA/foto.jpg",
+"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/12/foto-12.jpg",
 "visto": "2026-12-29"
 },
 "2027-02-09-royal-concertgebouw-orchestra-auditorio": {
@@ -4867,9 +4887,8 @@
 "sala": "rock-blues",
 "sala_nombre": "Rock & Blues Café",
 "direccion": "C. del Cuatro de Agosto, 5",
-"precio": 0.0,
 "tipo": "directo",
-"imagen": "https://www.sweetcaroline.app/backoffice/eventos/10-02-2027-CON-V-DE-VOZ/foto.jpg",
+"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/10/foto-9.jpg",
 "visto": "2026-12-29"
 },
 "2027-02-11-freddies-kings-rock-blues": {
@@ -4891,9 +4910,8 @@
 "sala": "rock-blues",
 "sala_nombre": "Rock & Blues Café",
 "direccion": "C. del Cuatro de Agosto, 5",
-"precio": 0.0,
 "tipo": "directo",
-"imagen": "https://www.sweetcaroline.app/backoffice/eventos/11-02-2027-SUSANA-AZUARA/foto.jpg",
+"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/12/foto-7-scaled.jpg",
 "visto": "2026-12-29"
 },
 "2027-02-12-carlangas-sala-oasis": {
@@ -5102,9 +5120,8 @@
 "sala": "rock-blues",
 "sala_nombre": "Rock & Blues Café",
 "direccion": "C. del Cuatro de Agosto, 5",
-"precio": 0.0,
 "tipo": "directo",
-"imagen": "https://www.sweetcaroline.app/backoffice/eventos/14-02-2027-THE-BRONSON/foto.jpg",
+"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/11/foto-14.jpg",
 "visto": "2026-12-29"
 },
 "2027-02-15-total-eclipse-auditorio": {
@@ -5125,9 +5142,8 @@
 "sala": "rock-blues",
 "sala_nombre": "Rock & Blues Café",
 "direccion": "C. del Cuatro de Agosto, 5",
-"precio": 0.0,
 "tipo": "directo",
-"imagen": "https://www.sweetcaroline.app/backoffice/eventos/16-02-2027-MUSETHICA/foto.jpg",
+"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/12/foto-13.jpg",
 "visto": "2026-12-29"
 },
 "2027-02-18-acordes-por-la-eii-auditorio": {
@@ -5442,9 +5458,8 @@
 "sala": "rock-blues",
 "sala_nombre": "Rock & Blues Café",
 "direccion": "C. del Cuatro de Agosto, 5",
-"precio": 0.0,
 "tipo": "directo",
-"imagen": "https://www.sweetcaroline.app/backoffice/eventos/21-02-2027-THE-PICKIN-BOPPERS/foto.jpg",
+"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/11/foto-15.jpg",
 "visto": "2026-12-29"
 },
 "2027-02-22-the-monsters-sala-creedence": {
@@ -5510,9 +5525,8 @@
 "sala": "rock-blues",
 "sala_nombre": "Rock & Blues Café",
 "direccion": "C. del Cuatro de Agosto, 5",
-"precio": 0.0,
 "tipo": "directo",
-"imagen": "https://www.sweetcaroline.app/backoffice/eventos/25-02-2027-MARTIN-BRUHN-/foto.jpg",
+"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/10/foto-15.jpg",
 "visto": "2026-12-29"
 },
 "2027-02-26-adam-cohen-auditorio": {
@@ -5604,9 +5618,8 @@
 "sala": "rock-blues",
 "sala_nombre": "Rock & Blues Café",
 "direccion": "C. del Cuatro de Agosto, 5",
-"precio": 0.0,
 "tipo": "directo",
-"imagen": "https://www.sweetcaroline.app/backoffice/eventos/26-02-2027-THE-CHERRY-BOPPERS-%26-PATRICIA-RECKLESS/foto.jpg",
+"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/10/foto-16.jpg",
 "visto": "2026-12-29"
 },
 "2027-02-27-contra-el-viento-rock-blues": {
@@ -5769,7 +5782,7 @@
 "sala_nombre": "Rock & Blues Café",
 "direccion": "C. del Cuatro de Agosto, 5",
 "tipo": "directo",
-"imagen": "https://www.sweetcaroline.app/backoffice/eventos/04-03-2027-LEIF-DE-LEEUW-BAND/foto.jpg",
+"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/11/foto-16.jpg",
 "visto": "2026-12-29"
 },
 "2027-03-05-alison-darwin-supercremalleras-lata-bombillas": {
@@ -5798,6 +5811,21 @@
 "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/09/un-balon-perdido-e1790098158721.jpeg",
 "visto": "2026-12-29"
 },
+"2027-03-05-mallazo-perfecto-desorden-sala-lopez": {
+"titulo": "Mallazo + Perfecto Desorden",
+"fecha": "2027-03-05",
+"hora": "20:00",
+"sala": "sala-lopez",
+"sala_nombre": "Sala López",
+"direccion": "C. de Sixto Celorrio, 2",
+"tipo": "directo",
+"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/10/20261010-Mallazo-Food-trucks-Luis-Lorente-27.jpg",
+"artistas": [
+"Mallazo",
+"Perfecto Desorden"
+],
+"visto": "2026-12-29"
+},
 "2027-03-05-terminal-violence-radity-pub-utopia": {
 "titulo": "Terminal Violence & Radity",
 "fecha": "2027-03-05",
@@ -5817,7 +5845,7 @@
 "sala_nombre": "Rock & Blues Café",
 "direccion": "C. del Cuatro de Agosto, 5",
 "tipo": "directo",
-"imagen": "https://www.sweetcaroline.app/backoffice/eventos/05-03-2027-THE-CINELLI-BROTHERS/foto.jpg",
+"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/12/foto.jpg",
 "visto": "2026-12-29"
 },
 "2027-03-05-the-summit-rock-blues": {
@@ -5872,9 +5900,8 @@
 "sala": "rock-blues",
 "sala_nombre": "Rock & Blues Café",
 "direccion": "C. del Cuatro de Agosto, 5",
-"precio": 0.0,
 "tipo": "directo",
-"imagen": "https://www.sweetcaroline.app/backoffice/eventos/06-03-2027-JODIE-CASH/foto.jpg",
+"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/10/foto-17.jpg",
 "visto": "2026-12-29"
 },
 "2027-03-06-jose-carlos-escobar-refugio-crapula": {
@@ -5927,9 +5954,8 @@
 "sala": "rock-blues",
 "sala_nombre": "Rock & Blues Café",
 "direccion": "C. del Cuatro de Agosto, 5",
-"precio": 0.0,
 "tipo": "directo",
-"imagen": "https://www.sweetcaroline.app/backoffice/eventos/09-03-2027-CON-V-DE-VOZ/foto.jpg",
+"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/10/foto-18.jpg",
 "visto": "2026-12-29"
 },
 "2027-03-10-johnny-mafia-rock-blues": {
@@ -5939,9 +5965,8 @@
 "sala": "rock-blues",
 "sala_nombre": "Rock & Blues Café",
 "direccion": "C. del Cuatro de Agosto, 5",
-"precio": 0.0,
 "tipo": "directo",
-"imagen": "https://www.sweetcaroline.app/backoffice/eventos/10-03-2027-JOHNNY-MAFIA/foto.jpg",
+"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/10/foto-19.jpg",
 "visto": "2026-12-29"
 },
 "2027-03-10-leo-de-maria-zornitsa-ilarionova-auditorio": {
@@ -5962,9 +5987,8 @@
 "sala": "rock-blues",
 "sala_nombre": "Rock & Blues Café",
 "direccion": "C. del Cuatro de Agosto, 5",
-"precio": 0.0,
 "tipo": "directo",
-"imagen": "https://www.sweetcaroline.app/backoffice/eventos/11-03-2027-A-CONTRA-BLUES/foto.jpg",
+"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/11/foto-18.jpg",
 "visto": "2026-12-29"
 },
 "2027-03-11-elliot-murphy-band-teatro-esquinas": {
@@ -6051,9 +6075,8 @@
 "sala": "rock-blues",
 "sala_nombre": "Rock & Blues Café",
 "direccion": "C. del Cuatro de Agosto, 5",
-"precio": 0.0,
 "tipo": "directo",
-"imagen": "https://www.sweetcaroline.app/backoffice/eventos/12-03-2027-J-TEIXI-BAND/foto.jpg",
+"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/10/foto-20.jpg",
 "visto": "2026-12-29"
 },
 "2027-03-12-santa-canela-ley-seca": {
@@ -6085,9 +6108,8 @@
 "sala": "rock-blues",
 "sala_nombre": "Rock & Blues Café",
 "direccion": "C. del Cuatro de Agosto, 5",
-"precio": 0.0,
 "tipo": "directo",
-"imagen": "https://www.sweetcaroline.app/backoffice/eventos/13-03-2027-GREASY-BELLY/foto.jpg",
+"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/10/foto-21.jpg",
 "visto": "2026-12-29"
 },
 "2027-03-13-itaca-band-sala-lopez": {
@@ -6152,9 +6174,8 @@
 "sala": "rock-blues",
 "sala_nombre": "Rock & Blues Café",
 "direccion": "C. del Cuatro de Agosto, 5",
-"precio": 0.0,
 "tipo": "directo",
-"imagen": "https://www.sweetcaroline.app/backoffice/eventos/14-03-2027-SILVIA-SOLANS-%26-THE-BEERLEADERS/foto.jpg",
+"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2015/07/FotoSilviaSolansJulio2015.jpg",
 "visto": "2026-12-29"
 },
 "2027-03-15-al-ayre-espanol-auditorio": {
@@ -6187,7 +6208,7 @@
 "sala_nombre": "Rock & Blues Café",
 "direccion": "C. del Cuatro de Agosto, 5",
 "tipo": "directo",
-"imagen": "https://www.sweetcaroline.app/backoffice/eventos/18-03-2027-COPACABANA/foto.jpg",
+"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/12/foto-14.jpg",
 "visto": "2026-12-29"
 },
 "2027-03-19-connie-and-the-rockets-rock-blues": {
@@ -6197,9 +6218,8 @@
 "sala": "rock-blues",
 "sala_nombre": "Rock & Blues Café",
 "direccion": "C. del Cuatro de Agosto, 5",
-"precio": 0.0,
 "tipo": "directo",
-"imagen": "https://www.sweetcaroline.app/backoffice/eventos/19-03-2027-CONNIE-AND-THE-ROCKETS/foto.jpg",
+"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/10/foto-22.jpg",
 "visto": "2026-12-29"
 },
 "2027-03-19-de-acero-sala-oasis": {
@@ -6230,6 +6250,7 @@
 "sala": "auditorio",
 "sala_nombre": "Auditorio de Zaragoza",
 "direccion": "C. de Eduardo Ibarra, 3",
+"precio": 38.5,
 "tipo": "directo",
 "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/10/Siempre-Heroes.jpg",
 "visto": "2026-12-29"
@@ -6291,7 +6312,7 @@
 "sala_nombre": "Rock & Blues Café",
 "direccion": "C. del Cuatro de Agosto, 5",
 "tipo": "directo",
-"imagen": "https://www.sweetcaroline.app/backoffice/eventos/20-03-2027-SARRIA/foto.jpg",
+"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/09/foto-13-scaled.jpg",
 "visto": "2026-12-29"
 },
 "2027-03-21-humphrey-the-farmers-rock-blues": {
@@ -6301,9 +6322,8 @@
 "sala": "rock-blues",
 "sala_nombre": "Rock & Blues Café",
 "direccion": "C. del Cuatro de Agosto, 5",
-"precio": 0.0,
 "tipo": "directo",
-"imagen": "https://www.sweetcaroline.app/backoffice/eventos/21-03-2027-HUMPHREY-%26-THE-FARMERS/foto.jpg",
+"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/11/foto-4.jpg",
 "visto": "2026-12-29"
 },
 "2027-03-21-orquesta-sinfonica-reino-de-aragon-y-coro-sinfonic-auditorio": {
@@ -6324,7 +6344,6 @@
 "sala": "sala-oasis",
 "sala_nombre": "Sala Oasis",
 "direccion": "C. de Basilio Boggiero, 28",
-"precio": 28.0,
 "tipo": "directo",
 "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/02/Barry-B.-Sala-Lopez-de-Zaragoza-20226.-Foto-de-Alejandro-Meavilla-para-Aragon-Musical-98.jpg",
 "visto": "2026-12-29"
@@ -6368,9 +6387,8 @@
 "sala": "rock-blues",
 "sala_nombre": "Rock & Blues Café",
 "direccion": "C. del Cuatro de Agosto, 5",
-"precio": 0.0,
 "tipo": "directo",
-"imagen": "https://www.sweetcaroline.app/backoffice/eventos/02-04-2027-LOS-BRIOLES/foto.jpg",
+"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/11/foto-5.jpg",
 "visto": "2026-12-29"
 },
 "2027-04-02-zetazen-sala-lopez": {
@@ -6380,9 +6398,7 @@
 "sala": "sala-lopez",
 "sala_nombre": "Sala López",
 "direccion": "C. de Sixto Celorrio, 2",
-"precio": 19.8,
 "tipo": "directo",
-"imagen": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/zetazen-2027.jpg",
 "visto": "2026-12-29"
 },
 "2027-04-03-foyone-sala-lopez": {
@@ -6426,9 +6442,8 @@
 "sala": "rock-blues",
 "sala_nombre": "Rock & Blues Café",
 "direccion": "C. del Cuatro de Agosto, 5",
-"precio": 0.0,
 "tipo": "directo",
-"imagen": "https://www.sweetcaroline.app/backoffice/eventos/03-04-2027-JESSIE-LEE-%26-THE-ALCHEMIST/foto.jpg",
+"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/10/foto-23.jpg",
 "visto": "2026-12-29"
 },
 "2027-04-03-joaquin-hernandez-sala-creedence": {
@@ -6481,9 +6496,8 @@
 "sala": "rock-blues",
 "sala_nombre": "Rock & Blues Café",
 "direccion": "C. del Cuatro de Agosto, 5",
-"precio": 0.0,
 "tipo": "directo",
-"imagen": "https://www.sweetcaroline.app/backoffice/eventos/04-04-2027-KIND-OF-METAL-5TET/foto.jpg",
+"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/11/foto-20.jpg",
 "visto": "2026-12-29"
 },
 "2027-04-04-mda-sala-oasis": {
@@ -6537,7 +6551,7 @@
 "sala_nombre": "Rock & Blues Café",
 "direccion": "C. del Cuatro de Agosto, 5",
 "tipo": "directo",
-"imagen": "https://www.sweetcaroline.app/backoffice/eventos/08-04-2027-LUIS-FERCAN/foto.jpg",
+"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/11/foto-25.jpg",
 "visto": "2026-12-29"
 },
 "2027-04-09-kenneth-brian-band-rock-blues": {
@@ -6547,9 +6561,8 @@
 "sala": "rock-blues",
 "sala_nombre": "Rock & Blues Café",
 "direccion": "C. del Cuatro de Agosto, 5",
-"precio": 0.0,
 "tipo": "directo",
-"imagen": "https://www.sweetcaroline.app/backoffice/eventos/09-04-2027-KENNETH-BRIAN-BAND/foto.jpg",
+"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/10/foto-24-scaled.jpg",
 "visto": "2026-12-29"
 },
 "2027-04-09-mercedes-canas-la-casa-del-loco": {
@@ -6622,7 +6635,7 @@
 "sala_nombre": "Rock & Blues Café",
 "direccion": "C. del Cuatro de Agosto, 5",
 "tipo": "directo",
-"imagen": "https://www.sweetcaroline.app/backoffice/eventos/14-04-2027-THE-HANGING-STARS/foto.jpg",
+"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/10/foto-25.jpg",
 "visto": "2026-12-29"
 },
 "2027-04-15-the-skatalites-rock-blues": {
@@ -6687,9 +6700,8 @@
 "sala": "rock-blues",
 "sala_nombre": "Rock & Blues Café",
 "direccion": "C. del Cuatro de Agosto, 5",
-"precio": 0.0,
 "tipo": "directo",
-"imagen": "https://www.sweetcaroline.app/backoffice/eventos/17-04-2027-ASHLEY-SHERLOCK/foto.jpg",
+"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/10/foto-26.jpg",
 "visto": "2026-12-29"
 },
 "2027-04-17-construimos-escaleras-duele-lata-bombillas": {
@@ -6748,9 +6760,8 @@
 "sala": "rock-blues",
 "sala_nombre": "Rock & Blues Café",
 "direccion": "C. del Cuatro de Agosto, 5",
-"precio": 0.0,
 "tipo": "directo",
-"imagen": "https://www.sweetcaroline.app/backoffice/eventos/18-04-2027-ANDREU-DOMENECH-4TET/foto.jpg",
+"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/11/foto-22.jpg",
 "visto": "2026-12-29"
 },
 "2027-04-19-philharmonisches-streichquintett-berlin-psb-auditorio": {
@@ -6782,9 +6793,8 @@
 "sala": "rock-blues",
 "sala_nombre": "Rock & Blues Café",
 "direccion": "C. del Cuatro de Agosto, 5",
-"precio": 0.0,
 "tipo": "directo",
-"imagen": "https://www.sweetcaroline.app/backoffice/eventos/21-04-2027-CON-V-DE-VOZ/foto.jpg",
+"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/10/foto-27.jpg",
 "visto": "2026-12-29"
 },
 "2027-04-22-marwan-sala-oasis": {
@@ -6817,7 +6827,6 @@
 "sala_nombre": "Rock & Blues Café",
 "direccion": "C. del Cuatro de Agosto, 5",
 "tipo": "directo",
-"imagen": "https://www.sweetcaroline.app/backoffice/eventos/23-04-2027-F%C3%89LIS/foto.jpg",
 "visto": "2026-12-29"
 },
 "2027-04-23-marwan-sala-oasis": {
@@ -6894,9 +6903,8 @@
 "sala": "rock-blues",
 "sala_nombre": "Rock & Blues Café",
 "direccion": "C. del Cuatro de Agosto, 5",
-"precio": 0.0,
 "tipo": "directo",
-"imagen": "https://www.sweetcaroline.app/backoffice/eventos/25-04-2027-THOMAS-KRETZSCHMAR-4TET/foto.jpg",
+"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/11/foto-23.jpg",
 "visto": "2026-12-29"
 },
 "2027-04-28-himno-a-la-noche-auditorio": {
@@ -6917,9 +6925,8 @@
 "sala": "rock-blues",
 "sala_nombre": "Rock & Blues Café",
 "direccion": "C. del Cuatro de Agosto, 5",
-"precio": 0.0,
 "tipo": "directo",
-"imagen": "https://www.sweetcaroline.app/backoffice/eventos/28-04-2027-THE-CRUZ-%26-THE-DUKES-OF-HARLEM/foto.jpg",
+"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/11/foto-24-scaled.jpg",
 "visto": "2026-12-29"
 },
 "2027-04-29-ariel-rot-teatro-esquinas": {
@@ -6963,7 +6970,7 @@
 "sala_nombre": "Rock & Blues Café",
 "direccion": "C. del Cuatro de Agosto, 5",
 "tipo": "directo",
-"imagen": "https://www.sweetcaroline.app/backoffice/eventos/30-04-2027-MICROMAMBO/foto.jpg",
+"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/12/foto-15-scaled.jpg",
 "visto": "2026-12-29"
 },
 "2027-04-30-nerve-agent-la-casa-del-loco": {
@@ -7037,7 +7044,7 @@
 "sala_nombre": "Rock & Blues Café",
 "direccion": "C. del Cuatro de Agosto, 5",
 "tipo": "directo",
-"imagen": "https://www.sweetcaroline.app/backoffice/eventos/06-05-2027-LARRY-CAMBELL-AND-TERESA-WILLIAMS/foto.jpg",
+"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/12/foto-8.jpg",
 "visto": "2026-12-29"
 },
 "2027-05-07-las-dianas-lata-bombillas": {
@@ -7185,7 +7192,7 @@
 "sala_nombre": "Rock & Blues Café",
 "direccion": "C. del Cuatro de Agosto, 5",
 "tipo": "directo",
-"imagen": "https://www.sweetcaroline.app/backoffice/eventos/14-05-2027-SICK-BRAINS/foto.jpg",
+"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/12/foto-4.jpg",
 "visto": "2026-12-29"
 },
 "2027-05-15-viva-belgrado-sala-oasis": {
@@ -7218,7 +7225,7 @@
 "sala_nombre": "Rock & Blues Café",
 "direccion": "C. del Cuatro de Agosto, 5",
 "tipo": "directo",
-"imagen": "https://www.sweetcaroline.app/backoffice/eventos/19-05-2027-THE-MAHARAJAS/foto.jpg",
+"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/11/foto-2.jpg",
 "visto": "2026-12-29"
 },
 "2027-05-21-los-punsetes-sala-oasis": {
@@ -7240,7 +7247,7 @@
 "sala_nombre": "Rock & Blues Café",
 "direccion": "C. del Cuatro de Agosto, 5",
 "tipo": "directo",
-"imagen": "https://www.sweetcaroline.app/backoffice/eventos/21-05-2027-THE-TUBS-/foto.jpg",
+"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/12/foto-5.jpg",
 "visto": "2026-12-29"
 },
 "2027-05-22-cecilio-g-sala-lopez": {
@@ -7347,9 +7354,8 @@
 "sala": "rock-blues",
 "sala_nombre": "Rock & Blues Café",
 "direccion": "C. del Cuatro de Agosto, 5",
-"precio": 0.0,
 "tipo": "directo",
-"imagen": "https://www.sweetcaroline.app/backoffice/eventos/27-05-2027-THE-MUGGS/foto.jpg",
+"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/10/foto-32.jpg",
 "visto": "2026-12-29"
 },
 "2027-05-28-sunday-june-lata-bombillas": {
@@ -7490,6 +7496,7 @@
 "sala": "pabellon-principe",
 "sala_nombre": "Pabellón Príncipe Felipe",
 "direccion": "Av. de Cesáreo Alierta, 120",
+"precio": 38.0,
 "tipo": "directo",
 "imagen": "https://www.zaragoza.es/cont/paginas/actividades/imagen/ultraligerah.png",
 "visto": "2026-12-29"

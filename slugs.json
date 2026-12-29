@@ -892,6 +892,16 @@
 ]
 }
 ],
+"2027-01-22|ley-seca": [
+{
+"slug": "2027-01-22-duendes-del-parke-lassi-0-ley-seca",
+"palabras": [
+"duendes",
+"lassi",
+"parke"
+]
+}
+],
 "2027-01-22|pub-utopia": [
 {
 "slug": "2027-01-22-angel-negro-khymaira-pub-utopia",
@@ -2335,6 +2345,16 @@
 "slug": "2027-03-05-the-summit-rock-blues",
 "palabras": [
 "summit"
+]
+}
+],
+"2027-03-05|sala-lopez": [
+{
+"slug": "2027-03-05-mallazo-perfecto-desorden-sala-lopez",
+"palabras": [
+"desorden",
+"mallazo",
+"perfecto"
 ]
 }
 ],
@@ -4039,6 +4059,13 @@
 "palabras": [
 "buhos",
 "mirari"
+]
+},
+{
+"slug": "2027-01-29-void-frequency-sala-totem",
+"palabras": [
+"frequency",
+"void"
 ]
 }
 ],

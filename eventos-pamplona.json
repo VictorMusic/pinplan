@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-29T02:48:53.381856",
-  "total": 125,
+  "actualizado": "2026-12-29T15:41:18.803818",
+  "total": 126,
   "eventos": [
     {
       "titulo": "Repion + Puño Dragón",
@@ -491,6 +491,20 @@
       "revisado": "2026-12-14",
       "titulo_limpio": "Hazas",
       "texto": "«Hazas» llega a Zentral el jueves 28 de enero a las 21:00. Es un plan por la noche."
+    },
+    {
+      "titulo": "Void Frequency",
+      "fecha": "2027-01-29",
+      "hora": "00:00",
+      "sala": "Sala Totem",
+      "url": "https://www.salatotem.com/2027-29-de-enero-void-frequency/",
+      "imagen": "https://www.salatotem.com/wp-content/uploads/2026/12/VOID_proyector-1.jpg",
+      "descripcion": "EUSKARA INICIO AGENDA DALI DISCOTECA GALERÍA FAQ CONTACTO RIDER Menu INICIO AGENDA DALI DISCOTECA GALERÍA FAQ CONTACTO RIDER Facebook Twitter Instagram Youtube VOID FREQUENCY Entradas MUSIKAZE Hora PUERTAS: 23:59 CONCIERTO: 00:00 Precio 12€ + GG",
+      "precio": 12.0,
+      "tipo": "directo",
+      "visto": "2026-12-29",
+      "titulo_limpio": "Void Frequency",
+      "texto": "«Void Frequency» llega a Sala Totem el viernes 29 de enero a las 00:00. Música en directo de madrugada. Entradas desde 12 €."
     },
     {
       "titulo": "Buhos + Mirari",
@@ -1836,13 +1850,13 @@
       "vacia_desde": ""
     },
     "Conciertos.club Pamplona": {
-      "n": 33,
+      "n": 31,
       "error": "",
       "ultimo_ok": "2026-12-29",
       "vacia_desde": ""
     },
     "Sala Totem": {
-      "n": 39,
+      "n": 40,
       "error": "",
       "ultimo_ok": "2026-12-29",
       "vacia_desde": ""

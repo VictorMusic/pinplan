@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-29T02:48:29.910286",
-  "total": 414,
+  "actualizado": "2026-12-29T15:40:52.328270",
+  "total": 415,
   "eventos": [
     {
       "titulo": "Navidad en San José. Música Irresistible.",
@@ -333,8 +333,8 @@
       "fecha": "2027-01-02",
       "hora": "19:00",
       "sala": "El Refugio del Crápula",
-      "url": "https://www.aragonmusical.com/agenda/pirineos-gipsy-jazz-band-pirineos-gipsy-jazz/",
-      "imagen": "",
+      "url": "https://aragonenvivo.com/evento/pirineos-gipsy-jazz-band-pirineos-gipsy-jazz/",
+      "imagen": "https://aragonenvivo.com/wp-content/uploads/b16a6881ac11.webp",
       "descripcion": "PIRINEOS GIPSY JAZZ BAND Pirineo Gypsy Jazz es una banda en plena efervescencia creativa. El proyecto comienza en 2023, momento en que se consolida una colaboración iniciada algunos años antes entre",
       "tipo": "directo",
       "visto": "2026-12-29",
@@ -347,9 +347,9 @@
       "fecha": "2027-01-02",
       "hora": "20:00",
       "sala": "Teatro de las Esquinas",
-      "url": "https://www.teatrodelasesquinas.com/es/programacion/c/857-the-eric-clapton-experience.html",
-      "imagen": "https://www.teatrodelasesquinas.com/img/image/fotos/clapton2.webp",
-      "descripcion": "Vive una noche mágica con THE ERIC CLAPTON EXPERIENCE, la gira definitiva tributo a “Slowhand”. La banda, liderada por el virtuoso Xavier Soranells, recorre más de cinco décadas de historia musical, desde los míticos riffs de Cream, The Bluesbreakers y Derek & The Dominos, hasta los éxitos más emblemáticos de la carrera en solitario de Clapton, como “Layla” y “Tears in Heaven”.",
+      "url": "https://aragonenvivo.com/evento/the-eric-clapton-experience/",
+      "imagen": "https://aragonenvivo.com/wp-content/uploads/33b07a27707a.webp",
+      "descripcion": "Vive una noche mágica con THE ERIC CLAPTON EXPERIENCE, la gira definitiva tributo a “Slowhand”. La banda, liderada por el virtuoso Xavier Soranells, recorre más de cinco décadas de historia musical",
       "tipo": "directo",
       "visto": "2026-12-29",
       "revisado": "2026-12-29",
@@ -397,20 +397,6 @@
       "visto": "2026-12-29",
       "titulo_limpio": "The Roadhouse",
       "texto": "«The Roadhouse» se celebra en Rock & Blues Café el sábado 2 de enero a las 21:00. Música en directo por la noche. Se puede ir sin pagar entrada. Es un tributo."
-    },
-    {
-      "titulo": "Mambo! Party",
-      "fecha": "2027-01-02",
-      "hora": "21:00",
-      "sala": "La Casa del Loco",
-      "url": "https://www.aragonmusical.com/agenda/mambo-party-3/",
-      "imagen": "",
-      "descripcion": "Comenzar el año con garbo y estilo es un gesto que puede tener varias consecuencias, todas ellas interesantes. Por un lado, supone dar una pirueta de las que marcan el camino e, incluso, llegan a cambiar vidas (o los colores que las adornan); también se trata de una ocasión perfecta para huir de los lugares",
-      "tipo": "directo",
-      "visto": "2026-12-29",
-      "revisado": "2026-12-29",
-      "titulo_limpio": "Mambo! Party",
-      "texto": "«Mambo! Party» llega a La Casa del Loco el sábado 2 de enero a las 21:00. Es un plan por la noche."
     },
     {
       "titulo": "Toifelthal",
@@ -484,15 +470,14 @@
       "fecha": "2027-01-03",
       "hora": "20:00",
       "sala": "Rock & Blues Café",
-      "url": "https://www.rockandbluescafe.com/conciertos/ariadna-redondo-zaragoza-03-01-2027/",
-      "imagen": "https://www.sweetcaroline.app/backoffice/eventos/03-01-2027-ARIADNA-REDONDO/foto.jpg",
-      "descripcion": "Ariadna Redondo es una cantante, pianista y compositora aragonesa cuyo universo musical parte de la voz y el piano para explorar nuevas formas de expresión. Su música tiene sus raíces en el pop de autor, enriquecido por influencias de distintos géneros, la electrónica y la experimentación sonora.",
-      "precio": 0.0,
+      "url": "https://aragonenvivo.com/evento/ariadna-redondo/",
+      "imagen": "https://aragonenvivo.com/wp-content/uploads/8d9cd4dcdd8f.webp",
+      "descripcion": "Ariadna Redondo es una cantante, pianista y compositora aragonesa cuyo universo musical parte de la voz y el piano para explorar nuevas formas de expresión. Su música tiene sus raíces en el pop de",
       "tipo": "directo",
       "visto": "2026-12-29",
       "revisado": "2026-12-29",
       "titulo_limpio": "Ariadna Redondo",
-      "texto": "El domingo 3 de enero a las 20:00, Rock & Blues Café acoge «Ariadna Redondo». Música en directo por la noche. La entrada es libre."
+      "texto": "El domingo 3 de enero a las 20:00, Rock & Blues Café acoge «Ariadna Redondo». Música en directo por la noche."
     },
     {
       "titulo": "Recital de Violín y Piano.La Ecuación de Dirac (Lauren y Néstor)",
@@ -552,12 +537,13 @@
       "fecha": "2027-01-08",
       "hora": "19:30",
       "sala": "Sala López",
-      "url": "https://inverfest.com/events/the-rapants-zgz/",
-      "imagen": "https://salalopez.com/wp-content/uploads/2026/11/THE-RAPANTS-INVERFEST-LOPEZ.png",
+      "url": "https://aragonenvivo.com/evento/the-rapants-inverfest/",
+      "imagen": "https://aragonenvivo.com/wp-content/uploads/97b789e91df6.webp",
       "descripcion": "",
-      "precio": 16.5,
       "tipo": "directo",
+      "precio": 16.5,
       "visto": "2026-12-29",
+      "revisado": "2026-12-29",
       "titulo_limpio": "The Rapants",
       "texto": "El viernes 8 de enero a las 19:30, Sala López acoge «The Rapants». Música en directo por la tarde. Las entradas cuestan desde 16,50 €."
     },
@@ -575,19 +561,18 @@
       "texto": "El viernes 8 de enero a las 20:00, López acoge «The Rapants. Inverfest». Es un plan por la noche."
     },
     {
-      "titulo": "Lobo Andrade",
+      "titulo": "AMAR ES COMBATIR SHOW – 20 ANIVERSARIO",
       "fecha": "2027-01-08",
       "hora": "21:00",
-      "sala": "Rock & Blues Café",
-      "url": "https://www.rockandbluescafe.com/conciertos/lobo-andrade-zaragoza-08-01-2027/",
-      "imagen": "https://www.sweetcaroline.app/backoffice/eventos/08-01-2027-LOBO-ANDRADE/foto.jpg",
-      "descripcion": "LOBO ANDRADE en Zaragoza el 8 de enero de 2027 a las 21:00 en Rock & Blues Café Zaragoza. ROCK. Acceso libre hasta completar aforo.",
-      "precio": 0.0,
+      "sala": "Teatro de las Esquinas",
+      "url": "https://aragonenvivo.com/evento/amar-es-combatir-show-20-aniversario/",
+      "imagen": "https://aragonenvivo.com/wp-content/uploads/TEATRO-ESQUINAS.png",
+      "descripcion": "+dMANÁ, la única banda tributo a Maná reconocida oficialmente en Europa, presenta “Amar es combatir Show – 20o Aniversario”, un espectáculo que recrea con todo detalle la mítica gira que Maná realizó en España en 2007 para la presentación de su álbum",
       "tipo": "directo",
       "visto": "2026-12-29",
-      "revisado": "2026-12-29",
-      "titulo_limpio": "Lobo Andrade",
-      "texto": "«Lobo Andrade» se celebra en Rock & Blues Café el viernes 8 de enero a las 21:00. Música en directo por la noche. La entrada es libre."
+      "revisado": "2026-12-18",
+      "titulo_limpio": "Amar Es Combatir Show – 20 ANIVERSARIO",
+      "texto": "Cita en Teatro de las Esquinas el viernes 8 de enero a las 21:00: «Amar Es Combatir Show – 20 ANIVERSARIO». Es un plan por la noche."
     },
     {
       "titulo": "+dMANÁ (Tributo a Maná)",
@@ -604,40 +589,12 @@
       "texto": "El viernes 8 de enero a las 21:00, Teatro de las Esquinas acoge «+dMANÁ (Tributo a Maná)». Música en directo por la noche. Las entradas cuestan desde 32 €. Es un tributo."
     },
     {
-      "titulo": "AMAR ES COMBATIR SHOW – 20 ANIVERSARIO",
-      "fecha": "2027-01-08",
-      "hora": "21:00",
-      "sala": "Teatro de las Esquinas",
-      "url": "https://aragonenvivo.com/evento/amar-es-combatir-show-20-aniversario/",
-      "imagen": "https://aragonenvivo.com/wp-content/uploads/TEATRO-ESQUINAS.png",
-      "descripcion": "+dMANÁ, la única banda tributo a Maná reconocida oficialmente en Europa, presenta “Amar es combatir Show – 20o Aniversario”, un espectáculo que recrea con todo detalle la mítica gira que Maná realizó en España en 2007 para la presentación de su álbum",
-      "tipo": "directo",
-      "visto": "2026-12-29",
-      "revisado": "2026-12-18",
-      "titulo_limpio": "Amar Es Combatir Show – 20 ANIVERSARIO",
-      "texto": "Cita en Teatro de las Esquinas el viernes 8 de enero a las 21:00: «Amar Es Combatir Show – 20 ANIVERSARIO». Es un plan por la noche."
-    },
-    {
-      "titulo": "Corazn + Banda Invitada Sorpresa",
-      "fecha": "2027-01-08",
-      "hora": "21:00",
-      "sala": "La Lata de Bombillas",
-      "url": "https://www.aragonmusical.com/agenda/corazn-banda-invitada-sorpresa/",
-      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/12/corazon_enero_27.jpg",
-      "descripcion": "Corazón ya tiene fecha para su próximo lanzamiento. El cuarteto zaragozano publicará el 22 de diciembre de 2026 su nuevo EP, titulado ‘Memorias, máquinas y dirigibles’. El EP verá la luz dentro del catálogo de Repetidor, sello independiente de referencia en la escena estatal. El EP estará compuesto por ‘Ceoloco McPherson’, ‘El Nido’, ‘El Corazón",
-      "tipo": "directo",
-      "visto": "2026-12-29",
-      "revisado": "2026-12-29",
-      "titulo_limpio": "Corazn + Banda Invitada Sorpresa",
-      "texto": "«Corazn + Banda Invitada Sorpresa» se celebra en La Lata de Bombillas el viernes 8 de enero a las 21:00. Es un plan por la noche."
-    },
-    {
       "titulo": "Damn Nazion",
       "fecha": "2027-01-08",
       "hora": "21:00",
       "sala": "Sala Creedence",
-      "url": "https://www.aragonmusical.com/agenda/damn-nazion/",
-      "imagen": "",
+      "url": "https://aragonenvivo.com/evento/damn-nazion/",
+      "imagen": "https://aragonenvivo.com/wp-content/uploads/2e71f2af5719.webp",
       "descripcion": "DAMN NAZION vuelve a la Sala Creedence. ¡Con Z de Zaragoza! Un nuevo comienzo de año y un singular regalo de Reyes. DAMN NAZION regresa a la Sala Creedence, un lugar muy especial para esta banda",
       "tipo": "directo",
       "visto": "2026-12-29",
@@ -657,6 +614,34 @@
       "visto": "2026-12-29",
       "titulo_limpio": "Party Goodfhader",
       "texto": "El viernes 8 de enero a las 21:00, Sala Creedence acoge «Party Goodfhader». Es un plan por la noche."
+    },
+    {
+      "titulo": "Corazn + banda invitada sorpresa",
+      "fecha": "2027-01-08",
+      "hora": "21:00",
+      "sala": "La Lata de Bombillas",
+      "url": "https://aragonenvivo.com/evento/corazn-banda-invitada-sorpresa/",
+      "imagen": "https://aragonenvivo.com/wp-content/uploads/1570a18ed5ec.webp",
+      "descripcion": "Corazón ya tiene fecha para su próximo lanzamiento. El cuarteto zaragozano publicará el 22 de diciembre de 2026 su nuevo EP, titulado ‘Memorias, máquinas y dirigibles’. El EP verá la luz dentro del",
+      "tipo": "directo",
+      "visto": "2026-12-29",
+      "revisado": "2026-12-29",
+      "titulo_limpio": "Corazn + banda invitada sorpresa",
+      "texto": "«Corazn + banda invitada sorpresa» se celebra en La Lata de Bombillas el viernes 8 de enero a las 21:00. Es un plan por la noche."
+    },
+    {
+      "titulo": "Lobo Andrade",
+      "fecha": "2027-01-08",
+      "hora": "21:00",
+      "sala": "Rock & Blues Café",
+      "url": "https://aragonenvivo.com/evento/lobo-andrade-2/",
+      "imagen": "https://aragonenvivo.com/wp-content/uploads/6b7fcf5cc71f.webp",
+      "descripcion": "LOBO ANDRADE en Zaragoza el 8 de enero de 2027 a las 21:00 en Rock & Blues Café Zaragoza. ROCK. Acceso libre hasta completar aforo.",
+      "tipo": "directo",
+      "visto": "2026-12-29",
+      "revisado": "2026-12-29",
+      "titulo_limpio": "Lobo Andrade",
+      "texto": "«Lobo Andrade» se celebra en Rock & Blues Café el viernes 8 de enero a las 21:00. Música en directo por la noche."
     },
     {
       "titulo": "Mabuse Y Dos Compayos",
@@ -691,13 +676,28 @@
       "fecha": "2027-01-09",
       "hora": "19:00",
       "sala": "Sala Creedence",
-      "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317567",
-      "imagen": "",
-      "descripcion": "",
+      "url": "https://aragonenvivo.com/evento/the-monkey-groove/",
+      "imagen": "https://aragonenvivo.com/wp-content/uploads/4337c296bead.webp",
+      "descripcion": "Bbanda cuyo nexo común ha sido la escuela municipal de música moderna, enfocada en versiones y caras B de clásicos del rock. Cream, Jimmy Hendrix, Bowie, Tom Petty, The Cranberries, Sade o Brian Adams",
       "tipo": "directo",
       "visto": "2026-12-29",
+      "revisado": "2026-12-29",
       "titulo_limpio": "The Monkey Groove",
       "texto": "«The Monkey Groove» se celebra en Sala Creedence el sábado 9 de enero a las 19:00. Es un plan por la tarde."
+    },
+    {
+      "titulo": "Tributo a ESTOPA y MELENDI",
+      "fecha": "2027-01-09",
+      "hora": "20:00",
+      "sala": "La Casa del Loco",
+      "url": "https://aragonenvivo.com/evento/tributo-a-estopa-y-melendi/",
+      "imagen": "https://aragonenvivo.com/wp-content/uploads/3a29fa656142.webp",
+      "descripcion": "⏰ 20:00h Apertura Puertas ⏰ 20:30h Comienzo Conciertos ENTRADAS 🎟️ Anticipada 16€ + g.g. 🎟️ Taquilla 20€ Prepárate para una noche inolvidable con el festival Partiendo La Pana, dos tributos integrados",
+      "tipo": "tributo",
+      "visto": "2026-12-29",
+      "revisado": "2026-12-29",
+      "titulo_limpio": "Tributo a Estopa y Melendi",
+      "texto": "Cita en La Casa del Loco el sábado 9 de enero a las 20:00: «Tributo a Estopa y Melendi». Música en directo por la noche. Es un tributo."
     },
     {
       "titulo": "Drugos",
@@ -727,20 +727,6 @@
       "texto": "«DRUGOS. Inverfest» se celebra en López el sábado 9 de enero a las 20:00. Es un plan por la noche."
     },
     {
-      "titulo": "Tributo A Estopa Y Melendi",
-      "fecha": "2027-01-09",
-      "hora": "20:30",
-      "sala": "La Casa del Loco",
-      "url": "https://www.aragonmusical.com/agenda/tributo-a-estopa-y-melendi/",
-      "imagen": "",
-      "descripcion": "⏰ 20:00h Apertura Puertas ⏰ 20:30h Comienzo Conciertos ENTRADAS 🎟️ Anticipada 16€ + g.g. 🎟️ Taquilla 20€ Prepárate para una noche inolvidable con el festival Partiendo La Pana, dos tributos integrados",
-      "tipo": "tributo",
-      "visto": "2026-12-29",
-      "revisado": "2026-12-29",
-      "titulo_limpio": "Tributo A Estopa Y Melendi",
-      "texto": "Cita en La Casa del Loco el sábado 9 de enero a las 20:30: «Tributo A Estopa Y Melendi». Música en directo por la noche. Es un tributo."
-    },
-    {
       "titulo": "Crowded + Perfect Blue",
       "fecha": "2027-01-09",
       "hora": "21:00",
@@ -763,15 +749,14 @@
       "fecha": "2027-01-09",
       "hora": "21:00",
       "sala": "Rock & Blues Café",
-      "url": "https://www.rockandbluescafe.com/conciertos/moonshine-wagon-zaragoza-09-01-2027/",
-      "imagen": "https://www.sweetcaroline.app/backoffice/eventos/09-01-2027-MOONSHINE-WAGON/foto.jpg",
-      "descripcion": "Moonshine Wagon es una banda de bluegrass heavy de ritmo acelerado formada en el País Vasco en 2013. En 10 años han grabado 4 álbumes de estudio y han realizado más de 1000 conciertos en toda Europa y parte de América, convirtiéndose en una de las bandas más activas y reconocidas de su escena.",
-      "precio": 0.0,
+      "url": "https://aragonenvivo.com/evento/moonshine-wagon-3/",
+      "imagen": "https://aragonenvivo.com/wp-content/uploads/0abfbc4a45fc.webp",
+      "descripcion": "Moonshine Wagon es una banda de bluegrass heavy de ritmo acelerado formada en el País Vasco en 2013. En 10 años han grabado 4 álbumes de estudio y han realizado más de 1000 conciertos en toda Europa y",
       "tipo": "directo",
       "visto": "2026-12-29",
       "revisado": "2026-12-29",
       "titulo_limpio": "Moonshine Wagon",
-      "texto": "El sábado 9 de enero a las 21:00, Rock & Blues Café acoge «Moonshine Wagon». Música en directo por la noche. Se puede ir sin pagar entrada."
+      "texto": "El sábado 9 de enero a las 21:00, Rock & Blues Café acoge «Moonshine Wagon». Música en directo por la noche."
     },
     {
       "titulo": "Derivas. Tributo a Héroes del Silencio",
@@ -1023,20 +1008,6 @@
       "texto": "«Pancho Varona. Inverfest» se celebra en Auditorio de Zaragoza el viernes 15 de enero a las 20:00. Es un plan por la noche."
     },
     {
-      "titulo": "3 (tres)",
-      "fecha": "2027-01-15",
-      "hora": "20:30",
-      "sala": "La Campana Underground",
-      "url": "https://www.aragonmusical.com/agenda/3-tres/",
-      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/12/event_l_3_SEPIA.jpg",
-      "descripcion": "3 (TRES). Trío formado por el pianista Jean Pierre Dechamps, el bajista Carlos Galán y José Antonio Valet a la guitarra; ofrecen una reinterpretación muy personal de la música occidental del siglo XX, con gran influencia del Jazz entre otros estilos. Sesión doble: viernes y sábado.",
-      "tipo": "directo",
-      "visto": "2026-12-29",
-      "revisado": "2026-12-10",
-      "titulo_limpio": "3 (tres)",
-      "texto": "«3 (tres)» se celebra en La Campana Underground el viernes 15 de enero a las 20:30. Música en directo por la noche."
-    },
-    {
       "titulo": "Axolotes Mexicanos + Aeronave Adolescente",
       "fecha": "2027-01-15",
       "hora": "20:30",
@@ -1056,6 +1027,20 @@
       "texto": "Cita en La Lata de Bombillas el viernes 15 de enero a las 20:30: «Axolotes Mexicanos + Aeronave Adolescente». Música en directo por la noche. Entradas desde 16,50 €."
     },
     {
+      "titulo": "3 (tres)",
+      "fecha": "2027-01-15",
+      "hora": "20:30",
+      "sala": "La Campana Underground",
+      "url": "https://www.aragonmusical.com/agenda/3-tres/",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/12/event_l_3_SEPIA.jpg",
+      "descripcion": "3 (TRES). Trío formado por el pianista Jean Pierre Dechamps, el bajista Carlos Galán y José Antonio Valet a la guitarra; ofrecen una reinterpretación muy personal de la música occidental del siglo XX, con gran influencia del Jazz entre otros estilos. Sesión doble: viernes y sábado.",
+      "tipo": "directo",
+      "visto": "2026-12-29",
+      "revisado": "2026-12-10",
+      "titulo_limpio": "3 (tres)",
+      "texto": "«3 (tres)» se celebra en La Campana Underground el viernes 15 de enero a las 20:30. Música en directo por la noche."
+    },
+    {
       "titulo": "Mamá Ladilla",
       "fecha": "2027-01-15",
       "hora": "21:00",
@@ -1070,6 +1055,20 @@
       "texto": "El viernes 15 de enero a las 21:00, Rock & Blues Café acoge «Mamá Ladilla». Es un plan por la noche. Las entradas cuestan desde 15 €."
     },
     {
+      "titulo": "David Reece's Bangalore Choir",
+      "fecha": "2027-01-15",
+      "hora": "21:00",
+      "sala": "La Casa del Loco",
+      "url": "https://aragonenvivo.com/evento/bangalore-choir/",
+      "imagen": "https://aragonenvivo.com/wp-content/uploads/550c9d439d46.webp",
+      "descripcion": "⏰ 21:00h Apertura Puertas ⏰ 21:30h Concierto Precios de las entradas: Socios: 15€ El Batallador – Asociación Cultural Rock Zaragoza. Anticipada General: 19€ entradium.com Taquilla: 24€ Venta online",
+      "tipo": "directo",
+      "visto": "2026-12-29",
+      "revisado": "2026-12-29",
+      "titulo_limpio": "David Reece's Bangalore Choir",
+      "texto": "El viernes 15 de enero a las 21:00, La Casa del Loco acoge «David Reece's Bangalore Choir». Música en directo por la noche."
+    },
+    {
       "titulo": "Hot Hands",
       "fecha": "2027-01-15",
       "hora": "21:00",
@@ -1082,20 +1081,6 @@
       "revisado": "2026-12-19",
       "titulo_limpio": "Hot Hands",
       "texto": "Cita en El Corazón Verde el viernes 15 de enero a las 21:00: «Hot Hands». Música en directo por la noche."
-    },
-    {
-      "titulo": "David Reece's Bangalore Choir",
-      "fecha": "2027-01-15",
-      "hora": "21:30",
-      "sala": "La Casa del Loco",
-      "url": "https://www.aragonmusical.com/agenda/david-reeces-bangalore-choir/",
-      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/12/Bangalore-Choir-2026.webp",
-      "descripcion": "Zaragoza recibe a David Reece's Bangalore Choir. David Reece es una de las voces con más historia del hard rock y el heavy metal. Cantó en Eat the Heat (1989), de Accept, y es el fundador de Bangalore Choir. Su álbum debut, On Target (1992), salió en Giant Records. Más de treinta años después, la",
-      "tipo": "directo",
-      "visto": "2026-12-29",
-      "revisado": "2026-12-29",
-      "titulo_limpio": "David Reece's Bangalore Choir",
-      "texto": "El viernes 15 de enero a las 21:30, La Casa del Loco acoge «David Reece's Bangalore Choir». Música en directo por la noche."
     },
     {
       "titulo": "CARIÑO. Inverfest",
@@ -1153,7 +1138,7 @@
       "texto": "El sábado 16 de enero a las 18:00, Hïde Club acoge «Tributo a Frank Sinatra y Louis Armstrong. The Jazz Room». Es un plan por la tarde. Las entradas cuestan desde 22 €. Es un tributo."
     },
     {
-      "titulo": "MESCALINA HOMENAJE ICONOS DEL ROCK LATINO",
+      "titulo": "MESCALINA | HOMENAJE ICONOS DEL ROCK LATINO",
       "fecha": "2027-01-16",
       "hora": "19:00",
       "sala": "Sala López",
@@ -1163,8 +1148,8 @@
       "precio": 19.25,
       "tipo": "directo",
       "visto": "2026-12-29",
-      "titulo_limpio": "Mescalina Homenaje Iconos del Rock Latino",
-      "texto": "«Mescalina Homenaje Iconos del Rock Latino» llega a Sala López el sábado 16 de enero a las 19:00. Música en directo por la tarde. Entradas desde 19,25 €."
+      "titulo_limpio": "MESCALINA | Homenaje Iconos del Rock Latino",
+      "texto": "«MESCALINA | Homenaje Iconos del Rock Latino» llega a Sala López el sábado 16 de enero a las 19:00. Música en directo por la tarde. Entradas desde 19,25 €."
     },
     {
       "titulo": "Tributo a Los Rodríguez + Jarabe de Palo + Maná en Zaragoza",
@@ -1273,8 +1258,8 @@
       "fecha": "2027-01-16",
       "hora": "21:00",
       "sala": "Sala Creedence",
-      "url": "https://www.aragonmusical.com/agenda/incerteza/",
-      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2018/10/O-Zaguer-Chilo-Luis-Lorente-14.jpg",
+      "url": "https://aragonenvivo.com/evento/incerteza/",
+      "imagen": "https://aragonenvivo.com/wp-content/uploads/7850331cd95c.webp",
       "descripcion": "Incerteza es una banda de rock alternativo fundada en Zaragoza en el año 2017. Desde su formación siempre tuvieron claro que sus variadas influencias tenían que ser la principal arma para construir un",
       "tipo": "directo",
       "visto": "2026-12-29",
@@ -1398,15 +1383,14 @@
       "fecha": "2027-01-20",
       "hora": "21:00",
       "sala": "Rock & Blues Café",
-      "url": "https://www.rockandbluescafe.com/conciertos/noche-flamenco-zaragoza-20-01-2027/",
-      "imagen": "https://www.sweetcaroline.app/backoffice/eventos/20-01-2027-NOCHE-FLAMENCO/foto.jpg",
-      "descripcion": "Ana Isabel Torres Sánchez, cordobesa de nacimiento, es una cantaora de raíz que domina los cantes puros como la soleá, tarantas, seguiriyas, etc.... Su cante, metal de voz rasgado y con pellizco, muestra una gran versatilidad para cantar cualquier estilo que se le proponga. Sus referentes son Niña Pastori, Camarón, Rocío Jurado, La Paquera de Jerez, entre otros.",
-      "precio": 0.0,
+      "url": "https://www.aragonmusical.com/agenda/noche-flamenco-12/",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/12/foto-11.jpg",
+      "descripcion": "Ana Isabel Torres Sánchez, cordobesa de nacimiento, es una cantaora de raíz que domina los cantes puros como la soleá, tarantas, seguiriyas, etc.... Su cante, metal de voz rasgado y con pellizco, muestra una gran versatilidad para cantar cualquier estilo que se le proponga. Sus referentes son Niña Pastori, Camarón, Rocío Jurado, La Paquera de",
       "tipo": "directo",
       "visto": "2026-12-29",
-      "revisado": "2026-12-23",
+      "revisado": "2026-12-29",
       "titulo_limpio": "Noche Flamenco",
-      "texto": "«Noche Flamenco» se celebra en Rock & Blues Café el miércoles 20 de enero a las 21:00. Es un plan por la noche. Se puede ir sin pagar entrada."
+      "texto": "«Noche Flamenco» se celebra en Rock & Blues Café el miércoles 20 de enero a las 21:00. Es un plan por la noche."
     },
     {
       "titulo": "The Pink Stones + Restos",
@@ -1441,18 +1425,22 @@
       "texto": "«CIENTOCERO. Tributo a Supersubmarina» se celebra en Sala López el viernes 22 de enero a las 20:15. Es un plan por la noche. Entradas desde 16,50 €. Es un tributo."
     },
     {
-      "titulo": "RON Vudu",
+      "titulo": "Duendes Del Parke + Lassi.0",
       "fecha": "2027-01-22",
-      "hora": "21:00",
-      "sala": "Rock & Blues Café",
-      "url": "https://conciertos.club/zaragoza/conciertos/130294-ron-vudu",
-      "imagen": "https://doc.conciertos.club/doc/c/2027/ronvudu_20270122.jpg",
-      "descripcion": "Rock/Rock Alternativo · Entrada libre",
-      "precio": 0.0,
+      "hora": "20:30",
+      "sala": "La Ley Seca",
+      "url": "https://www.aragonmusical.com/agenda/duendes-del-parke-lassi-0/",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/12/duendesok2027_1400x875.jpg",
+      "descripcion": "𝐂𝐎𝐍𝐂𝐈𝐄𝐑𝐓𝐎 𝐏𝐑𝐄𝐒𝐄𝐍𝐓𝐀𝐂𝐈Ó𝐍: 𝐅𝐄𝐒𝐓𝐈𝐕𝐀𝐋 𝐘𝐂𝐍𝐐𝐂 𝐃𝐮𝐞𝐧𝐝𝐞𝐬 𝐝𝐞𝐥 𝐏𝐚𝐫𝐤𝐞 visitan Zaragoza por primera vez, y lo harán junto a 𝐋𝐚𝐬𝐬𝐢.𝟎 en La Ley Seca. 𝐃𝐮𝐞𝐧𝐝𝐞𝐬 𝐝𝐞𝐥 𝐏𝐚𝐫𝐤𝐞 son una de las bandas emergentes con mayor proyección de la actualidad, con su personal mezcla entre flamenco, electrónica, rumba y canción protesta. Presentarán su disco Dagas y Claveles, añadiendo",
       "tipo": "directo",
+      "artistas": [
+        "Duendes Del Parke",
+        "Lassi.0"
+      ],
       "visto": "2026-12-29",
-      "titulo_limpio": "RON Vudu",
-      "texto": "«RON Vudu» llega a Rock & Blues Café el viernes 22 de enero a las 21:00. Música en directo por la noche. La entrada es libre."
+      "revisado": "2026-12-29",
+      "titulo_limpio": "Duendes Del Parke + Lassi.0",
+      "texto": "«Duendes Del Parke + Lassi.0» se celebra en La Ley Seca el viernes 22 de enero a las 20:30. Es un plan por la noche."
     },
     {
       "titulo": "FUNAMBULISTA. Inverfest",
@@ -1499,6 +1487,20 @@
       "visto": "2026-12-29",
       "titulo_limpio": "MAITEQUIERO. Inverfest",
       "texto": "«MAITEQUIERO. Inverfest» llega a La Lata de Bombillas el viernes 22 de enero a las 21:00. Es un plan por la noche. Entradas desde 16,50 €."
+    },
+    {
+      "titulo": "RON Vudu",
+      "fecha": "2027-01-22",
+      "hora": "21:00",
+      "sala": "Rock & Blues Café",
+      "url": "https://conciertos.club/zaragoza/conciertos/130294-ron-vudu",
+      "imagen": "https://doc.conciertos.club/doc/c/2027/ronvudu_20270122.jpg",
+      "descripcion": "Rock/Rock Alternativo · Entrada libre",
+      "precio": 0.0,
+      "tipo": "directo",
+      "visto": "2026-12-29",
+      "titulo_limpio": "RON Vudu",
+      "texto": "«RON Vudu» llega a Rock & Blues Café el viernes 22 de enero a las 21:00. Música en directo por la noche. La entrada es libre."
     },
     {
       "titulo": "Terry Blue",
@@ -1585,20 +1587,6 @@
       "texto": "«Reality» llega a Sala López el sábado 23 de enero a las 21:00. Es un plan por la noche. Entradas desde 22 €."
     },
     {
-      "titulo": "Band of Friends. Tributo a Rory Gallagher",
-      "fecha": "2027-01-23",
-      "hora": "21:00",
-      "sala": "Rock & Blues Café",
-      "url": "https://conciertos.club/zaragoza/conciertos/130322-band-of-friends-tributo-a-rory-gallagher",
-      "imagen": "https://conciertos.club/doc/a/2023/a_bandoffriends.jpg",
-      "descripcion": "Versiones/Tributos · Entradas desde 26 €",
-      "precio": 26.0,
-      "tipo": "tributo",
-      "visto": "2026-12-29",
-      "titulo_limpio": "Band of Friends. Tributo a Rory Gallagher",
-      "texto": "«Band of Friends. Tributo a Rory Gallagher» llega a Rock & Blues Café el sábado 23 de enero a las 21:00. Música en directo por la noche. Entradas desde 26 €. Es un tributo."
-    },
-    {
       "titulo": "XOEL LÓPEZ. Inverfest",
       "fecha": "2027-01-23",
       "hora": "21:00",
@@ -1628,6 +1616,20 @@
       ],
       "titulo_limpio": "Ainda Nao + Kale Borraja",
       "texto": "Cita en Sala Z el sábado 23 de enero a las 21:00: «Ainda Nao + Kale Borraja». Música en directo por la noche."
+    },
+    {
+      "titulo": "Band of Friends. Tributo a Rory Gallagher",
+      "fecha": "2027-01-23",
+      "hora": "21:00",
+      "sala": "Rock & Blues Café",
+      "url": "https://conciertos.club/zaragoza/conciertos/130322-band-of-friends-tributo-a-rory-gallagher",
+      "imagen": "https://conciertos.club/doc/a/2023/a_bandoffriends.jpg",
+      "descripcion": "Versiones/Tributos · Entradas desde 26 €",
+      "precio": 26.0,
+      "tipo": "tributo",
+      "visto": "2026-12-29",
+      "titulo_limpio": "Band of Friends. Tributo a Rory Gallagher",
+      "texto": "«Band of Friends. Tributo a Rory Gallagher» llega a Rock & Blues Café el sábado 23 de enero a las 21:00. Música en directo por la noche. Entradas desde 26 €. Es un tributo."
     },
     {
       "titulo": "Mandrágora Negra + Ethernal",
@@ -1735,15 +1737,14 @@
       "fecha": "2027-01-24",
       "hora": "20:00",
       "sala": "Rock & Blues Café",
-      "url": "https://www.rockandbluescafe.com/conciertos/pacome-rotondo-zaragoza-24-01-2027/",
-      "imagen": "https://www.sweetcaroline.app/backoffice/eventos/24-01-2027-PACOME-ROTONDO/foto.jpg",
-      "descripcion": "PACOME ROTONDO en Zaragoza el 24 de enero de 2027 a las 20:00 en Rock & Blues Café Zaragoza. HARD ROCK,ROCK. Acceso libre hasta completar aforo.",
-      "precio": 0.0,
+      "url": "https://www.aragonmusical.com/agenda/pacome-rotondo/",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/11/foto-11.jpg",
+      "descripcion": "PACOME ROTONDO en Zaragoza el 24 de enero de 2027 a las 20:00 en Rock & Blues Café Zaragoza. HARD ROCK,ROCK. Acceso libre hasta completar aforo. https://www.youtube.com/watch?v=uk4QfSR6dks",
       "tipo": "directo",
       "visto": "2026-12-29",
-      "revisado": "2026-12-10",
+      "revisado": "2026-12-29",
       "titulo_limpio": "Pacome Rotondo",
-      "texto": "Cita en Rock & Blues Café el domingo 24 de enero a las 20:00: «Pacome Rotondo». Es un plan por la noche. Se puede ir sin pagar entrada."
+      "texto": "Cita en Rock & Blues Café el domingo 24 de enero a las 20:00: «Pacome Rotondo». Es un plan por la noche."
     },
     {
       "titulo": "Queen vs. ABBA. Candlelight",
@@ -1946,20 +1947,6 @@
       "texto": "El sábado 30 de enero a las 20:00, La Ley Seca acoge «Shad Demn + Karuma». Es un plan por la noche."
     },
     {
-      "titulo": "Pölvora",
-      "fecha": "2027-01-30",
-      "hora": "21:00",
-      "sala": "Rock & Blues Café",
-      "url": "https://conciertos.club/zaragoza/conciertos/130319-polvora",
-      "imagen": "https://doc.conciertos.club/doc/c/2027/polvora_20270130.jpg",
-      "descripcion": "Rock/Rock Alternativo · Entradas desde 15 €",
-      "precio": 15.0,
-      "tipo": "directo",
-      "visto": "2026-12-29",
-      "titulo_limpio": "Pölvora",
-      "texto": "Cita en Rock & Blues Café el sábado 30 de enero a las 21:00: «Pölvora». Música en directo por la noche. Las entradas cuestan desde 15 €."
-    },
-    {
       "titulo": "Jhonny Mafia + Lost Tapes",
       "fecha": "2027-01-30",
       "hora": "21:00",
@@ -1990,6 +1977,20 @@
       "visto": "2026-12-29",
       "titulo_limpio": "Levitants",
       "texto": "El sábado 30 de enero a las 21:00, La Lata de Bombillas acoge «Levitants». Música en directo por la noche. Entradas desde 17,60 €."
+    },
+    {
+      "titulo": "Pölvora",
+      "fecha": "2027-01-30",
+      "hora": "21:00",
+      "sala": "Rock & Blues Café",
+      "url": "https://conciertos.club/zaragoza/conciertos/130319-polvora",
+      "imagen": "https://doc.conciertos.club/doc/c/2027/polvora_20270130.jpg",
+      "descripcion": "Rock/Rock Alternativo · Entradas desde 15 €",
+      "precio": 15.0,
+      "tipo": "directo",
+      "visto": "2026-12-29",
+      "titulo_limpio": "Pölvora",
+      "texto": "Cita en Rock & Blues Café el sábado 30 de enero a las 21:00: «Pölvora». Música en directo por la noche. Las entradas cuestan desde 15 €."
     },
     {
       "titulo": "Synchronicity. Tributo a The Police",
@@ -2085,10 +2086,9 @@
       "imagen": "https://doc.conciertos.club/doc/c/2026/poster-1798144251.jpg",
       "descripcion": "Rock and roll/Garage",
       "tipo": "directo",
-      "precio": 0.0,
       "visto": "2026-12-29",
       "titulo_limpio": "The Young Fresh Fellows",
-      "texto": "Cita en Rock & Blues Café el domingo 31 de enero a las 21:00: «The Young Fresh Fellows». Es un plan por la noche. Se puede ir sin pagar entrada."
+      "texto": "Cita en Rock & Blues Café el domingo 31 de enero a las 21:00: «The Young Fresh Fellows». Es un plan por la noche."
     },
     {
       "titulo": "WIM MERTENS. Inverfest",
@@ -2216,21 +2216,6 @@
       "texto": "«Nukore + Shivers» llega a Pub Utopia el viernes 5 de febrero a las 20:30. Es un plan por la noche."
     },
     {
-      "titulo": "Nuei",
-      "fecha": "2027-02-05",
-      "hora": "21:00",
-      "sala": "Rock & Blues Café",
-      "url": "https://www.rockandbluescafe.com/conciertos/nuei-zaragoza-05-02-2027/",
-      "imagen": "https://www.sweetcaroline.app/backoffice/eventos/05-02-2027-NUEI/foto.jpg",
-      "descripcion": "Mestizaje/Fusión",
-      "precio": 0.0,
-      "tipo": "directo",
-      "visto": "2026-12-29",
-      "revisado": "2026-12-11",
-      "titulo_limpio": "Nuei",
-      "texto": "El viernes 5 de febrero a las 21:00, Rock & Blues Café acoge «Nuei». Música en directo por la noche. La entrada es libre."
-    },
-    {
       "titulo": "TANXUGUEIRAS. Inverfest",
       "fecha": "2027-02-05",
       "hora": "21:00",
@@ -2243,6 +2228,19 @@
       "visto": "2026-12-29",
       "titulo_limpio": "TANXUGUEIRAS. Inverfest",
       "texto": "El viernes 5 de febrero a las 21:00, Teatro de las Esquinas acoge «TANXUGUEIRAS. Inverfest». Es un plan por la noche. Las entradas cuestan desde 26,50 €."
+    },
+    {
+      "titulo": "Nuei",
+      "fecha": "2027-02-05",
+      "hora": "21:00",
+      "sala": "Rock & Blues Café",
+      "url": "https://www.aragonmusical.com/agenda/nuei-7/",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/11/foto-6.jpg",
+      "descripcion": "Mestizaje/Fusión",
+      "tipo": "directo",
+      "visto": "2026-12-29",
+      "titulo_limpio": "Nuei",
+      "texto": "El viernes 5 de febrero a las 21:00, Rock & Blues Café acoge «Nuei». Música en directo por la noche."
     },
     {
       "titulo": "Our Man In The Field",
@@ -2313,35 +2311,6 @@
       "texto": "El sábado 6 de febrero a las 21:00, Sala López acoge «Sienna · Gira LINCE». Música en directo por la noche. Las entradas cuestan desde 19,80 €."
     },
     {
-      "titulo": "Juan Zelada",
-      "fecha": "2027-02-06",
-      "hora": "21:00",
-      "sala": "Rock & Blues Café",
-      "url": "https://www.rockandbluescafe.com/conciertos/juan-zelada-zaragoza-06-02-2027/",
-      "imagen": "https://www.sweetcaroline.app/backoffice/eventos/06-02-2027-JUAN-ZELADA/foto.jpg",
-      "descripcion": "JUAN ZELADA en Zaragoza el 6 de febrero de 2027 a las 21:00 en Rock & Blues Café Zaragoza. ROCK,ROCK SOUL,SOUL. Acceso libre hasta completar aforo.",
-      "precio": 0.0,
-      "tipo": "directo",
-      "visto": "2026-12-29",
-      "revisado": "2026-12-21",
-      "titulo_limpio": "Juan Zelada",
-      "texto": "Cita en Rock & Blues Café el sábado 6 de febrero a las 21:00: «Juan Zelada». Música en directo por la noche. Se puede ir sin pagar entrada."
-    },
-    {
-      "titulo": "The Steepwater Band",
-      "fecha": "2027-02-06",
-      "hora": "21:00",
-      "sala": "Rock & Blues Café",
-      "url": "https://conciertos.club/zaragoza/conciertos/130318-the-steepwater-band",
-      "imagen": "https://conciertos.club/doc/a/2023/a_thesteepwaterband.jpg",
-      "descripcion": "Rock/Rock Alternativo · Entradas desde 15 €",
-      "precio": 15.0,
-      "tipo": "directo",
-      "visto": "2026-12-29",
-      "titulo_limpio": "The Steepwater Band",
-      "texto": "El sábado 6 de febrero a las 21:00, Rock & Blues Café acoge «The Steepwater Band». Es un plan por la noche. Entradas desde 15 €."
-    },
-    {
       "titulo": "PUÑO DRAGÓN. Inverfest",
       "fecha": "2027-02-06",
       "hora": "21:00",
@@ -2384,6 +2353,34 @@
       "visto": "2026-12-29",
       "titulo_limpio": "Sylvania + La Dama Negra",
       "texto": "«Sylvania + La Dama Negra» llega a Pub Utopia el sábado 6 de febrero a las 21:00. Es un plan por la noche."
+    },
+    {
+      "titulo": "Juan Zelada",
+      "fecha": "2027-02-06",
+      "hora": "21:00",
+      "sala": "Rock & Blues Café",
+      "url": "https://www.aragonmusical.com/agenda/juan-zelada-3/",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/12/foto-9.jpg",
+      "descripcion": "JUAN ZELADA en Zaragoza el 6 de febrero de 2027 a las 21:00 en Rock & Blues Café Zaragoza. ROCK,ROCK SOUL,SOUL. Acceso libre hasta completar aforo.",
+      "tipo": "directo",
+      "visto": "2026-12-29",
+      "revisado": "2026-12-29",
+      "titulo_limpio": "Juan Zelada",
+      "texto": "Cita en Rock & Blues Café el sábado 6 de febrero a las 21:00: «Juan Zelada». Música en directo por la noche."
+    },
+    {
+      "titulo": "The Steepwater Band",
+      "fecha": "2027-02-06",
+      "hora": "21:00",
+      "sala": "Rock & Blues Café",
+      "url": "https://conciertos.club/zaragoza/conciertos/130318-the-steepwater-band",
+      "imagen": "https://conciertos.club/doc/a/2023/a_thesteepwaterband.jpg",
+      "descripcion": "Rock/Rock Alternativo · Entradas desde 15 €",
+      "precio": 15.0,
+      "tipo": "directo",
+      "visto": "2026-12-29",
+      "titulo_limpio": "The Steepwater Band",
+      "texto": "El sábado 6 de febrero a las 21:00, Rock & Blues Café acoge «The Steepwater Band». Es un plan por la noche. Entradas desde 15 €."
     },
     {
       "titulo": "NIÑOS. Inverfest",
@@ -2445,19 +2442,18 @@
       "fecha": "2027-02-07",
       "hora": "19:30",
       "sala": "Rock & Blues Café",
-      "url": "https://www.rockandbluescafe.com/conciertos/nadia-sheikh-comanche-zaragoza-07-02-2027/",
-      "imagen": "https://www.sweetcaroline.app/backoffice/eventos/07-02-2027-NADIA-SHEIKH-%2B-COMANCHE-/foto.jpg",
-      "descripcion": "Nadia Sheikh crea indie-pop-rock de alto contraste para quienes sienten demasiado y pertenecen a todas partes y a ninguna a la vez. Como artista bilingüe y multicultural, criada entre España y el Reino Unido, su música se construye sobre la tensión de fuerzas opuestas.",
-      "precio": 0.0,
+      "url": "https://www.aragonmusical.com/agenda/nadia-sheikh-comanche/",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/11/foto-13.jpg",
+      "descripcion": "Nadia Sheikh crea indie-pop-rock de alto contraste para quienes sienten demasiado y pertenecen a todas partes y a ninguna a la vez. Como artista bilingüe y multicultural, criada entre España y el Reino Unido, su música se construye sobre la tensión de fuerzas opuestas. Combina la energía cruda y épica de la escena indie británica",
       "tipo": "directo",
       "artistas": [
         "Nadia Sheikh",
         "Comanche"
       ],
       "visto": "2026-12-29",
-      "revisado": "2026-12-11",
+      "revisado": "2026-12-29",
       "titulo_limpio": "Nadia Sheikh + Comanche",
-      "texto": "«Nadia Sheikh + Comanche» se celebra en Rock & Blues Café el domingo 7 de febrero a las 19:30. Es un plan por la tarde. Se puede ir sin pagar entrada."
+      "texto": "«Nadia Sheikh + Comanche» se celebra en Rock & Blues Café el domingo 7 de febrero a las 19:30. Es un plan por la tarde."
     },
     {
       "titulo": "La Guirlande",
@@ -2505,31 +2501,29 @@
       "fecha": "2027-02-09",
       "hora": "21:00",
       "sala": "Rock & Blues Café",
-      "url": "https://www.rockandbluescafe.com/conciertos/musethica-zaragoza-09-02-2027/",
-      "imagen": "https://www.sweetcaroline.app/backoffice/eventos/09-02-2027-MUSETHICA/foto.jpg",
-      "descripcion": "MUSETHICA en Zaragoza el 9 de febrero de 2027 a las 21:00 en Rock & Blues Café Zaragoza. MÚSICA CLÁSICA. Acceso libre hasta completar aforo.",
-      "precio": 0.0,
+      "url": "https://www.aragonmusical.com/agenda/musethica-30/",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/12/foto-12.jpg",
+      "descripcion": "Cuarteto de cuerdas: Louis Rodde, violonchelo Lena-Marie Stoger, violín Wiktoria Błaszczak, viola Parya Moulaei, violonchelo",
       "tipo": "directo",
       "recurrente": true,
       "visto": "2026-12-29",
-      "revisado": "2026-12-23",
+      "revisado": "2026-12-29",
       "titulo_limpio": "Musethica",
-      "texto": "«Musethica» llega a Rock & Blues Café el martes 9 de febrero a las 21:00. Es un plan por la noche. Se puede ir sin pagar entrada."
+      "texto": "«Musethica» llega a Rock & Blues Café el martes 9 de febrero a las 21:00. Es un plan por la noche."
     },
     {
       "titulo": "Con V De Voz",
       "fecha": "2027-02-10",
       "hora": "19:00",
       "sala": "Rock & Blues Café",
-      "url": "https://www.rockandbluescafe.com/conciertos/con-v-de-voz-zaragoza-10-02-2027/",
-      "imagen": "https://www.sweetcaroline.app/backoffice/eventos/10-02-2027-CON-V-DE-VOZ/foto.jpg",
-      "descripcion": "¡Noche de Micro Abierto con Con V de Voz en Rock and Blues! En Rock and Blues Café, nos encanta ser el escenario donde la magia del talento local cobra vida. Por eso, cada mes abrimos nuestras puertas para una noche muy especial junto a los artistas de Con V de Voz, la reconocida academia de artes escénicas de Zaragoza.",
-      "precio": 0.0,
+      "url": "https://www.aragonmusical.com/agenda/con-v-de-voz-6/",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/10/foto-9.jpg",
+      "descripcion": "¡Noche de Micro Abierto con Con V de Voz en Rock and Blues! En Rock and Blues Café, nos encanta ser el escenario donde la magia del talento local cobra vida. Por eso, cada mes abrimos nuestras puertas para una noche muy especial junto a los artistas de Con V de Voz, la reconocida academia",
       "tipo": "directo",
       "visto": "2026-12-29",
-      "revisado": "2026-12-27",
+      "revisado": "2026-12-29",
       "titulo_limpio": "Con V De Voz",
-      "texto": "«Con V De Voz» se celebra en Rock & Blues Café el miércoles 10 de febrero a las 19:00. Música en directo por la tarde. La entrada es libre."
+      "texto": "«Con V De Voz» se celebra en Rock & Blues Café el miércoles 10 de febrero a las 19:00. Música en directo por la tarde."
     },
     {
       "titulo": "C Marí",
@@ -2546,21 +2540,6 @@
       "texto": "«C Marí» se celebra en Sala Oasis el miércoles 10 de febrero a las 21:00. Es un plan por la noche. Las entradas cuestan desde 30,60 €."
     },
     {
-      "titulo": "Susana Azuara",
-      "fecha": "2027-02-11",
-      "hora": "21:00",
-      "sala": "Rock & Blues Café",
-      "url": "https://www.rockandbluescafe.com/conciertos/susana-azuara-zaragoza-11-02-2027/",
-      "imagen": "https://www.sweetcaroline.app/backoffice/eventos/11-02-2027-SUSANA-AZUARA/foto.jpg",
-      "descripcion": "SUSANA AZUARA BAND EN CONCIERTO es un espectáculo en el que la cantante y compositora zaragozana interpreta sus canciones y algunas conocidas versiones acompañada por algunos de los mejores músicos del panorama nacional: José Luis Arrazola, Richi Martinez, Quique Casanova y David Casanova.",
-      "precio": 0.0,
-      "tipo": "directo",
-      "visto": "2026-12-29",
-      "revisado": "2026-12-17",
-      "titulo_limpio": "Susana Azuara",
-      "texto": "«Susana Azuara» llega a Rock & Blues Café el jueves 11 de febrero a las 21:00. Es un plan por la noche. La entrada es libre."
-    },
-    {
       "titulo": "Freddies Kings",
       "fecha": "2027-02-11",
       "hora": "21:00",
@@ -2575,6 +2554,20 @@
       "texto": "«Freddies Kings» llega a Rock & Blues Café el jueves 11 de febrero a las 21:00. Música en directo por la noche. La entrada es libre."
     },
     {
+      "titulo": "Susana Azuara",
+      "fecha": "2027-02-11",
+      "hora": "21:00",
+      "sala": "Rock & Blues Café",
+      "url": "https://www.aragonmusical.com/agenda/susana-azuara-7/",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/12/foto-7-scaled.jpg",
+      "descripcion": "SUSANA AZUARA BAND EN CONCIERTO es un espectáculo en el que la cantante y compositora zaragozana interpreta sus canciones y algunas conocidas versiones acompañada por algunos de los mejores músicos del panorama nacional: José Luis Arrazola, Richi Martinez, Quique Casanova y David Casanova. La simbiosis en el escenario entre la Banda y la calidad vocal",
+      "tipo": "directo",
+      "visto": "2026-12-29",
+      "revisado": "2026-12-29",
+      "titulo_limpio": "Susana Azuara",
+      "texto": "«Susana Azuara» llega a Rock & Blues Café el jueves 11 de febrero a las 21:00. Es un plan por la noche."
+    },
+    {
       "titulo": "KIKO VENENO. Inverfest",
       "fecha": "2027-02-12",
       "hora": "20:00",
@@ -2587,20 +2580,6 @@
       "visto": "2026-12-29",
       "titulo_limpio": "Kiko Veneno. Inverfest",
       "texto": "El viernes 12 de febrero a las 20:00, Auditorio de Zaragoza acoge «Kiko Veneno. Inverfest». Es un plan por la noche. Las entradas cuestan desde 43 €."
-    },
-    {
-      "titulo": "True Strays",
-      "fecha": "2027-02-12",
-      "hora": "21:00",
-      "sala": "Rock & Blues Café",
-      "url": "https://conciertos.club/zaragoza/conciertos/130316-true-strays",
-      "imagen": "https://doc.conciertos.club/doc/c/2027/truestrays_20270212.jpg",
-      "descripcion": "Entrada libre",
-      "precio": 0.0,
-      "tipo": "directo",
-      "visto": "2026-12-29",
-      "titulo_limpio": "True Strays",
-      "texto": "«True Strays» se celebra en Rock & Blues Café el viernes 12 de febrero a las 21:00. Música en directo por la noche. Se puede ir sin pagar entrada."
     },
     {
       "titulo": "LAAZA. Inverfest",
@@ -2629,6 +2608,20 @@
       "revisado": "2026-12-24",
       "titulo_limpio": "Hnos Munoz",
       "texto": "«Hnos Munoz» llega a La Lata de Bombillas el viernes 12 de febrero a las 21:00. Es un plan por la noche."
+    },
+    {
+      "titulo": "True Strays",
+      "fecha": "2027-02-12",
+      "hora": "21:00",
+      "sala": "Rock & Blues Café",
+      "url": "https://conciertos.club/zaragoza/conciertos/130316-true-strays",
+      "imagen": "https://doc.conciertos.club/doc/c/2027/truestrays_20270212.jpg",
+      "descripcion": "Entrada libre",
+      "precio": 0.0,
+      "tipo": "directo",
+      "visto": "2026-12-29",
+      "titulo_limpio": "True Strays",
+      "texto": "«True Strays» se celebra en Rock & Blues Café el viernes 12 de febrero a las 21:00. Música en directo por la noche. Se puede ir sin pagar entrada."
     },
     {
       "titulo": "CARLANGAS. Inverfest",
@@ -2718,20 +2711,6 @@
       "texto": "El sábado 13 de febrero a las 20:30, La Lata de Bombillas acoge «El último vecino». Música en directo por la noche. Entradas desde 18,92 €."
     },
     {
-      "titulo": "Uncle Sal",
-      "fecha": "2027-02-13",
-      "hora": "21:00",
-      "sala": "Rock & Blues Café",
-      "url": "https://conciertos.club/zaragoza/conciertos/130315-uncle-sal",
-      "imagen": "https://doc.conciertos.club/doc/c/2027/unclesal_20270213.jpg",
-      "descripcion": "Americana/Folk Rock/Country · Entrada libre",
-      "precio": 0.0,
-      "tipo": "directo",
-      "visto": "2026-12-29",
-      "titulo_limpio": "Uncle Sal",
-      "texto": "«Uncle Sal» se celebra en Rock & Blues Café el sábado 13 de febrero a las 21:00. Es un plan por la noche. Se puede ir sin pagar entrada."
-    },
-    {
       "titulo": "STANDSTILL. Inverfest",
       "fecha": "2027-02-13",
       "hora": "21:00",
@@ -2760,6 +2739,20 @@
       "texto": "El sábado 13 de febrero a las 21:00, La Casa del Loco acoge «O´funk´illo». Música en directo por la noche."
     },
     {
+      "titulo": "Uncle Sal",
+      "fecha": "2027-02-13",
+      "hora": "21:00",
+      "sala": "Rock & Blues Café",
+      "url": "https://conciertos.club/zaragoza/conciertos/130315-uncle-sal",
+      "imagen": "https://doc.conciertos.club/doc/c/2027/unclesal_20270213.jpg",
+      "descripcion": "Americana/Folk Rock/Country · Entrada libre",
+      "precio": 0.0,
+      "tipo": "directo",
+      "visto": "2026-12-29",
+      "titulo_limpio": "Uncle Sal",
+      "texto": "«Uncle Sal» se celebra en Rock & Blues Café el sábado 13 de febrero a las 21:00. Es un plan por la noche. Se puede ir sin pagar entrada."
+    },
+    {
       "titulo": "Orquestra Filharmònica De La Universitat De València",
       "fecha": "2027-02-14",
       "hora": "11:30",
@@ -2778,15 +2771,14 @@
       "fecha": "2027-02-14",
       "hora": "12:30",
       "sala": "Rock & Blues Café",
-      "url": "https://www.rockandbluescafe.com/conciertos/the-bronson-zaragoza-14-02-2027/",
-      "imagen": "https://www.sweetcaroline.app/backoffice/eventos/14-02-2027-THE-BRONSON/foto.jpg",
-      "descripcion": "Domingo 14 de febrero de 2027 · Sesión vermú · Rock & Blues, Zaragoza Este San Valentín, olvídate de Tinder, de las cenas románticas y de los corazones de peluche. The Bronson tiene una cita contigo y no piensa aceptar un no por respuesta.",
-      "precio": 0.0,
+      "url": "https://www.aragonmusical.com/agenda/the-bronson-11/",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/11/foto-14.jpg",
+      "descripcion": "Domingo 14 de febrero de 2027 · Sesión vermú · Rock & Blues, Zaragoza Este San Valentín, olvídate de Tinder, de las cenas románticas y de los corazones de peluche. The Bronson tiene una cita contigo y no piensa aceptar un no por respuesta. La banda zaragozana, con más de quince años dando guerra, varios",
       "tipo": "directo",
       "visto": "2026-12-29",
-      "revisado": "2026-12-11",
+      "revisado": "2026-12-29",
       "titulo_limpio": "The Bronson",
-      "texto": "El domingo 14 de febrero a las 12:30, Rock & Blues Café acoge «The Bronson». Música en directo por la mañana. La entrada es libre."
+      "texto": "El domingo 14 de febrero a las 12:30, Rock & Blues Café acoge «The Bronson». Música en directo por la mañana."
     },
     {
       "titulo": "Especial Día de San Valentín. Candlelight",
@@ -2849,16 +2841,15 @@
       "fecha": "2027-02-16",
       "hora": "21:00",
       "sala": "Rock & Blues Café",
-      "url": "https://www.rockandbluescafe.com/conciertos/musethica-zaragoza-16-02-2027/",
-      "imagen": "https://www.sweetcaroline.app/backoffice/eventos/16-02-2027-MUSETHICA/foto.jpg",
+      "url": "https://www.aragonmusical.com/agenda/musethica-29/",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/12/foto-13.jpg",
       "descripcion": "Cuarteto de violas + Quinteto de cuerdas Silvia Simionescu, viola Avri Levitan, viola Lara Stibal, viola Kevin Saw, viola Kirill Volkov, viola Adriana Snape, viola Leyang Tang, violín Haerim Oh, violín Damian Klein, violonchelo",
-      "precio": 0.0,
       "tipo": "directo",
       "recurrente": true,
       "visto": "2026-12-29",
-      "revisado": "2026-12-23",
+      "revisado": "2026-12-29",
       "titulo_limpio": "Musethica",
-      "texto": "El martes 16 de febrero a las 21:00, Rock & Blues Café acoge «Musethica». Es un plan por la noche. Se puede ir sin pagar entrada."
+      "texto": "El martes 16 de febrero a las 21:00, Rock & Blues Café acoge «Musethica». Es un plan por la noche."
     },
     {
       "titulo": "Acordes Por La Eii",
@@ -3087,6 +3078,19 @@
       "texto": "«Tributo a Creedence Clearwater Revival» llega a La Casa del Loco el sábado 20 de febrero a las 20:00. Música en directo por la noche. Las entradas cuestan desde 29,70 €. Es un tributo."
     },
     {
+      "titulo": "Lendakaris Muertos",
+      "fecha": "2027-02-20",
+      "hora": "21:00",
+      "sala": "Teatro de las Esquinas",
+      "url": "https://conciertos.club/zaragoza/conciertos/130632-lendakaris-muertos",
+      "imagen": "https://conciertos.club/doc/a/2017/a_lendakarismuertos.jpg",
+      "descripcion": "Punk/Hardcore",
+      "tipo": "directo",
+      "visto": "2026-12-29",
+      "titulo_limpio": "Lendakaris Muertos",
+      "texto": "El sábado 20 de febrero a las 21:00, Teatro de las Esquinas acoge «Lendakaris Muertos». Es un plan por la noche."
+    },
+    {
       "titulo": "Los Estanques",
       "fecha": "2027-02-20",
       "hora": "21:00",
@@ -3099,19 +3103,6 @@
       "visto": "2026-12-29",
       "titulo_limpio": "Los Estanques",
       "texto": "«Los Estanques» se celebra en Rock & Blues Café el sábado 20 de febrero a las 21:00. Música en directo por la noche. Entradas desde 18 €."
-    },
-    {
-      "titulo": "Lendakaris Muertos",
-      "fecha": "2027-02-20",
-      "hora": "21:00",
-      "sala": "Teatro de las Esquinas",
-      "url": "https://conciertos.club/zaragoza/conciertos/130632-lendakaris-muertos",
-      "imagen": "https://conciertos.club/doc/a/2017/a_lendakarismuertos.jpg",
-      "descripcion": "Punk/Hardcore",
-      "tipo": "directo",
-      "visto": "2026-12-29",
-      "titulo_limpio": "Lendakaris Muertos",
-      "texto": "El sábado 20 de febrero a las 21:00, Teatro de las Esquinas acoge «Lendakaris Muertos». Es un plan por la noche."
     },
     {
       "titulo": "NEPAL NEPAL. Inverfest",
@@ -3246,15 +3237,14 @@
       "fecha": "2027-02-21",
       "hora": "20:00",
       "sala": "Rock & Blues Café",
-      "url": "https://www.rockandbluescafe.com/conciertos/the-pickin-boppers-zaragoza-21-02-2027/",
-      "imagen": "https://www.sweetcaroline.app/backoffice/eventos/21-02-2027-THE-PICKIN-BOPPERS/foto.jpg",
-      "descripcion": "The Pickin’Boppers es un cuarteto formado en Valencia en 2022 por músicos de larga trayectoria en el ámbito del Rhythm’n’Blues, Swing y el Rock’n’Roll. Gerard Vercher, David Garzinsky, Tonete Puerto y Jesús López JL, son un cocktail instrumental de alto octanaje con unos directos salvajes e intensos, donde no hay tregua ni forma de no contagiarse y ponerse a bailar.",
-      "precio": 0.0,
+      "url": "https://www.aragonmusical.com/agenda/the-pickin-boppers/",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/11/foto-15.jpg",
+      "descripcion": "The Pickin’Boppers es un cuarteto formado en Valencia en 2022 por músicos de larga trayectoria en el ámbito del Rhythm’n’Blues, Swing y el Rock’n’Roll. Gerard Vercher, David Garzinsky, Tonete Puerto y Jesús López JL, son un cocktail instrumental de alto octanaje con unos directos salvajes e intensos, donde no hay tregua ni forma de no",
       "tipo": "directo",
       "visto": "2026-12-29",
-      "revisado": "2026-12-11",
+      "revisado": "2026-12-29",
       "titulo_limpio": "The Pickin Boppers",
-      "texto": "«The Pickin Boppers» se celebra en Rock & Blues Café el domingo 21 de febrero a las 20:00. Música en directo por la noche. Se puede ir sin pagar entrada."
+      "texto": "«The Pickin Boppers» se celebra en Rock & Blues Café el domingo 21 de febrero a las 20:00. Música en directo por la noche."
     },
     {
       "titulo": "Queen vs. The Beatles. Candlelight",
@@ -3313,21 +3303,6 @@
       "texto": "El miércoles 24 de febrero a las 19:30, Auditorio de Zaragoza acoge «Enchiriadis». Música en directo por la tarde."
     },
     {
-      "titulo": "Martin Bruhn",
-      "fecha": "2027-02-25",
-      "hora": "21:00",
-      "sala": "Rock & Blues Café",
-      "url": "https://www.rockandbluescafe.com/conciertos/martin-bruhn-zaragoza-25-02-2027/",
-      "imagen": "https://www.sweetcaroline.app/backoffice/eventos/25-02-2027-MARTIN-BRUHN-/foto.jpg",
-      "descripcion": "MARTIN BRUHN en Zaragoza el 25 de febrero de 2027 a las 21:00 en Rock & Blues Café Zaragoza. FOLK,OTRAS MUSICAS. Acceso libre hasta completar aforo.",
-      "precio": 0.0,
-      "tipo": "directo",
-      "visto": "2026-12-29",
-      "revisado": "2026-12-11",
-      "titulo_limpio": "Martin Bruhn",
-      "texto": "Cita en Rock & Blues Café el jueves 25 de febrero a las 21:00: «Martin Bruhn». Es un plan por la noche. La entrada es libre."
-    },
-    {
       "titulo": "Macaco",
       "fecha": "2027-02-25",
       "hora": "21:00",
@@ -3340,6 +3315,20 @@
       "revisado": "2026-12-11",
       "titulo_limpio": "Macaco",
       "texto": "«Macaco» se celebra en Sala Oasis el jueves 25 de febrero a las 21:00. Música en directo por la noche."
+    },
+    {
+      "titulo": "Martin Bruhn",
+      "fecha": "2027-02-25",
+      "hora": "21:00",
+      "sala": "Rock & Blues Café",
+      "url": "https://www.aragonmusical.com/agenda/martin-bruhn/",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/10/foto-15.jpg",
+      "descripcion": "",
+      "tipo": "directo",
+      "visto": "2026-12-29",
+      "revisado": "2026-12-29",
+      "titulo_limpio": "Martin Bruhn",
+      "texto": "Cita en Rock & Blues Café el jueves 25 de febrero a las 21:00: «Martin Bruhn». Es un plan por la noche."
     },
     {
       "titulo": "Gara Durán",
@@ -3367,21 +3356,6 @@
       "visto": "2026-12-29",
       "titulo_limpio": "Gara Durán. Inverfest",
       "texto": "El viernes 26 de febrero a las 20:00, López acoge «Gara Durán. Inverfest». Música en directo por la noche."
-    },
-    {
-      "titulo": "The Cherry Boppers & Patricia Reckless",
-      "fecha": "2027-02-26",
-      "hora": "21:00",
-      "sala": "Rock & Blues Café",
-      "url": "https://www.rockandbluescafe.com/conciertos/the-cherry-boppers-patricia-reckless-zaragoza-26-02-2027/",
-      "imagen": "https://www.sweetcaroline.app/backoffice/eventos/26-02-2027-THE-CHERRY-BOPPERS-%26-PATRICIA-RECKLESS/foto.jpg",
-      "descripcion": "The Cherry Boppers está de vuelta con seis ardientes artefactos de funk promiscuo grabados en colaboración con la vocalista, también bilbaína, Patricia Reckless en este mini-álbum en formato vinilo de 10 pulgadas. Puro ritmo de los pies a la cabeza. En activo desde 2004 y convencidos defensores del jazz-funk y funk instrumental, son escasos los ejemplos de temas vocales en su discografía.",
-      "precio": 0.0,
-      "tipo": "directo",
-      "visto": "2026-12-29",
-      "revisado": "2026-12-11",
-      "titulo_limpio": "The Cherry Boppers & Patricia Reckless",
-      "texto": "El viernes 26 de febrero a las 21:00, Rock & Blues Café acoge «The Cherry Boppers & Patricia Reckless». Es un plan por la noche. La entrada es libre."
     },
     {
       "titulo": "D. VALENTINO. Inverfest",
@@ -3441,6 +3415,20 @@
       "revisado": "2026-12-11",
       "titulo_limpio": "Ginebras",
       "texto": "«Ginebras» se celebra en Sala Oasis el viernes 26 de febrero a las 21:00. Música en directo por la noche."
+    },
+    {
+      "titulo": "The Cherry Boppers & Patricia Reckless",
+      "fecha": "2027-02-26",
+      "hora": "21:00",
+      "sala": "Rock & Blues Café",
+      "url": "https://www.aragonmusical.com/agenda/the-cherry-boppers-patricia-reckless/",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/10/foto-16.jpg",
+      "descripcion": "The Cherry Boppers está de vuelta con seis ardientes artefactos de funk promiscuo grabados en colaboración con la vocalista, también bilbaína, Patricia Reckless en este mini-álbum en formato vinilo de 10 pulgadas. Puro ritmo de los pies a la cabeza. En activo desde 2004 y convencidos defensores del jazz-funk y funk instrumental, son escasos los",
+      "tipo": "directo",
+      "visto": "2026-12-29",
+      "revisado": "2026-12-29",
+      "titulo_limpio": "The Cherry Boppers & Patricia Reckless",
+      "texto": "El viernes 26 de febrero a las 21:00, Rock & Blues Café acoge «The Cherry Boppers & Patricia Reckless». Es un plan por la noche."
     },
     {
       "titulo": "Bihotza",
@@ -3651,42 +3639,32 @@
       "fecha": "2027-03-04",
       "hora": "21:00",
       "sala": "Rock & Blues Café",
-      "url": "https://www.rockandbluescafe.com/conciertos/leif-de-leeuw-band-zaragoza-04-03-2027/",
-      "imagen": "https://www.sweetcaroline.app/backoffice/eventos/04-03-2027-LEIF-DE-LEEUW-BAND/foto.jpg",
-      "descripcion": "Leif de Leeuw Band. La Leif de Leeuw Band se ha consolidado como una de las formaciones más destacadas en la escena europea del blues y el rock sureño. Gracias a sus dinámicas actuaciones en directo, a una maestría guitarrística excepcional y a una energía contagiosa, transforman cada escenario en una experiencia musical memorable.",
+      "url": "https://www.aragonmusical.com/agenda/leif-de-leeuw-band/",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/11/foto-16.jpg",
+      "descripcion": "Leif de Leeuw Band. La Leif de Leeuw Band se ha consolidado como una de las formaciones más destacadas en la escena europea del blues y el rock sureño. Gracias a sus dinámicas actuaciones en directo, a una maestría guitarrística excepcional y a una energía contagiosa, transforman cada escenario en una experiencia musical memorable. Esta",
       "tipo": "directo",
       "visto": "2026-12-29",
-      "revisado": "2026-12-11",
+      "revisado": "2026-12-29",
       "titulo_limpio": "Leif De Leeuw Band",
       "texto": "El jueves 4 de marzo a las 21:00, Rock & Blues Café acoge «Leif De Leeuw Band». Música en directo por la noche."
     },
     {
-      "titulo": "The Cinelli Brothers",
+      "titulo": "Mallazo + Perfecto Desorden",
       "fecha": "2027-03-05",
-      "hora": "21:00",
-      "sala": "Rock & Blues Café",
-      "url": "https://www.rockandbluescafe.com/conciertos/the-cinelli-brothers-zaragoza-05-03-2027/",
-      "imagen": "https://www.sweetcaroline.app/backoffice/eventos/05-03-2027-THE-CINELLI-BROTHERS/foto.jpg",
-      "descripcion": "The Cinelli Brothers Es un proyecto que nace de una pasión común por el blues eléctrico de Chicago y Texas de los años 60 y 70, cuando los hermanos Marco (guitarrista y cantante principal) y Alessandro (bateria) decidieron formar un equipo explosivo que mostraba un repertorio original al estilo de Chess, Stax y Motown.",
+      "hora": "20:00",
+      "sala": "Sala López",
+      "url": "https://www.aragonmusical.com/agenda/mallazo-perfecto-desorden/",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/10/20261010-Mallazo-Food-trucks-Luis-Lorente-27.jpg",
+      "descripcion": "Mallazo y Perfecto Desorden unen fuerzas en la Sala López de Zaragoza para presentar sus nuevos trabajos: Siempre Igual y El Ancla. Una noche de punk-rock, guitarras, energía y mucha fiesta en la que sonarán las nuevas canciones y los temas que ya forman parte de nuestra historia en dos directos apoteósicos.",
       "tipo": "directo",
+      "artistas": [
+        "Mallazo",
+        "Perfecto Desorden"
+      ],
       "visto": "2026-12-29",
-      "revisado": "2026-12-11",
-      "titulo_limpio": "The Cinelli Brothers",
-      "texto": "El viernes 5 de marzo a las 21:00, Rock & Blues Café acoge «The Cinelli Brothers». Música en directo por la noche."
-    },
-    {
-      "titulo": "The Summit",
-      "fecha": "2027-03-05",
-      "hora": "21:00",
-      "sala": "Rock & Blues Café",
-      "url": "https://www.aragonmusical.com/agenda/the-summit/",
-      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/11/foto-17.jpg",
-      "descripcion": "THE SUMMIT en Zaragoza el 5 de marzo de 2027 a las 21:00 en Rock & Blues Café Zaragoza. ROCK. Acceso libre hasta completar aforo. https://www.youtube.com/watch?v=kve-AYMbRLQ",
-      "tipo": "directo",
-      "visto": "2026-12-29",
-      "revisado": "2026-12-11",
-      "titulo_limpio": "The Summit",
-      "texto": "El viernes 5 de marzo a las 21:00, Rock & Blues Café acoge «The Summit». Es un plan por la noche."
+      "revisado": "2026-12-29",
+      "titulo_limpio": "Mallazo + Perfecto Desorden",
+      "texto": "«Mallazo + Perfecto Desorden» se celebra en Sala López el viernes 5 de marzo a las 20:00. Música en directo por la noche."
     },
     {
       "titulo": "Alison Darwin + Supercremalleras",
@@ -3705,6 +3683,34 @@
       "revisado": "2026-12-11",
       "titulo_limpio": "Alison Darwin + Supercremalleras",
       "texto": "Cita en La Lata de Bombillas el viernes 5 de marzo a las 21:00: «Alison Darwin + Supercremalleras». Música en directo por la noche."
+    },
+    {
+      "titulo": "The Cinelli Brothers",
+      "fecha": "2027-03-05",
+      "hora": "21:00",
+      "sala": "Rock & Blues Café",
+      "url": "https://www.aragonmusical.com/agenda/the-cinelli-brothers-2/",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/12/foto.jpg",
+      "descripcion": "The Cinelli Brothers Es un proyecto que nace de una pasión común por el blues eléctrico de Chicago y Texas de los años 60 y 70, cuando los hermanos Marco (guitarrista y cantante principal) y Alessandro (bateria) decidieron formar un equipo explosivo que mostraba un repertorio original al estilo de Chess, Stax y Motown. Su",
+      "tipo": "directo",
+      "visto": "2026-12-29",
+      "revisado": "2026-12-29",
+      "titulo_limpio": "The Cinelli Brothers",
+      "texto": "El viernes 5 de marzo a las 21:00, Rock & Blues Café acoge «The Cinelli Brothers». Música en directo por la noche."
+    },
+    {
+      "titulo": "The Summit",
+      "fecha": "2027-03-05",
+      "hora": "21:00",
+      "sala": "Rock & Blues Café",
+      "url": "https://www.aragonmusical.com/agenda/the-summit/",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/11/foto-17.jpg",
+      "descripcion": "THE SUMMIT en Zaragoza el 5 de marzo de 2027 a las 21:00 en Rock & Blues Café Zaragoza. ROCK. Acceso libre hasta completar aforo. https://www.youtube.com/watch?v=kve-AYMbRLQ",
+      "tipo": "directo",
+      "visto": "2026-12-29",
+      "revisado": "2026-12-11",
+      "titulo_limpio": "The Summit",
+      "texto": "El viernes 5 de marzo a las 21:00, Rock & Blues Café acoge «The Summit». Es un plan por la noche."
     },
     {
       "titulo": "Terminal Violence & Radity",
@@ -3791,21 +3797,6 @@
       "texto": "«Anabel Lee» llega a La Lata de Bombillas el sábado 6 de marzo a las 20:30. Música en directo por la noche."
     },
     {
-      "titulo": "Jodie Cash",
-      "fecha": "2027-03-06",
-      "hora": "21:00",
-      "sala": "Rock & Blues Café",
-      "url": "https://www.rockandbluescafe.com/conciertos/jodie-cash-zaragoza-06-03-2027/",
-      "imagen": "https://www.sweetcaroline.app/backoffice/eventos/06-03-2027-JODIE-CASH/foto.jpg",
-      "descripcion": "Jodie Cash lleva el country y el rock sureño en la sangre. No es para menos: creció entre amplificadores y guitarras gracias a su linaje musical, hija de los míticos Los Bombarderos, banda clave de la escena rockera española de los 80 y 90. Desde niña, su banda sonora incluyó a gigantes como Willie Nelson, The Eagles, Creedence Clearwater Revival y Loretta Lynn.",
-      "precio": 0.0,
-      "tipo": "directo",
-      "visto": "2026-12-29",
-      "revisado": "2026-12-11",
-      "titulo_limpio": "Jodie Cash",
-      "texto": "El sábado 6 de marzo a las 21:00, Rock & Blues Café acoge «Jodie Cash». Es un plan por la noche. Se puede ir sin pagar entrada."
-    },
-    {
       "titulo": "DA IGUAL",
       "fecha": "2027-03-06",
       "hora": "21:00",
@@ -3818,6 +3809,20 @@
       "revisado": "2026-12-11",
       "titulo_limpio": "Da Igual",
       "texto": "El sábado 6 de marzo a las 21:00, La Casa del Loco acoge «Da Igual». Es un plan por la noche."
+    },
+    {
+      "titulo": "Jodie Cash",
+      "fecha": "2027-03-06",
+      "hora": "21:00",
+      "sala": "Rock & Blues Café",
+      "url": "https://www.aragonmusical.com/agenda/jodie-cash-3/",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/10/foto-17.jpg",
+      "descripcion": "Jodie Cash lleva el country y el rock sureño en la sangre. No es para menos: creció entre amplificadores y guitarras gracias a su linaje musical, hija de los míticos Los Bombarderos, banda clave de la escena rockera española de los 80 y 90. Desde niña, su banda sonora incluyó a gigantes como Willie Nelson,",
+      "tipo": "directo",
+      "visto": "2026-12-29",
+      "revisado": "2026-12-29",
+      "titulo_limpio": "Jodie Cash",
+      "texto": "El sábado 6 de marzo a las 21:00, Rock & Blues Café acoge «Jodie Cash». Es un plan por la noche."
     },
     {
       "titulo": "Mafalda Cardenal",
@@ -3852,15 +3857,14 @@
       "fecha": "2027-03-09",
       "hora": "19:00",
       "sala": "Rock & Blues Café",
-      "url": "https://www.rockandbluescafe.com/conciertos/con-v-de-voz-zaragoza-09-03-2027/",
-      "imagen": "https://www.sweetcaroline.app/backoffice/eventos/09-03-2027-CON-V-DE-VOZ/foto.jpg",
-      "descripcion": "¡Noche de Micro Abierto con Con V de Voz en Rock and Blues! En Rock and Blues Café, nos encanta ser el escenario donde la magia del talento local cobra vida. Por eso, cada mes abrimos nuestras puertas para una noche muy especial junto a los artistas de Con V de Voz, la reconocida academia de artes escénicas de Zaragoza.",
-      "precio": 0.0,
+      "url": "https://www.aragonmusical.com/agenda/con-v-de-voz-5/",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/10/foto-18.jpg",
+      "descripcion": "¡Noche de Micro Abierto con Con V de Voz en Rock and Blues! En Rock and Blues Café, nos encanta ser el escenario donde la magia del talento local cobra vida. Por eso, cada mes abrimos nuestras puertas para una noche muy especial junto a los artistas de Con V de Voz, la reconocida academia",
       "tipo": "directo",
       "visto": "2026-12-29",
-      "revisado": "2026-12-27",
+      "revisado": "2026-12-29",
       "titulo_limpio": "Con V De Voz",
-      "texto": "«Con V De Voz» se celebra en Rock & Blues Café el martes 9 de marzo a las 19:00. Es un plan por la tarde. La entrada es libre."
+      "texto": "«Con V De Voz» se celebra en Rock & Blues Café el martes 9 de marzo a las 19:00. Es un plan por la tarde."
     },
     {
       "titulo": "Leo De María & Zornitsa Ilarionova",
@@ -3881,15 +3885,14 @@
       "fecha": "2027-03-10",
       "hora": "21:00",
       "sala": "Rock & Blues Café",
-      "url": "https://www.rockandbluescafe.com/conciertos/johnny-mafia-zaragoza-10-03-2027/",
-      "imagen": "https://www.sweetcaroline.app/backoffice/eventos/10-03-2027-JOHNNY-MAFIA/foto.jpg",
-      "descripcion": "JOHNNY MAFIA en Zaragoza el 10 de marzo de 2027 a las 21:00 en Rock & Blues Café Zaragoza. GARAGE,PUNK. Acceso libre hasta completar aforo.",
-      "precio": 0.0,
+      "url": "https://www.aragonmusical.com/agenda/johnny-mafia-2/",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/10/foto-19.jpg",
+      "descripcion": "",
       "tipo": "directo",
       "visto": "2026-12-29",
-      "revisado": "2026-12-11",
+      "revisado": "2026-12-29",
       "titulo_limpio": "Johnny Mafia",
-      "texto": "Cita en Rock & Blues Café el miércoles 10 de marzo a las 21:00: «Johnny Mafia». Música en directo por la noche. Se puede ir sin pagar entrada."
+      "texto": "Cita en Rock & Blues Café el miércoles 10 de marzo a las 21:00: «Johnny Mafia». Música en directo por la noche."
     },
     {
       "titulo": "Las Petunias",
@@ -3924,15 +3927,14 @@
       "fecha": "2027-03-11",
       "hora": "21:00",
       "sala": "Rock & Blues Café",
-      "url": "https://www.rockandbluescafe.com/conciertos/a-contra-blues-zaragoza-11-03-2027/",
-      "imagen": "https://www.sweetcaroline.app/backoffice/eventos/11-03-2027-A-CONTRA-BLUES/foto.jpg",
-      "descripcion": "¡Lo han vuelto a hacer damas y caballeros! Tras celebrar su 15 aniversario con un disco recopilatorio donde revisitaban algunos de sus temas más celebrados y acompañados en cada uno de una colaboración de lujo, A Contra Blues lanza su siguiente álbum que llevará por nombre ‘SPITFIRE’. El SPITFIRE significó un halo de esperanza en un momento de oscuridad.",
-      "precio": 0.0,
+      "url": "https://www.aragonmusical.com/agenda/a-contra-blues-6/",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/11/foto-18.jpg",
+      "descripcion": "¡Lo han vuelto a hacer damas y caballeros! Tras celebrar su 15 aniversario con un disco recopilatorio donde revisitaban algunos de sus temas más celebrados y acompañados en cada uno de una colaboración de lujo, A Contra Blues lanza su siguiente álbum que llevará por nombre ‘SPITFIRE’. El SPITFIRE significó un halo de esperanza en",
       "tipo": "directo",
       "visto": "2026-12-29",
-      "revisado": "2026-12-11",
+      "revisado": "2026-12-29",
       "titulo_limpio": "A Contra Blues",
-      "texto": "El jueves 11 de marzo a las 21:00, Rock & Blues Café acoge «A Contra Blues». Es un plan por la noche. Se puede ir sin pagar entrada."
+      "texto": "El jueves 11 de marzo a las 21:00, Rock & Blues Café acoge «A Contra Blues». Es un plan por la noche."
     },
     {
       "titulo": "Los Rebeldes",
@@ -3947,21 +3949,6 @@
       "revisado": "2026-12-28",
       "titulo_limpio": "Los Rebeldes",
       "texto": "«Los Rebeldes» se celebra en Sala Oasis el jueves 11 de marzo a las 21:00. Es un plan por la noche."
-    },
-    {
-      "titulo": "J Teixi Band",
-      "fecha": "2027-03-12",
-      "hora": "21:00",
-      "sala": "Rock & Blues Café",
-      "url": "https://www.rockandbluescafe.com/conciertos/j-teixi-band-zaragoza-12-03-2027/",
-      "imagen": "https://www.sweetcaroline.app/backoffice/eventos/12-03-2027-J-TEIXI-BAND/foto.jpg",
-      "descripcion": "La poderosa y una de las mejores bandas de Rhythm&blues, con letras en castellano, liderada por Javier Teixidor, líder histórico del grupo Mermelada, presentan su nuevo trabajo “DIEZ de DIEZ”. Acompañado de exmiembros de Los Elegantes, ambas bandas míticas de los 80/90, convierten sus directos en auténticas fiestas, aportando calidad y potencia.",
-      "precio": 0.0,
-      "tipo": "directo",
-      "visto": "2026-12-29",
-      "revisado": "2026-12-11",
-      "titulo_limpio": "J Teixi Band",
-      "texto": "Cita en Rock & Blues Café el viernes 12 de marzo a las 21:00: «J Teixi Band». Música en directo por la noche. Se puede ir sin pagar entrada."
     },
     {
       "titulo": "El Homenaje QUE Sabina SE Merece",
@@ -4003,6 +3990,20 @@
       "revisado": "2026-12-24",
       "titulo_limpio": "Carasueño",
       "texto": "Cita en La Lata de Bombillas el viernes 12 de marzo a las 21:00: «Carasueño». Música en directo por la noche."
+    },
+    {
+      "titulo": "J Teixi Band",
+      "fecha": "2027-03-12",
+      "hora": "21:00",
+      "sala": "Rock & Blues Café",
+      "url": "https://www.aragonmusical.com/agenda/j-teixi-band-2/",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/10/foto-20.jpg",
+      "descripcion": "La poderosa y una de las mejores bandas de Rhythm&blues, con letras en castellano, liderada por Javier Teixidor, líder histórico del grupo Mermelada, presentan su nuevo trabajo “DIEZ de DIEZ”. Acompañado de exmiembros de Los Elegantes, ambas bandas míticas de los 80/90, convierten sus directos en auténticas fiestas, aportando calidad y potencia. Con un sonido",
+      "tipo": "directo",
+      "visto": "2026-12-29",
+      "revisado": "2026-12-29",
+      "titulo_limpio": "J Teixi Band",
+      "texto": "Cita en Rock & Blues Café el viernes 12 de marzo a las 21:00: «J Teixi Band». Música en directo por la noche."
     },
     {
       "titulo": "Santa Canela",
@@ -4051,15 +4052,14 @@
       "fecha": "2027-03-13",
       "hora": "21:00",
       "sala": "Rock & Blues Café",
-      "url": "https://www.rockandbluescafe.com/conciertos/greasy-belly-zaragoza-13-03-2027/",
-      "imagen": "https://www.sweetcaroline.app/backoffice/eventos/13-03-2027-GREASY-BELLY/foto.jpg",
-      "descripcion": "GREASY BELLY en Zaragoza el 13 de marzo de 2027 a las 21:00 en Rock & Blues Café Zaragoza. ROCK,SOUTHERN ROCK. Acceso libre hasta completar aforo.",
-      "precio": 0.0,
+      "url": "https://www.aragonmusical.com/agenda/greasy-belly/",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/10/foto-21.jpg",
+      "descripcion": "",
       "tipo": "directo",
       "visto": "2026-12-29",
-      "revisado": "2026-12-11",
+      "revisado": "2026-12-29",
       "titulo_limpio": "Greasy Belly",
-      "texto": "«Greasy Belly» llega a Rock & Blues Café el sábado 13 de marzo a las 21:00. Es un plan por la noche. Se puede ir sin pagar entrada."
+      "texto": "«Greasy Belly» llega a Rock & Blues Café el sábado 13 de marzo a las 21:00. Es un plan por la noche."
     },
     {
       "titulo": "Gilberto Santa Rosa",
@@ -4071,7 +4071,7 @@
       "descripcion": "Gilberto Santa Rosa dará un concierto en Auditorio De Zaragoza - Sala Mozart de Zaragoza el sábado 13 de marzo de 2027. Entradas disponibles para este concierto de Salsa, Bolero, Canción Melódica. Consulta toda la información de la gira, horarios y compra de entradas.",
       "precio": 51.7,
       "tipo": "directo",
-      "visto": "2026-12-23",
+      "visto": "2026-12-29",
       "revisado": "2026-12-15",
       "titulo_limpio": "Gilberto Santa Rosa",
       "texto": "Cita en Auditorio de Zaragoza el sábado 13 de marzo a las 21:00: «Gilberto Santa Rosa». Es un plan por la noche. Entradas desde 51,70 €."
@@ -4105,21 +4105,6 @@
       "texto": "Cita en Auditorio de Zaragoza el domingo 14 de marzo a las 11:30: «Banda Sinfónica del Conservatorio Superior de Música de Aragón». Es un plan por la mañana. Es música clásica."
     },
     {
-      "titulo": "Silvia Solans & The Beerleaders",
-      "fecha": "2027-03-14",
-      "hora": "20:00",
-      "sala": "Rock & Blues Café",
-      "url": "https://www.rockandbluescafe.com/conciertos/silvia-solans-the-beerleaders-zaragoza-14-03-2027/",
-      "imagen": "https://www.sweetcaroline.app/backoffice/eventos/14-03-2027-SILVIA-SOLANS-%26-THE-BEERLEADERS/foto.jpg",
-      "descripcion": "Silvia & The Beerleaders Los 90 fueron una década que nos dio temazos extraordinarios y que forman parte de quienes somos. La última década antes de cambiar de milenio fue una fuente inagotable de música que todavía compartíamos en cassettes y cds y que grabábamos en vhs de los programas de música de la televisión.",
-      "precio": 0.0,
-      "tipo": "directo",
-      "visto": "2026-12-29",
-      "revisado": "2026-12-11",
-      "titulo_limpio": "Silvia Solans & The Beerleaders",
-      "texto": "«Silvia Solans & The Beerleaders» se celebra en Rock & Blues Café el domingo 14 de marzo a las 20:00. Es un plan por la noche. La entrada es libre."
-    },
-    {
       "titulo": "Hoehn",
       "fecha": "2027-03-14",
       "hora": "20:00",
@@ -4132,6 +4117,20 @@
       "revisado": "2026-12-11",
       "titulo_limpio": "Hoehn",
       "texto": "El domingo 14 de marzo a las 20:00, Rock & Blues Café acoge «Hoehn». Música en directo por la noche."
+    },
+    {
+      "titulo": "Silvia Solans & The Beerleaders",
+      "fecha": "2027-03-14",
+      "hora": "20:00",
+      "sala": "Rock & Blues Café",
+      "url": "https://www.aragonmusical.com/agenda/silvia-solans-the-beerleaders/",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2015/07/FotoSilviaSolansJulio2015.jpg",
+      "descripcion": "Silvia & The Beerleaders Los 90 fueron una década que nos dio temazos extraordinarios y que forman parte de quienes somos. La última década antes de cambiar de milenio fue una fuente inagotable de música que todavía compartíamos en cassettes y cds y que grabábamos en vhs de los programas de música de la televisión.",
+      "tipo": "directo",
+      "visto": "2026-12-29",
+      "revisado": "2026-12-29",
+      "titulo_limpio": "Silvia Solans & The Beerleaders",
+      "texto": "«Silvia Solans & The Beerleaders» se celebra en Rock & Blues Café el domingo 14 de marzo a las 20:00. Es un plan por la noche."
     },
     {
       "titulo": "Paula Koops",
@@ -4180,12 +4179,12 @@
       "fecha": "2027-03-18",
       "hora": "21:00",
       "sala": "Rock & Blues Café",
-      "url": "https://www.rockandbluescafe.com/conciertos/copacabana-zaragoza-18-03-2027/",
-      "imagen": "https://www.sweetcaroline.app/backoffice/eventos/18-03-2027-COPACABANA/foto.jpg",
-      "descripcion": "COPACABANA en Zaragoza el 18 de marzo de 2027 a las 21:00 en Rock & Blues Café Zaragoza. VERSIONES. Información y entradas.",
+      "url": "https://www.aragonmusical.com/agenda/copacabana-14/",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/12/foto-14.jpg",
+      "descripcion": "Tributo al Indie Pop Nacional. Versiones de los grupos de música Indie españoles más importantes del momento.",
       "tipo": "directo",
       "visto": "2026-12-29",
-      "revisado": "2026-12-23",
+      "revisado": "2026-12-29",
       "titulo_limpio": "Copacabana",
       "texto": "El jueves 18 de marzo a las 21:00, Rock & Blues Café acoge «Copacabana». Música en directo por la noche."
     },
@@ -4194,15 +4193,14 @@
       "fecha": "2027-03-19",
       "hora": "21:00",
       "sala": "Rock & Blues Café",
-      "url": "https://www.rockandbluescafe.com/conciertos/connie-and-the-rockets-zaragoza-19-03-2027/",
-      "imagen": "https://www.sweetcaroline.app/backoffice/eventos/19-03-2027-CONNIE-AND-THE-ROCKETS/foto.jpg",
-      "descripcion": "CONNIE AND THE ROCKETS en Zaragoza el 19 de marzo de 2027 a las 21:00 en Rock & Blues Café Zaragoza. ROCK,ROCK AND ROLL. Acceso libre hasta completar aforo.",
-      "precio": 0.0,
+      "url": "https://www.aragonmusical.com/agenda/connie-and-the-rockets/",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/10/foto-22.jpg",
+      "descripcion": "",
       "tipo": "directo",
       "visto": "2026-12-29",
-      "revisado": "2026-12-11",
+      "revisado": "2026-12-29",
       "titulo_limpio": "Connie And The Rockets",
-      "texto": "«Connie And The Rockets» llega a Rock & Blues Café el viernes 19 de marzo a las 21:00. Es un plan por la noche. Se puede ir sin pagar entrada."
+      "texto": "«Connie And The Rockets» llega a Rock & Blues Café el viernes 19 de marzo a las 21:00. Es un plan por la noche."
     },
     {
       "titulo": "Nadie Patín",
@@ -4227,10 +4225,11 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/10/Siempre-Heroes.jpg",
       "descripcion": "SIEMPRE HÉROES recorrerá 10 ciudades de España en 2027 con un espectáculo que combina los recuerdos de Pedro Andreu, batería original del grupo, con la música en directo de The Héroes Experience, banda galardonada con el Cover de Oro de Héroes del Silencio. SIEMPRE HÉROES – GIRA 2027 Fecha Ciudad Recinto 11 de febrero Valencia",
       "tipo": "directo",
+      "precio": 38.5,
       "visto": "2026-12-29",
       "revisado": "2026-12-11",
       "titulo_limpio": "Siempre Héroes",
-      "texto": "Cita en Auditorio de Zaragoza el viernes 19 de marzo a las 21:30: «Siempre Héroes». Música en directo por la noche."
+      "texto": "Cita en Auditorio de Zaragoza el viernes 19 de marzo a las 21:30: «Siempre Héroes». Música en directo por la noche. Entradas desde 38,50 €."
     },
     {
       "titulo": "De Acero",
@@ -4312,12 +4311,12 @@
       "fecha": "2027-03-20",
       "hora": "21:00",
       "sala": "Rock & Blues Café",
-      "url": "https://www.rockandbluescafe.com/conciertos/sarria-zaragoza-20-03-2027/",
-      "imagen": "https://www.sweetcaroline.app/backoffice/eventos/20-03-2027-SARRIA/foto.jpg",
-      "descripcion": "Nacho Sarria se ha consolidado como una de las grandes promesas del rock español contemporáneo, con una trayectoria marcada por la autenticidad, la evolución constante y una profunda sensibilidad musical. Natural de Málaga, dio sus primeros pasos en la escena internacional a los 20 años, girando por el mundo como guitarrista rítmico y corista de Los Labios, banda sevillana en la que sustituyó a Álvaro Suite…",
+      "url": "https://www.aragonmusical.com/agenda/sarria/",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/09/foto-13-scaled.jpg",
+      "descripcion": "Nacho Sarria se ha consolidado como una de las grandes promesas del rock español contemporáneo, con una trayectoria marcada por la autenticidad, la evolución constante y una profunda sensibilidad musical. Natural de Málaga, dio sus primeros pasos en la escena internacional a los 20 años, girando por el mundo como guitarrista rítmico y corista de",
       "tipo": "directo",
       "visto": "2026-12-29",
-      "revisado": "2026-12-11",
+      "revisado": "2026-12-29",
       "titulo_limpio": "Sarria",
       "texto": "Cita en Rock & Blues Café el sábado 20 de marzo a las 21:00: «Sarria». Es un plan por la noche."
     },
@@ -4368,15 +4367,14 @@
       "fecha": "2027-03-21",
       "hora": "20:00",
       "sala": "Rock & Blues Café",
-      "url": "https://www.rockandbluescafe.com/conciertos/humphrey-the-farmers-zaragoza-21-03-2027/",
-      "imagen": "https://www.sweetcaroline.app/backoffice/eventos/21-03-2027-HUMPHREY-%26-THE-FARMERS/foto.jpg",
-      "descripcion": "La banda zaragozana Humphrey & The Farmers transita por los viejos caminos del blues, tomándolos como punto de partida para avanzar por las carreteras que recorren el amplio espectro de la música de raíz americana.",
-      "precio": 0.0,
+      "url": "https://www.aragonmusical.com/agenda/humphrey-the-farmers-7/",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/11/foto-4.jpg",
+      "descripcion": "La banda zaragozana Humphrey & The Farmers transita por los viejos caminos del blues, tomándolos como punto de partida para avanzar por las carreteras que recorren el amplio espectro de la música de raíz americana. Un camino que el guitarrista Guillermo Garralaga junto con la banda compuesta por Israel Tubilleja a la batería, Héctor Rojo",
       "tipo": "directo",
       "visto": "2026-12-29",
-      "revisado": "2026-12-11",
+      "revisado": "2026-12-29",
       "titulo_limpio": "Humphrey & The Farmers",
-      "texto": "«Humphrey & The Farmers» se celebra en Rock & Blues Café el domingo 21 de marzo a las 20:00. Es un plan por la noche. La entrada es libre."
+      "texto": "«Humphrey & The Farmers» se celebra en Rock & Blues Café el domingo 21 de marzo a las 20:00. Es un plan por la noche."
     },
     {
       "titulo": "Barry B",
@@ -4387,11 +4385,10 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/02/Barry-B.-Sala-Lopez-de-Zaragoza-20226.-Foto-de-Alejandro-Meavilla-para-Aragon-Musical-98.jpg",
       "descripcion": "Segunda Fecha. Barry B llega a Zaragoza con una nueva fecha tras agotar las entradas de su primer concierto en la ciudad. El artista presentará su particular universo musical, que combina pop, guitarras y electrónica. Con temas como Silverado, No pega igual y Una vida en llamas, Barry B continúa explorando nuevos sonidos y emociones",
       "tipo": "directo",
-      "precio": 28.0,
       "visto": "2026-12-29",
       "revisado": "2026-12-11",
       "titulo_limpio": "Barry B",
-      "texto": "«Barry B» se celebra en Sala Oasis el miércoles 31 de marzo a las 22:00. Música en directo por la noche. Entradas desde 28 €."
+      "texto": "«Barry B» se celebra en Sala Oasis el miércoles 31 de marzo a las 22:00. Música en directo por la noche."
     },
     {
       "titulo": "Barry B",
@@ -4412,30 +4409,14 @@
       "fecha": "2027-04-02",
       "hora": "20:30",
       "sala": "Sala López",
-      "url": "https://www.laganzua.net/conciertos/zetazen-zaragoza-1018248",
-      "imagen": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/zetazen-2027.jpg",
-      "descripcion": "Zetazen dará un concierto en Zaragoza el 2 de abril de 2027 en Sala López. Entradas disponibles desde 19,8 € euros para este concierto de Urbana, HipHop Rap. Consulta toda la información de la gira, horarios y compra de entradas.",
-      "precio": 19.8,
+      "url": "https://www.aragonmusical.com/agenda/zetazen-4/",
+      "imagen": "",
+      "descripcion": "Zetazen destaca por su estilo personal dentro de la escena urbana, fusionando rap melódico, sensibilidad y letras introspectivas en una trayectoria marcada por la autenticidad y la evolución artística",
       "tipo": "directo",
       "visto": "2026-12-29",
       "revisado": "2026-12-29",
       "titulo_limpio": "Zetazen",
-      "texto": "Cita en Sala López el viernes 2 de abril a las 20:30: «Zetazen». Música en directo por la noche. Entradas desde 19,80 €."
-    },
-    {
-      "titulo": "Los Brioles",
-      "fecha": "2027-04-02",
-      "hora": "21:00",
-      "sala": "Rock & Blues Café",
-      "url": "https://www.rockandbluescafe.com/conciertos/los-brioles-zaragoza-02-04-2027/",
-      "imagen": "https://www.sweetcaroline.app/backoffice/eventos/02-04-2027-LOS-BRIOLES/foto.jpg",
-      "descripcion": "La historia de BRIOLES empieza en 1986, solo 41 años,nada, hace un rato. Como en el porno, éramos jóvenes y necesitábamos el dinero. El primer bolo fue el 8 de agosto de 1987. Desde siempre la intención ha sido hacer rock and roll de la A a la Z, una mezcla de Bo Diddley, Ramones, Link wray, Dr Feelgood, Benny Joy, The Clash y mil cosas mas, que al no cuadrar del todo con ninguna etiqueta ellos mismos decidieron…",
-      "precio": 0.0,
-      "tipo": "directo",
-      "visto": "2026-12-29",
-      "revisado": "2026-12-11",
-      "titulo_limpio": "Los Brioles",
-      "texto": "«Los Brioles» se celebra en Rock & Blues Café el viernes 2 de abril a las 21:00. Es un plan por la noche. Se puede ir sin pagar entrada."
+      "texto": "Cita en Sala López el viernes 2 de abril a las 20:30: «Zetazen». Música en directo por la noche."
     },
     {
       "titulo": "La Azotea",
@@ -4450,6 +4431,20 @@
       "revisado": "2026-12-11",
       "titulo_limpio": "La Azotea",
       "texto": "El viernes 2 de abril a las 21:00, La Lata de Bombillas acoge «La Azotea». Música en directo por la noche."
+    },
+    {
+      "titulo": "Los Brioles",
+      "fecha": "2027-04-02",
+      "hora": "21:00",
+      "sala": "Rock & Blues Café",
+      "url": "https://www.aragonmusical.com/agenda/los-brioles/",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/11/foto-5.jpg",
+      "descripcion": "La historia de BRIOLES empieza en 1986, solo 41 años,nada, hace un rato. Como en el porno, éramos jóvenes y necesitábamos el dinero. El primer bolo fue el 8 de agosto de 1987. Desde siempre la intención ha sido hacer rock and roll de la A a la Z, una mezcla de Bo Diddley, Ramones,",
+      "tipo": "directo",
+      "visto": "2026-12-29",
+      "revisado": "2026-12-29",
+      "titulo_limpio": "Los Brioles",
+      "texto": "«Los Brioles» se celebra en Rock & Blues Café el viernes 2 de abril a las 21:00. Es un plan por la noche."
     },
     {
       "titulo": "La Música de las Galaxias. FILM SYMPHONY ORCHESTRA",
@@ -4481,21 +4476,6 @@
       "texto": "Cita en Sala López el sábado 3 de abril a las 20:00: «Foyone». Es un plan por la noche. Entradas desde 24,20 €."
     },
     {
-      "titulo": "Jessie Lee & The Alchemist",
-      "fecha": "2027-04-03",
-      "hora": "21:00",
-      "sala": "Rock & Blues Café",
-      "url": "https://www.rockandbluescafe.com/conciertos/jessie-lee-the-alchemist-zaragoza-03-04-2027/",
-      "imagen": "https://www.sweetcaroline.app/backoffice/eventos/03-04-2027-JESSIE-LEE-%26-THE-ALCHEMIST/foto.jpg",
-      "descripcion": "JESSIE LEE & THE ALCHEMIST en Zaragoza el 3 de abril de 2027 a las 21:00 en Rock & Blues Café Zaragoza. BLUES,ROCK. Acceso libre hasta completar aforo.",
-      "precio": 0.0,
-      "tipo": "directo",
-      "visto": "2026-12-29",
-      "revisado": "2026-12-11",
-      "titulo_limpio": "Jessie Lee & The Alchemist",
-      "texto": "«Jessie Lee & The Alchemist» llega a Rock & Blues Café el sábado 3 de abril a las 21:00. Es un plan por la noche. Se puede ir sin pagar entrada."
-    },
-    {
       "titulo": "Inazio",
       "fecha": "2027-04-03",
       "hora": "21:00",
@@ -4521,6 +4501,20 @@
       "revisado": "2026-12-12",
       "titulo_limpio": "Iberia Sumergida",
       "texto": "«Iberia Sumergida» llega a La Casa del Loco el sábado 3 de abril a las 21:00. Es un plan por la noche."
+    },
+    {
+      "titulo": "Jessie Lee & The Alchemist",
+      "fecha": "2027-04-03",
+      "hora": "21:00",
+      "sala": "Rock & Blues Café",
+      "url": "https://www.aragonmusical.com/agenda/jessie-lee-the-alchemist/",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/10/foto-23.jpg",
+      "descripcion": "",
+      "tipo": "directo",
+      "visto": "2026-12-29",
+      "revisado": "2026-12-29",
+      "titulo_limpio": "Jessie Lee & The Alchemist",
+      "texto": "«Jessie Lee & The Alchemist» llega a Rock & Blues Café el sábado 3 de abril a las 21:00. Es un plan por la noche."
     },
     {
       "titulo": "Joaquín Hernández",
@@ -4583,15 +4577,14 @@
       "fecha": "2027-04-04",
       "hora": "21:00",
       "sala": "Rock & Blues Café",
-      "url": "https://www.rockandbluescafe.com/conciertos/kind-of-metal-5tet-zaragoza-04-04-2027/",
-      "imagen": "https://www.sweetcaroline.app/backoffice/eventos/04-04-2027-KIND-OF-METAL-5TET/foto.jpg",
-      "descripcion": "Kind of Metal es un quinteto clásico —trompeta, saxo, piano, contrabajo y batería—, integrado por instrumentistas de primer nivel, con una sonoridad inspirada en los grandes grupos de hard-bop como Cannonball Adderley, Art Blakey o Charles Mingus, y con un marcado pulso de rhythm and blues instrumental. Los arreglos musicales han sido realizados por Anton Jarl, con la colaboración del arreglista Jordi Font.",
-      "precio": 0.0,
+      "url": "https://www.aragonmusical.com/agenda/kind-of-metal-5tet/",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/11/foto-20.jpg",
+      "descripcion": "Kind of Metal es un quinteto clásico —trompeta, saxo, piano, contrabajo y batería—, integrado por instrumentistas de primer nivel, con una sonoridad inspirada en los grandes grupos de hard-bop como Cannonball Adderley, Art Blakey o Charles Mingus, y con un marcado pulso de rhythm and blues instrumental. Los arreglos musicales han sido realizados por Anton",
       "tipo": "directo",
       "visto": "2026-12-29",
-      "revisado": "2026-12-11",
+      "revisado": "2026-12-29",
       "titulo_limpio": "Kind Of Metal 5tet",
-      "texto": "El domingo 4 de abril a las 21:00, Rock & Blues Café acoge «Kind Of Metal 5tet». Música en directo por la noche. La entrada es libre."
+      "texto": "El domingo 4 de abril a las 21:00, Rock & Blues Café acoge «Kind Of Metal 5tet». Música en directo por la noche."
     },
     {
       "titulo": "Mda",
@@ -4640,12 +4633,12 @@
       "fecha": "2027-04-08",
       "hora": "21:00",
       "sala": "Rock & Blues Café",
-      "url": "https://www.rockandbluescafe.com/conciertos/luis-fercan-zaragoza-08-04-2027/",
-      "imagen": "https://www.sweetcaroline.app/backoffice/eventos/08-04-2027-LUIS-FERCAN/foto.jpg",
-      "descripcion": "En 2027, Luis Fercán se embarca en una gira muy especial que recorrerá más de 30 ciudades de toda España. Una oportunidad única para disfrutar de su música en directo y despedir como se merece la etapa de Cerezos en flor, su último trabajo discográfico. Un viaje por las canciones, las emociones y la intensidad que caracterizan a uno de los directos más especiales del panorama musical actual.",
+      "url": "https://www.aragonmusical.com/agenda/luis-fercan-11/",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/11/foto-25.jpg",
+      "descripcion": "En 2027, Luis Fercán se embarca en una gira muy especial que recorrerá más de 30 ciudades de toda España. Una oportunidad única para disfrutar de su música en directo y despedir como se merece la etapa de Cerezos en flor, su último trabajo discográfico. Un viaje por las canciones, las emociones y la intensidad",
       "tipo": "directo",
       "visto": "2026-12-29",
-      "revisado": "2026-12-11",
+      "revisado": "2026-12-29",
       "titulo_limpio": "Luis Fercan",
       "texto": "«Luis Fercan» llega a Rock & Blues Café el jueves 8 de abril a las 21:00. Es un plan por la noche."
     },
@@ -4654,15 +4647,14 @@
       "fecha": "2027-04-09",
       "hora": "21:00",
       "sala": "Rock & Blues Café",
-      "url": "https://www.rockandbluescafe.com/conciertos/kenneth-brian-band-zaragoza-09-04-2027/",
-      "imagen": "https://www.sweetcaroline.app/backoffice/eventos/09-04-2027-KENNETH-BRIAN-BAND/foto.jpg",
-      "descripcion": "Kenneth Brian Band es la esencia del southern rock moderno, uniendo tradición y frescura en un estilo inconfundible que respira autenticidad sureña. Con raíces profundas en el country, el blues y el rock clásico, esta banda liderada por el carismático Kenneth Brian crea una experiencia musical que es tanto emocional como electrizante.",
-      "precio": 0.0,
+      "url": "https://www.aragonmusical.com/agenda/kenneth-brian-band-2/",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/10/foto-24-scaled.jpg",
+      "descripcion": "Kenneth Brian Band es la esencia del southern rock moderno, uniendo tradición y frescura en un estilo inconfundible que respira autenticidad sureña. Con raíces profundas en el country, el blues y el rock clásico, esta banda liderada por el carismático Kenneth Brian crea una experiencia musical que es tanto emocional como electrizante. Su música es",
       "tipo": "directo",
       "visto": "2026-12-29",
-      "revisado": "2026-12-11",
+      "revisado": "2026-12-29",
       "titulo_limpio": "Kenneth Brian Band",
-      "texto": "Cita en Rock & Blues Café el viernes 9 de abril a las 21:00: «Kenneth Brian Band». Música en directo por la noche. La entrada es libre."
+      "texto": "Cita en Rock & Blues Café el viernes 9 de abril a las 21:00: «Kenneth Brian Band». Música en directo por la noche."
     },
     {
       "titulo": "Mercedes Cañas",
@@ -4747,12 +4739,12 @@
       "fecha": "2027-04-14",
       "hora": "21:00",
       "sala": "Rock & Blues Café",
-      "url": "https://www.rockandbluescafe.com/conciertos/the-hanging-stars-zaragoza-14-04-2027/",
-      "imagen": "https://www.sweetcaroline.app/backoffice/eventos/14-04-2027-THE-HANGING-STARS/foto.jpg",
-      "descripcion": "Este está siendo un año de triunfos para los ingleses The Hanging Stars. Tras ser galardonados por la Americana Music Association y actuar en la Blue Room de la sede de Third Man Records bajo la atenta mirada de Jack White, ahora llega 'On A Golden Shore', su nuevo álbum y una nueva muestra de su peculiar americana cósmica.",
+      "url": "https://www.aragonmusical.com/agenda/the-hanging-stars-2/",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/10/foto-25.jpg",
+      "descripcion": "Este está siendo un año de triunfos para los ingleses The Hanging Stars. Tras ser galardonados por la Americana Music Association y actuar en la Blue Room de la sede de Third Man Records bajo la atenta mirada de Jack White, ahora llega 'On A Golden Shore', su nuevo álbum y una nueva muestra de",
       "tipo": "directo",
       "visto": "2026-12-29",
-      "revisado": "2026-12-11",
+      "revisado": "2026-12-29",
       "titulo_limpio": "The Hanging Stars",
       "texto": "«The Hanging Stars» se celebra en Rock & Blues Café el miércoles 14 de abril a las 21:00. Es un plan por la noche."
     },
@@ -4844,15 +4836,13 @@
       "fecha": "2027-04-17",
       "hora": "21:00",
       "sala": "Rock & Blues Café",
-      "url": "https://www.rockandbluescafe.com/conciertos/ashley-sherlock-zaragoza-17-04-2027/",
-      "imagen": "https://www.sweetcaroline.app/backoffice/eventos/17-04-2027-ASHLEY-SHERLOCK/foto.jpg",
-      "descripcion": "ASHLEY SHERLOCK en Zaragoza el 17 de abril de 2027 a las 21:00 en Rock & Blues Café Zaragoza. ROCK. Acceso libre hasta completar aforo.",
-      "precio": 0.0,
+      "url": "https://www.aragonmusical.com/agenda/ashley-sherlock/",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/10/foto-26.jpg",
+      "descripcion": "",
       "tipo": "directo",
       "visto": "2026-12-29",
-      "revisado": "2026-12-11",
       "titulo_limpio": "Ashley Sherlock",
-      "texto": "«Ashley Sherlock» se celebra en Rock & Blues Café el sábado 17 de abril a las 21:00. Música en directo por la noche. La entrada es libre."
+      "texto": "«Ashley Sherlock» se celebra en Rock & Blues Café el sábado 17 de abril a las 21:00. Música en directo por la noche."
     },
     {
       "titulo": "Construimos Escaleras + Duele",
@@ -4905,15 +4895,13 @@
       "fecha": "2027-04-18",
       "hora": "20:00",
       "sala": "Rock & Blues Café",
-      "url": "https://www.rockandbluescafe.com/conciertos/andreu-domenech-4tet-zaragoza-18-04-2027/",
-      "imagen": "https://www.sweetcaroline.app/backoffice/eventos/18-04-2027-ANDREU-DOMENECH-4TET/foto.jpg",
-      "descripcion": "ANDREU DOMENECH 4TET en Zaragoza el 18 de abril de 2027 a las 20:00 en Rock & Blues Café Zaragoza. Acceso libre hasta completar aforo.",
-      "precio": 0.0,
+      "url": "https://www.aragonmusical.com/agenda/andreu-domenech-4tet/",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/11/foto-22.jpg",
+      "descripcion": "",
       "tipo": "directo",
       "visto": "2026-12-29",
-      "revisado": "2026-12-11",
       "titulo_limpio": "Andreu Domenech 4tet",
-      "texto": "«Andreu Domenech 4tet» llega a Rock & Blues Café el domingo 18 de abril a las 20:00. Música en directo por la noche. La entrada es libre."
+      "texto": "«Andreu Domenech 4tet» llega a Rock & Blues Café el domingo 18 de abril a las 20:00. Música en directo por la noche."
     },
     {
       "titulo": "Philharmonisches Streichquintett Berlin (psb)",
@@ -4934,15 +4922,13 @@
       "fecha": "2027-04-21",
       "hora": "19:00",
       "sala": "Rock & Blues Café",
-      "url": "https://www.rockandbluescafe.com/conciertos/con-v-de-voz-zaragoza-21-04-2027/",
-      "imagen": "https://www.sweetcaroline.app/backoffice/eventos/21-04-2027-CON-V-DE-VOZ/foto.jpg",
-      "descripcion": "¡Noche de Micro Abierto con Con V de Voz en Rock and Blues! En Rock and Blues Café, nos encanta ser el escenario donde la magia del talento local cobra vida. Por eso, cada mes abrimos nuestras puertas para una noche muy especial junto a los artistas de Con V de Voz, la reconocida academia de artes escénicas de Zaragoza.",
-      "precio": 0.0,
+      "url": "https://www.aragonmusical.com/agenda/con-v-de-voz-4/",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/10/foto-27.jpg",
+      "descripcion": "",
       "tipo": "directo",
       "visto": "2026-12-29",
-      "revisado": "2026-12-27",
       "titulo_limpio": "Con V De Voz",
-      "texto": "Cita en Rock & Blues Café el miércoles 21 de abril a las 19:00: «Con V De Voz». Música en directo por la tarde. Se puede ir sin pagar entrada."
+      "texto": "Cita en Rock & Blues Café el miércoles 21 de abril a las 19:00: «Con V De Voz». Música en directo por la tarde."
     },
     {
       "titulo": "Berner Symphonieorchester",
@@ -4977,12 +4963,11 @@
       "fecha": "2027-04-23",
       "hora": "21:00",
       "sala": "Rock & Blues Café",
-      "url": "https://www.rockandbluescafe.com/conciertos/felis-zaragoza-23-04-2027/",
-      "imagen": "https://www.sweetcaroline.app/backoffice/eventos/23-04-2027-F%C3%89LIS/foto.jpg",
-      "descripcion": "Félis en una mirada Félis es el proyecto musical de Félix Arriezu: un artista navarro caracterizado por su voz especial y delicada, y por unas letras que capturan emociones humanas con sinceridad, sensibilidad y vulnerabilidad. Sus canciones hablan de los sueños, las pérdidas, el paso del tiempo, el amor, la amistad y los lugares que dejan huella.",
+      "url": "https://www.aragonmusical.com/agenda/felis/",
+      "imagen": "",
+      "descripcion": "",
       "tipo": "directo",
       "visto": "2026-12-29",
-      "revisado": "2026-12-12",
       "titulo_limpio": "Félis",
       "texto": "Cita en Rock & Blues Café el viernes 23 de abril a las 21:00: «Félis». Música en directo por la noche."
     },
@@ -5065,15 +5050,13 @@
       "fecha": "2027-04-25",
       "hora": "20:00",
       "sala": "Rock & Blues Café",
-      "url": "https://www.rockandbluescafe.com/conciertos/thomas-kretzschmar-4tet-zaragoza-25-04-2027/",
-      "imagen": "https://www.sweetcaroline.app/backoffice/eventos/25-04-2027-THOMAS-KRETZSCHMAR-4TET/foto.jpg",
-      "descripcion": "THOMAS KRETZSCHMAR 4TET en Zaragoza el 25 de abril de 2027 a las 20:00 en Rock & Blues Café Zaragoza. Acceso libre hasta completar aforo.",
-      "precio": 0.0,
+      "url": "https://www.aragonmusical.com/agenda/thomas-kretzschmar-4tet-5/",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/11/foto-23.jpg",
+      "descripcion": "",
       "tipo": "directo",
       "visto": "2026-12-29",
-      "revisado": "2026-12-12",
       "titulo_limpio": "Thomas Kretzschmar 4tet",
-      "texto": "Cita en Rock & Blues Café el domingo 25 de abril a las 20:00: «Thomas Kretzschmar 4tet». Es un plan por la noche. Se puede ir sin pagar entrada."
+      "texto": "Cita en Rock & Blues Café el domingo 25 de abril a las 20:00: «Thomas Kretzschmar 4tet». Es un plan por la noche."
     },
     {
       "titulo": "Himno a la noche",
@@ -5094,15 +5077,13 @@
       "fecha": "2027-04-28",
       "hora": "21:00",
       "sala": "Rock & Blues Café",
-      "url": "https://www.rockandbluescafe.com/conciertos/the-cruz-the-dukes-of-harlem-zaragoza-28-04-2027/",
-      "imagen": "https://www.sweetcaroline.app/backoffice/eventos/28-04-2027-THE-CRUZ-%26-THE-DUKES-OF-HARLEM/foto.jpg",
-      "descripcion": "The Dukes of Harlem se presentan como algo más que una banda: un “movimiento” decidido a devolver el Rock ’n Roll auténtico al centro de la música. Con una actitud de libertad y rebeldía contra lo rutinario, su propuesta mezcla el dramatismo épico de Meat Loaf, la poesía callejera de Bruce Springsteen, la ironía afilada de Elvis Costello y la energía power-pop de grupos como The Raspberries.",
-      "precio": 0.0,
+      "url": "https://www.aragonmusical.com/agenda/the-cruz-the-dukes-of-harlem-2/",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/11/foto-24-scaled.jpg",
+      "descripcion": "",
       "tipo": "directo",
       "visto": "2026-12-29",
-      "revisado": "2026-12-12",
       "titulo_limpio": "The Cruz & The Dukes Of Harlem",
-      "texto": "El miércoles 28 de abril a las 21:00, Rock & Blues Café acoge «The Cruz & The Dukes Of Harlem». Música en directo por la noche. Se puede ir sin pagar entrada."
+      "texto": "El miércoles 28 de abril a las 21:00, Rock & Blues Café acoge «The Cruz & The Dukes Of Harlem». Música en directo por la noche."
     },
     {
       "titulo": "Juan Pardo & Larisa Tedtoeva",
@@ -5136,12 +5117,11 @@
       "fecha": "2027-04-30",
       "hora": "21:00",
       "sala": "Rock & Blues Café",
-      "url": "https://www.rockandbluescafe.com/conciertos/micromambo-zaragoza-30-04-2027/",
-      "imagen": "https://www.sweetcaroline.app/backoffice/eventos/30-04-2027-MICROMAMBO/foto.jpg",
-      "descripcion": "MicroMambo es un regreso al origen de la música de baile a través de las canciones populares, a la exploración sonora del folclore y las tradiciones musicales latinoamericanas. Jairo Zavala, Héctor Rojo y Martín Bruhn ponen ritmo a un proyecto sin otra condición que el necesario juego del encuentro ,la improvisación y la magia de la música en directo.",
+      "url": "https://www.aragonmusical.com/agenda/micromambo-3/",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/12/foto-15-scaled.jpg",
+      "descripcion": "",
       "tipo": "directo",
       "visto": "2026-12-29",
-      "revisado": "2026-12-28",
       "titulo_limpio": "Micromambo",
       "texto": "Cita en Rock & Blues Café el viernes 30 de abril a las 21:00: «Micromambo». Música en directo por la noche."
     },
@@ -5234,12 +5214,11 @@
       "fecha": "2027-05-06",
       "hora": "21:00",
       "sala": "Rock & Blues Café",
-      "url": "https://www.rockandbluescafe.com/conciertos/larry-cambell-and-teresa-williams-zaragoza-06-05-2027/",
-      "imagen": "https://www.sweetcaroline.app/backoffice/eventos/06-05-2027-LARRY-CAMBELL-AND-TERESA-WILLIAMS/foto.jpg",
-      "descripcion": "LARRY CAMPBELL & TERESA WILLIAMS Band Larry Campbell, vocals, guitar and violin Teresa Williams, vocals and guitar Brandon Morrison, bass and vocals (Van Morrison, Dion) Justin Guip, drums and vocals (Levon Helm, Hot Tuna) El legendario guitarrista estadounidense Larry Campbell es desde los años ochenta uno de los mejores músicos en la escena folk norteamericana.",
+      "url": "https://www.aragonmusical.com/agenda/larry-cambell-and-teresa-williams/",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/12/foto-8.jpg",
+      "descripcion": "",
       "tipo": "directo",
       "visto": "2026-12-29",
-      "revisado": "2026-12-19",
       "titulo_limpio": "Larry Cambell And Teresa Williams",
       "texto": "«Larry Cambell And Teresa Williams» se celebra en Rock & Blues Café el jueves 6 de mayo a las 21:00. Es un plan por la noche."
     },
@@ -5359,18 +5338,17 @@
       "texto": "«Miguelichi López» se celebra en Sala López el viernes 14 de mayo a las 20:30. Música en directo por la noche."
     },
     {
-      "titulo": "Sick Brains",
+      "titulo": "Mind2mode",
       "fecha": "2027-05-14",
       "hora": "21:00",
-      "sala": "Rock & Blues Café",
-      "url": "https://www.rockandbluescafe.com/conciertos/sick-brains-zaragoza-14-05-2027/",
-      "imagen": "https://www.sweetcaroline.app/backoffice/eventos/14-05-2027-SICK-BRAINS/foto.jpg",
-      "descripcion": "Nada más y nada menos que 35 años llevan Sick Brains operativos desde su fundación. Por este motivo, la banda prepara una serie de conciertos a nivel estatal para celebrar tan significativa fecha. No es fácil mantener un grupo vivo durante tantos años, Sick Brains, por suerte lo ha logrado, y por ello, el próximo 21 de marzo celebrará un concierto en la ciudad que los vio nacer.",
+      "sala": "Teatro de las Esquinas",
+      "url": "https://www.teatrodelasesquinas.com/es/programacion/c/946-mindmode.html",
+      "imagen": "https://www.teatrodelasesquinas.com/img/image/fotos/3863.png",
+      "descripcion": "Tres tributos…¡un mega show!",
       "tipo": "directo",
       "visto": "2026-12-29",
-      "revisado": "2026-12-13",
-      "titulo_limpio": "Sick Brains",
-      "texto": "Cita en Rock & Blues Café el viernes 14 de mayo a las 21:00: «Sick Brains». Música en directo por la noche."
+      "titulo_limpio": "Mind2mode",
+      "texto": "Cita en Teatro de las Esquinas el viernes 14 de mayo a las 21:00: «Mind2mode». Música en directo por la noche."
     },
     {
       "titulo": "Indigo",
@@ -5387,17 +5365,17 @@
       "texto": "El viernes 14 de mayo a las 21:00, Rock & Blues Café acoge «Indigo». Música en directo por la noche."
     },
     {
-      "titulo": "Mind2mode",
+      "titulo": "Sick Brains",
       "fecha": "2027-05-14",
       "hora": "21:00",
-      "sala": "Teatro de las Esquinas",
-      "url": "https://www.teatrodelasesquinas.com/es/programacion/c/946-mindmode.html",
-      "imagen": "https://www.teatrodelasesquinas.com/img/image/fotos/3863.png",
-      "descripcion": "Tres tributos…¡un mega show!",
+      "sala": "Rock & Blues Café",
+      "url": "https://www.aragonmusical.com/agenda/sick-brains-8/",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/12/foto-4.jpg",
+      "descripcion": "",
       "tipo": "directo",
       "visto": "2026-12-29",
-      "titulo_limpio": "Mind2mode",
-      "texto": "Cita en Teatro de las Esquinas el viernes 14 de mayo a las 21:00: «Mind2mode». Música en directo por la noche."
+      "titulo_limpio": "Sick Brains",
+      "texto": "Cita en Rock & Blues Café el viernes 14 de mayo a las 21:00: «Sick Brains». Música en directo por la noche."
     },
     {
       "titulo": "Muchachito Bombo Infierno",
@@ -5447,12 +5425,11 @@
       "fecha": "2027-05-19",
       "hora": "21:00",
       "sala": "Rock & Blues Café",
-      "url": "https://www.rockandbluescafe.com/conciertos/the-maharajas-zaragoza-19-05-2027/",
-      "imagen": "https://www.sweetcaroline.app/backoffice/eventos/19-05-2027-THE-MAHARAJAS/foto.jpg",
-      "descripcion": "THE MAHARAJAS , una de las bandas mas punteras de garaje rock por fin nos visitan presentando nuevo disco!!! MAHARAJAS una de las bandas garajeras más punteras, nos visitan este próximo mayo Los amantes del garaje rock están de suerte!!!!",
+      "url": "https://www.aragonmusical.com/agenda/the-maharajas/",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/11/foto-2.jpg",
+      "descripcion": "",
       "tipo": "directo",
       "visto": "2026-12-29",
-      "revisado": "2026-12-12",
       "titulo_limpio": "The Maharajas",
       "texto": "«The Maharajas» se celebra en Rock & Blues Café el miércoles 19 de mayo a las 21:00. Es un plan por la noche."
     },
@@ -5461,12 +5438,11 @@
       "fecha": "2027-05-21",
       "hora": "21:00",
       "sala": "Rock & Blues Café",
-      "url": "https://www.rockandbluescafe.com/conciertos/the-tubs-zaragoza-21-05-2027/",
-      "imagen": "https://www.sweetcaroline.app/backoffice/eventos/21-05-2027-THE-TUBS-/foto.jpg",
-      "descripcion": "De origen galés y afincados en Londres, The Tubs nacen de las cenizas de Joanna Gruesome. Liderados por Owen Williams, combinan las guitarras cristalinas del jangle pop, la energía del post-punk y las raíces del folk británico, con ecos de The Smiths, R.E.M. y Richard Thompson.",
+      "url": "https://www.aragonmusical.com/agenda/the-tubs/",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/12/foto-5.jpg",
+      "descripcion": "",
       "tipo": "directo",
       "visto": "2026-12-29",
-      "revisado": "2026-12-14",
       "titulo_limpio": "The Tubs",
       "texto": "«The Tubs» llega a Rock & Blues Café el viernes 21 de mayo a las 21:00. Es un plan por la noche."
     },
@@ -5615,15 +5591,13 @@
       "fecha": "2027-05-27",
       "hora": "21:00",
       "sala": "Rock & Blues Café",
-      "url": "https://www.rockandbluescafe.com/conciertos/the-muggs-zaragoza-27-05-2027/",
-      "imagen": "https://www.sweetcaroline.app/backoffice/eventos/27-05-2027-THE-MUGGS/foto.jpg",
-      "descripcion": "THE MUGGS en Zaragoza el 27 de mayo de 2027 a las 21:00 en Rock & Blues Café Zaragoza. ROCK. Acceso libre hasta completar aforo.",
-      "precio": 0.0,
+      "url": "https://www.aragonmusical.com/agenda/the-muggs/",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/10/foto-32.jpg",
+      "descripcion": "",
       "tipo": "directo",
       "visto": "2026-12-29",
-      "revisado": "2026-12-12",
       "titulo_limpio": "The Muggs",
-      "texto": "«The Muggs» se celebra en Rock & Blues Café el jueves 27 de mayo a las 21:00. Música en directo por la noche. La entrada es libre."
+      "texto": "«The Muggs» se celebra en Rock & Blues Café el jueves 27 de mayo a las 21:00. Música en directo por la noche."
     },
     {
       "titulo": "Sunday,june",
@@ -5828,9 +5802,10 @@
       "imagen": "https://www.zaragoza.es/cont/paginas/actividades/imagen/ultraligerah.png",
       "descripcion": "Formados hace apenas cuatro años, y partiendo desde la más absoluta independencia, el grupo ha alcanzado más de 1 millón de seguidores en plataformas digitales. En 2023 lanzaron su primer EP, Europa han recibido dos importantes nominaciones en los Premios de la Academia de la Música de España: Mejor Nuevo Artista por su álbum debut Pelo de foca y Evento del Año por las siete Rivieras.Ultraligera ha sido galardonada como Artista Revelación Rock en la 7ª edición de los Premios Odeón, y han recibid",
       "tipo": "directo",
+      "precio": 38.0,
       "visto": "2026-12-29",
       "titulo_limpio": "Concierto de Ultraligera. Lapsus Tour 2027",
-      "texto": "El sábado 19 de junio a las 21:30, Pabellón Príncipe Felipe acoge «Concierto de Ultraligera. Lapsus Tour 2027». Es un plan por la noche."
+      "texto": "El sábado 19 de junio a las 21:30, Pabellón Príncipe Felipe acoge «Concierto de Ultraligera. Lapsus Tour 2027». Es un plan por la noche. Las entradas cuestan desde 38 €."
     },
     {
       "titulo": "Mecano Forever",
@@ -5906,10 +5881,10 @@
       "vacia_desde": ""
     },
     "Aragón en Vivo": {
-      "n": 0,
+      "n": 50,
       "error": "",
       "ultimo_ok": "2026-12-29",
-      "vacia_desde": "2026-12-29"
+      "vacia_desde": ""
     },
     "Enjoy Zaragoza": {
       "n": 11,
@@ -5942,10 +5917,10 @@
       "vacia_desde": ""
     },
     "Rock & Blues Café": {
-      "n": 71,
+      "n": 0,
       "error": "",
       "ultimo_ok": "2026-12-29",
-      "vacia_desde": ""
+      "vacia_desde": "2026-12-29"
     },
     "Teatro Esquinas": {
       "n": 21,
@@ -5978,7 +5953,7 @@
       "vacia_desde": ""
     },
     "Aragón Musical": {
-      "n": 331,
+      "n": 334,
       "error": "",
       "ultimo_ok": "2026-12-29",
       "vacia_desde": ""
@@ -6020,7 +5995,7 @@
       "vacia_desde": ""
     },
     "Conciertos.club": {
-      "n": 107,
+      "n": 106,
       "error": "",
       "ultimo_ok": "2026-12-29",
       "vacia_desde": ""
