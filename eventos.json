@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-30T14:53:57.504400",
-  "total": 418,
+  "actualizado": "2026-12-30T18:18:45.968302",
+  "total": 419,
   "eventos": [
     {
       "titulo": "Mañanavieja en Puerto Venecia.",
@@ -3580,11 +3580,10 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/09/SaveClip.App_799601895_18036331604833164_1508183846929361225_n_896.jpg",
       "descripcion": "Metrika se ha convertido en una de las voces más personales y provocadoras de la nueva escena urbana española. Con un universo propio donde conviven el trap, el reguetón, la estética oscura y una actitud abiertamente punk, la artista castellonense llega con La Orden, su nueva etapa musical. Un directo intenso, irreverente y sin filtros",
       "tipo": "directo",
-      "precio": 24.0,
       "visto": "2026-12-30",
       "revisado": "2026-12-11",
       "titulo_limpio": "Metrika",
-      "texto": "«Metrika» llega a Sala Oasis el sábado 27 de febrero a las 22:00. Música en directo por la noche. Entradas desde 24 €."
+      "texto": "«Metrika» llega a Sala Oasis el sábado 27 de febrero a las 22:00. Música en directo por la noche."
     },
     {
       "titulo": "Grupo Enigma",
@@ -5485,6 +5484,21 @@
       "texto": "Cita en Teatro de las Esquinas el viernes 14 de mayo a las 21:00: «Mind2mode». Música en directo por la noche."
     },
     {
+      "titulo": "Muchachito Bombo Infierno",
+      "fecha": "2027-05-14",
+      "hora": "22:00",
+      "sala": "Sala Oasis",
+      "url": "https://www.laganzua.net/conciertos/muchachito-bombo-infierno-zaragoza-1019446",
+      "imagen": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/muchachito-bombo-infierno-2027.jpg",
+      "descripcion": "Muchachito Bombo Infierno dará un concierto en Zaragoza el 14 de mayo de 2027 en Sala Oasis. Entradas disponibles desde 27,5 € euros para este concierto de Mestizaje, Rock, Flamenco. Consulta toda la información de la gira, horarios y compra de entradas.",
+      "precio": 27.5,
+      "tipo": "directo",
+      "visto": "2026-12-30",
+      "revisado": "2026-12-30",
+      "titulo_limpio": "Muchachito Bombo Infierno",
+      "texto": "Cita en Sala Oasis el viernes 14 de mayo a las 22:00: «Muchachito Bombo Infierno». Es un plan por la noche. Entradas desde 27,50 €."
+    },
+    {
       "titulo": "Viva Belgrado",
       "fecha": "2027-05-15",
       "hora": "21:30",
@@ -5549,10 +5563,11 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2017/12/Los-Punsetes.jpg",
       "descripcion": "Los Punsetes llegan a Zaragoza con su inconfundible mezcla de indie rock, ironía y letras afiladas. Una de las bandas más singulares de la escena independiente española, reconocida por su sonido directo, sus guitarras contundentes y unas canciones que combinan humor ácido, crítica social y actitud desenfadada. Con su particular personalidad sobre el escenario y",
       "tipo": "directo",
+      "precio": 20.0,
       "visto": "2026-12-30",
       "revisado": "2026-12-20",
       "titulo_limpio": "Los Punsetes",
-      "texto": "Cita en Sala Oasis el viernes 21 de mayo a las 22:00: «Los Punsetes». Es un plan por la noche."
+      "texto": "Cita en Sala Oasis el viernes 21 de mayo a las 22:00: «Los Punsetes». Es un plan por la noche. Las entradas cuestan desde 20 €."
     },
     {
       "titulo": "Ópera: «La Traviata» de Verdi",
@@ -5601,14 +5616,15 @@
       "fecha": "2027-05-22",
       "hora": "20:30",
       "sala": "Auditorio de Zaragoza",
-      "url": "https://www.aragonmusical.com/agenda/mago-de-oz-stratovarius-y-obus/",
-      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2025/06/20250531-Obus-Auditorio-Sala-Multiusos-Luis-Lorente-34.jpg",
-      "descripcion": "Décimo Certamen Pop-rock 90s Mägo de Oz, Stratovarius y Obús en Zaragoza el sábado 22 de mayo de 2027. Las tres bandas compartirán escenario en la Sala Multiusos del Auditorio de Zaragoza. Una noche dedicada al rock y al heavy metal que reunirá el sonido inconfundible de Mägo de Oz, el power metal internacional de",
+      "url": "https://www.laganzua.net/conciertos/mago-de-oz-stratovarius-obus-zaragoza-1017692",
+      "imagen": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/certamen-pop-rock-zaragoza-2027.jpg",
+      "descripcion": "Mägo De Oz + Stratovarius + Obús dará un concierto en Zaragoza el 22 de mayo de 2027 en Sala Multiusos Auditorio De Zaragoza. Entradas disponibles desde 49,5 € euros para este concierto de Hard Rock, Metal, Heaqvy Metal. Consulta toda la información de la gira, horarios y compra de entradas.",
+      "precio": 49.5,
       "tipo": "directo",
       "visto": "2026-12-30",
-      "revisado": "2026-12-25",
+      "revisado": "2026-12-30",
       "titulo_limpio": "Mägo de Oz, Stratovarius y Obús",
-      "texto": "El sábado 22 de mayo a las 20:30, Auditorio de Zaragoza acoge «Mägo de Oz, Stratovarius y Obús». Música en directo por la noche."
+      "texto": "El sábado 22 de mayo a las 20:30, Auditorio de Zaragoza acoge «Mägo de Oz, Stratovarius y Obús». Música en directo por la noche. Las entradas cuestan desde 49,50 €."
     },
     {
       "titulo": "Open Mic ZGZ Junior Mayo",

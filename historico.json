@@ -5742,7 +5742,6 @@
 "sala": "sala-oasis",
 "sala_nombre": "Sala Oasis",
 "direccion": "C. de Basilio Boggiero, 28",
-"precio": 24.0,
 "tipo": "directo",
 "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/09/SaveClip.App_799601895_18036331604833164_1508183846929361225_n_896.jpg",
 "visto": "2026-12-30"
@@ -7338,7 +7337,7 @@
 "precio": 27.5,
 "tipo": "directo",
 "imagen": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/muchachito-bombo-infierno-2027.jpg",
-"visto": "2026-12-29"
+"visto": "2026-12-30"
 },
 "2027-05-14-sick-brains-rock-blues": {
 "titulo": "Sick Brains",
@@ -7391,6 +7390,7 @@
 "sala": "sala-oasis",
 "sala_nombre": "Sala Oasis",
 "direccion": "C. de Basilio Boggiero, 28",
+"precio": 20.0,
 "tipo": "directo",
 "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2017/12/Los-Punsetes.jpg",
 "visto": "2026-12-30"
@@ -7446,8 +7446,9 @@
 "sala": "auditorio",
 "sala_nombre": "Auditorio de Zaragoza",
 "direccion": "C. de Eduardo Ibarra, 3",
+"precio": 49.5,
 "tipo": "directo",
-"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2025/06/20250531-Obus-Auditorio-Sala-Multiusos-Luis-Lorente-34.jpg",
+"imagen": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/certamen-pop-rock-zaragoza-2027.jpg",
 "visto": "2026-12-30"
 },
 "2027-05-22-opera-la-traviata-de-verdi-auditorio": {
