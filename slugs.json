@@ -1634,6 +1634,17 @@
 ]
 }
 ],
+"2027-02-10|teatro-principal": [
+{
+"slug": "2027-02-10-mayte-martin-y-jose-galvez-teatro-principal",
+"palabras": [
+"galvez",
+"jose",
+"martin",
+"mayte"
+]
+}
+],
 "2027-02-11|rock-blues": [
 {
 "slug": "2027-02-11-freddies-kings-rock-blues",
@@ -1693,6 +1704,17 @@
 "palabras": [
 "inverfest",
 "laaza"
+]
+}
+],
+"2027-02-12|teatro-principal": [
+{
+"slug": "2027-02-12-rita-payes-y-lucia-fumero-teatro-principal",
+"palabras": [
+"fumero",
+"lucia",
+"payes",
+"rita"
 ]
 }
 ],
@@ -1817,6 +1839,15 @@
 "slug": "2027-02-14-sigilo-sala-creedence",
 "palabras": [
 "sigilo"
+]
+}
+],
+"2027-02-14|teatro-principal": [
+{
+"slug": "2027-02-14-james-rhodes-teatro-principal",
+"palabras": [
+"james",
+"rhodes"
 ]
 }
 ],
@@ -2571,6 +2602,15 @@
 ]
 }
 ],
+"2027-03-11|teatro-principal": [
+{
+"slug": "2027-03-11-quique-gonzalez-teatro-principal",
+"palabras": [
+"gonzalez",
+"quique"
+]
+}
+],
 "2027-03-12|lata-bombillas": [
 {
 "slug": "2027-03-12-carasueno-lata-bombillas",
@@ -2661,6 +2701,14 @@
 "of",
 "scila",
 "sons"
+]
+}
+],
+"2027-03-13|teatro-principal": [
+{
+"slug": "2027-03-13-conchita-teatro-principal",
+"palabras": [
+"conchita"
 ]
 }
 ],
@@ -3558,6 +3606,14 @@
 "palabras": [
 "belgrado",
 "viva"
+]
+}
+],
+"2027-05-15|teatro-esquinas": [
+{
+"slug": "2027-05-15-el-ultimo-tributo-teatro-esquinas",
+"palabras": [
+"ultimo"
 ]
 }
 ],

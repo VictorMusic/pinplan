@@ -2989,7 +2989,7 @@
 "direccion": "Vía Univérsitas, 30-32",
 "precio": 25.0,
 "tipo": "tributo",
-"imagen": "https://www.teatrodelasesquinas.com/img/image/fotos/bannerpablo1070x713.webp",
+"imagen": "https://doc.conciertos.club/doc/c/2026/homenajeap_20261230.jpg",
 "visto": "2026-12-30"
 },
 "2026-12-30-lynn-milanes-teatro-esquinas": {
@@ -4953,6 +4953,17 @@
 "imagen": "https://www.sweetcaroline.app/backoffice/eventos/10-02-2027-CON-V-DE-VOZ/foto.jpg",
 "visto": "2026-12-30"
 },
+"2027-02-10-mayte-martin-y-jose-galvez-teatro-principal": {
+"titulo": "Mayte Martín y José Gálvez",
+"fecha": "2027-02-10",
+"hora": "20:00",
+"sala": "teatro-principal",
+"sala_nombre": "Teatro Principal de Zaragoza",
+"direccion": "C. del Coso, 57",
+"tipo": "directo",
+"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2018/05/Guitarra-Española.jpg",
+"visto": "2026-12-30"
+},
 "2027-02-11-freddies-kings-rock-blues": {
 "titulo": "Freddies Kings",
 "fecha": "2027-02-11",
@@ -5022,6 +5033,17 @@
 "precio": 22.0,
 "tipo": "directo",
 "imagen": "https://www.teatrodelasesquinas.com/img/image/fotos/3866.png",
+"visto": "2026-12-30"
+},
+"2027-02-12-rita-payes-y-lucia-fumero-teatro-principal": {
+"titulo": "Rita Payés y Lucía Fumero",
+"fecha": "2027-02-12",
+"hora": "20:00",
+"sala": "teatro-principal",
+"sala_nombre": "Teatro Principal de Zaragoza",
+"direccion": "C. del Coso, 57",
+"tipo": "directo",
+"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/12/frente.webp",
 "visto": "2026-12-30"
 },
 "2027-02-12-true-strays-rock-blues": {
@@ -5153,6 +5175,17 @@
 "precio": 0.0,
 "tipo": "directo",
 "imagen": "https://doc.conciertos.club/doc/c/2027/jamesoliverb_20270214.jpg",
+"visto": "2026-12-30"
+},
+"2027-02-14-james-rhodes-teatro-principal": {
+"titulo": "James Rhodes",
+"fecha": "2027-02-14",
+"hora": "19:00",
+"sala": "teatro-principal",
+"sala_nombre": "Teatro Principal de Zaragoza",
+"direccion": "C. del Coso, 57",
+"tipo": "directo",
+"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2016/10/James-Rhodes.jpg",
 "visto": "2026-12-30"
 },
 "2027-02-14-maximiliano-calvo-cc-delicias": {
@@ -5647,6 +5680,7 @@
 "sala": "auditorio",
 "sala_nombre": "Auditorio de Zaragoza",
 "direccion": "C. de Eduardo Ibarra, 3",
+"precio": 31.0,
 "tipo": "directo",
 "imagen": "https://www.zaragoza.es/cont/paginas/actividades/imagen/zg27valentino1multiusos_web.png",
 "visto": "2026-12-30"
@@ -6154,6 +6188,17 @@
 "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2024/12/Los-Rebeldes.-Teatro-de-las-Esquinas.-Zaragoza-141224.-Por-@phastor_art-para-Aragon-Musical-3.jpg",
 "visto": "2026-12-30"
 },
+"2027-03-11-quique-gonzalez-teatro-principal": {
+"titulo": "Quique González",
+"fecha": "2027-03-11",
+"hora": "20:00",
+"sala": "teatro-principal",
+"sala_nombre": "Teatro Principal de Zaragoza",
+"direccion": "C. del Coso, 57",
+"tipo": "directo",
+"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2025/07/Pirineos-Sur-2025_26_Quique_1_Jaime-Oriz-67.jpg",
+"visto": "2026-12-30"
+},
 "2027-03-12-500-noches-teatro-esquinas": {
 "titulo": "500 noches",
 "fecha": "2027-03-12",
@@ -6217,6 +6262,17 @@
 "sala_nombre": "La Ley Seca",
 "direccion": "C. de Sevilla, 2",
 "tipo": "directo",
+"visto": "2026-12-30"
+},
+"2027-03-13-conchita-teatro-principal": {
+"titulo": "Conchita",
+"fecha": "2027-03-13",
+"hora": "20:00",
+"sala": "teatro-principal",
+"sala_nombre": "Teatro Principal de Zaragoza",
+"direccion": "C. del Coso, 57",
+"tipo": "directo",
+"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2022/04/Conchita.jpg",
 "visto": "2026-12-30"
 },
 "2027-03-13-gilberto-santa-rosa-auditorio": {
@@ -7334,9 +7390,8 @@
 "sala": "sala-oasis",
 "sala_nombre": "Sala Oasis",
 "direccion": "C. de Basilio Boggiero, 28",
-"precio": 27.5,
 "tipo": "directo",
-"imagen": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/muchachito-bombo-infierno-2027.jpg",
+"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2012/07/MuchachitoBomboInfierno_ValatJacques-PirineosSur06.jpg",
 "visto": "2026-12-30"
 },
 "2027-05-14-sick-brains-rock-blues": {
@@ -7348,6 +7403,17 @@
 "direccion": "C. del Cuatro de Agosto, 5",
 "tipo": "directo",
 "imagen": "https://www.sweetcaroline.app/backoffice/eventos/14-05-2027-SICK-BRAINS/foto.jpg",
+"visto": "2026-12-30"
+},
+"2027-05-15-el-ultimo-tributo-teatro-esquinas": {
+"titulo": "El Último Tributo",
+"fecha": "2027-05-15",
+"hora": "21:00",
+"sala": "teatro-esquinas",
+"sala_nombre": "Teatro de las Esquinas",
+"direccion": "Vía Univérsitas, 30-32",
+"tipo": "tributo",
+"imagen": "https://www.teatrodelasesquinas.com/img/image/fotos/3835.png",
 "visto": "2026-12-30"
 },
 "2027-05-15-viva-belgrado-sala-oasis": {
@@ -7390,7 +7456,6 @@
 "sala": "sala-oasis",
 "sala_nombre": "Sala Oasis",
 "direccion": "C. de Basilio Boggiero, 28",
-"precio": 20.0,
 "tipo": "directo",
 "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2017/12/Los-Punsetes.jpg",
 "visto": "2026-12-30"
@@ -7446,9 +7511,8 @@
 "sala": "auditorio",
 "sala_nombre": "Auditorio de Zaragoza",
 "direccion": "C. de Eduardo Ibarra, 3",
-"precio": 49.5,
 "tipo": "directo",
-"imagen": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/certamen-pop-rock-zaragoza-2027.jpg",
+"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2025/06/20250531-Obus-Auditorio-Sala-Multiusos-Luis-Lorente-34.jpg",
 "visto": "2026-12-30"
 },
 "2027-05-22-opera-la-traviata-de-verdi-auditorio": {

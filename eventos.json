@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-30T18:18:45.968302",
-  "total": 419,
+  "actualizado": "2026-12-30T21:08:30.328146",
+  "total": 425,
   "eventos": [
     {
       "titulo": "Mañanavieja en Puerto Venecia.",
@@ -59,11 +59,11 @@
       "fecha": "2026-12-30",
       "hora": "20:00",
       "sala": "Teatro de las Esquinas",
-      "url": "https://www.teatrodelasesquinas.com/es/programacion/c/871-homenaje-a-pablo-milanes.html",
-      "imagen": "https://www.teatrodelasesquinas.com/img/image/fotos/bannerpablo1070x713.webp",
-      "descripcion": "Homenaje a Pablo Milanés",
-      "tipo": "tributo",
+      "url": "https://conciertos.club/zaragoza/conciertos/123998-eternamente-pablo-tributo-a-pablo-milanes",
+      "imagen": "https://doc.conciertos.club/doc/c/2026/homenajeap_20261230.jpg",
+      "descripcion": "Versiones/Tributos · Entradas desde 25 €",
       "precio": 25.0,
+      "tipo": "tributo",
       "visto": "2026-12-30",
       "titulo_limpio": "Eternamente Pablo. Tributo a Pablo Milanés",
       "texto": "Cita en Teatro de las Esquinas el miércoles 30 de diciembre a las 20:00: «Eternamente Pablo. Tributo a Pablo Milanés». Es un plan por la noche. Las entradas cuestan desde 25 €. Es un tributo."
@@ -2513,6 +2513,20 @@
       "texto": "«Con V De Voz» se celebra en Rock & Blues Café el miércoles 10 de febrero a las 19:00. Música en directo por la tarde. La entrada es libre."
     },
     {
+      "titulo": "Mayte Martín y José Gálvez",
+      "fecha": "2027-02-10",
+      "hora": "20:00",
+      "sala": "Teatro Principal de Zaragoza",
+      "url": "https://www.aragonmusical.com/agenda/mayte-martin-y-jose-galvez/",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2018/05/Guitarra-Española.jpg",
+      "descripcion": "Mayte Martín, cante; José Gálvez, guitarra ARQUEOLOGÍA DE LO PURO presenta un flamenco sin vestigios que atesora grandes y algunas relegadas obras del flamenco antiguo, conservándolo y respetándolo en fondo y forma; ese flamenco que, desde antes de ser capaz de construir una frase coherente, me robó el alma; y al que he dedicado amor,",
+      "tipo": "directo",
+      "visto": "2026-12-30",
+      "revisado": "2026-12-30",
+      "titulo_limpio": "Mayte Martín y José Gálvez",
+      "texto": "«Mayte Martín y José Gálvez» llega a Teatro Principal de Zaragoza el miércoles 10 de febrero a las 20:00. Es un plan por la noche."
+    },
+    {
       "titulo": "C Marí",
       "fecha": "2027-02-10",
       "hora": "21:00",
@@ -2568,6 +2582,20 @@
       "visto": "2026-12-30",
       "titulo_limpio": "Kiko Veneno. Inverfest",
       "texto": "El viernes 12 de febrero a las 20:00, Auditorio de Zaragoza acoge «Kiko Veneno. Inverfest». Es un plan por la noche. Las entradas cuestan desde 43 €."
+    },
+    {
+      "titulo": "Rita Payés y Lucía Fumero",
+      "fecha": "2027-02-12",
+      "hora": "20:00",
+      "sala": "Teatro Principal de Zaragoza",
+      "url": "https://www.aragonmusical.com/agenda/rita-payes-y-lucia-fumero/",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/12/frente.webp",
+      "descripcion": "Cantante, trombonista y compositora catalana, Rita Payés se ha consolidado como una de las voces más singulares de su generación. Su álbum De camino al camino (2024) confirmó su proyección internacional, con actuaciones en escenarios como Jazz à la Villette, Montreux Jazz Festival y su reciente participación en Tiny Desk. Ha colaborado con artistas como",
+      "tipo": "directo",
+      "visto": "2026-12-30",
+      "revisado": "2026-12-30",
+      "titulo_limpio": "Rita Payés y Lucía Fumero",
+      "texto": "«Rita Payés y Lucía Fumero» llega a Teatro Principal de Zaragoza el viernes 12 de febrero a las 20:00. Es un plan por la noche."
     },
     {
       "titulo": "True Strays",
@@ -2782,6 +2810,20 @@
       "revisado": "2026-12-29",
       "titulo_limpio": "Maximiliano Calvo",
       "texto": "El domingo 14 de febrero a las 18:30, Centro Cívico Delicias acoge «Maximiliano Calvo». Es un plan por la tarde."
+    },
+    {
+      "titulo": "James Rhodes",
+      "fecha": "2027-02-14",
+      "hora": "19:00",
+      "sala": "Teatro Principal de Zaragoza",
+      "url": "https://www.aragonmusical.com/agenda/james-rhodes-3/",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2016/10/James-Rhodes.jpg",
+      "descripcion": "Un kit de supervivencia para los tiempos que corren.Por primera vez, he decidido dedicar un programa completo a un solo compositor. Y tenía que ser Chopin.Casi dos siglos después, su música sigue viva en los escenarios de todo el mundo. Hay una buena razón para ello: Chopin transformó para siempre nuestra manera de tocar y",
+      "tipo": "directo",
+      "visto": "2026-12-30",
+      "revisado": "2026-12-30",
+      "titulo_limpio": "James Rhodes",
+      "texto": "Cita en Teatro Principal de Zaragoza el domingo 14 de febrero a las 19:00: «James Rhodes». Es un plan por la tarde."
     },
     {
       "titulo": "Especial Día de San Valentín. Candlelight",
@@ -3401,9 +3443,10 @@
       "imagen": "https://www.zaragoza.es/cont/paginas/actividades/imagen/zg27valentino1multiusos_web.png",
       "descripcion": "R&B moderno con pulso de club. Después de su paso por la Riviera, la gira y su Su EP¿ Ciao! ¿ y la ráfaga de singles,¿ Prettygyal o no quiere bailar , entre otros, lo han colocado en el radar de la nueva escena y sin duda ha sido una de las giras del año logrando agotar en todas y cada una de las ciudades que ha pisado con su tour.¿ Con un directo íntimo pero implacable: suave por fuera, contundente por dentro y colaboraciones con productores y artistas como Sneaky WH o¿Mvrk¿y tras tres Rivieras",
       "tipo": "directo",
+      "precio": 31.0,
       "visto": "2026-12-30",
       "titulo_limpio": "D. VALENTINO. Inverfest",
-      "texto": "El viernes 26 de febrero a las 21:00, Auditorio de Zaragoza acoge «D. VALENTINO. Inverfest». Música en directo por la noche."
+      "texto": "El viernes 26 de febrero a las 21:00, Auditorio de Zaragoza acoge «D. VALENTINO. Inverfest». Música en directo por la noche. Las entradas cuestan desde 31 €."
     },
     {
       "titulo": "Adam Cohen",
@@ -3963,6 +4006,20 @@
       "texto": "Cita en Rock & Blues Café el miércoles 10 de marzo a las 21:00: «Johnny Mafia». Música en directo por la noche. Se puede ir sin pagar entrada."
     },
     {
+      "titulo": "Quique González",
+      "fecha": "2027-03-11",
+      "hora": "20:00",
+      "sala": "Teatro Principal de Zaragoza",
+      "url": "https://www.aragonmusical.com/agenda/quique-gonzalez-7/",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2025/07/Pirineos-Sur-2025_26_Quique_1_Jaime-Oriz-67.jpg",
+      "descripcion": "La carrera de Quique González está llena de puntos de inflexión. Y eso que, aunque parezca que lleva toda la vida ahí, González apenas acaba de pisar la quinta planta con sus cincuenta y un años. Tiempo en el que no solo ha podido cumplir su sueño de dedicarse a la música, sino también de",
+      "tipo": "directo",
+      "visto": "2026-12-30",
+      "revisado": "2026-12-30",
+      "titulo_limpio": "Quique González",
+      "texto": "«Quique González» llega a Teatro Principal de Zaragoza el jueves 11 de marzo a las 20:00. Música en directo por la noche."
+    },
+    {
       "titulo": "Las Petunias",
       "fecha": "2027-03-11",
       "hora": "20:30",
@@ -4116,6 +4173,20 @@
       "visto": "2026-12-30",
       "titulo_limpio": "Itaca Band",
       "texto": "«Itaca Band» se celebra en Sala López el sábado 13 de marzo a las 20:00. Es un plan por la noche. Las entradas cuestan desde 19,80 €."
+    },
+    {
+      "titulo": "Conchita",
+      "fecha": "2027-03-13",
+      "hora": "20:00",
+      "sala": "Teatro Principal de Zaragoza",
+      "url": "https://www.aragonmusical.com/agenda/conchita-2/",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2022/04/Conchita.jpg",
+      "descripcion": "Conchita es una compositora, multinstrumentista y cantante española que pasó parte de su niñez en Francia, por lo que sus creaciones a menudo se han visto influenciadas por la cultura de dicho país. Podemos definirla como esa autora que confecciona himnos para las pequeñas cosas que hacen la vida más feliz y bonita. Con apenas",
+      "tipo": "directo",
+      "visto": "2026-12-30",
+      "revisado": "2026-12-30",
+      "titulo_limpio": "Conchita",
+      "texto": "El sábado 13 de marzo a las 20:00, Teatro Principal de Zaragoza acoge «Conchita». Es un plan por la noche."
     },
     {
       "titulo": "Greasy Belly",
@@ -5488,15 +5559,27 @@
       "fecha": "2027-05-14",
       "hora": "22:00",
       "sala": "Sala Oasis",
-      "url": "https://www.laganzua.net/conciertos/muchachito-bombo-infierno-zaragoza-1019446",
-      "imagen": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/muchachito-bombo-infierno-2027.jpg",
-      "descripcion": "Muchachito Bombo Infierno dará un concierto en Zaragoza el 14 de mayo de 2027 en Sala Oasis. Entradas disponibles desde 27,5 € euros para este concierto de Mestizaje, Rock, Flamenco. Consulta toda la información de la gira, horarios y compra de entradas.",
-      "precio": 27.5,
+      "url": "https://www.aragonmusical.com/agenda/muchachito-bombo-infierno/",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2012/07/MuchachitoBomboInfierno_ValatJacques-PirineosSur06.jpg",
+      "descripcion": "Muchachito Bombo Infierno regresa a los escenarios con La partida de la bola de la vida. Con su inconfundible mezcla de rumba, swing, funk y rock, el artista convierte cada concierto en una auténtica fiesta. Un directo lleno de energía, ritmos contagiosos y buenas vibraciones que combina sus grandes clásicos con nuevas canciones.",
       "tipo": "directo",
       "visto": "2026-12-30",
       "revisado": "2026-12-30",
       "titulo_limpio": "Muchachito Bombo Infierno",
-      "texto": "Cita en Sala Oasis el viernes 14 de mayo a las 22:00: «Muchachito Bombo Infierno». Es un plan por la noche. Entradas desde 27,50 €."
+      "texto": "Cita en Sala Oasis el viernes 14 de mayo a las 22:00: «Muchachito Bombo Infierno». Es un plan por la noche."
+    },
+    {
+      "titulo": "El Último Tributo",
+      "fecha": "2027-05-15",
+      "hora": "21:00",
+      "sala": "Teatro de las Esquinas",
+      "url": "https://www.teatrodelasesquinas.com/es/programacion/c/935-el-ultimo-tributo.html",
+      "imagen": "https://www.teatrodelasesquinas.com/img/image/fotos/3835.png",
+      "descripcion": "Tributo a El Último de la Fila",
+      "tipo": "tributo",
+      "visto": "2026-12-30",
+      "titulo_limpio": "El Último Tributo",
+      "texto": "El sábado 15 de mayo a las 21:00, Teatro de las Esquinas acoge «El Último Tributo». Es un plan por la noche. Es un tributo."
     },
     {
       "titulo": "Viva Belgrado",
@@ -5563,11 +5646,10 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2017/12/Los-Punsetes.jpg",
       "descripcion": "Los Punsetes llegan a Zaragoza con su inconfundible mezcla de indie rock, ironía y letras afiladas. Una de las bandas más singulares de la escena independiente española, reconocida por su sonido directo, sus guitarras contundentes y unas canciones que combinan humor ácido, crítica social y actitud desenfadada. Con su particular personalidad sobre el escenario y",
       "tipo": "directo",
-      "precio": 20.0,
       "visto": "2026-12-30",
       "revisado": "2026-12-20",
       "titulo_limpio": "Los Punsetes",
-      "texto": "Cita en Sala Oasis el viernes 21 de mayo a las 22:00: «Los Punsetes». Es un plan por la noche. Las entradas cuestan desde 20 €."
+      "texto": "Cita en Sala Oasis el viernes 21 de mayo a las 22:00: «Los Punsetes». Es un plan por la noche."
     },
     {
       "titulo": "Ópera: «La Traviata» de Verdi",
@@ -5616,15 +5698,14 @@
       "fecha": "2027-05-22",
       "hora": "20:30",
       "sala": "Auditorio de Zaragoza",
-      "url": "https://www.laganzua.net/conciertos/mago-de-oz-stratovarius-obus-zaragoza-1017692",
-      "imagen": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/certamen-pop-rock-zaragoza-2027.jpg",
-      "descripcion": "Mägo De Oz + Stratovarius + Obús dará un concierto en Zaragoza el 22 de mayo de 2027 en Sala Multiusos Auditorio De Zaragoza. Entradas disponibles desde 49,5 € euros para este concierto de Hard Rock, Metal, Heaqvy Metal. Consulta toda la información de la gira, horarios y compra de entradas.",
-      "precio": 49.5,
+      "url": "https://www.aragonmusical.com/agenda/mago-de-oz-stratovarius-y-obus/",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2025/06/20250531-Obus-Auditorio-Sala-Multiusos-Luis-Lorente-34.jpg",
+      "descripcion": "Décimo Certamen Pop-rock 90s Mägo de Oz, Stratovarius y Obús en Zaragoza el sábado 22 de mayo de 2027. Las tres bandas compartirán escenario en la Sala Multiusos del Auditorio de Zaragoza. Una noche dedicada al rock y al heavy metal que reunirá el sonido inconfundible de Mägo de Oz, el power metal internacional de",
       "tipo": "directo",
       "visto": "2026-12-30",
       "revisado": "2026-12-30",
       "titulo_limpio": "Mägo de Oz, Stratovarius y Obús",
-      "texto": "El sábado 22 de mayo a las 20:30, Auditorio de Zaragoza acoge «Mägo de Oz, Stratovarius y Obús». Música en directo por la noche. Las entradas cuestan desde 49,50 €."
+      "texto": "El sábado 22 de mayo a las 20:30, Auditorio de Zaragoza acoge «Mägo de Oz, Stratovarius y Obús». Música en directo por la noche."
     },
     {
       "titulo": "Open Mic ZGZ Junior Mayo",
@@ -6064,7 +6145,7 @@
       "vacia_desde": ""
     },
     "Aragón Musical": {
-      "n": 341,
+      "n": 354,
       "error": "",
       "ultimo_ok": "2026-12-30",
       "vacia_desde": ""
