@@ -1,14 +1,5 @@
 {
 "zaragoza": {
-"2026-12-29|auditorio": [
-{
-"slug": "2026-12-29-el-mesias-concierto-de-navidad-auditorio",
-"palabras": [
-"mesias",
-"navidad"
-]
-}
-],
 "2026-12-30|auditorio": [
 {
 "slug": "2026-12-30-clasica-inmersiva-auditorio",
@@ -3834,26 +3825,6 @@
 ]
 },
 "pamplona": {
-"2026-12-29|baluarte": [
-{
-"slug": "2026-12-29-alabama-gospel-choir-baluarte",
-"palabras": [
-"alabama",
-"choir",
-"gospel"
-]
-}
-],
-"2026-12-29|zentral": [
-{
-"slug": "2026-12-29-repion-puno-dragon-zentral",
-"palabras": [
-"dragon",
-"puno",
-"repion"
-]
-}
-],
 "2026-12-30|navarra-arena": [
 {
 "slug": "2026-12-30-suakai-y-la-comparsa-navarra-arena",
