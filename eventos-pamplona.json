@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-30T01:06:08.521549",
-  "total": 124,
+  "actualizado": "2026-12-30T14:54:18.681664",
+  "total": 125,
   "eventos": [
     {
       "titulo": "Sedientos de Cumbia + Jumelage",
@@ -961,6 +961,23 @@
       "texto": "El jueves 25 de febrero a las 19:30, Baluarte acoge «Orquesta Sinfónica de Navarra». Es un plan por la tarde."
     },
     {
+      "titulo": "Ainda NAO + Leytz",
+      "fecha": "2027-02-26",
+      "hora": "20:00",
+      "sala": "Sala Totem",
+      "url": "https://www.salatotem.com/2027-26-de-febrero-ainda-nao-leytz-sala-magna/",
+      "imagen": "https://www.salatotem.com/wp-content/uploads/2026/12/AINDA_NAO_proyector.jpg",
+      "descripcion": "Sala Magna. EUSKARA INICIO AGENDA DALI DISCOTECA GALERÍA FAQ CONTACTO RIDER Menu INICIO AGENDA DALI DISCOTECA GALERÍA FAQ CONTACTO RIDER Facebook Twitter Instagram Youtube AINDA NAO + LEYTZ Entradas MUSIKAZE Hora PUERTAS: 19:30 CONCIERTO: 20:00 Precio ANTICIPADA: 10€ + G.G.",
+      "tipo": "directo",
+      "artistas": [
+        "Ainda NAO",
+        "Leytz"
+      ],
+      "visto": "2026-12-30",
+      "titulo_limpio": "Ainda NAO + Leytz",
+      "texto": "«Ainda NAO + Leytz» se celebra en Sala Totem el viernes 26 de febrero a las 20:00. Música en directo por la noche."
+    },
+    {
       "titulo": "Inazio",
       "fecha": "2027-02-26",
       "hora": "20:30",
@@ -1819,19 +1836,19 @@
       "vacia_desde": ""
     },
     "Conciertos.club Pamplona": {
-      "n": 31,
+      "n": 30,
       "error": "",
       "ultimo_ok": "2026-12-30",
       "vacia_desde": ""
     },
     "Sala Totem": {
-      "n": 40,
+      "n": 41,
       "error": "",
       "ultimo_ok": "2026-12-30",
       "vacia_desde": ""
     },
     "Zentral": {
-      "n": 53,
+      "n": 52,
       "error": "",
       "ultimo_ok": "2026-12-30",
       "vacia_desde": ""
