@@ -1,80 +1,5 @@
 {
 "zaragoza": {
-"2026-12-30|auditorio": [
-{
-"slug": "2026-12-30-clasica-inmersiva-auditorio",
-"palabras": [
-"clasica",
-"inmersiva"
-]
-}
-],
-"2026-12-30|exterior": [
-{
-"slug": "2026-12-30-yuri-ramos-musica-irresistible-exterior",
-"palabras": [
-"irresistible",
-"musica",
-"ramos",
-"yuri"
-]
-},
-{
-"slug": "2026-12-30-zambomba-flamenca-exterior",
-"palabras": [
-"flamenca",
-"zambomba"
-]
-},
-{
-"slug": "2026-12-30-coral-boayen-boquineni-fedarcor-exterior",
-"palabras": [
-"boayen",
-"boquineni",
-"coral",
-"fedarcor"
-]
-}
-],
-"2026-12-30|rock-blues": [
-{
-"slug": "2026-12-30-nice-fellas-rock-blues",
-"palabras": [
-"fellas",
-"nice"
-]
-}
-],
-"2026-12-30|sala-creedence": [
-{
-"slug": "2026-12-30-el-capitan-elefante-sala-creedence",
-"palabras": [
-"amaalvuelo",
-"capitan",
-"dj",
-"elefante",
-"invitados",
-"manolon"
-]
-}
-],
-"2026-12-30|teatro-esquinas": [
-{
-"slug": "2026-12-30-eternamente-pablo-tributo-a-pablo-milanes-teatro-esquinas",
-"palabras": [
-"eternamente",
-"milanes",
-"pablo"
-]
-},
-{
-"slug": "2026-12-30-lynn-milanes-teatro-esquinas",
-"palabras": [
-"lynn",
-"milanes"
-]
-}
-],
 "2026-12-31|sala-creedence": [
 {
 "slug": "2026-12-31-tardeo-vi-edicion-campanadas-clandestinas-sala-creedence",
@@ -3890,25 +3815,6 @@
 ]
 },
 "pamplona": {
-"2026-12-30|navarra-arena": [
-{
-"slug": "2026-12-30-suakai-y-la-comparsa-navarra-arena",
-"palabras": [
-"comparsa",
-"suakai"
-]
-}
-],
-"2026-12-30|zentral": [
-{
-"slug": "2026-12-30-sedientos-de-cumbia-jumelage-zentral",
-"palabras": [
-"cumbia",
-"jumelage",
-"sedientos"
-]
-}
-],
 "2027-01-02|sala-totem": [
 {
 "slug": "2027-01-02-aaron-romero-blackmoon-quasar-sala-totem",
