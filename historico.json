@@ -5821,6 +5821,7 @@
 "sala": "auditorio",
 "sala_nombre": "Auditorio de Zaragoza",
 "direccion": "C. de Eduardo Ibarra, 3",
+"precio": 44.0,
 "tipo": "directo",
 "imagen": "https://www.zaragoza.es/cont/paginas/actividades/imagen/rodrigo_cuevas-1.png",
 "visto": "2026-12-31"
@@ -5941,6 +5942,7 @@
 "sala": "sala-lopez",
 "sala_nombre": "Sala López",
 "direccion": "C. de Sixto Celorrio, 2",
+"precio": 18.0,
 "tipo": "directo",
 "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/09/Balkan-Paradise-Orchestra-e1788975661563.avif",
 "visto": "2026-12-31"
@@ -7446,6 +7448,7 @@
 "sala": "sala-oasis",
 "sala_nombre": "Sala Oasis",
 "direccion": "C. de Basilio Boggiero, 28",
+"precio": 20.0,
 "tipo": "directo",
 "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/11/Viva-Belgrado.webp",
 "visto": "2026-12-31"
@@ -7708,7 +7711,6 @@
 "sala": "pabellon-principe",
 "sala_nombre": "Pabellón Príncipe Felipe",
 "direccion": "Av. de Cesáreo Alierta, 120",
-"precio": 55.0,
 "tipo": "directo",
 "imagen": "https://www.zaragoza.es/cont/paginas/actividades/imagen/davis_bisbalh.png",
 "visto": "2026-12-31"
@@ -7742,7 +7744,6 @@
 "sala": "pabellon-principe",
 "sala_nombre": "Pabellón Príncipe Felipe",
 "direccion": "Av. de Cesáreo Alierta, 120",
-"precio": 38.0,
 "tipo": "directo",
 "imagen": "https://www.zaragoza.es/cont/paginas/actividades/imagen/ultraligerah.png",
 "visto": "2026-12-31"
