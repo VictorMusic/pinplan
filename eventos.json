@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-31T15:04:48.262294",
+  "actualizado": "2026-12-31T18:26:52.743380",
   "total": 418,
   "eventos": [
     {
@@ -3623,11 +3623,10 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/12/SALA_ZARAGOZA_IG_POST-e1797269837691.png",
       "descripcion": "Diego 900 es una de las propuestas más personales e innovadoras de la escena urbana española. Con un sonido que fusiona R&B, rap, trap y soul, el artista madrileño construye un universo musical marcado por la sensibilidad, la experimentación y la autenticidad. Con Ángel Mercado, inicia una nueva etapa artística en la que demuestra su",
       "tipo": "directo",
-      "precio": 28.4,
       "visto": "2026-12-31",
       "revisado": "2026-12-15",
       "titulo_limpio": "Diego 900",
-      "texto": "«Diego 900» llega a Sala Oasis el jueves 4 de marzo a las 08:16. Es un plan por la mañana. Las entradas cuestan desde 28,40 €."
+      "texto": "«Diego 900» llega a Sala Oasis el jueves 4 de marzo a las 08:16. Es un plan por la mañana."
     },
     {
       "titulo": "Balkan Paradise Orchestra",
@@ -5491,11 +5490,10 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/11/Viva-Belgrado.webp",
       "descripcion": "Viva Belgrado actuará el próximo 15 de mayo de 2027 en Sala Oasis de Zaragoza, donde presentarán en directo las canciones de Mientras el Guadalquivir fluye y fluye y fluye, su quinto álbum de estudio. El disco, que vio la luz el pasado 23 de octubre, continúa una trayectoria marcada por la transformación constante sin",
       "tipo": "directo",
-      "precio": 20.0,
       "visto": "2026-12-31",
       "revisado": "2026-12-12",
       "titulo_limpio": "Viva Belgrado",
-      "texto": "Cita en Sala Oasis el sábado 15 de mayo a las 21:30: «Viva Belgrado». Música en directo por la noche. Entradas desde 20 €."
+      "texto": "Cita en Sala Oasis el sábado 15 de mayo a las 21:30: «Viva Belgrado». Música en directo por la noche."
     },
     {
       "titulo": "English Chamber Orchestra",
@@ -5842,9 +5840,10 @@
       "imagen": "https://www.zaragoza.es/cont/paginas/actividades/imagen/davis_bisbalh.png",
       "descripcion": "Como no podía ser de otra manera, el espectáculo combinará sus grandes éxitos, como Ave María, Bulería o Dígale, con temas de su nuevo álbum \"ETERNOS\", como Vivir Así Es Morir De Amor, Quijote, Frente A Frente o Amor Eterno entre otros. Un concierto que une canciones profundamente arraigadas en la memoria colectiva con la inconfundible personalidad artística de uno de los intérpretes españoles más reconocidos de las últimas décadas.",
       "tipo": "directo",
+      "precio": 55.0,
       "visto": "2026-12-31",
       "titulo_limpio": "Concierto de David Bisbal. Tour Eternos 2027",
-      "texto": "«Concierto de David Bisbal. Tour Eternos 2027» llega a Pabellón Príncipe Felipe el sábado 12 de junio a las 21:30. Es un plan por la noche."
+      "texto": "«Concierto de David Bisbal. Tour Eternos 2027» llega a Pabellón Príncipe Felipe el sábado 12 de junio a las 21:30. Es un plan por la noche. Entradas desde 55 €."
     },
     {
       "titulo": "Open Mic ZGZ Junior 13 Junio",
@@ -5897,9 +5896,10 @@
       "imagen": "https://www.zaragoza.es/cont/paginas/actividades/imagen/ultraligerah.png",
       "descripcion": "Formados hace apenas cuatro años, y partiendo desde la más absoluta independencia, el grupo ha alcanzado más de 1 millón de seguidores en plataformas digitales. En 2023 lanzaron su primer EP, Europa han recibido dos importantes nominaciones en los Premios de la Academia de la Música de España: Mejor Nuevo Artista por su álbum debut Pelo de foca y Evento del Año por las siete Rivieras.Ultraligera ha sido galardonada como Artista Revelación Rock en la 7ª edición de los Premios Odeón, y han recibid",
       "tipo": "directo",
+      "precio": 38.0,
       "visto": "2026-12-31",
       "titulo_limpio": "Concierto de Ultraligera. Lapsus Tour 2027",
-      "texto": "El sábado 19 de junio a las 21:30, Pabellón Príncipe Felipe acoge «Concierto de Ultraligera. Lapsus Tour 2027». Es un plan por la noche."
+      "texto": "El sábado 19 de junio a las 21:30, Pabellón Príncipe Felipe acoge «Concierto de Ultraligera. Lapsus Tour 2027». Es un plan por la noche. Las entradas cuestan desde 38 €."
     },
     {
       "titulo": "Mecano Forever",
