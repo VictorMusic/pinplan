@@ -3139,7 +3139,7 @@
 "sala_nombre": "La Lata de Bombillas",
 "direccion": "C. de Espoz y Mina, 19",
 "tipo": "directo",
-"imagen": "https://aragonenvivo.com/wp-content/uploads/5902b27dc307.webp",
+"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/02/21-20260205-La-doloritas-Rock-and-Blues-Luis-Lorente_.jpg",
 "visto": "2026-12-31"
 },
 "2027-01-02-mambo-party-la-casa-del-loco": {
@@ -3161,7 +3161,7 @@
 "visto": "2026-12-31"
 },
 "2027-01-02-pirineos-gipsy-jazz-band-pirineos-gipsy-jazz-refugio-crapula": {
-"titulo": "Pirineos Gipsy Jazz Band – Pirineos Gipsy Jazz",
+"titulo": "Pirineos Gipsy Jazz Band & Pirineos Gipsy Jazz",
 "fecha": "2027-01-02",
 "hora": "19:00",
 "sala": "refugio-crapula",
@@ -3281,6 +3281,17 @@
 "tipo": "jam",
 "visto": "2026-12-31"
 },
+"2027-01-05-la-cabalgata-2027-sala-oasis": {
+"titulo": "LA CABALGATA 2027",
+"fecha": "2027-01-05",
+"hora": "08:16",
+"sala": "sala-oasis",
+"sala_nombre": "Sala Oasis",
+"direccion": "C. de Basilio Boggiero, 28",
+"tipo": "directo",
+"imagen": "https://aragonenvivo.com/wp-content/uploads/80841c73ac23.webp",
+"visto": "2026-12-31"
+},
 "2027-01-07-erase-una-vez-los-80-jorge-santini-teatro-esquinas": {
 "titulo": "Érase una vez los 80. Jorge Santini",
 "fecha": "2027-01-07",
@@ -3341,12 +3352,12 @@
 "2027-01-08-iron-manos-la-casa-del-loco": {
 "titulo": "Iron Maños- Tributo a Iron Maiden",
 "fecha": "2027-01-08",
-"hora": "21:00",
+"hora": "21:30",
 "sala": "la-casa-del-loco",
 "sala_nombre": "La Casa del Loco",
 "direccion": "C. Mayor, 10",
 "tipo": "tributo",
-"imagen": "https://aragonenvivo.com/wp-content/uploads/1117da531eef.webp",
+"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2025/09/1-iron-manos-trib-iron-maiden-.jpg",
 "visto": "2026-12-31"
 },
 "2027-01-08-lobo-andrade-rock-blues": {
@@ -3442,7 +3453,7 @@
 "direccion": "C. de Eduardo Ibarra, 3",
 "precio": 29.7,
 "tipo": "directo",
-"imagen": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/modelo-band-2026.jpg",
+"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2025/09/Vive-Latino-2025.-Recinto-Expo-de-Zaragoza-6925.-Por-Mariano-Val-para-Aragon-Musical-153.jpg",
 "visto": "2026-12-31"
 },
 "2027-01-09-moonshine-wagon-rock-blues": {
@@ -3616,7 +3627,7 @@
 "direccion": "C. de Espoz y Mina, 19",
 "precio": 16.5,
 "tipo": "directo",
-"imagen": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/axolotes-mexicanos-2026.jpg",
+"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2022/02/Axolotes-Mexicanos-e1643980678478.jpg",
 "artistas": [
 "Axolotes Mexicanos",
 "Aeronave Adolescente"
@@ -3777,7 +3788,7 @@
 "visto": "2026-12-31"
 },
 "2027-01-16-incerteza-sala-creedence": {
-"titulo": "INCERTEZA",
+"titulo": "Incerteza",
 "fecha": "2027-01-16",
 "hora": "21:00",
 "sala": "sala-creedence",
@@ -4607,6 +4618,7 @@
 "direccion": "C. de Espoz y Mina, 19",
 "precio": 13.54,
 "tipo": "directo",
+"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/11/marina_feb_27.jpg",
 "visto": "2026-12-31"
 },
 "2027-02-05-ester-vallejo-lata-bombillas": {
@@ -4769,7 +4781,7 @@
 "direccion": "C. de Espoz y Mina, 19",
 "precio": 16.5,
 "tipo": "directo",
-"imagen": "https://www.zaragoza.es/cont/paginas/actividades/imagen/zg27ninos1lata_web.png",
+"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/10/ninosbravos800.webp",
 "visto": "2026-12-31"
 },
 "2027-02-06-puno-dragon-teatro-esquinas": {
@@ -4873,7 +4885,7 @@
 "visto": "2026-12-31"
 },
 "2027-02-07-solistas-y-coro-sinfonico-amici-musicae-auditorio": {
-"titulo": "Solistas y Coro Sinfónico Amici Musicae",
+"titulo": "Solistas Y Coro Sinfónico Amici Musicae",
 "fecha": "2027-02-07",
 "hora": "11:30",
 "sala": "auditorio",
@@ -4895,7 +4907,7 @@
 "visto": "2026-12-31"
 },
 "2027-02-08-la-guirlande-auditorio": {
-"titulo": "LA GUIRLANDE",
+"titulo": "La Guirlande",
 "fecha": "2027-02-08",
 "hora": "19:30",
 "sala": "auditorio",
@@ -5199,7 +5211,7 @@
 "visto": "2026-12-31"
 },
 "2027-02-14-orquestra-filharmonica-de-la-universitat-de-valenc-auditorio": {
-"titulo": "Orquestra Filharmònica de la Universitat de València",
+"titulo": "Orquestra Filharmònica De La Universitat De València",
 "fecha": "2027-02-14",
 "hora": "11:30",
 "sala": "auditorio",
@@ -5255,7 +5267,7 @@
 "visto": "2026-12-31"
 },
 "2027-02-18-acordes-por-la-eii-auditorio": {
-"titulo": "Acordes por la Eii",
+"titulo": "Acordes Por La Eii",
 "fecha": "2027-02-18",
 "hora": "19:00",
 "sala": "auditorio",
@@ -5386,13 +5398,13 @@
 "2027-02-19-paco-pecado-lata-bombillas": {
 "titulo": "Paco Pecado. Inverfest",
 "fecha": "2027-02-19",
-"hora": "22:00",
+"hora": "21:00",
 "sala": "lata-bombillas",
 "sala_nombre": "La Lata de Bombillas",
 "direccion": "C. de Espoz y Mina, 19",
 "precio": 16.5,
 "tipo": "directo",
-"imagen": "https://www.zaragoza.es/cont/paginas/actividades/imagen/paco_pecado_web.png",
+"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/04/Paco-Pecado.jpg",
 "visto": "2026-12-31"
 },
 "2027-02-20-disney-journeys-candlelight-acuario-zaragoza": {
@@ -5617,7 +5629,7 @@
 "visto": "2026-12-31"
 },
 "2027-02-24-enchiriadis-auditorio": {
-"titulo": "ENCHIRIADIS",
+"titulo": "Enchiriadis",
 "fecha": "2027-02-24",
 "hora": "19:30",
 "sala": "auditorio",
@@ -5634,12 +5646,13 @@
 "sala": "sala-oasis",
 "sala_nombre": "Sala Oasis",
 "direccion": "C. de Basilio Boggiero, 28",
+"precio": 25.0,
 "tipo": "directo",
-"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/05/27o-Premios-de-la-Musica-Aragonesa.-Auditorio-San-Francisco-de-Monzon-18426-Por-Jal-Lux-para-Aragon-Musical-3.jpg",
+"imagen": "https://doc.conciertos.club/doc/c/2026/macaco20270404.jpg",
 "visto": "2026-12-31"
 },
 "2027-02-25-martin-bruhn-rock-blues": {
-"titulo": "Martin Bruhn",
+"titulo": "Martín Bruhn",
 "fecha": "2027-02-25",
 "hora": "21:00",
 "sala": "rock-blues",
@@ -5647,7 +5660,19 @@
 "direccion": "C. del Cuatro de Agosto, 5",
 "precio": 0.0,
 "tipo": "directo",
-"imagen": "https://www.sweetcaroline.app/backoffice/eventos/25-02-2027-MARTIN-BRUHN-/foto.jpg",
+"imagen": "https://doc.conciertos.club/doc/c/2027/martinbruhn_20270225.jpg",
+"visto": "2026-12-31"
+},
+"2027-02-25-winona-riders-lata-bombillas": {
+"titulo": "Winona Riders",
+"fecha": "2027-02-25",
+"hora": "20:30",
+"sala": "lata-bombillas",
+"sala_nombre": "La Lata de Bombillas",
+"direccion": "C. de Espoz y Mina, 19",
+"precio": 17.51,
+"tipo": "directo",
+"imagen": "https://conciertos.club/doc/a/2026/a_winonariders.jpg",
 "visto": "2026-12-31"
 },
 "2027-02-26-adam-cohen-auditorio": {
@@ -5770,13 +5795,12 @@
 "2027-02-27-metrika-sala-oasis": {
 "titulo": "Metrika",
 "fecha": "2027-02-27",
-"hora": "21:00",
+"hora": "22:00",
 "sala": "sala-oasis",
 "sala_nombre": "Sala Oasis",
 "direccion": "C. de Basilio Boggiero, 28",
-"precio": 24.0,
 "tipo": "directo",
-"imagen": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/metrika-2027.jpg",
+"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/09/SaveClip.App_799601895_18036331604833164_1508183846929361225_n_896.jpg",
 "visto": "2026-12-31"
 },
 "2027-02-27-patronato-lata-bombillas": {
@@ -5873,7 +5897,7 @@
 "direccion": "C. del Cuatro de Agosto, 5",
 "precio": 0.0,
 "tipo": "tributo",
-"imagen": "https://www.sweetcaroline.app/backoffice/eventos/28-02-2027-SEVEN-%28-TRIBUTO-A-SABINA-%29/foto.jpg",
+"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/12/foto-2.jpg",
 "visto": "2026-12-31"
 },
 "2027-03-01-ese-oscuro-objeto-del-deseo-auditorio": {
@@ -5928,6 +5952,7 @@
 "sala": "sala-oasis",
 "sala_nombre": "Sala Oasis",
 "direccion": "C. de Basilio Boggiero, 28",
+"precio": 28.4,
 "tipo": "directo",
 "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/12/SALA_ZARAGOZA_IG_POST-e1797269837691.png",
 "visto": "2026-12-31"
@@ -6096,7 +6121,7 @@
 "visto": "2026-12-31"
 },
 "2027-03-07-orquesta-sinfonica-ciudad-de-zaragoza-auditorio": {
-"titulo": "Orquesta Sinfónica Ciudad de Zaragoza",
+"titulo": "Orquesta Sinfónica Ciudad De Zaragoza",
 "fecha": "2027-03-07",
 "hora": "11:30",
 "sala": "auditorio",
@@ -6131,7 +6156,7 @@
 "visto": "2026-12-31"
 },
 "2027-03-10-leo-de-maria-zornitsa-ilarionova-auditorio": {
-"titulo": "Leo de María & Zornitsa Ilarionova",
+"titulo": "Leo De María & Zornitsa Ilarionova",
 "fecha": "2027-03-10",
 "hora": "19:30",
 "sala": "auditorio",
@@ -6377,7 +6402,7 @@
 "visto": "2026-12-31"
 },
 "2027-03-17-orquesta-sinfonica-universitaria-de-zaragoza-auditorio": {
-"titulo": "Orquesta Sinfónica Universitaria de Zaragoza",
+"titulo": "Orquesta Sinfónica Universitaria De Zaragoza",
 "fecha": "2027-03-17",
 "hora": "19:30",
 "sala": "auditorio",
@@ -6434,17 +6459,16 @@
 "2027-03-19-siempre-heroes-auditorio": {
 "titulo": "Siempre Héroes",
 "fecha": "2027-03-19",
-"hora": "21:00",
+"hora": "21:30",
 "sala": "auditorio",
 "sala_nombre": "Auditorio de Zaragoza",
 "direccion": "C. de Eduardo Ibarra, 3",
-"precio": 38.5,
 "tipo": "directo",
-"imagen": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/siempre-heroes-2027.jpg",
+"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/10/Siempre-Heroes.jpg",
 "visto": "2026-12-31"
 },
 "2027-03-20-dj-symphonic-new-edition-auditorio": {
-"titulo": "DJ SYMPHONIC – New Edition",
+"titulo": "Dj Symphonic – New Edition",
 "fecha": "2027-03-20",
 "hora": "19:30",
 "sala": "auditorio",
@@ -6960,7 +6984,7 @@
 "visto": "2026-12-31"
 },
 "2027-04-19-philharmonisches-streichquintett-berlin-psb-auditorio": {
-"titulo": "Philharmonisches Streichquintett Berlin (PSB)",
+"titulo": "Philharmonisches Streichquintett Berlin (psb)",
 "fecha": "2027-04-19",
 "hora": "19:30",
 "sala": "auditorio",
@@ -7423,6 +7447,7 @@
 "sala": "sala-oasis",
 "sala_nombre": "Sala Oasis",
 "direccion": "C. de Basilio Boggiero, 28",
+"precio": 20.0,
 "tipo": "directo",
 "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/11/Viva-Belgrado.webp",
 "visto": "2026-12-31"
@@ -7610,7 +7635,7 @@
 "sala_nombre": "Rock & Blues Café",
 "direccion": "C. del Cuatro de Agosto, 5",
 "tipo": "directo",
-"imagen": "https://www.sweetcaroline.app/backoffice/eventos/29-05-2027-JP-HARRIS-%26-THE-TOUGH-CHOICES/foto.jpg",
+"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/12/foto-6.jpg",
 "visto": "2026-12-31"
 },
 "2027-05-29-mescalina-homenaje-grandes-bandas-de-los-80-sala-lopez": {
@@ -7647,7 +7672,7 @@
 "visto": "2026-12-14"
 },
 "2027-06-02-ruben-lorenzo-cuarteto-de-la-orquesta-nacional-de-auditorio": {
-"titulo": "Ruben Lorenzo & Cuarteto de la Orquesta Nacional de España",
+"titulo": "Ruben Lorenzo & Cuarteto De La Orquesta Nacional De España",
 "fecha": "2027-06-02",
 "hora": "19:30",
 "sala": "auditorio",

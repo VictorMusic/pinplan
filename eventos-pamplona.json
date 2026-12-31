@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-31T00:49:49.397408",
+  "actualizado": "2026-12-31T15:05:09.265427",
   "total": 122,
   "eventos": [
     {
@@ -1791,7 +1791,7 @@
       "vacia_desde": ""
     },
     "Conciertos.club Pamplona": {
-      "n": 30,
+      "n": 29,
       "error": "",
       "ultimo_ok": "2026-12-31",
       "vacia_desde": ""
@@ -1803,13 +1803,13 @@
       "vacia_desde": ""
     },
     "Zentral": {
-      "n": 52,
+      "n": 51,
       "error": "",
       "ultimo_ok": "2026-12-31",
       "vacia_desde": ""
     },
     "Navarra Arena": {
-      "n": 20,
+      "n": 19,
       "error": "",
       "ultimo_ok": "2026-12-31",
       "vacia_desde": ""

@@ -224,6 +224,14 @@
 ]
 }
 ],
+"2027-01-05|sala-oasis": [
+{
+"slug": "2027-01-05-la-cabalgata-2027-sala-oasis",
+"palabras": [
+"cabalgata"
+]
+}
+],
 "2027-01-05|sala-z": [
 {
 "slug": "2027-01-05-jam-del-zorro-sala-z",
@@ -2086,6 +2094,15 @@
 "slug": "2027-02-24-enchiriadis-auditorio",
 "palabras": [
 "enchiriadis"
+]
+}
+],
+"2027-02-25|lata-bombillas": [
+{
+"slug": "2027-02-25-winona-riders-lata-bombillas",
+"palabras": [
+"riders",
+"winona"
 ]
 }
 ],
