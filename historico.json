@@ -1071,12 +1071,12 @@
 "2027-02-26-ainda-nao-leytz-sala-totem": {
 "titulo": "Ainda NAO + Leytz",
 "fecha": "2027-02-26",
-"hora": "20:00",
+"hora": "21:00",
 "sala": "sala-totem",
 "sala_nombre": "Sala Totem",
 "direccion": "Polígono Landazabal, calle 2, 9, Villava",
 "tipo": "directo",
-"imagen": "https://www.salatotem.com/wp-content/uploads/2026/12/AINDA_NAO_proyector.jpg",
+"imagen": "https://doc.conciertos.club/doc/c/2026/poster-1797859675.jpg",
 "artistas": [
 "Ainda NAO",
 "Leytz"
@@ -4478,7 +4478,7 @@
 "sala_nombre": "Centro Cívico Delicias",
 "direccion": "C. Alfamén",
 "tipo": "directo",
-"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2017/02/Saratoga.jpg",
+"imagen": "https://doc.conciertos.club/doc/c/2027/saratoga_20270130.jpg",
 "visto": "2027-01-01"
 },
 "2027-01-30-shad-demn-karuma-ley-seca": {
@@ -5689,12 +5689,24 @@
 "2027-02-26-bihotza-la-casa-del-loco": {
 "titulo": "Bihotza",
 "fecha": "2027-02-26",
-"hora": "21:30",
+"hora": "22:00",
 "sala": "la-casa-del-loco",
 "sala_nombre": "La Casa del Loco",
 "direccion": "C. Mayor, 10",
+"precio": 16.5,
 "tipo": "directo",
-"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/12/949daad9a203-e1796826648250.webp",
+"imagen": "https://doc.conciertos.club/doc/c/2027/bihotzazarag_20270226.jpg",
+"visto": "2027-01-01"
+},
+"2027-02-26-catherine-russell-auditorio": {
+"titulo": "Catherine Russell",
+"fecha": "2027-02-26",
+"hora": "20:00",
+"sala": "auditorio",
+"sala_nombre": "Auditorio de Zaragoza",
+"direccion": "C. de Eduardo Ibarra, 3",
+"tipo": "directo",
+"imagen": "https://doc.conciertos.club/doc/c/2027/catherinerus_20270226.jpg",
 "visto": "2027-01-01"
 },
 "2027-02-26-d-valentino-auditorio": {
@@ -5704,8 +5716,9 @@
 "sala": "auditorio",
 "sala_nombre": "Auditorio de Zaragoza",
 "direccion": "C. de Eduardo Ibarra, 3",
+"precio": 31.0,
 "tipo": "directo",
-"imagen": "https://www.zaragoza.es/cont/paginas/actividades/imagen/zg27valentino1multiusos_web.png",
+"imagen": "https://auditoriozaragoza.com/wp-content/uploads/2026/10/D.VALENTINO-HORIZONTAL-MULTIUSOS-wpv_400x400_center_center.png",
 "visto": "2027-01-01"
 },
 "2027-02-26-el-imitador-teatro-esquinas": {
@@ -5726,8 +5739,9 @@
 "sala": "lata-bombillas",
 "sala_nombre": "La Lata de Bombillas",
 "direccion": "C. de Espoz y Mina, 19",
+"precio": 13.5,
 "tipo": "directo",
-"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/09/Para_La_Lata.png",
+"imagen": "https://doc.conciertos.club/doc/c/2027/error97capro_20270226.jpg",
 "artistas": [
 "Error 97",
 "Capros"
@@ -5743,7 +5757,7 @@
 "direccion": "C. de Sixto Celorrio, 2",
 "precio": 20.0,
 "tipo": "directo",
-"imagen": "https://salalopez.com/wp-content/uploads/2026/11/GARA-DURAN-INVERFEST-LOPEZ.png",
+"imagen": "https://doc.conciertos.club/doc/c/2027/garaduran_20270226.jpg",
 "visto": "2027-01-01"
 },
 "2027-02-26-ginebras-sala-oasis": {
@@ -5753,8 +5767,9 @@
 "sala": "sala-oasis",
 "sala_nombre": "Sala Oasis",
 "direccion": "C. de Basilio Boggiero, 28",
+"precio": 27.5,
 "tipo": "directo",
-"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2024/10/Ginebras.png",
+"imagen": "https://conciertos.club/doc/a/2021/a_ginebras.jpg",
 "visto": "2027-01-01"
 },
 "2027-02-26-the-cherry-boppers-patricia-reckless-rock-blues": {
@@ -5766,7 +5781,18 @@
 "direccion": "C. del Cuatro de Agosto, 5",
 "precio": 0.0,
 "tipo": "directo",
-"imagen": "https://www.sweetcaroline.app/backoffice/eventos/26-02-2027-THE-CHERRY-BOPPERS-%26-PATRICIA-RECKLESS/foto.jpg",
+"imagen": "https://doc.conciertos.club/doc/c/2027/thecherrybop_20270226.jpg",
+"visto": "2027-01-01"
+},
+"2027-02-26-vertize-pub-utopia": {
+"titulo": "Vértize",
+"fecha": "2027-02-26",
+"hora": "21:00",
+"sala": "pub-utopia",
+"sala_nombre": "Pub Utopia",
+"direccion": "C. de Luis del Valle, 19",
+"tipo": "directo",
+"imagen": "https://conciertos.club/doc/a/2026/a_vertize.jpg",
 "visto": "2027-01-01"
 },
 "2027-02-27-contra-el-viento-rock-blues": {
@@ -6462,6 +6488,7 @@
 "sala": "auditorio",
 "sala_nombre": "Auditorio de Zaragoza",
 "direccion": "C. de Eduardo Ibarra, 3",
+"precio": 38.5,
 "tipo": "directo",
 "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/10/Siempre-Heroes.jpg",
 "visto": "2027-01-01"
@@ -6484,9 +6511,8 @@
 "sala": "auditorio",
 "sala_nombre": "Auditorio de Zaragoza",
 "direccion": "C. de Eduardo Ibarra, 3",
-"precio": 38.5,
 "tipo": "directo",
-"imagen": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/certamen-pop-rock-2027-zaragoza.jpg",
+"imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2024/09/20240927-Vive-Latino-Sabado-Luis-Lorente-072.jpg",
 "artistas": [
 "Hermanos Martínez",
 "Niños Del Brasil",

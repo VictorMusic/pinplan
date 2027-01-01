@@ -1,5 +1,5 @@
 {
-  "actualizado": "2027-01-01T01:06:30.540243",
+  "actualizado": "2027-01-01T15:36:42.485040",
   "total": 122,
   "eventos": [
     {
@@ -930,23 +930,6 @@
       "texto": "El jueves 25 de febrero a las 19:30, Baluarte acoge «Orquesta Sinfónica de Navarra». Es un plan por la tarde."
     },
     {
-      "titulo": "Ainda NAO + Leytz",
-      "fecha": "2027-02-26",
-      "hora": "20:00",
-      "sala": "Sala Totem",
-      "url": "https://www.salatotem.com/2027-26-de-febrero-ainda-nao-leytz-sala-magna/",
-      "imagen": "https://www.salatotem.com/wp-content/uploads/2026/12/AINDA_NAO_proyector.jpg",
-      "descripcion": "Sala Magna. EUSKARA INICIO AGENDA DALI DISCOTECA GALERÍA FAQ CONTACTO RIDER Menu INICIO AGENDA DALI DISCOTECA GALERÍA FAQ CONTACTO RIDER Facebook Twitter Instagram Youtube AINDA NAO + LEYTZ Entradas MUSIKAZE Hora PUERTAS: 19:30 CONCIERTO: 20:00 Precio ANTICIPADA: 10€ + G.G.",
-      "tipo": "directo",
-      "artistas": [
-        "Ainda NAO",
-        "Leytz"
-      ],
-      "visto": "2027-01-01",
-      "titulo_limpio": "Ainda NAO + Leytz",
-      "texto": "«Ainda NAO + Leytz» se celebra en Sala Totem el viernes 26 de febrero a las 20:00. Música en directo por la noche."
-    },
-    {
       "titulo": "Inazio",
       "fecha": "2027-02-26",
       "hora": "20:30",
@@ -959,6 +942,23 @@
       "revisado": "2026-12-14",
       "titulo_limpio": "Inazio",
       "texto": "El viernes 26 de febrero a las 20:30, Zentral acoge «Inazio». Música en directo por la noche."
+    },
+    {
+      "titulo": "Ainda NAO + Leytz",
+      "fecha": "2027-02-26",
+      "hora": "21:00",
+      "sala": "Sala Totem",
+      "url": "https://conciertos.club/navarra-pamplona-iruna/conciertos/134058-ainda-nao",
+      "imagen": "https://doc.conciertos.club/doc/c/2026/poster-1797859675.jpg",
+      "descripcion": "Mestizaje/Fusión",
+      "tipo": "directo",
+      "visto": "2027-01-01",
+      "artistas": [
+        "Ainda NAO",
+        "Leytz"
+      ],
+      "titulo_limpio": "Ainda NAO + Leytz",
+      "texto": "«Ainda NAO + Leytz» se celebra en Sala Totem el viernes 26 de febrero a las 21:00. Música en directo por la noche."
     },
     {
       "titulo": "Dirty Honey",
@@ -1791,7 +1791,7 @@
       "vacia_desde": ""
     },
     "Conciertos.club Pamplona": {
-      "n": 29,
+      "n": 30,
       "error": "",
       "ultimo_ok": "2027-01-01",
       "vacia_desde": ""

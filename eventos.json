@@ -1,6 +1,6 @@
 {
-  "actualizado": "2027-01-01T01:06:08.774250",
-  "total": 415,
+  "actualizado": "2027-01-01T15:36:21.384883",
+  "total": 423,
   "eventos": [
     {
       "titulo": "New Year Eve Party",
@@ -468,6 +468,20 @@
       "revisado": "2026-12-29",
       "titulo_limpio": "The Monkey Groove",
       "texto": "«The Monkey Groove» se celebra en Sala Creedence el sábado 9 de enero a las 19:00. Es un plan por la tarde."
+    },
+    {
+      "titulo": "Pulso Y Púa Atenea",
+      "fecha": "2027-01-09",
+      "hora": "19:00",
+      "sala": "Centro Cívico Teodoro Sánchez Punter",
+      "url": "https://www.aragonmusical.com/agenda/pulso-y-pua-atenea/",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2027/01/orquesta-pulso-y-pua-concierto.jpg",
+      "descripcion": "Gira: Mil emociones Huesca se hace solidario a través de la OPP Atenea y su “concierto de Reyes” , que se va a celebrar el próximo sábado 9 de enero de 2027, a las 19:00 horas, en el Centro Cultural Manuel Benito Moliner de Huesca. Se trata de un concierto solidario, en beneficio de asociación",
+      "tipo": "directo",
+      "visto": "2027-01-01",
+      "revisado": "2027-01-01",
+      "titulo_limpio": "Pulso Y Púa Atenea",
+      "texto": "«Pulso Y Púa Atenea» llega a Centro Cívico Teodoro Sánchez Punter el sábado 9 de enero a las 19:00. Música en directo por la tarde."
     },
     {
       "titulo": "Tributo a ESTOPA y MELENDI",
@@ -1692,12 +1706,11 @@
       "fecha": "2027-01-30",
       "hora": "19:30",
       "sala": "Centro Cívico Delicias",
-      "url": "https://www.aragonmusical.com/agenda/saratoga-6/",
-      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2017/02/Saratoga.jpg",
-      "descripcion": "Saratoga nace en 1992 de la mano de Niko del Hierro, miembro fundador que ha permanecido de forma ininterrumpida. Su debut en 1994 marca el inicio de un recorrido sólido que pronto trasciende fronteras, alcanzando también mercados internacionales como Japón. A finales de los 90 se produce uno de los grandes puntos de inflexión en",
+      "url": "https://conciertos.club/zaragoza/conciertos/134803-saratoga",
+      "imagen": "https://doc.conciertos.club/doc/c/2027/saratoga_20270130.jpg",
+      "descripcion": "Metal/Rock duro",
       "tipo": "directo",
       "visto": "2027-01-01",
-      "revisado": "2026-12-19",
       "titulo_limpio": "Saratoga",
       "texto": "«Saratoga» se celebra en Centro Cívico Delicias el sábado 30 de enero a las 19:30. Música en directo por la tarde."
     },
@@ -2387,6 +2400,20 @@
       "visto": "2027-01-01",
       "titulo_limpio": "C Marí",
       "texto": "«C Marí» se celebra en Sala Oasis el miércoles 10 de febrero a las 21:00. Es un plan por la noche. Las entradas cuestan desde 30,60 €."
+    },
+    {
+      "titulo": "Maríaconfussion",
+      "fecha": "2027-02-11",
+      "hora": "20:00",
+      "sala": "Centro Cívico Teodoro Sánchez Punter",
+      "url": "https://www.aragonmusical.com/agenda/mariaconfussion-14/",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2025/11/mariaconfussion.jpg",
+      "descripcion": "Gira: Deja que cante maríaconfussion inaugura el ciclo Los Conciertos del Matadero con la presentación de Deja que cante, su tercer trabajo discográfico tras Al borde de la piel y Hay camino. El proyecto está liderado por la cantante y actriz María Pérez Collados y el pianista Faustino Cortés, acompañados por Pepe Vázquez a la",
+      "tipo": "directo",
+      "visto": "2027-01-01",
+      "revisado": "2027-01-01",
+      "titulo_limpio": "Maríaconfussion",
+      "texto": "«Maríaconfussion» se celebra en Centro Cívico Teodoro Sánchez Punter el jueves 11 de febrero a las 20:00. Música en directo por la noche."
     },
     {
       "titulo": "Susana Azuara",
@@ -3212,6 +3239,20 @@
       "texto": "El miércoles 24 de febrero a las 19:30, Auditorio de Zaragoza acoge «Enchiriadis». Música en directo por la tarde."
     },
     {
+      "titulo": "Alejandro Esperanza Trío",
+      "fecha": "2027-02-25",
+      "hora": "20:00",
+      "sala": "Centro Cívico Teodoro Sánchez Punter",
+      "url": "https://www.aragonmusical.com/agenda/alejandro-esperanza-trio/",
+      "imagen": "",
+      "descripcion": "Gira: Horizontes Tras presentar Olivos en Huesca en 2023, el pianista y compositor oscense Alejandro Esperanza regresa a su ciudad con Horizontes, un nuevo proyecto discográfico que amplía el universo sonoro de su anterior trabajo. Sus composiciones parten de una sensibilidad melódica de raíz impresionista que encuentra en el jazz un espacio para la improvisación",
+      "tipo": "directo",
+      "visto": "2027-01-01",
+      "revisado": "2027-01-01",
+      "titulo_limpio": "Alejandro Esperanza Trío",
+      "texto": "El jueves 25 de febrero a las 20:00, Centro Cívico Teodoro Sánchez Punter acoge «Alejandro Esperanza Trío». Música en directo por la noche."
+    },
+    {
       "titulo": "Winona Riders",
       "fecha": "2027-02-25",
       "hora": "20:30",
@@ -3258,14 +3299,27 @@
       "fecha": "2027-02-26",
       "hora": "20:00",
       "sala": "Sala López",
-      "url": "https://inverfest.com/events/gara-duran-3/",
-      "imagen": "https://salalopez.com/wp-content/uploads/2026/11/GARA-DURAN-INVERFEST-LOPEZ.png",
-      "descripcion": "",
+      "url": "https://conciertos.club/zaragoza/conciertos/130383-gara-duran",
+      "imagen": "https://doc.conciertos.club/doc/c/2027/garaduran_20270226.jpg",
+      "descripcion": "Cantautores · Entradas desde 20 €",
       "precio": 20.0,
       "tipo": "directo",
       "visto": "2027-01-01",
       "titulo_limpio": "Gara Durán",
       "texto": "«Gara Durán» se celebra en Sala López el viernes 26 de febrero a las 20:00. Es un plan por la noche. Las entradas cuestan desde 20 €."
+    },
+    {
+      "titulo": "Catherine Russell",
+      "fecha": "2027-02-26",
+      "hora": "20:00",
+      "sala": "Auditorio de Zaragoza",
+      "url": "https://conciertos.club/zaragoza/conciertos/130429-catherine-russell",
+      "imagen": "https://doc.conciertos.club/doc/c/2027/catherinerus_20270226.jpg",
+      "descripcion": "Jazz/Swing",
+      "tipo": "directo",
+      "visto": "2027-01-01",
+      "titulo_limpio": "Catherine Russell",
+      "texto": "Cita en Auditorio de Zaragoza el viernes 26 de febrero a las 20:00: «Catherine Russell». Música en directo por la noche."
     },
     {
       "titulo": "GARA DURÁN. Inverfest",
@@ -3281,32 +3335,18 @@
       "texto": "El viernes 26 de febrero a las 20:00, López acoge «Gara Durán. Inverfest». Música en directo por la noche."
     },
     {
-      "titulo": "The Cherry Boppers & Patricia Reckless",
-      "fecha": "2027-02-26",
-      "hora": "21:00",
-      "sala": "Rock & Blues Café",
-      "url": "https://www.rockandbluescafe.com/conciertos/the-cherry-boppers-patricia-reckless-zaragoza-26-02-2027/",
-      "imagen": "https://www.sweetcaroline.app/backoffice/eventos/26-02-2027-THE-CHERRY-BOPPERS-%26-PATRICIA-RECKLESS/foto.jpg",
-      "descripcion": "The Cherry Boppers está de vuelta con seis ardientes artefactos de funk promiscuo grabados en colaboración con la vocalista, también bilbaína, Patricia Reckless en este mini-álbum en formato vinilo de 10 pulgadas. Puro ritmo de los pies a la cabeza. En activo desde 2004 y convencidos defensores del jazz-funk y funk instrumental, son escasos los ejemplos de temas vocales en su discografía.",
-      "precio": 0.0,
-      "tipo": "directo",
-      "visto": "2027-01-01",
-      "revisado": "2026-12-29",
-      "titulo_limpio": "The Cherry Boppers & Patricia Reckless",
-      "texto": "El viernes 26 de febrero a las 21:00, Rock & Blues Café acoge «The Cherry Boppers & Patricia Reckless». Es un plan por la noche. La entrada es libre."
-    },
-    {
       "titulo": "D. VALENTINO. Inverfest",
       "fecha": "2027-02-26",
       "hora": "21:00",
       "sala": "Auditorio de Zaragoza",
-      "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317644",
-      "imagen": "https://www.zaragoza.es/cont/paginas/actividades/imagen/zg27valentino1multiusos_web.png",
-      "descripcion": "R&B moderno con pulso de club. Después de su paso por la Riviera, la gira y su Su EP¿ Ciao! ¿ y la ráfaga de singles,¿ Prettygyal o no quiere bailar , entre otros, lo han colocado en el radar de la nueva escena y sin duda ha sido una de las giras del año logrando agotar en todas y cada una de las ciudades que ha pisado con su tour.¿ Con un directo íntimo pero implacable: suave por fuera, contundente por dentro y colaboraciones con productores y artistas como Sneaky WH o¿Mvrk¿y tras tres Rivieras",
+      "url": "https://auditoriozaragoza.com/programacion/d-valentino/",
+      "imagen": "https://auditoriozaragoza.com/wp-content/uploads/2026/10/D.VALENTINO-HORIZONTAL-MULTIUSOS-wpv_400x400_center_center.png",
+      "descripcion": "Urbana/Reggaeton/Trap",
       "tipo": "directo",
+      "precio": 31.0,
       "visto": "2027-01-01",
       "titulo_limpio": "D. VALENTINO. Inverfest",
-      "texto": "El viernes 26 de febrero a las 21:00, Auditorio de Zaragoza acoge «D. VALENTINO. Inverfest». Música en directo por la noche."
+      "texto": "El viernes 26 de febrero a las 21:00, Auditorio de Zaragoza acoge «D. VALENTINO. Inverfest». Música en directo por la noche. Las entradas cuestan desde 31 €."
     },
     {
       "titulo": "Adam Cohen",
@@ -3323,50 +3363,77 @@
       "texto": "Cita en Auditorio de Zaragoza el viernes 26 de febrero a las 21:00: «Adam Cohen». Es un plan por la noche."
     },
     {
+      "titulo": "The Cherry Boppers & Patricia Reckless",
+      "fecha": "2027-02-26",
+      "hora": "21:00",
+      "sala": "Rock & Blues Café",
+      "url": "https://conciertos.club/zaragoza/conciertos/130327-the-cherry-boppers",
+      "imagen": "https://doc.conciertos.club/doc/c/2027/thecherrybop_20270226.jpg",
+      "descripcion": "Jazz/Swing · Entrada libre",
+      "precio": 0.0,
+      "tipo": "directo",
+      "visto": "2027-01-01",
+      "titulo_limpio": "The Cherry Boppers & Patricia Reckless",
+      "texto": "El viernes 26 de febrero a las 21:00, Rock & Blues Café acoge «The Cherry Boppers & Patricia Reckless». Es un plan por la noche. La entrada es libre."
+    },
+    {
       "titulo": "Error 97 + Capros",
       "fecha": "2027-02-26",
       "hora": "21:00",
       "sala": "La Lata de Bombillas",
-      "url": "https://www.aragonmusical.com/agenda/error-97-capros/",
-      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/09/Para_La_Lata.png",
-      "descripcion": "",
+      "url": "https://conciertos.club/zaragoza/conciertos/130395-error-97-capros",
+      "imagen": "https://doc.conciertos.club/doc/c/2027/error97capro_20270226.jpg",
+      "descripcion": "Pop-rock/Indie · Entradas desde 13,50 €",
+      "precio": 13.5,
       "tipo": "directo",
       "artistas": [
         "Error 97",
         "Capros"
       ],
       "visto": "2027-01-01",
-      "revisado": "2026-12-27",
       "titulo_limpio": "Error 97 + Capros",
-      "texto": "El viernes 26 de febrero a las 21:00, La Lata de Bombillas acoge «Error 97 + Capros». Música en directo por la noche."
+      "texto": "El viernes 26 de febrero a las 21:00, La Lata de Bombillas acoge «Error 97 + Capros». Música en directo por la noche. Entradas desde 13,50 €."
     },
     {
       "titulo": "Ginebras",
       "fecha": "2027-02-26",
       "hora": "21:00",
       "sala": "Sala Oasis",
-      "url": "https://www.aragonmusical.com/agenda/ginebras-2/",
-      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2024/10/Ginebras.png",
-      "descripcion": "Ginebras aterriza en Oasis Zaragoza con su gira “Donde nada es para tanto”, para convertir la noche en una fiesta de principio a fin.",
+      "url": "https://conciertos.club/zaragoza/conciertos/119663-ginebras",
+      "imagen": "https://conciertos.club/doc/a/2021/a_ginebras.jpg",
+      "descripcion": "Pop-rock/Indie · Entradas desde 27,50 €",
+      "precio": 27.5,
       "tipo": "directo",
       "visto": "2027-01-01",
-      "revisado": "2026-12-11",
       "titulo_limpio": "Ginebras",
-      "texto": "«Ginebras» se celebra en Sala Oasis el viernes 26 de febrero a las 21:00. Música en directo por la noche."
+      "texto": "«Ginebras» se celebra en Sala Oasis el viernes 26 de febrero a las 21:00. Música en directo por la noche. Las entradas cuestan desde 27,50 €."
+    },
+    {
+      "titulo": "Vértize",
+      "fecha": "2027-02-26",
+      "hora": "21:00",
+      "sala": "Pub Utopia",
+      "url": "https://conciertos.club/zaragoza/conciertos/128587-vertize",
+      "imagen": "https://conciertos.club/doc/a/2026/a_vertize.jpg",
+      "descripcion": "Rock/Rock Alternativo",
+      "tipo": "directo",
+      "visto": "2027-01-01",
+      "titulo_limpio": "Vértize",
+      "texto": "«Vértize» llega a Pub Utopia el viernes 26 de febrero a las 21:00. Es un plan por la noche."
     },
     {
       "titulo": "Bihotza",
       "fecha": "2027-02-26",
-      "hora": "21:30",
+      "hora": "22:00",
       "sala": "La Casa del Loco",
-      "url": "https://www.aragonmusical.com/agenda/bihotza-2/",
-      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/12/949daad9a203-e1796826648250.webp",
-      "descripcion": "⏰ 21:00h Apertura Puertas ⏰ 21:30h Concierto 🎟️ Entradas Anticipadas 15€ + g.g. wouitick.com Bihotza es una banda de punk rock resultado de la fusión de dos conocidos músicos de nuestro país: Iván",
+      "url": "https://conciertos.club/zaragoza/conciertos/129949-bihotza",
+      "imagen": "https://doc.conciertos.club/doc/c/2027/bihotzazarag_20270226.jpg",
+      "descripcion": "Punk/Hardcore · Entradas desde 16,50 €",
+      "precio": 16.5,
       "tipo": "directo",
       "visto": "2027-01-01",
-      "revisado": "2026-12-11",
       "titulo_limpio": "Bihotza",
-      "texto": "El viernes 26 de febrero a las 21:30, La Casa del Loco acoge «Bihotza». Es un plan por la noche."
+      "texto": "El viernes 26 de febrero a las 22:00, La Casa del Loco acoge «Bihotza». Es un plan por la noche. Entradas desde 16,50 €."
     },
     {
       "titulo": "Iber Rock",
@@ -3866,6 +3933,20 @@
       "texto": "Cita en Rock & Blues Café el miércoles 10 de marzo a las 21:00: «Johnny Mafia». Música en directo por la noche. Se puede ir sin pagar entrada."
     },
     {
+      "titulo": "Inés De Lis",
+      "fecha": "2027-03-11",
+      "hora": "20:00",
+      "sala": "Centro Cívico Teodoro Sánchez Punter",
+      "url": "https://www.aragonmusical.com/agenda/ines-de-lis-2/",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2027/01/INES-DE-LIS.jpg",
+      "descripcion": "Gira: Time Honey Tras casi una década como cantante y guitarrista de Faneka, Inés de Lis emprende una nueva etapa artística con Time Honey, su primer disco en solitario, publicado en 2026 por el sello RASO. La artista madrileña reúne en este trabajo la tradición del folk, las melodías del pop independiente de los años",
+      "tipo": "directo",
+      "visto": "2027-01-01",
+      "revisado": "2027-01-01",
+      "titulo_limpio": "Inés De Lis",
+      "texto": "Cita en Centro Cívico Teodoro Sánchez Punter el jueves 11 de marzo a las 20:00: «Inés De Lis». Música en directo por la noche."
+    },
+    {
       "titulo": "Quique González",
       "fecha": "2027-03-11",
       "hora": "20:00",
@@ -4073,7 +4154,7 @@
       "descripcion": "Gilberto Santa Rosa dará un concierto en Auditorio De Zaragoza - Sala Mozart de Zaragoza el sábado 13 de marzo de 2027. Entradas disponibles para este concierto de Salsa, Bolero, Canción Melódica. Consulta toda la información de la gira, horarios y compra de entradas.",
       "precio": 51.7,
       "tipo": "directo",
-      "visto": "2026-12-29",
+      "visto": "2027-01-01",
       "revisado": "2026-12-15",
       "titulo_limpio": "Gilberto Santa Rosa",
       "texto": "Cita en Auditorio de Zaragoza el sábado 13 de marzo a las 21:00: «Gilberto Santa Rosa». Es un plan por la noche. Entradas desde 51,70 €."
@@ -4229,10 +4310,11 @@
       "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2026/10/Siempre-Heroes.jpg",
       "descripcion": "SIEMPRE HÉROES recorrerá 10 ciudades de España en 2027 con un espectáculo que combina los recuerdos de Pedro Andreu, batería original del grupo, con la música en directo de The Héroes Experience, banda galardonada con el Cover de Oro de Héroes del Silencio. SIEMPRE HÉROES – GIRA 2027 Fecha Ciudad Recinto 11 de febrero Valencia",
       "tipo": "directo",
+      "precio": 38.5,
       "visto": "2027-01-01",
       "revisado": "2026-12-31",
       "titulo_limpio": "Siempre Héroes",
-      "texto": "Cita en Auditorio de Zaragoza el viernes 19 de marzo a las 21:30: «Siempre Héroes». Música en directo por la noche."
+      "texto": "Cita en Auditorio de Zaragoza el viernes 19 de marzo a las 21:30: «Siempre Héroes». Música en directo por la noche. Entradas desde 38,50 €."
     },
     {
       "titulo": "De Acero",
@@ -4281,20 +4363,19 @@
       "fecha": "2027-03-20",
       "hora": "20:30",
       "sala": "Auditorio de Zaragoza",
-      "url": "https://www.laganzua.net/conciertos/nacha-pop-ninos-del-brasil-hermanos-martinez-zaragoza-1019361",
-      "imagen": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/certamen-pop-rock-2027-zaragoza.jpg",
-      "descripcion": "Nacha Pop + Niños Del Brasil + Hermanos Martínez dará un concierto en Zaragoza el 20 de marzo de 2027 en Sala Multiusos Auditorio De Zaragoza. Entradas disponibles desde 38,5 € euros para este concierto de Pop Rock. Consulta toda la información de la gira, horarios y compra de entradas.",
-      "precio": 38.5,
+      "url": "https://www.aragonmusical.com/agenda/hermanos-martinez-ninos-del-brasil-nacha-pop/",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2024/09/20240927-Vive-Latino-Sabado-Luis-Lorente-072.jpg",
+      "descripcion": "El Noveno Certamen Pop-Rock 90’s en Zaragoza reúne a Niños del Brasil, Hermanos Martínez y Nacha Pop el 20 de marzo de 2027 en la Sala Multiusos del Auditorio de Zaragoza. Parranda Producciones presenta una noche para disfrutar del pop-rock en directo, compartir canciones y vivir tres conciertos en una misma cita. Ven con los",
       "tipo": "directo",
-      "visto": "2027-01-01",
-      "revisado": "2027-01-01",
       "artistas": [
         "Hermanos Martínez",
         "Niños Del Brasil",
         "Nacha Pop"
       ],
+      "visto": "2027-01-01",
+      "revisado": "2027-01-01",
       "titulo_limpio": "Hermanos Martínez + Niños Del Brasil + Nacha Pop",
-      "texto": "«Hermanos Martínez + Niños Del Brasil + Nacha Pop» se celebra en Auditorio de Zaragoza el sábado 20 de marzo a las 20:30. Es un plan por la noche. Las entradas cuestan desde 38,50 €."
+      "texto": "«Hermanos Martínez + Niños Del Brasil + Nacha Pop» se celebra en Auditorio de Zaragoza el sábado 20 de marzo a las 20:30. Es un plan por la noche."
     },
     {
       "titulo": "Rata",
@@ -4394,6 +4475,20 @@
       "revisado": "2026-12-11",
       "titulo_limpio": "Barry B",
       "texto": "«Barry B» se celebra en Sala Oasis el miércoles 31 de marzo a las 22:00. Música en directo por la noche."
+    },
+    {
+      "titulo": "Crudo Pimento",
+      "fecha": "2027-04-01",
+      "hora": "20:00",
+      "sala": "Centro Cívico Teodoro Sánchez Punter",
+      "url": "https://www.aragonmusical.com/agenda/crudo-pimento-2/",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2021/04/Crudo-Pimento.jpg",
+      "descripcion": "¿Cómo suena una lata de pimentón convertida en instrumento musical? ¿Y una marímbula construida con hojas de sierra? Son algunos de los elementos que forman parte del singular universo sonoro de Crudo Pimento, dúo murciano integrado por Raúl Frutos e Inma Gómez. Desde su formación en 2012, ambos han desarrollado un lenguaje musical propio en",
+      "tipo": "directo",
+      "visto": "2027-01-01",
+      "revisado": "2027-01-01",
+      "titulo_limpio": "Crudo Pimento",
+      "texto": "«Crudo Pimento» se celebra en Centro Cívico Teodoro Sánchez Punter el jueves 1 de abril a las 20:00. Música en directo por la noche."
     },
     {
       "titulo": "Barry B",
@@ -4958,6 +5053,20 @@
       "revisado": "2026-12-11",
       "titulo_limpio": "Berner Symphonieorchester",
       "texto": "El miércoles 21 de abril a las 19:30, Auditorio de Zaragoza acoge «Berner Symphonieorchester». Música en directo por la tarde."
+    },
+    {
+      "titulo": "Domador",
+      "fecha": "2027-04-21",
+      "hora": "20:00",
+      "sala": "Centro Cívico Teodoro Sánchez Punter",
+      "url": "https://www.aragonmusical.com/agenda/domador-10/",
+      "imagen": "https://cdn.aragonmusical.com/wp-content/uploads/2027/01/barrio-y-claveria-domador-se-inspiran-en-los-caprichos-de-goya_4_1000x563.webp",
+      "descripcion": "Gira: Capricho n.º 81: La culpa es nuestra Los oscenses Domador clausuran el ciclo Los Conciertos del Matadero con una cita especialmente significativa. En el año en que celebran dos décadas de trayectoria, Chema Barrio y Rubén Clavería presentan en su ciudad su nuevo trabajo discográfico, Capricho n.º 81: La culpa es nuestra. A las",
+      "tipo": "directo",
+      "visto": "2027-01-01",
+      "revisado": "2027-01-01",
+      "titulo_limpio": "Domador",
+      "texto": "«Domador» se celebra en Centro Cívico Teodoro Sánchez Punter el miércoles 21 de abril a las 20:00. Música en directo por la noche."
     },
     {
       "titulo": "Marwán",
@@ -6013,7 +6122,7 @@
       "vacia_desde": ""
     },
     "Aragón Musical": {
-      "n": 351,
+      "n": 358,
       "error": "",
       "ultimo_ok": "2027-01-01",
       "vacia_desde": ""
@@ -6043,7 +6152,7 @@
       "vacia_desde": ""
     },
     "La Ganzua": {
-      "n": 22,
+      "n": 23,
       "error": "",
       "ultimo_ok": "2027-01-01",
       "vacia_desde": ""
@@ -6055,7 +6164,7 @@
       "vacia_desde": ""
     },
     "Conciertos.club": {
-      "n": 106,
+      "n": 116,
       "error": "",
       "ultimo_ok": "2027-01-01",
       "vacia_desde": ""
