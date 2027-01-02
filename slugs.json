@@ -1,50 +1,5 @@
 {
 "zaragoza": {
-"2027-01-01|exterior": [
-{
-"slug": "2027-01-01-ruben-lapesa-rap-terapeutico-exterior",
-"palabras": [
-"lapesa",
-"rap",
-"ruben",
-"terapeutico"
-]
-}
-],
-"2027-01-01|sala-creedence": [
-{
-"slug": "2027-01-01-new-year-eve-party-sala-creedence",
-"palabras": [
-"eve",
-"new",
-"party",
-"year"
-]
-},
-{
-"slug": "2027-01-01-anita-shaker-bram-stomper-garagerika-psychopomodor-sala-creedence",
-"palabras": [
-"anita",
-"bram",
-"garagerika",
-"psychopomodoro",
-"shaker",
-"stomper"
-]
-}
-],
-"2027-01-01|sala-lopez": [
-{
-"slug": "2027-01-01-kroma-ultima-fiesta-del-ano-nochevieja-2026-sala-lopez",
-"palabras": [
-"ano",
-"fiesta",
-"kroma",
-"nochevieja",
-"ultima"
-]
-}
-],
 "2027-01-02|auditorio": [
 {
 "slug": "2027-01-02-cantajuego-auditorio",
